@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:32:12+00:00",
+ "updated": "2026-11-28T22:47:12+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2325,6 +2325,10 @@
     {
      "t": "2026-11-28T22:32:10+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-28T22:47:10+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3194,11 +3198,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.64,
+   "equity": 73.79,
    "cash": 11.04,
-   "pnl": -26.36,
-   "pnl_after_kalshi_fees": -30.65,
-   "return_pct": -26.4,
+   "pnl": -26.21,
+   "pnl_after_kalshi_fees": -30.5,
+   "return_pct": -26.2,
    "realized": -36.41,
    "kalshi_fees": 4.29,
    "settled": 26,
@@ -5510,6 +5514,10 @@
     {
      "t": "2026-11-28T22:32:10+00:00",
      "equity": 73.64
+    },
+    {
+     "t": "2026-11-28T22:47:10+00:00",
+     "equity": 73.79
     }
    ],
    "positions": [
@@ -5530,7 +5538,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.8985,
+     "mark": 0.9025,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5560,7 +5568,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8665,
+     "mark": 0.874,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6565,19 +6573,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 60.2,
+   "equity": 60.66,
    "cash": 27.48,
-   "pnl": -39.8,
-   "pnl_after_kalshi_fees": -53.97,
-   "return_pct": -39.8,
-   "realized": -34.11,
+   "pnl": -39.34,
+   "pnl_after_kalshi_fees": -53.51,
+   "return_pct": -39.3,
+   "realized": -40.07,
    "kalshi_fees": 14.17,
-   "settled": 104,
+   "settled": 105,
    "won": 56,
-   "lost": 48,
+   "lost": 49,
    "sold_early": 0,
-   "open": 11,
-   "at_risk": 38.43,
+   "open": 10,
+   "at_risk": 32.47,
    "copied": 130,
    "skipped": 118,
    "max_drawdown_pct": 73.4,
@@ -8881,6 +8889,10 @@
     {
      "t": "2026-11-28T22:32:10+00:00",
      "equity": 60.2
+    },
+    {
+     "t": "2026-11-28T22:47:10+00:00",
+     "equity": 60.66
     }
    ],
    "positions": [
@@ -8893,16 +8905,6 @@
      "avg": 0.56,
      "mark": 0.545,
      "opened": "2026-11-23T19:59:08+00:00"
-    },
-    {
-     "title": "Spread: Liberty (-17.5)",
-     "outcome": "Missouri State",
-     "event_slug": "cfb-librty-msrst-2026-11-28",
-     "cost": 5.96,
-     "shares": 11.42,
-     "avg": 0.522,
-     "mark": 0.0005,
-     "opened": "2026-11-24T21:25:28+00:00"
     },
     {
      "title": "Ravens vs. Texans: O/U 46.5",
@@ -8921,7 +8923,7 @@
      "cost": 4.97,
      "shares": 9.65,
      "avg": 0.515,
-     "mark": 0.25,
+     "mark": 0.615,
      "opened": "2026-11-26T15:15:45+00:00"
     },
     {
@@ -8951,7 +8953,7 @@
      "cost": 1.76,
      "shares": 3.35,
      "avg": 0.525,
-     "mark": 0.51,
+     "mark": 0.995,
      "opened": "2026-11-28T14:36:51+00:00"
     },
     {
@@ -8971,7 +8973,7 @@
      "cost": 3.8,
      "shares": 6.97,
      "avg": 0.545,
-     "mark": 0.75,
+     "mark": 0.385,
      "opened": "2026-11-28T15:10:27+00:00"
     },
     {
@@ -8981,7 +8983,7 @@
      "cost": 3.8,
      "shares": 7.1,
      "avg": 0.535,
-     "mark": 0.8215,
+     "mark": 0.5,
      "opened": "2026-11-28T15:59:42+00:00"
     },
     {
@@ -8991,11 +8993,22 @@
      "cost": 3.91,
      "shares": 7.11,
      "avg": 0.55,
-     "mark": 0.935,
+     "mark": 0.955,
      "opened": "2026-11-28T20:42:05+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-28T22:47:10+00:00",
+     "title": "Spread: Liberty (-17.5)",
+     "outcome": "Missouri State",
+     "event_slug": "cfb-librty-msrst-2026-11-28",
+     "cost": 5.96,
+     "pnl": -5.96,
+     "kfee": 0.21,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-28T22:32:10+00:00",
      "title": "Kansas State vs. Iowa State",
@@ -9644,17 +9657,6 @@
      "kfee": 0.09,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-24T09:02:12+00:00",
-     "title": "Colorado State Rams vs. Arizona Wildcats: O/U 158.5",
-     "outcome": "Over",
-     "event_slug": "cbb-colst-arz-2026-11-23",
-     "cost": 4.72,
-     "pnl": 4.07,
-     "kfee": 0.17,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
@@ -10346,11 +10348,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 127.83,
+   "equity": 133.07,
    "cash": 96.06,
-   "pnl": 27.83,
-   "pnl_after_kalshi_fees": 22.84,
-   "return_pct": 27.8,
+   "pnl": 33.07,
+   "pnl_after_kalshi_fees": 28.08,
+   "return_pct": 33.1,
    "realized": 14.63,
    "kalshi_fees": 4.99,
    "settled": 18,
@@ -12662,6 +12664,10 @@
     {
      "t": "2026-11-28T22:32:10+00:00",
      "equity": 127.83
+    },
+    {
+     "t": "2026-11-28T22:47:10+00:00",
+     "equity": 133.07
     }
    ],
    "positions": [
@@ -12672,7 +12678,7 @@
      "cost": 8.05,
      "shares": 16.67,
      "avg": 0.483,
-     "mark": 0.825,
+     "mark": 0.9995,
      "opened": "2026-11-28T19:22:03+00:00"
     },
     {
@@ -12682,7 +12688,7 @@
      "cost": 10.51,
      "shares": 20.36,
      "avg": 0.516,
-     "mark": 0.885,
+     "mark": 0.9995,
      "opened": "2026-11-28T19:26:42+00:00"
     }
    ],
@@ -15568,6 +15574,10 @@
     },
     {
      "t": "2026-11-28T22:32:10+00:00",
+     "equity": 107.42
+    },
+    {
+     "t": "2026-11-28T22:47:10+00:00",
      "equity": 107.42
     }
    ],
