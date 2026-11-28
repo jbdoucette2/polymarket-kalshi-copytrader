@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:32:14+00:00",
+ "updated": "2026-11-28T23:47:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2341,6 +2341,10 @@
     {
      "t": "2026-11-28T23:32:12+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-28T23:47:11+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3210,10 +3214,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.78,
+   "equity": 73.77,
    "cash": 11.04,
-   "pnl": -26.22,
-   "pnl_after_kalshi_fees": -30.51,
+   "pnl": -26.23,
+   "pnl_after_kalshi_fees": -30.52,
    "return_pct": -26.2,
    "realized": -36.41,
    "kalshi_fees": 4.29,
@@ -5542,6 +5546,10 @@
     {
      "t": "2026-11-28T23:32:12+00:00",
      "equity": 73.78
+    },
+    {
+     "t": "2026-11-28T23:47:11+00:00",
+     "equity": 73.77
     }
    ],
    "positions": [
@@ -5592,7 +5600,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8775,
+     "mark": 0.8765,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6597,11 +6605,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 65.27,
+   "equity": 65.43,
    "cash": 16.99,
-   "pnl": -34.73,
-   "pnl_after_kalshi_fees": -49.25,
-   "return_pct": -34.7,
+   "pnl": -34.57,
+   "pnl_after_kalshi_fees": -49.09,
+   "return_pct": -34.6,
    "realized": -43.13,
    "kalshi_fees": 14.52,
    "settled": 106,
@@ -8929,6 +8937,10 @@
     {
      "t": "2026-11-28T23:32:12+00:00",
      "equity": 65.27
+    },
+    {
+     "t": "2026-11-28T23:47:11+00:00",
+     "equity": 65.43
     }
    ],
    "positions": [
@@ -8939,7 +8951,7 @@
      "cost": 2.56,
      "shares": 4.57,
      "avg": 0.56,
-     "mark": 0.53,
+     "mark": 0.535,
      "opened": "2026-11-23T19:59:08+00:00"
     },
     {
@@ -8959,7 +8971,7 @@
      "cost": 4.97,
      "shares": 9.65,
      "avg": 0.515,
-     "mark": 0.96,
+     "mark": 0.9995,
      "opened": "2026-11-26T15:15:45+00:00"
     },
     {
@@ -8989,7 +9001,7 @@
      "cost": 3.8,
      "shares": 7.38,
      "avg": 0.515,
-     "mark": 0.485,
+     "mark": 0.495,
      "opened": "2026-11-28T14:55:55+00:00"
     },
     {
@@ -8999,7 +9011,7 @@
      "cost": 3.8,
      "shares": 6.97,
      "avg": 0.545,
-     "mark": 0.04,
+     "mark": 0.0005,
      "opened": "2026-11-28T15:10:27+00:00"
     },
     {
@@ -9019,7 +9031,7 @@
      "cost": 3.91,
      "shares": 7.11,
      "avg": 0.55,
-     "mark": 0.9965,
+     "mark": 0.996,
      "opened": "2026-11-28T20:42:05+00:00"
     },
     {
@@ -9029,7 +9041,7 @@
      "cost": 3.6,
      "shares": 8.09,
      "avg": 0.445,
-     "mark": 0.445,
+     "mark": 0.44,
      "opened": "2026-11-28T22:47:48+00:00"
     },
     {
@@ -12736,6 +12748,10 @@
     {
      "t": "2026-11-28T23:32:12+00:00",
      "equity": 133.07
+    },
+    {
+     "t": "2026-11-28T23:47:11+00:00",
+     "equity": 133.07
     }
    ],
    "positions": [
@@ -13338,20 +13354,20 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 107.37,
-   "cash": 106.06,
-   "pnl": 7.37,
-   "pnl_after_kalshi_fees": 6.24,
-   "return_pct": 7.4,
+   "equity": 108.5,
+   "cash": 101.65,
+   "pnl": 8.5,
+   "pnl_after_kalshi_fees": 7.34,
+   "return_pct": 8.5,
    "realized": 7.41,
-   "kalshi_fees": 1.13,
+   "kalshi_fees": 1.16,
    "settled": 16,
    "won": 15,
    "lost": 1,
    "sold_early": 0,
-   "open": 1,
-   "at_risk": 1.36,
-   "copied": 17,
+   "open": 2,
+   "at_risk": 5.77,
+   "copied": 18,
    "skipped": 49,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
@@ -15670,6 +15686,10 @@
     {
      "t": "2026-11-28T23:32:12+00:00",
      "equity": 107.37
+    },
+    {
+     "t": "2026-11-28T23:47:11+00:00",
+     "equity": 108.5
     }
    ],
    "positions": [
@@ -15680,8 +15700,18 @@
      "cost": 1.36,
      "shares": 2.5,
      "avg": 0.545,
-     "mark": 0.525,
+     "mark": 0.996,
      "opened": "2026-11-28T23:13:56+00:00"
+    },
+    {
+     "title": "Egor Demin: 3-Pointers Made O/U 1.5",
+     "outcome": "Yes",
+     "event_slug": "nba-bkn-cha-2026-11-28",
+     "cost": 4.41,
+     "shares": 4.77,
+     "avg": 0.925,
+     "mark": 0.915,
+     "opened": "2026-11-28T23:39:30+00:00"
     }
    ],
    "closed": [
@@ -15863,6 +15893,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-28T23:47:11+00:00",
+     "kind": "buy",
+     "title": "Egor Demin: 3-Pointers Made O/U 1.5",
+     "outcome": "Yes",
+     "event_slug": "nba-bkn-cha-2026-11-28",
+     "leader_usd": 34.86,
+     "stake": 4.41,
+     "price": 0.925,
+     "leader_price": 0.96,
+     "mult": 1.37
+    },
     {
      "ts": "2026-11-28T23:17:15+00:00",
      "kind": "buy",
@@ -16523,17 +16565,6 @@
      "price": 0.535,
      "leader_price": 0.82,
      "mult": 0.95
-    },
-    {
-     "ts": "2026-11-21T04:20:30+00:00",
-     "kind": "skip",
-     "title": "Rockets vs. Nuggets: 1H O/U 121.5",
-     "outcome": "Over",
-     "event_slug": "nba-hou-den-2026-11-20",
-     "leader_usd": 184.24,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.906
     }
    ]
   }
