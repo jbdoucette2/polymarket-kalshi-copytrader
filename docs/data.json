@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:17:12+00:00",
+ "updated": "2026-11-28T22:32:12+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2320,6 +2320,10 @@
     },
     {
      "t": "2026-11-28T22:17:11+00:00",
+     "equity": 73.69
+    },
+    {
+     "t": "2026-11-28T22:32:10+00:00",
      "equity": 73.69
     }
    ],
@@ -5502,6 +5506,10 @@
     {
      "t": "2026-11-28T22:17:11+00:00",
      "equity": 73.64
+    },
+    {
+     "t": "2026-11-28T22:32:10+00:00",
+     "equity": 73.64
     }
    ],
    "positions": [
@@ -5552,7 +5560,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8675,
+     "mark": 0.8665,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6557,19 +6565,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 59.8,
-   "cash": 21.77,
-   "pnl": -40.2,
-   "pnl_after_kalshi_fees": -54.37,
-   "return_pct": -40.2,
-   "realized": -34.98,
+   "equity": 60.2,
+   "cash": 27.48,
+   "pnl": -39.8,
+   "pnl_after_kalshi_fees": -53.97,
+   "return_pct": -39.8,
+   "realized": -34.11,
    "kalshi_fees": 14.17,
-   "settled": 102,
-   "won": 55,
-   "lost": 47,
+   "settled": 104,
+   "won": 56,
+   "lost": 48,
    "sold_early": 0,
-   "open": 13,
-   "at_risk": 43.27,
+   "open": 11,
+   "at_risk": 38.43,
    "copied": 130,
    "skipped": 118,
    "max_drawdown_pct": 73.4,
@@ -8869,6 +8877,10 @@
     {
      "t": "2026-11-28T22:17:11+00:00",
      "equity": 59.8
+    },
+    {
+     "t": "2026-11-28T22:32:10+00:00",
+     "equity": 60.2
     }
    ],
    "positions": [
@@ -8889,7 +8901,7 @@
      "cost": 5.96,
      "shares": 11.42,
      "avg": 0.522,
-     "mark": 0.025,
+     "mark": 0.0005,
      "opened": "2026-11-24T21:25:28+00:00"
     },
     {
@@ -8909,18 +8921,8 @@
      "cost": 4.97,
      "shares": 9.65,
      "avg": 0.515,
-     "mark": 0.315,
+     "mark": 0.25,
      "opened": "2026-11-26T15:15:45+00:00"
-    },
-    {
-     "title": "Kansas State vs. Iowa State",
-     "outcome": "Kansas State",
-     "event_slug": "cfb-kanst-iowast-2026-11-28",
-     "cost": 1.04,
-     "shares": 2.7,
-     "avg": 0.385,
-     "mark": 0.0005,
-     "opened": "2026-11-26T17:34:07+00:00"
     },
     {
      "title": "Will Coritiba FBC win on 2026-11-29?",
@@ -8943,16 +8945,6 @@
      "opened": "2026-11-28T04:35:14+00:00"
     },
     {
-     "title": "Kansas State vs. Iowa State",
-     "outcome": "Iowa State",
-     "event_slug": "cfb-kanst-iowast-2026-11-28",
-     "cost": 3.8,
-     "shares": 5.71,
-     "avg": 0.665,
-     "mark": 0.9995,
-     "opened": "2026-11-28T14:24:26+00:00"
-    },
-    {
      "title": "Spread: Stony Brook Seawolves (-6.5)",
      "outcome": "Delaware Fightin Blue Hens",
      "event_slug": "cbb-del-stbr-2026-11-28",
@@ -8969,7 +8961,7 @@
      "cost": 3.8,
      "shares": 7.38,
      "avg": 0.515,
-     "mark": 0.485,
+     "mark": 0.495,
      "opened": "2026-11-28T14:55:55+00:00"
     },
     {
@@ -8979,7 +8971,7 @@
      "cost": 3.8,
      "shares": 6.97,
      "avg": 0.545,
-     "mark": 0.685,
+     "mark": 0.75,
      "opened": "2026-11-28T15:10:27+00:00"
     },
     {
@@ -8999,11 +8991,33 @@
      "cost": 3.91,
      "shares": 7.11,
      "avg": 0.55,
-     "mark": 0.825,
+     "mark": 0.935,
      "opened": "2026-11-28T20:42:05+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-28T22:32:10+00:00",
+     "title": "Kansas State vs. Iowa State",
+     "outcome": "Iowa State",
+     "event_slug": "cfb-kanst-iowast-2026-11-28",
+     "cost": 3.8,
+     "pnl": 1.91,
+     "kfee": 0.09,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-28T22:32:10+00:00",
+     "title": "Kansas State vs. Iowa State",
+     "outcome": "Kansas State",
+     "event_slug": "cfb-kanst-iowast-2026-11-28",
+     "cost": 1.04,
+     "pnl": -1.04,
+     "kfee": 0.05,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-28T22:02:12+00:00",
      "title": "UCF vs. Colorado: O/U 47.5",
@@ -9639,28 +9653,6 @@
      "cost": 4.72,
      "pnl": 4.07,
      "kfee": 0.17,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-24T07:17:12+00:00",
-     "title": "Spread: UNLV Runnin' Rebels (-7.5)",
-     "outcome": "UNLV Runnin Rebels",
-     "event_slug": "cbb-ewash-unlv-2026-11-23",
-     "cost": 2.64,
-     "pnl": 2.29,
-     "kfee": 0.09,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-24T06:02:12+00:00",
-     "title": "Spread: Lakers (-14.5)",
-     "outcome": "Lakers",
-     "event_slug": "nba-uta-lal-2026-11-23",
-     "cost": 2.43,
-     "pnl": 2.69,
-     "kfee": 0.09,
      "how": "won",
      "exit_price": 1.0
     }
@@ -10354,11 +10346,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 101.46,
+   "equity": 127.83,
    "cash": 96.06,
-   "pnl": 1.46,
-   "pnl_after_kalshi_fees": -3.53,
-   "return_pct": 1.5,
+   "pnl": 27.83,
+   "pnl_after_kalshi_fees": 22.84,
+   "return_pct": 27.8,
    "realized": 14.63,
    "kalshi_fees": 4.99,
    "settled": 18,
@@ -12666,6 +12658,10 @@
     {
      "t": "2026-11-28T22:17:11+00:00",
      "equity": 101.46
+    },
+    {
+     "t": "2026-11-28T22:32:10+00:00",
+     "equity": 127.83
     }
    ],
    "positions": [
@@ -12676,7 +12672,7 @@
      "cost": 8.05,
      "shares": 16.67,
      "avg": 0.483,
-     "mark": 0.08,
+     "mark": 0.825,
      "opened": "2026-11-28T19:22:03+00:00"
     },
     {
@@ -12686,7 +12682,7 @@
      "cost": 10.51,
      "shares": 20.36,
      "avg": 0.516,
-     "mark": 0.2,
+     "mark": 0.885,
      "opened": "2026-11-28T19:26:42+00:00"
     }
    ],
@@ -15568,6 +15564,10 @@
     },
     {
      "t": "2026-11-28T22:17:11+00:00",
+     "equity": 107.42
+    },
+    {
+     "t": "2026-11-28T22:32:10+00:00",
      "equity": 107.42
     }
    ],
