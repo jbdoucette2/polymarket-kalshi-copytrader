@@ -3,20 +3,20 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 110.09,
- "cash": 98.48,
- "pnl": 10.09,
- "pnl_after_kalshi_fees": 8.68,
- "return_pct": 10.1,
- "realized": 9.28,
- "kalshi_fees": 1.41,
- "settled": 6,
+ "equity": 111.21,
+ "cash": 93.02,
+ "pnl": 11.21,
+ "pnl_after_kalshi_fees": 9.63,
+ "return_pct": 11.2,
+ "realized": 7.86,
+ "kalshi_fees": 1.58,
+ "settled": 7,
  "won": 4,
- "lost": 2,
+ "lost": 3,
  "sold_early": 0,
  "open": 5,
- "at_risk": 10.81,
- "copied": 11,
+ "at_risk": 14.85,
+ "copied": 12,
  "skipped": 38,
  "max_drawdown_pct": 7.5,
  "history": [
@@ -2307,6 +2307,10 @@
   {
    "t": "2026-11-28T22:47:13+00:00",
    "equity": 110.09
+  },
+  {
+   "t": "2026-11-28T23:02:13+00:00",
+   "equity": 111.21
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2371,20 +2375,12 @@
    "mark": 0.525
   },
   {
-   "title": "Fordham Rams vs. Harvard Crimson: O/U 138.5",
-   "outcome": "Over",
-   "leader": "ic4cream",
-   "cost": 1.42,
-   "avg": 0.565,
-   "mark": 0.0005
-  },
-  {
    "title": "Spread: Stony Brook Seawolves (-6.5)",
    "outcome": "Delaware Fightin Blue Hens",
    "leader": "ic4cream",
    "cost": 1.25,
    "avg": 0.525,
-   "mark": 0.995
+   "mark": 0.9995
   },
   {
    "title": "Spread: Utah Valley Wolverines (-6.5)",
@@ -2392,7 +2388,7 @@
    "leader": "ic4cream",
    "cost": 1.28,
    "avg": 0.535,
-   "mark": 0.5
+   "mark": 0.9995
   },
   {
    "title": "Northern Colorado Bears vs. San Diego Toreros: O/U 147.5",
@@ -2400,10 +2396,29 @@
    "leader": "ic4cream",
    "cost": 1.31,
    "avg": 0.545,
-   "mark": 0.995
+   "mark": 0.9995
+  },
+  {
+   "title": "Spread: Browns (-3.5)",
+   "outcome": "Browns",
+   "leader": "ic4cream",
+   "cost": 5.46,
+   "avg": 0.565,
+   "mark": 0.555
   }
  ],
  "closed": [
+  {
+   "ts": "2026-11-28T23:02:13+00:00",
+   "title": "Fordham Rams vs. Harvard Crimson: O/U 138.5",
+   "outcome": "Over",
+   "event_slug": "cbb-fordm-harvrd-2026-11-28",
+   "cost": 1.42,
+   "pnl": -1.42,
+   "kfee": 0.05,
+   "how": "lost",
+   "exit_price": 0.0
+  },
   {
    "ts": "2026-11-28T05:02:15+00:00",
    "title": "Spread: Suns (-1.5)",
@@ -2472,6 +2487,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-28T23:02:13+00:00",
+   "kind": "buy",
+   "title": "Spread: Browns (-3.5)",
+   "outcome": "Browns",
+   "event_slug": "nfl-lv-cle-2026-11-29",
+   "leader_usd": 3504.89,
+   "stake": 5.46,
+   "price": 0.565,
+   "leader_price": 0.53,
+   "leader": "ic4cream",
+   "edge": 0.092,
+   "agree": false
+  },
   {
    "ts": "2026-11-28T20:32:15+00:00",
    "kind": "skip",
@@ -3083,6 +3112,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-28T22:47:13+00:00",
+ "updated": "2026-11-28T23:02:14+00:00",
  "start": 100.0
 }

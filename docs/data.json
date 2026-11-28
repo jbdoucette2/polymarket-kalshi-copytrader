@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:47:12+00:00",
+ "updated": "2026-11-28T23:02:13+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2328,6 +2328,10 @@
     },
     {
      "t": "2026-11-28T22:47:10+00:00",
+     "equity": 73.69
+    },
+    {
+     "t": "2026-11-28T23:02:11+00:00",
      "equity": 73.69
     }
    ],
@@ -5518,6 +5522,10 @@
     {
      "t": "2026-11-28T22:47:10+00:00",
      "equity": 73.79
+    },
+    {
+     "t": "2026-11-28T23:02:11+00:00",
+     "equity": 73.79
     }
    ],
    "positions": [
@@ -5538,7 +5546,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9025,
+     "mark": 0.902,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5568,7 +5576,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.874,
+     "mark": 0.8775,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6573,20 +6581,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 60.66,
-   "cash": 27.48,
-   "pnl": -39.34,
-   "pnl_after_kalshi_fees": -53.51,
-   "return_pct": -39.3,
-   "realized": -40.07,
-   "kalshi_fees": 14.17,
-   "settled": 105,
+   "equity": 64.32,
+   "cash": 20.28,
+   "pnl": -35.68,
+   "pnl_after_kalshi_fees": -50.1,
+   "return_pct": -35.7,
+   "realized": -43.13,
+   "kalshi_fees": 14.42,
+   "settled": 106,
    "won": 56,
-   "lost": 49,
+   "lost": 50,
    "sold_early": 0,
-   "open": 10,
-   "at_risk": 32.47,
-   "copied": 130,
+   "open": 11,
+   "at_risk": 36.61,
+   "copied": 132,
    "skipped": 118,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -8893,6 +8901,10 @@
     {
      "t": "2026-11-28T22:47:10+00:00",
      "equity": 60.66
+    },
+    {
+     "t": "2026-11-28T23:02:11+00:00",
+     "equity": 64.32
     }
    ],
    "positions": [
@@ -8923,7 +8935,7 @@
      "cost": 4.97,
      "shares": 9.65,
      "avg": 0.515,
-     "mark": 0.615,
+     "mark": 0.705,
      "opened": "2026-11-26T15:15:45+00:00"
     },
     {
@@ -8937,23 +8949,13 @@
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
-     "title": "Fordham Rams vs. Harvard Crimson: O/U 138.5",
-     "outcome": "Over",
-     "event_slug": "cbb-fordm-harvrd-2026-11-28",
-     "cost": 3.06,
-     "shares": 5.42,
-     "avg": 0.565,
-     "mark": 0.0005,
-     "opened": "2026-11-28T04:35:14+00:00"
-    },
-    {
      "title": "Spread: Stony Brook Seawolves (-6.5)",
      "outcome": "Delaware Fightin Blue Hens",
      "event_slug": "cbb-del-stbr-2026-11-28",
      "cost": 1.76,
      "shares": 3.35,
      "avg": 0.525,
-     "mark": 0.995,
+     "mark": 0.9995,
      "opened": "2026-11-28T14:36:51+00:00"
     },
     {
@@ -8963,7 +8965,7 @@
      "cost": 3.8,
      "shares": 7.38,
      "avg": 0.515,
-     "mark": 0.495,
+     "mark": 0.485,
      "opened": "2026-11-28T14:55:55+00:00"
     },
     {
@@ -8973,7 +8975,7 @@
      "cost": 3.8,
      "shares": 6.97,
      "avg": 0.545,
-     "mark": 0.385,
+     "mark": 0.295,
      "opened": "2026-11-28T15:10:27+00:00"
     },
     {
@@ -8983,7 +8985,7 @@
      "cost": 3.8,
      "shares": 7.1,
      "avg": 0.535,
-     "mark": 0.5,
+     "mark": 0.9995,
      "opened": "2026-11-28T15:59:42+00:00"
     },
     {
@@ -8993,11 +8995,42 @@
      "cost": 3.91,
      "shares": 7.11,
      "avg": 0.55,
-     "mark": 0.955,
+     "mark": 0.966,
      "opened": "2026-11-28T20:42:05+00:00"
+    },
+    {
+     "title": "Spread: Washington State (-2.5)",
+     "outcome": "San Diego State",
+     "event_slug": "cfb-sdst-washst-2026-11-28",
+     "cost": 3.6,
+     "shares": 8.09,
+     "avg": 0.445,
+     "mark": 0.435,
+     "opened": "2026-11-28T22:47:48+00:00"
+    },
+    {
+     "title": "Spread: Browns (-3.5)",
+     "outcome": "Browns",
+     "event_slug": "nfl-lv-cle-2026-11-29",
+     "cost": 3.6,
+     "shares": 6.37,
+     "avg": 0.565,
+     "mark": 0.555,
+     "opened": "2026-11-28T22:51:14+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-28T23:02:11+00:00",
+     "title": "Fordham Rams vs. Harvard Crimson: O/U 138.5",
+     "outcome": "Over",
+     "event_slug": "cbb-fordm-harvrd-2026-11-28",
+     "cost": 3.06,
+     "pnl": -3.06,
+     "kfee": 0.1,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-28T22:47:10+00:00",
      "title": "Spread: Liberty (-17.5)",
@@ -9646,20 +9679,33 @@
      "kfee": 0.14,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-24T19:17:21+00:00",
-     "title": "St. Bonaventure Bonnies vs. Wright State Raiders: O/U 147.5",
-     "outcome": "Over",
-     "event_slug": "cbb-stbon-wrght-2026-11-24",
-     "cost": 2.43,
-     "pnl": -2.43,
-     "kfee": 0.09,
-     "how": "lost",
-     "exit_price": 0.0
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-28T23:02:11+00:00",
+     "kind": "buy",
+     "title": "Spread: Browns (-3.5)",
+     "outcome": "Browns",
+     "event_slug": "nfl-lv-cle-2026-11-29",
+     "leader_usd": 3504.89,
+     "stake": 3.6,
+     "price": 0.565,
+     "leader_price": 0.53,
+     "mult": 2.0
+    },
+    {
+     "ts": "2026-11-28T23:02:11+00:00",
+     "kind": "buy",
+     "title": "Spread: Washington State (-2.5)",
+     "outcome": "San Diego State",
+     "event_slug": "cfb-sdst-washst-2026-11-28",
+     "leader_usd": 1210.88,
+     "stake": 3.6,
+     "price": 0.445,
+     "leader_price": 0.43,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-28T20:47:19+00:00",
      "kind": "buy",
@@ -10315,30 +10361,6 @@
      "stake": 3.47,
      "price": 0.52,
      "leader_price": 0.51,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-27T13:47:12+00:00",
-     "kind": "buy",
-     "title": "Spread: Virginia Cavaliers (-8.5)",
-     "outcome": "Xavier Musketeers",
-     "event_slug": "cbb-xav-vir-2026-11-27",
-     "leader_usd": 204.51,
-     "stake": 1.17,
-     "price": 0.6,
-     "leader_price": 0.573,
-     "mult": 0.67
-    },
-    {
-     "ts": "2026-11-27T13:32:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Celtics (-8.5)",
-     "outcome": "Hawks",
-     "event_slug": "nba-atl-bos-2026-11-27",
-     "leader_usd": 1375.65,
-     "stake": 3.47,
-     "price": 0.505,
-     "leader_price": 0.49,
      "mult": 2.0
     }
    ]
@@ -12667,6 +12689,10 @@
     },
     {
      "t": "2026-11-28T22:47:10+00:00",
+     "equity": 133.07
+    },
+    {
+     "t": "2026-11-28T23:02:11+00:00",
      "equity": 133.07
     }
    ],
@@ -15578,6 +15604,10 @@
     },
     {
      "t": "2026-11-28T22:47:10+00:00",
+     "equity": 107.42
+    },
+    {
+     "t": "2026-11-28T23:02:11+00:00",
      "equity": 107.42
     }
    ],
