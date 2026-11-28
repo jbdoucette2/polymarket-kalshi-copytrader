@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:17:10+00:00",
+ "updated": "2026-11-28T21:32:18+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2305,6 +2305,10 @@
     {
      "t": "2026-11-28T21:17:09+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-28T21:32:17+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3174,11 +3178,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.58,
+   "equity": 73.69,
    "cash": 11.04,
-   "pnl": -26.42,
-   "pnl_after_kalshi_fees": -30.71,
-   "return_pct": -26.4,
+   "pnl": -26.31,
+   "pnl_after_kalshi_fees": -30.6,
+   "return_pct": -26.3,
    "realized": -36.41,
    "kalshi_fees": 4.29,
    "settled": 26,
@@ -5470,6 +5474,10 @@
     {
      "t": "2026-11-28T21:17:09+00:00",
      "equity": 73.58
+    },
+    {
+     "t": "2026-11-28T21:32:17+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [
@@ -5480,7 +5488,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.91,
+     "mark": 0.915,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -5490,7 +5498,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9005,
+     "mark": 0.8995,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5520,7 +5528,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8725,
+     "mark": 0.871,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6525,19 +6533,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 64.58,
-   "cash": 16.38,
-   "pnl": -35.42,
-   "pnl_after_kalshi_fees": -49.59,
-   "return_pct": -35.4,
-   "realized": -32.77,
+   "equity": 62.58,
+   "cash": 21.77,
+   "pnl": -37.42,
+   "pnl_after_kalshi_fees": -51.59,
+   "return_pct": -37.4,
+   "realized": -31.18,
    "kalshi_fees": 14.17,
-   "settled": 100,
-   "won": 54,
+   "settled": 101,
+   "won": 55,
    "lost": 46,
    "sold_early": 0,
-   "open": 15,
-   "at_risk": 50.87,
+   "open": 14,
+   "at_risk": 47.07,
    "copied": 130,
    "skipped": 118,
    "max_drawdown_pct": 73.4,
@@ -8821,6 +8829,10 @@
     {
      "t": "2026-11-28T21:17:09+00:00",
      "equity": 64.58
+    },
+    {
+     "t": "2026-11-28T21:32:17+00:00",
+     "equity": 62.58
     }
    ],
    "positions": [
@@ -8841,7 +8853,7 @@
      "cost": 5.96,
      "shares": 11.42,
      "avg": 0.522,
-     "mark": 0.475,
+     "mark": 0.165,
      "opened": "2026-11-24T21:25:28+00:00"
     },
     {
@@ -8861,7 +8873,7 @@
      "cost": 4.97,
      "shares": 9.65,
      "avg": 0.515,
-     "mark": 0.76,
+     "mark": 0.52,
      "opened": "2026-11-26T15:15:45+00:00"
     },
     {
@@ -8871,7 +8883,7 @@
      "cost": 1.04,
      "shares": 2.7,
      "avg": 0.385,
-     "mark": 0.075,
+     "mark": 0.085,
      "opened": "2026-11-26T17:34:07+00:00"
     },
     {
@@ -8901,7 +8913,7 @@
      "cost": 3.8,
      "shares": 6.97,
      "avg": 0.545,
-     "mark": 0.205,
+     "mark": 0.16,
      "opened": "2026-11-28T13:18:58+00:00"
     },
     {
@@ -8911,7 +8923,7 @@
      "cost": 3.8,
      "shares": 5.71,
      "avg": 0.665,
-     "mark": 0.925,
+     "mark": 0.915,
      "opened": "2026-11-28T14:24:26+00:00"
     },
     {
@@ -8921,7 +8933,7 @@
      "cost": 1.76,
      "shares": 3.35,
      "avg": 0.525,
-     "mark": 0.53,
+     "mark": 0.56,
      "opened": "2026-11-28T14:36:51+00:00"
     },
     {
@@ -8941,18 +8953,8 @@
      "cost": 3.8,
      "shares": 6.97,
      "avg": 0.545,
-     "mark": 0.24,
+     "mark": 0.48,
      "opened": "2026-11-28T15:10:27+00:00"
-    },
-    {
-     "title": "Marshall vs. Louisiana-Monroe",
-     "outcome": "Marshall",
-     "event_slug": "cfb-marsh-lamon-2026-11-28",
-     "cost": 3.8,
-     "shares": 5.39,
-     "avg": 0.705,
-     "mark": 0.9995,
-     "opened": "2026-11-28T15:36:43+00:00"
     },
     {
      "title": "Spread: Utah Valley Wolverines (-6.5)",
@@ -8961,7 +8963,7 @@
      "cost": 3.8,
      "shares": 7.1,
      "avg": 0.535,
-     "mark": 0.615,
+     "mark": 0.865,
      "opened": "2026-11-28T15:59:42+00:00"
     },
     {
@@ -8971,11 +8973,22 @@
      "cost": 3.91,
      "shares": 7.11,
      "avg": 0.55,
-     "mark": 0.625,
+     "mark": 0.715,
      "opened": "2026-11-28T20:42:05+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-28T21:32:17+00:00",
+     "title": "Marshall vs. Louisiana-Monroe",
+     "outcome": "Marshall",
+     "event_slug": "cfb-marsh-lamon-2026-11-28",
+     "cost": 3.8,
+     "pnl": 1.59,
+     "kfee": 0.08,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-28T20:47:19+00:00",
      "title": "Spread: Northwestern (-2.5)",
@@ -9622,17 +9635,6 @@
      "cost": 2.64,
      "pnl": 2.2,
      "kfee": 0.09,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-24T03:47:13+00:00",
-     "title": "Cavaliers vs. Bulls: O/U 239.5",
-     "outcome": "Under",
-     "event_slug": "nba-cle-chi-2026-11-23",
-     "cost": 2.05,
-     "pnl": 2.27,
-     "kfee": 0.08,
      "how": "won",
      "exit_price": 1.0
     }
@@ -10326,11 +10328,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 109.37,
+   "equity": 110.54,
    "cash": 96.06,
-   "pnl": 9.37,
-   "pnl_after_kalshi_fees": 4.38,
-   "return_pct": 9.4,
+   "pnl": 10.54,
+   "pnl_after_kalshi_fees": 5.55,
+   "return_pct": 10.5,
    "realized": 14.63,
    "kalshi_fees": 4.99,
    "settled": 18,
@@ -12622,6 +12624,10 @@
     {
      "t": "2026-11-28T21:17:09+00:00",
      "equity": 109.37
+    },
+    {
+     "t": "2026-11-28T21:32:17+00:00",
+     "equity": 110.54
     }
    ],
    "positions": [
@@ -12632,7 +12638,7 @@
      "cost": 8.05,
      "shares": 16.67,
      "avg": 0.483,
-     "mark": 0.145,
+     "mark": 0.215,
      "opened": "2026-11-28T19:22:03+00:00"
     },
     {
@@ -15508,6 +15514,10 @@
     },
     {
      "t": "2026-11-28T21:17:09+00:00",
+     "equity": 107.42
+    },
+    {
+     "t": "2026-11-28T21:32:17+00:00",
      "equity": 107.42
     }
    ],

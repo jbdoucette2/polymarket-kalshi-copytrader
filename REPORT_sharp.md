@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-28T21:17:11+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-28T21:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$108.17** (+8.17; after Kalshi fees +6.76) · 4-2 · sold early 0 · 5 open ($10.81) · max drawdown 7.5%
+**$108.02** (+8.02; after Kalshi fees +6.61) · 4-2 · sold early 0 · 5 open ($10.81) · max drawdown 7.5%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,9 +17,9 @@ Updated 2026-11-28T21:17:11+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Seahawks vs. 49ers | Seahawks | ic4cream | $5.55 | 52c |
 | Fordham Rams vs. Harvard Crimson: O/U 138.5 | Over | ic4cream | $1.42 | 0c |
-| Spread: Stony Brook Seawolves (-6.5) | Delaware Fightin Blue Hens | ic4cream | $1.25 | 53c |
-| Spread: Utah Valley Wolverines (-6.5) | San Jose State Spartans | ic4cream | $1.28 | 62c |
-| Northern Colorado Bears vs. San Diego Toreros: O/U 147.5 | Under | ic4cream | $1.31 | 54c |
+| Spread: Stony Brook Seawolves (-6.5) | Delaware Fightin Blue Hens | ic4cream | $1.25 | 56c |
+| Spread: Utah Valley Wolverines (-6.5) | San Jose State Spartans | ic4cream | $1.28 | 86c |
+| Northern Colorado Bears vs. San Diego Toreros: O/U 147.5 | Under | ic4cream | $1.31 | 20c |
 
 ## Recent decisions
 
