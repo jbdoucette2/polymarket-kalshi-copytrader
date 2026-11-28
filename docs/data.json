@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:47:22+00:00",
+ "updated": "2026-11-28T22:02:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2313,6 +2313,10 @@
     {
      "t": "2026-11-28T21:47:21+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-28T22:02:12+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3182,11 +3186,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.77,
+   "equity": 73.87,
    "cash": 11.04,
-   "pnl": -26.23,
-   "pnl_after_kalshi_fees": -30.52,
-   "return_pct": -26.2,
+   "pnl": -26.13,
+   "pnl_after_kalshi_fees": -30.42,
+   "return_pct": -26.1,
    "realized": -36.41,
    "kalshi_fees": 4.29,
    "settled": 26,
@@ -3196,7 +3200,7 @@
    "open": 5,
    "at_risk": 52.55,
    "copied": 45,
-   "skipped": 39,
+   "skipped": 41,
    "max_drawdown_pct": 41.7,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -5486,6 +5490,10 @@
     {
      "t": "2026-11-28T21:47:21+00:00",
      "equity": 73.77
+    },
+    {
+     "t": "2026-11-28T22:02:12+00:00",
+     "equity": 73.87
     }
    ],
    "positions": [
@@ -5506,7 +5514,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9025,
+     "mark": 0.9055,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5536,7 +5544,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.869,
+     "mark": 0.8715,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -5840,6 +5848,28 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-28T22:02:12+00:00",
+     "kind": "skip",
+     "title": "Riksdag approves Swedish Prime Minister by December 31, 2026?",
+     "outcome": "Yes",
+     "event_slug": "riksdag-approves-swedish-prime-minister-by-20261106",
+     "leader_usd": 72.59,
+     "reason": "below $1 minimum",
+     "price": 0.883,
+     "leader_price": 0.872
+    },
+    {
+     "ts": "2026-11-28T22:02:12+00:00",
+     "kind": "skip",
+     "title": "Riksdag approves Swedish Prime Minister by November 30, 2026?",
+     "outcome": "Yes",
+     "event_slug": "riksdag-approves-swedish-prime-minister-by-20261106",
+     "leader_usd": 296.07,
+     "reason": "below $1 minimum",
+     "price": 0.835,
+     "leader_price": 0.816
+    },
     {
      "ts": "2026-11-28T19:17:12+00:00",
      "kind": "skip",
@@ -6511,28 +6541,6 @@
      "price": 0.675,
      "leader_price": 0.67,
      "mult": 2.0
-    },
-    {
-     "ts": "2026-11-22T12:20:58+00:00",
-     "kind": "skip",
-     "title": "Spread: Steelers (-2.5)",
-     "outcome": "Eagles",
-     "event_slug": "nfl-pit-phi-2026-11-22",
-     "leader_usd": 358.34,
-     "reason": "below $1 minimum",
-     "price": 0.415,
-     "leader_price": 0.41
-    },
-    {
-     "ts": "2026-11-22T12:20:58+00:00",
-     "kind": "skip",
-     "title": "Spread: Steelers (-6.5)",
-     "outcome": "Eagles",
-     "event_slug": "nfl-pit-phi-2026-11-22",
-     "leader_usd": 327.0,
-     "reason": "below $1 minimum",
-     "price": 0.605,
-     "leader_price": 0.6
     }
    ]
   },
@@ -6541,19 +6549,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 62.61,
+   "equity": 64.29,
    "cash": 21.77,
-   "pnl": -37.39,
-   "pnl_after_kalshi_fees": -51.56,
-   "return_pct": -37.4,
-   "realized": -31.18,
+   "pnl": -35.71,
+   "pnl_after_kalshi_fees": -49.88,
+   "return_pct": -35.7,
+   "realized": -34.98,
    "kalshi_fees": 14.17,
-   "settled": 101,
+   "settled": 102,
    "won": 55,
-   "lost": 46,
+   "lost": 47,
    "sold_early": 0,
-   "open": 14,
-   "at_risk": 47.07,
+   "open": 13,
+   "at_risk": 43.27,
    "copied": 130,
    "skipped": 118,
    "max_drawdown_pct": 73.4,
@@ -8845,6 +8853,10 @@
     {
      "t": "2026-11-28T21:47:21+00:00",
      "equity": 62.61
+    },
+    {
+     "t": "2026-11-28T22:02:12+00:00",
+     "equity": 64.29
     }
    ],
    "positions": [
@@ -8865,7 +8877,7 @@
      "cost": 5.96,
      "shares": 11.42,
      "avg": 0.522,
-     "mark": 0.12,
+     "mark": 0.25,
      "opened": "2026-11-24T21:25:28+00:00"
     },
     {
@@ -8885,7 +8897,7 @@
      "cost": 4.97,
      "shares": 9.65,
      "avg": 0.515,
-     "mark": 0.495,
+     "mark": 0.465,
      "opened": "2026-11-26T15:15:45+00:00"
     },
     {
@@ -8895,7 +8907,7 @@
      "cost": 1.04,
      "shares": 2.7,
      "avg": 0.385,
-     "mark": 0.0105,
+     "mark": 0.0005,
      "opened": "2026-11-26T17:34:07+00:00"
     },
     {
@@ -8919,23 +8931,13 @@
      "opened": "2026-11-28T04:35:14+00:00"
     },
     {
-     "title": "UCF vs. Colorado: O/U 47.5",
-     "outcome": "Under",
-     "event_slug": "cfb-ucf-col-2026-11-28",
-     "cost": 3.8,
-     "shares": 6.97,
-     "avg": 0.545,
-     "mark": 0.005,
-     "opened": "2026-11-28T13:18:58+00:00"
-    },
-    {
      "title": "Kansas State vs. Iowa State",
      "outcome": "Iowa State",
      "event_slug": "cfb-kanst-iowast-2026-11-28",
      "cost": 3.8,
      "shares": 5.71,
      "avg": 0.665,
-     "mark": 0.9895,
+     "mark": 0.9995,
      "opened": "2026-11-28T14:24:26+00:00"
     },
     {
@@ -8965,7 +8967,7 @@
      "cost": 3.8,
      "shares": 6.97,
      "avg": 0.545,
-     "mark": 0.505,
+     "mark": 0.535,
      "opened": "2026-11-28T15:10:27+00:00"
     },
     {
@@ -8975,7 +8977,7 @@
      "cost": 3.8,
      "shares": 7.1,
      "avg": 0.535,
-     "mark": 0.962,
+     "mark": 0.9765,
      "opened": "2026-11-28T15:59:42+00:00"
     },
     {
@@ -8985,11 +8987,22 @@
      "cost": 3.91,
      "shares": 7.11,
      "avg": 0.55,
-     "mark": 0.85,
+     "mark": 0.875,
      "opened": "2026-11-28T20:42:05+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-28T22:02:12+00:00",
+     "title": "UCF vs. Colorado: O/U 47.5",
+     "outcome": "Under",
+     "event_slug": "cfb-ucf-col-2026-11-28",
+     "cost": 3.8,
+     "pnl": -3.8,
+     "kfee": 0.13,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-28T21:32:17+00:00",
      "title": "Marshall vs. Louisiana-Monroe",
@@ -9635,17 +9648,6 @@
      "event_slug": "nba-uta-lal-2026-11-23",
      "cost": 2.43,
      "pnl": 2.69,
-     "kfee": 0.09,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-24T04:32:12+00:00",
-     "title": "Spread: Santa Clara Broncos (-2.5)",
-     "outcome": "Santa Clara Broncos",
-     "event_slug": "cbb-sanclr-illst-2026-11-23",
-     "cost": 2.64,
-     "pnl": 2.2,
      "kfee": 0.09,
      "how": "won",
      "exit_price": 1.0
@@ -10340,11 +10342,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 109.39,
+   "equity": 113.55,
    "cash": 96.06,
-   "pnl": 9.39,
-   "pnl_after_kalshi_fees": 4.4,
-   "return_pct": 9.4,
+   "pnl": 13.55,
+   "pnl_after_kalshi_fees": 8.56,
+   "return_pct": 13.5,
    "realized": 14.63,
    "kalshi_fees": 4.99,
    "settled": 18,
@@ -12644,6 +12646,10 @@
     {
      "t": "2026-11-28T21:47:21+00:00",
      "equity": 109.39
+    },
+    {
+     "t": "2026-11-28T22:02:12+00:00",
+     "equity": 113.55
     }
    ],
    "positions": [
@@ -12654,7 +12660,7 @@
      "cost": 8.05,
      "shares": 16.67,
      "avg": 0.483,
-     "mark": 0.195,
+     "mark": 0.335,
      "opened": "2026-11-28T19:22:03+00:00"
     },
     {
@@ -12664,7 +12670,7 @@
      "cost": 10.51,
      "shares": 20.36,
      "avg": 0.516,
-     "mark": 0.495,
+     "mark": 0.585,
      "opened": "2026-11-28T19:26:42+00:00"
     }
    ],
@@ -15538,6 +15544,10 @@
     },
     {
      "t": "2026-11-28T21:47:21+00:00",
+     "equity": 107.42
+    },
+    {
+     "t": "2026-11-28T22:02:12+00:00",
      "equity": 107.42
     }
    ],

@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 108.58,
+ "equity": 108.18,
  "cash": 98.48,
- "pnl": 8.58,
- "pnl_after_kalshi_fees": 7.17,
- "return_pct": 8.6,
+ "pnl": 8.18,
+ "pnl_after_kalshi_fees": 6.77,
+ "return_pct": 8.2,
  "realized": 9.28,
  "kalshi_fees": 1.41,
  "settled": 6,
@@ -2291,6 +2291,10 @@
   {
    "t": "2026-11-28T21:47:22+00:00",
    "equity": 108.58
+  },
+  {
+   "t": "2026-11-28T22:02:14+00:00",
+   "equity": 108.18
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2376,7 +2380,7 @@
    "leader": "ic4cream",
    "cost": 1.28,
    "avg": 0.535,
-   "mark": 0.962
+   "mark": 0.9765
   },
   {
    "title": "Northern Colorado Bears vs. San Diego Toreros: O/U 147.5",
@@ -2384,7 +2388,7 @@
    "leader": "ic4cream",
    "cost": 1.31,
    "avg": 0.545,
-   "mark": 0.365
+   "mark": 0.185
   }
  ],
  "closed": [
@@ -3067,6 +3071,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-28T21:47:22+00:00",
+ "updated": "2026-11-28T22:02:14+00:00",
  "start": 100.0
 }
