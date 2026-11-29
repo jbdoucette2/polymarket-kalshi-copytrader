@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:02:16+00:00",
+ "updated": "2026-11-29T17:17:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2621,6 +2621,10 @@
     {
      "t": "2026-11-29T17:02:15+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T17:17:12+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3501,11 +3505,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.31,
+   "equity": 77.96,
    "cash": 3.6,
-   "pnl": -21.69,
-   "pnl_after_kalshi_fees": -26.02,
-   "return_pct": -21.7,
+   "pnl": -22.04,
+   "pnl_after_kalshi_fees": -26.37,
+   "return_pct": -22.0,
    "realized": -36.41,
    "kalshi_fees": 4.33,
    "settled": 26,
@@ -3515,7 +3519,7 @@
    "open": 8,
    "at_risk": 59.99,
    "copied": 48,
-   "skipped": 48,
+   "skipped": 49,
    "max_drawdown_pct": 42.1,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -6113,6 +6117,10 @@
     {
      "t": "2026-11-29T17:02:15+00:00",
      "equity": 78.31
+    },
+    {
+     "t": "2026-11-29T17:17:12+00:00",
+     "equity": 77.96
     }
    ],
    "positions": [
@@ -6123,7 +6131,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.992,
+     "mark": 0.985,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -6133,7 +6141,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9865,
+     "mark": 0.9825,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6153,7 +6161,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.8,
+     "mark": 0.795,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -6163,7 +6171,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.91,
+     "mark": 0.9115,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6183,7 +6191,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.975,
+     "mark": 0.9635,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -6193,7 +6201,7 @@
      "cost": 2.14,
      "shares": 2.17,
      "avg": 0.986,
-     "mark": 0.9885,
+     "mark": 0.992,
      "opened": "2026-11-29T16:21:01+00:00"
     }
    ],
@@ -6497,6 +6505,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T17:17:12+00:00",
+     "kind": "skip",
+     "title": "Riksdag approves Swedish Prime Minister by February 28, 2027?",
+     "outcome": "Yes",
+     "event_slug": "riksdag-approves-swedish-prime-minister-by-20261106",
+     "leader_usd": 109.9,
+     "reason": "below $1 minimum",
+     "price": 0.975,
+     "leader_price": 0.97
+    },
     {
      "ts": "2026-11-29T16:32:13+00:00",
      "kind": "skip",
@@ -7174,17 +7193,6 @@
      "price": 0.944,
      "leader_price": 0.934,
      "mult": 0.86
-    },
-    {
-     "ts": "2026-11-22T19:21:06+00:00",
-     "kind": "skip",
-     "title": "Will Jensen Huang rejoin NVIDIA by November 30, 2026?",
-     "outcome": "No",
-     "event_slug": "jensen-huang-rejoins-nvidia-byptptpt",
-     "leader_usd": 4291.01,
-     "reason": "too late: outcome already decided",
-     "price": 0.981,
-     "leader_price": 0.977
     }
    ]
   },
@@ -9804,6 +9812,10 @@
     },
     {
      "t": "2026-11-29T17:02:15+00:00",
+     "equity": 57.27
+    },
+    {
+     "t": "2026-11-29T17:17:12+00:00",
      "equity": 57.27
     }
    ],
@@ -13858,6 +13870,10 @@
     {
      "t": "2026-11-29T17:02:15+00:00",
      "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T17:17:12+00:00",
+     "equity": 133.09
     }
    ],
    "positions": [],
@@ -17072,6 +17088,10 @@
     },
     {
      "t": "2026-11-29T17:02:15+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T17:17:12+00:00",
      "equity": 109.02
     }
    ],
