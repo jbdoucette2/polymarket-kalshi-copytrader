@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:32:13+00:00",
+ "updated": "2026-11-29T15:47:20+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2597,6 +2597,10 @@
     {
      "t": "2026-11-29T15:32:12+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T15:47:19+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3477,11 +3481,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 70.48,
+   "equity": 70.16,
    "cash": 7.22,
-   "pnl": -29.52,
-   "pnl_after_kalshi_fees": -33.83,
-   "return_pct": -29.5,
+   "pnl": -29.84,
+   "pnl_after_kalshi_fees": -34.15,
+   "return_pct": -29.8,
    "realized": -36.41,
    "kalshi_fees": 4.31,
    "settled": 26,
@@ -6065,6 +6069,10 @@
     {
      "t": "2026-11-29T15:32:12+00:00",
      "equity": 70.48
+    },
+    {
+     "t": "2026-11-29T15:47:19+00:00",
+     "equity": 70.16
     }
    ],
    "positions": [
@@ -6085,7 +6093,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.844,
+     "mark": 0.842,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6095,7 +6103,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.275,
+     "mark": 0.235,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -6105,7 +6113,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.735,
+     "mark": 0.755,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -6115,7 +6123,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8865,
+     "mark": 0.89,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6125,7 +6133,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9275,
+     "mark": 0.9285,
      "opened": "2026-11-29T12:08:54+00:00"
     }
    ],
@@ -7126,20 +7134,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 57.2,
-   "cash": 34.8,
-   "pnl": -42.8,
-   "pnl_after_kalshi_fees": -58.01,
-   "return_pct": -42.8,
+   "equity": 57.12,
+   "cash": 31.68,
+   "pnl": -42.88,
+   "pnl_after_kalshi_fees": -58.15,
+   "return_pct": -42.9,
    "realized": -42.74,
-   "kalshi_fees": 15.21,
+   "kalshi_fees": 15.27,
    "settled": 117,
    "won": 62,
    "lost": 55,
    "sold_early": 0,
-   "open": 7,
-   "at_risk": 22.48,
-   "copied": 139,
+   "open": 8,
+   "at_risk": 25.6,
+   "copied": 140,
    "skipped": 125,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -9714,6 +9722,10 @@
     {
      "t": "2026-11-29T15:32:12+00:00",
      "equity": 57.2
+    },
+    {
+     "t": "2026-11-29T15:47:19+00:00",
+     "equity": 57.12
     }
    ],
    "positions": [
@@ -9734,7 +9746,7 @@
      "cost": 2.01,
      "shares": 2.54,
      "avg": 0.79,
-     "mark": 0.805,
+     "mark": 0.815,
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
@@ -9784,8 +9796,18 @@
      "cost": 3.44,
      "shares": 6.43,
      "avg": 0.535,
-     "mark": 0.525,
+     "mark": 0.515,
      "opened": "2026-11-29T14:19:08+00:00"
+    },
+    {
+     "title": "Canucks vs. Bruins",
+     "outcome": "Bruins",
+     "event_slug": "nhl-van-bos-2026-11-29",
+     "cost": 3.12,
+     "shares": 4.19,
+     "avg": 0.745,
+     "mark": 0.735,
+     "opened": "2026-11-29T15:41:47+00:00"
     }
    ],
    "closed": [
@@ -10451,6 +10473,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T15:47:19+00:00",
+     "kind": "buy",
+     "title": "Canucks vs. Bruins",
+     "outcome": "Bruins",
+     "event_slug": "nhl-van-bos-2026-11-29",
+     "leader_usd": 652.62,
+     "stake": 3.12,
+     "price": 0.745,
+     "leader_price": 0.73,
+     "mult": 1.81
+    },
     {
      "ts": "2026-11-29T14:32:11+00:00",
      "kind": "buy",
@@ -11125,17 +11159,6 @@
      "reason": "out of cash",
      "price": 0.575,
      "leader_price": 0.54
-    },
-    {
-     "ts": "2026-11-27T22:32:12+00:00",
-     "kind": "skip",
-     "title": "Seahawks vs. 49ers",
-     "outcome": "Seahawks",
-     "event_slug": "nfl-sea-sf-2026-11-29",
-     "leader_usd": 283.82,
-     "reason": "out of cash",
-     "price": 0.505,
-     "leader_price": 0.46
     }
    ]
   },
@@ -13731,6 +13754,10 @@
     },
     {
      "t": "2026-11-29T15:32:12+00:00",
+     "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T15:47:19+00:00",
      "equity": 133.09
     }
    ],
@@ -16922,6 +16949,10 @@
     },
     {
      "t": "2026-11-29T15:32:12+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T15:47:19+00:00",
      "equity": 109.02
     }
    ],
