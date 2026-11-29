@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:32:19+00:00",
+ "updated": "2026-11-29T03:47:13+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2405,6 +2405,10 @@
     {
      "t": "2026-11-29T03:32:15+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T03:47:11+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3274,10 +3278,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.86,
+   "equity": 73.93,
    "cash": 11.04,
-   "pnl": -26.14,
-   "pnl_after_kalshi_fees": -30.43,
+   "pnl": -26.07,
+   "pnl_after_kalshi_fees": -30.36,
    "return_pct": -26.1,
    "realized": -36.41,
    "kalshi_fees": 4.29,
@@ -5670,6 +5674,10 @@
     {
      "t": "2026-11-29T03:32:15+00:00",
      "equity": 73.86
+    },
+    {
+     "t": "2026-11-29T03:47:11+00:00",
+     "equity": 73.93
     }
    ],
    "positions": [
@@ -5700,7 +5708,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.265,
+     "mark": 0.275,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -5710,7 +5718,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.735,
+     "mark": 0.725,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -5720,7 +5728,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8895,
+     "mark": 0.8925,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6725,19 +6733,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 58.47,
+   "equity": 59.11,
    "cash": 33.18,
-   "pnl": -41.53,
-   "pnl_after_kalshi_fees": -56.39,
-   "return_pct": -41.5,
-   "realized": -40.32,
+   "pnl": -40.89,
+   "pnl_after_kalshi_fees": -55.75,
+   "return_pct": -40.9,
+   "realized": -44.12,
    "kalshi_fees": 14.86,
-   "settled": 113,
+   "settled": 114,
    "won": 60,
-   "lost": 53,
+   "lost": 54,
    "sold_early": 0,
-   "open": 8,
-   "at_risk": 26.52,
+   "open": 7,
+   "at_risk": 22.72,
    "copied": 136,
    "skipped": 122,
    "max_drawdown_pct": 73.4,
@@ -9121,6 +9129,10 @@
     {
      "t": "2026-11-29T03:32:15+00:00",
      "equity": 58.47
+    },
+    {
+     "t": "2026-11-29T03:47:11+00:00",
+     "equity": 59.11
     }
    ],
    "positions": [
@@ -9145,16 +9157,6 @@
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
-     "title": "Spread: Indiana (-23.5)",
-     "outcome": "Purdue",
-     "event_slug": "cfb-pur-ind-2026-11-28",
-     "cost": 3.8,
-     "shares": 7.38,
-     "avg": 0.515,
-     "mark": 0.0005,
-     "opened": "2026-11-28T14:55:55+00:00"
-    },
-    {
      "title": "Spread: Browns (-3.5)",
      "outcome": "Browns",
      "event_slug": "nfl-lv-cle-2026-11-29",
@@ -9171,7 +9173,7 @@
      "cost": 3.29,
      "shares": 5.77,
      "avg": 0.57,
-     "mark": 0.955,
+     "mark": 0.979,
      "opened": "2026-11-28T23:14:05+00:00"
     },
     {
@@ -9181,7 +9183,7 @@
      "cost": 3.41,
      "shares": 6.26,
      "avg": 0.545,
-     "mark": 0.9245,
+     "mark": 0.9995,
      "opened": "2026-11-28T23:51:32+00:00"
     },
     {
@@ -9201,11 +9203,22 @@
      "cost": 3.95,
      "shares": 7.38,
      "avg": 0.535,
-     "mark": 0.26,
+     "mark": 0.265,
      "opened": "2026-11-29T01:46:30+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T03:47:11+00:00",
+     "title": "Spread: Indiana (-23.5)",
+     "outcome": "Purdue",
+     "event_slug": "cfb-pur-ind-2026-11-28",
+     "cost": 3.8,
+     "pnl": -3.8,
+     "kfee": 0.13,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-29T03:17:19+00:00",
      "title": "Spread: Washington State (-2.5)",
@@ -9852,17 +9865,6 @@
      "cost": 2.68,
      "pnl": 2.73,
      "kfee": 0.1,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-25T04:02:13+00:00",
-     "title": "Milwaukee Panthers vs. Florida Gators: O/U 156.5",
-     "outcome": "Under",
-     "event_slug": "cbb-wbd-fl-2026-11-24",
-     "cost": 1.61,
-     "pnl": 1.4,
-     "kfee": 0.06,
      "how": "won",
      "exit_price": 1.0
     }
@@ -12954,6 +12956,10 @@
     {
      "t": "2026-11-29T03:32:15+00:00",
      "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T03:47:11+00:00",
+     "equity": 133.09
     }
    ],
    "positions": [],
@@ -15952,6 +15958,10 @@
     },
     {
      "t": "2026-11-29T03:32:15+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T03:47:11+00:00",
      "equity": 109.02
     }
    ],
