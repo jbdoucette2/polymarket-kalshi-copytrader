@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:47:13+00:00",
+ "updated": "2026-11-29T20:02:18+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,10 +9,10 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 74.68,
+   "equity": 74.7,
    "cash": 68.55,
-   "pnl": -25.32,
-   "pnl_after_kalshi_fees": -30.11,
+   "pnl": -25.3,
+   "pnl_after_kalshi_fees": -30.09,
    "return_pct": -25.3,
    "realized": -26.3,
    "kalshi_fees": 4.79,
@@ -23,7 +23,7 @@
    "open": 2,
    "at_risk": 5.14,
    "copied": 33,
-   "skipped": 22,
+   "skipped": 26,
    "max_drawdown_pct": 31.2,
    "focus": "NFL, NBA",
    "risk": "High",
@@ -2665,6 +2665,10 @@
     {
      "t": "2026-11-29T19:47:12+00:00",
      "equity": 74.68
+    },
+    {
+     "t": "2026-11-29T20:02:14+00:00",
+     "equity": 74.7
     }
    ],
    "positions": [
@@ -2675,7 +2679,7 @@
      "cost": 2.46,
      "shares": 4.87,
      "avg": 0.505,
-     "mark": 0.685,
+     "mark": 0.655,
      "opened": "2026-11-29T17:33:47+00:00"
     },
     {
@@ -2685,7 +2689,7 @@
      "cost": 2.68,
      "shares": 5.64,
      "avg": 0.475,
-     "mark": 0.495,
+     "mark": 0.525,
      "opened": "2026-11-29T17:38:04+00:00"
     }
    ],
@@ -3000,6 +3004,50 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T20:02:14+00:00",
+     "kind": "skip",
+     "title": "Spread: Spurs (-4.5)",
+     "outcome": "Spurs",
+     "event_slug": "nba-bos-sas-2026-11-29",
+     "leader_usd": 3163.02,
+     "reason": "below $1 minimum",
+     "price": 0.475,
+     "leader_price": 0.47
+    },
+    {
+     "ts": "2026-11-29T20:02:14+00:00",
+     "kind": "skip",
+     "title": "Spread: Lakers (-3.5)",
+     "outcome": "Grizzlies",
+     "event_slug": "nba-lal-mem-2026-11-29",
+     "leader_usd": 114.98,
+     "reason": "below $1 minimum",
+     "price": 0.455,
+     "leader_price": 0.45
+    },
+    {
+     "ts": "2026-11-29T20:02:14+00:00",
+     "kind": "skip",
+     "title": "Spread: Lakers (-4.5)",
+     "outcome": "Grizzlies",
+     "event_slug": "nba-lal-mem-2026-11-29",
+     "leader_usd": 345.01,
+     "reason": "below $1 minimum",
+     "price": 0.495,
+     "leader_price": 0.49
+    },
+    {
+     "ts": "2026-11-29T20:02:14+00:00",
+     "kind": "skip",
+     "title": "Ravens vs. Texans",
+     "outcome": "Ravens",
+     "event_slug": "nfl-bal-hou-2026-11-29",
+     "leader_usd": 7273.24,
+     "reason": "price ran away (0.61 -> 0.77)",
+     "price": 0.765,
+     "leader_price": 0.61
+    },
     {
      "ts": "2026-11-29T18:02:13+00:00",
      "kind": "skip",
@@ -3645,11 +3693,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.73,
+   "equity": 77.46,
    "cash": 3.6,
-   "pnl": -22.27,
-   "pnl_after_kalshi_fees": -26.6,
-   "return_pct": -22.3,
+   "pnl": -22.54,
+   "pnl_after_kalshi_fees": -26.87,
+   "return_pct": -22.5,
    "realized": -36.41,
    "kalshi_fees": 4.33,
    "settled": 26,
@@ -6301,6 +6349,10 @@
     {
      "t": "2026-11-29T19:47:12+00:00",
      "equity": 77.73
+    },
+    {
+     "t": "2026-11-29T20:02:14+00:00",
+     "equity": 77.46
     }
    ],
    "positions": [
@@ -6321,7 +6373,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9795,
+     "mark": 0.9805,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6331,7 +6383,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.22,
+     "mark": 0.12,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -6341,7 +6393,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.775,
+     "mark": 0.885,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -6351,7 +6403,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8485,
+     "mark": 0.8875,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6361,7 +6413,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9195,
+     "mark": 0.9155,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7381,20 +7433,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 55.48,
-   "cash": 24.8,
-   "pnl": -44.52,
-   "pnl_after_kalshi_fees": -60.01,
-   "return_pct": -44.5,
+   "equity": 56.29,
+   "cash": 21.86,
+   "pnl": -43.71,
+   "pnl_after_kalshi_fees": -59.29,
+   "return_pct": -43.7,
    "realized": -42.74,
-   "kalshi_fees": 15.49,
+   "kalshi_fees": 15.58,
    "settled": 117,
    "won": 62,
    "lost": 55,
    "sold_early": 0,
-   "open": 10,
-   "at_risk": 32.48,
-   "copied": 142,
+   "open": 11,
+   "at_risk": 35.42,
+   "copied": 143,
    "skipped": 127,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -10037,6 +10089,10 @@
     {
      "t": "2026-11-29T19:47:12+00:00",
      "equity": 55.48
+    },
+    {
+     "t": "2026-11-29T20:02:14+00:00",
+     "equity": 56.29
     }
    ],
    "positions": [
@@ -10047,7 +10103,7 @@
      "cost": 2.8,
      "shares": 5.89,
      "avg": 0.475,
-     "mark": 0.605,
+     "mark": 0.38,
      "opened": "2026-11-24T22:37:38+00:00"
     },
     {
@@ -10057,7 +10113,7 @@
      "cost": 2.01,
      "shares": 2.54,
      "avg": 0.79,
-     "mark": 0.555,
+     "mark": 0.825,
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
@@ -10097,7 +10153,7 @@
      "cost": 3.44,
      "shares": 6.09,
      "avg": 0.565,
-     "mark": 0.555,
+     "mark": 0.565,
      "opened": "2026-11-29T13:03:16+00:00"
     },
     {
@@ -10137,8 +10193,18 @@
      "cost": 3.44,
      "shares": 6.31,
      "avg": 0.545,
-     "mark": 0.255,
+     "mark": 0.475,
      "opened": "2026-11-29T18:47:19+00:00"
+    },
+    {
+     "title": "Olympique Lyonnais vs. AS Monaco FC: O/U 3.5",
+     "outcome": "Under",
+     "event_slug": "fl1-lyo-asm-2026-11-29-more-markets",
+     "cost": 2.94,
+     "shares": 4.94,
+     "avg": 0.595,
+     "mark": 0.595,
+     "opened": "2026-11-29T19:44:10+00:00"
     }
    ],
    "closed": [
@@ -10804,6 +10870,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T20:02:14+00:00",
+     "kind": "buy",
+     "title": "Olympique Lyonnais vs. AS Monaco FC: O/U 3.5",
+     "outcome": "Under",
+     "event_slug": "fl1-lyo-asm-2026-11-29-more-markets",
+     "leader_usd": 616.0,
+     "stake": 2.94,
+     "price": 0.595,
+     "leader_price": 0.7,
+     "mult": 1.71
+    },
     {
      "ts": "2026-11-29T19:02:19+00:00",
      "kind": "buy",
@@ -11480,18 +11558,6 @@
      "reason": "below $1 minimum",
      "price": 0.51,
      "leader_price": 0.51
-    },
-    {
-     "ts": "2026-11-28T00:17:12+00:00",
-     "kind": "buy",
-     "title": "Will Inter Miami CF win on 2026-11-27?",
-     "outcome": "Yes",
-     "event_slug": "mls-clb-mia-2026-11-27",
-     "leader_usd": 300.96,
-     "stake": 1.42,
-     "price": 0.375,
-     "leader_price": 0.36,
-     "mult": 0.99
     }
    ]
   },
@@ -11500,11 +11566,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 141.11,
+   "equity": 131.53,
    "cash": 85.72,
-   "pnl": 41.11,
-   "pnl_after_kalshi_fees": 34.3,
-   "return_pct": 41.1,
+   "pnl": 31.53,
+   "pnl_after_kalshi_fees": 24.72,
+   "return_pct": 31.5,
    "realized": 33.1,
    "kalshi_fees": 6.81,
    "settled": 20,
@@ -14156,6 +14222,10 @@
     {
      "t": "2026-11-29T19:47:12+00:00",
      "equity": 141.11
+    },
+    {
+     "t": "2026-11-29T20:02:14+00:00",
+     "equity": 131.53
     }
    ],
    "positions": [
@@ -14166,7 +14236,7 @@
      "cost": 21.06,
      "shares": 43.56,
      "avg": 0.483,
-     "mark": 0.745,
+     "mark": 0.525,
      "opened": "2026-11-29T18:06:19+00:00"
     },
     {
@@ -17519,6 +17589,10 @@
     },
     {
      "t": "2026-11-29T19:47:12+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T20:02:14+00:00",
      "equity": 109.02
     }
    ],
