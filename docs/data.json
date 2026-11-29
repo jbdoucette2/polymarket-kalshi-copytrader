@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:17:14+00:00",
+ "updated": "2026-11-29T20:32:13+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 75.29,
+   "equity": 77.23,
    "cash": 68.55,
-   "pnl": -24.71,
-   "pnl_after_kalshi_fees": -29.5,
-   "return_pct": -24.7,
+   "pnl": -22.77,
+   "pnl_after_kalshi_fees": -27.56,
+   "return_pct": -22.8,
    "realized": -26.3,
    "kalshi_fees": 4.79,
    "settled": 28,
@@ -2673,6 +2673,10 @@
     {
      "t": "2026-11-29T20:17:12+00:00",
      "equity": 75.29
+    },
+    {
+     "t": "2026-11-29T20:32:12+00:00",
+     "equity": 77.23
     }
    ],
    "positions": [
@@ -2683,7 +2687,7 @@
      "cost": 2.46,
      "shares": 4.87,
      "avg": 0.505,
-     "mark": 0.705,
+     "mark": 0.895,
      "opened": "2026-11-29T17:33:47+00:00"
     },
     {
@@ -2693,7 +2697,7 @@
      "cost": 2.68,
      "shares": 5.64,
      "avg": 0.475,
-     "mark": 0.585,
+     "mark": 0.765,
      "opened": "2026-11-29T17:38:04+00:00"
     }
    ],
@@ -3697,20 +3701,20 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.29,
-   "cash": 3.6,
-   "pnl": -22.71,
-   "pnl_after_kalshi_fees": -27.04,
+   "equity": 77.27,
+   "cash": -0.0,
+   "pnl": -22.73,
+   "pnl_after_kalshi_fees": -27.07,
    "return_pct": -22.7,
    "realized": -36.41,
-   "kalshi_fees": 4.33,
+   "kalshi_fees": 4.34,
    "settled": 26,
    "won": 7,
    "lost": 19,
    "sold_early": 1,
    "open": 8,
-   "at_risk": 59.99,
-   "copied": 48,
+   "at_risk": 63.59,
+   "copied": 49,
    "skipped": 49,
    "max_drawdown_pct": 42.1,
    "focus": "College football, NFL",
@@ -6361,6 +6365,10 @@
     {
      "t": "2026-11-29T20:17:12+00:00",
      "equity": 77.29
+    },
+    {
+     "t": "2026-11-29T20:32:12+00:00",
+     "equity": 77.27
     }
    ],
    "positions": [
@@ -6381,7 +6389,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.98,
+     "mark": 0.982,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6391,7 +6399,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.0175,
+     "mark": 0.0035,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -6401,17 +6409,17 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.9795,
+     "mark": 0.9955,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
      "title": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
      "outcome": "No",
      "event_slug": "next-prime-minister-of-spain-20260625005215443",
-     "cost": 4.1,
-     "shares": 4.66,
-     "avg": 0.879,
-     "mark": 0.9635,
+     "cost": 7.7,
+     "shares": 8.36,
+     "avg": 0.921,
+     "mark": 0.963,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6421,7 +6429,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.923,
+     "mark": 0.9295,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6745,6 +6753,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T20:32:12+00:00",
+     "kind": "buy",
+     "title": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
+     "outcome": "No",
+     "event_slug": "next-prime-minister-of-spain-20260625005215443",
+     "leader_usd": 3479.36,
+     "stake": 3.6,
+     "price": 0.974,
+     "leader_price": 0.966,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T17:17:12+00:00",
      "kind": "skip",
@@ -7421,18 +7441,6 @@
      "reason": "too late: outcome already decided",
      "price": 0.994,
      "leader_price": 0.994
-    },
-    {
-     "ts": "2026-11-22T21:20:38+00:00",
-     "kind": "buy",
-     "title": "Will Jensen Huang rejoin NVIDIA by December 31, 2026?",
-     "outcome": "No",
-     "event_slug": "jensen-huang-rejoins-nvidia-byptptpt",
-     "leader_usd": 1035.13,
-     "stake": 3.01,
-     "price": 0.944,
-     "leader_price": 0.934,
-     "mult": 0.86
     }
    ]
   },
@@ -7441,11 +7449,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 55.15,
+   "equity": 58.68,
    "cash": 21.86,
-   "pnl": -44.85,
-   "pnl_after_kalshi_fees": -60.43,
-   "return_pct": -44.9,
+   "pnl": -41.32,
+   "pnl_after_kalshi_fees": -56.9,
+   "return_pct": -41.3,
    "realized": -42.74,
    "kalshi_fees": 15.58,
    "settled": 117,
@@ -10105,6 +10113,10 @@
     {
      "t": "2026-11-29T20:17:12+00:00",
      "equity": 55.15
+    },
+    {
+     "t": "2026-11-29T20:32:12+00:00",
+     "equity": 58.68
     }
    ],
    "positions": [
@@ -10115,7 +10127,7 @@
      "cost": 2.8,
      "shares": 5.89,
      "avg": 0.475,
-     "mark": 0.3,
+     "mark": 0.395,
      "opened": "2026-11-24T22:37:38+00:00"
     },
     {
@@ -10125,7 +10137,7 @@
      "cost": 2.01,
      "shares": 2.54,
      "avg": 0.79,
-     "mark": 0.845,
+     "mark": 0.965,
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
@@ -10205,7 +10217,7 @@
      "cost": 3.44,
      "shares": 6.31,
      "avg": 0.545,
-     "mark": 0.495,
+     "mark": 0.815,
      "opened": "2026-11-29T18:47:19+00:00"
     },
     {
@@ -10215,7 +10227,7 @@
      "cost": 2.94,
      "shares": 4.94,
      "avg": 0.595,
-     "mark": 0.425,
+     "mark": 0.555,
      "opened": "2026-11-29T19:44:10+00:00"
     }
    ],
@@ -11578,11 +11590,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 129.99,
+   "equity": 138.1,
    "cash": 82.37,
-   "pnl": 29.99,
-   "pnl_after_kalshi_fees": 23.06,
-   "return_pct": 30.0,
+   "pnl": 38.1,
+   "pnl_after_kalshi_fees": 31.17,
+   "return_pct": 38.1,
    "realized": 33.1,
    "kalshi_fees": 6.93,
    "settled": 20,
@@ -14242,6 +14254,10 @@
     {
      "t": "2026-11-29T20:17:12+00:00",
      "equity": 129.99
+    },
+    {
+     "t": "2026-11-29T20:32:12+00:00",
+     "equity": 138.1
     }
    ],
    "positions": [
@@ -14252,7 +14268,7 @@
      "cost": 21.06,
      "shares": 43.56,
      "avg": 0.483,
-     "mark": 0.505,
+     "mark": 0.185,
      "opened": "2026-11-29T18:06:19+00:00"
     },
     {
@@ -14262,7 +14278,7 @@
      "cost": 26.31,
      "shares": 59.57,
      "avg": 0.442,
-     "mark": 0.375,
+     "mark": 0.745,
      "opened": "2026-11-29T18:07:04+00:00"
     },
     {
@@ -17635,6 +17651,10 @@
     },
     {
      "t": "2026-11-29T20:17:12+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T20:32:12+00:00",
      "equity": 109.02
     }
    ],
