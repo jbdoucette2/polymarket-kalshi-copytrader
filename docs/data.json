@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:47:15+00:00",
+ "updated": "2026-11-29T01:02:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2361,6 +2361,10 @@
     {
      "t": "2026-11-29T00:47:12+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T01:02:11+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3230,11 +3234,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.9,
+   "equity": 73.85,
    "cash": 11.04,
-   "pnl": -26.1,
-   "pnl_after_kalshi_fees": -30.39,
-   "return_pct": -26.1,
+   "pnl": -26.15,
+   "pnl_after_kalshi_fees": -30.44,
+   "return_pct": -26.2,
    "realized": -36.41,
    "kalshi_fees": 4.29,
    "settled": 26,
@@ -5582,6 +5586,10 @@
     {
      "t": "2026-11-29T00:47:12+00:00",
      "equity": 73.9
+    },
+    {
+     "t": "2026-11-29T01:02:11+00:00",
+     "equity": 73.85
     }
    ],
    "positions": [
@@ -5602,7 +5610,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9045,
+     "mark": 0.903,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5632,7 +5640,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8845,
+     "mark": 0.8825,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6637,19 +6645,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 66.34,
-   "cash": 26.68,
-   "pnl": -33.66,
-   "pnl_after_kalshi_fees": -48.39,
-   "return_pct": -33.7,
-   "realized": -39.05,
+   "equity": 65.22,
+   "cash": 37.13,
+   "pnl": -34.78,
+   "pnl_after_kalshi_fees": -49.51,
+   "return_pct": -34.8,
+   "realized": -34.16,
    "kalshi_fees": 14.73,
-   "settled": 109,
-   "won": 58,
+   "settled": 111,
+   "won": 60,
    "lost": 51,
    "sold_early": 0,
-   "open": 11,
-   "at_risk": 34.29,
+   "open": 9,
+   "at_risk": 28.73,
    "copied": 135,
    "skipped": 120,
    "max_drawdown_pct": 73.4,
@@ -8989,6 +8997,10 @@
     {
      "t": "2026-11-29T00:47:12+00:00",
      "equity": 66.34
+    },
+    {
+     "t": "2026-11-29T01:02:11+00:00",
+     "equity": 65.22
     }
    ],
    "positions": [
@@ -8999,7 +9011,7 @@
      "cost": 2.56,
      "shares": 4.57,
      "avg": 0.56,
-     "mark": 0.61,
+     "mark": 0.435,
      "opened": "2026-11-23T19:59:08+00:00"
     },
     {
@@ -9023,34 +9035,14 @@
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
-     "title": "Spread: Stony Brook Seawolves (-6.5)",
-     "outcome": "Delaware Fightin Blue Hens",
-     "event_slug": "cbb-del-stbr-2026-11-28",
-     "cost": 1.76,
-     "shares": 3.35,
-     "avg": 0.525,
-     "mark": 0.9995,
-     "opened": "2026-11-28T14:36:51+00:00"
-    },
-    {
      "title": "Spread: Indiana (-23.5)",
      "outcome": "Purdue",
      "event_slug": "cfb-pur-ind-2026-11-28",
      "cost": 3.8,
      "shares": 7.38,
      "avg": 0.515,
-     "mark": 0.715,
+     "mark": 0.535,
      "opened": "2026-11-28T14:55:55+00:00"
-    },
-    {
-     "title": "Spread: Utah Valley Wolverines (-6.5)",
-     "outcome": "San Jose State Spartans",
-     "event_slug": "cbb-sjst-utahv-2026-11-28",
-     "cost": 3.8,
-     "shares": 7.1,
-     "avg": 0.535,
-     "mark": 0.9995,
-     "opened": "2026-11-28T15:59:42+00:00"
     },
     {
      "title": "Spread: Washington State (-2.5)",
@@ -9059,7 +9051,7 @@
      "cost": 3.6,
      "shares": 8.09,
      "avg": 0.445,
-     "mark": 0.36,
+     "mark": 0.325,
      "opened": "2026-11-28T22:47:48+00:00"
     },
     {
@@ -9079,7 +9071,7 @@
      "cost": 3.29,
      "shares": 5.77,
      "avg": 0.57,
-     "mark": 0.565,
+     "mark": 0.76,
      "opened": "2026-11-28T23:14:05+00:00"
     },
     {
@@ -9089,7 +9081,7 @@
      "cost": 3.41,
      "shares": 6.26,
      "avg": 0.545,
-     "mark": 0.475,
+     "mark": 0.5,
      "opened": "2026-11-28T23:51:32+00:00"
     },
     {
@@ -9104,6 +9096,28 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T01:02:11+00:00",
+     "title": "Spread: Utah Valley Wolverines (-6.5)",
+     "outcome": "San Jose State Spartans",
+     "event_slug": "cbb-sjst-utahv-2026-11-28",
+     "cost": 3.8,
+     "pnl": 3.3,
+     "kfee": 0.13,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-29T01:02:11+00:00",
+     "title": "Spread: Stony Brook Seawolves (-6.5)",
+     "outcome": "Delaware Fightin Blue Hens",
+     "event_slug": "cbb-del-stbr-2026-11-28",
+     "cost": 1.76,
+     "pnl": 1.59,
+     "kfee": 0.06,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-29T00:17:21+00:00",
      "title": "Spread: Georgia (-35.5)",
@@ -9741,28 +9755,6 @@
      "kfee": 0.1,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-25T03:17:13+00:00",
-     "title": "Spread: Iowa State Cyclones (-8.5)",
-     "outcome": "Iowa State Cyclones",
-     "event_slug": "cbb-sdst-iowast-2026-11-24",
-     "cost": 3.75,
-     "pnl": 3.26,
-     "kfee": 0.13,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-25T03:17:13+00:00",
-     "title": "Spread: Michigan Wolverines (-14.5)",
-     "outcome": "Creighton Bluejays",
-     "event_slug": "cbb-mich-creigh-2026-11-24",
-     "cost": 2.14,
-     "pnl": 0.62,
-     "kfee": 0.04,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
@@ -12807,6 +12799,10 @@
     {
      "t": "2026-11-29T00:47:12+00:00",
      "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T01:02:11+00:00",
+     "equity": 133.09
     }
    ],
    "positions": [],
@@ -15761,6 +15757,10 @@
     },
     {
      "t": "2026-11-29T00:47:12+00:00",
+     "equity": 108.91
+    },
+    {
+     "t": "2026-11-29T01:02:11+00:00",
      "equity": 108.91
     }
    ],

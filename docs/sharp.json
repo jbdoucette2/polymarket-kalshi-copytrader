@@ -4,18 +4,18 @@
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
  "equity": 111.32,
- "cash": 90.03,
+ "cash": 94.81,
  "pnl": 11.32,
  "pnl_after_kalshi_fees": 9.59,
  "return_pct": 11.3,
- "realized": 8.95,
+ "realized": 11.19,
  "kalshi_fees": 1.73,
- "settled": 8,
- "won": 5,
+ "settled": 10,
+ "won": 7,
  "lost": 3,
  "sold_early": 0,
- "open": 5,
- "at_risk": 18.93,
+ "open": 3,
+ "at_risk": 16.4,
  "copied": 13,
  "skipped": 38,
  "max_drawdown_pct": 7.5,
@@ -2339,6 +2339,10 @@
   {
    "t": "2026-11-29T00:47:15+00:00",
    "equity": 111.32
+  },
+  {
+   "t": "2026-11-29T01:02:14+00:00",
+   "equity": 111.32
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2403,22 +2407,6 @@
    "mark": 0.525
   },
   {
-   "title": "Spread: Stony Brook Seawolves (-6.5)",
-   "outcome": "Delaware Fightin Blue Hens",
-   "leader": "ic4cream",
-   "cost": 1.25,
-   "avg": 0.525,
-   "mark": 0.9995
-  },
-  {
-   "title": "Spread: Utah Valley Wolverines (-6.5)",
-   "outcome": "San Jose State Spartans",
-   "leader": "ic4cream",
-   "cost": 1.28,
-   "avg": 0.535,
-   "mark": 0.9995
-  },
-  {
    "title": "Spread: Browns (-3.5)",
    "outcome": "Browns",
    "leader": "ic4cream",
@@ -2436,6 +2424,28 @@
   }
  ],
  "closed": [
+  {
+   "ts": "2026-11-29T01:02:14+00:00",
+   "title": "Spread: Utah Valley Wolverines (-6.5)",
+   "outcome": "San Jose State Spartans",
+   "event_slug": "cbb-sjst-utahv-2026-11-28",
+   "cost": 1.28,
+   "pnl": 1.11,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-29T01:02:14+00:00",
+   "title": "Spread: Stony Brook Seawolves (-6.5)",
+   "outcome": "Delaware Fightin Blue Hens",
+   "event_slug": "cbb-del-stbr-2026-11-28",
+   "cost": 1.25,
+   "pnl": 1.13,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
+  },
   {
    "ts": "2026-11-29T00:47:15+00:00",
    "title": "Northern Colorado Bears vs. San Diego Toreros: O/U 147.5",
@@ -3165,6 +3175,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T00:47:16+00:00",
+ "updated": "2026-11-29T01:02:15+00:00",
  "start": 100.0
 }

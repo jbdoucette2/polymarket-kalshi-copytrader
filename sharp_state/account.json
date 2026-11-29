@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 90.0319,
+ "cash": 94.8054,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -23,40 +23,6 @@
    "leader_shares": 617.0,
    "edge": 0.0917,
    "mark": 0.525
-  },
-  "66186090545517682607279253788738942769873170405300354505838010367674652182606": {
-   "cond": "0xea0a5e0131a8e4d0349620f67ba84e2fe0ea38d8628b748ace4028aab7975359",
-   "idx": 1,
-   "outcome": "Delaware Fightin Blue Hens",
-   "title": "Spread: Stony Brook Seawolves (-6.5)",
-   "slug": "cbb-del-stbr-2026-11-28-spread-home-6pt5",
-   "event_slug": "cbb-del-stbr-2026-11-28",
-   "shares": 2.380952380952381,
-   "cost": 1.25,
-   "kfee": 0.05,
-   "opened": "2026-11-28T14:47:14+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 550.0,
-   "edge": 0.021,
-   "mark": 0.9995
-  },
-  "4286860341954974013249667926906022109704960672698866606121958031895118853782": {
-   "cond": "0x66507c33b2643e035f763cde1d1167556ddbcbdb0f56b7df376da32e1c717a1d",
-   "idx": 1,
-   "outcome": "San Jose State Spartans",
-   "title": "Spread: Utah Valley Wolverines (-6.5)",
-   "slug": "cbb-sjst-utahv-2026-11-28-spread-home-6pt5",
-   "event_slug": "cbb-sjst-utahv-2026-11-28",
-   "shares": 2.392523364485981,
-   "cost": 1.28,
-   "kfee": 0.05,
-   "opened": "2026-11-28T16:02:21+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 1908.26,
-   "edge": 0.021,
-   "mark": 0.9995
   },
   "94018643042189042371598457527266900946951132413340666443494717670536252100895": {
    "cond": "0x86dc08d80986d0f07d050902e00dcab337e7f56ec1e363bdf56963451eec8620",
@@ -180,6 +146,28 @@
    "event_slug": "cbb-ncol-sd-2026-11-28",
    "cost": 1.31,
    "pnl": 1.09,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-29T01:02:14+00:00",
+   "title": "Spread: Stony Brook Seawolves (-6.5)",
+   "outcome": "Delaware Fightin Blue Hens",
+   "event_slug": "cbb-del-stbr-2026-11-28",
+   "cost": 1.25,
+   "pnl": 1.13,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-29T01:02:14+00:00",
+   "title": "Spread: Utah Valley Wolverines (-6.5)",
+   "outcome": "San Jose State Spartans",
+   "event_slug": "cbb-sjst-utahv-2026-11-28",
+   "cost": 1.28,
+   "pnl": 1.11,
    "kfee": 0.05,
    "how": "won",
    "exit_price": 1.0
@@ -3145,6 +3133,10 @@
   {
    "t": "2026-11-29T00:47:15+00:00",
    "equity": 111.32
+  },
+  {
+   "t": "2026-11-29T01:02:14+00:00",
+   "equity": 111.32
   }
  ],
  "kfees": 1.73,
@@ -3160,7 +3152,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795912806,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795914053,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1795912844
  },
  "day": {
@@ -3181,9 +3173,9 @@
    "cost": 21.3
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
-   "n": 3,
-   "net": -4.45,
-   "cost": 6.62
+   "n": 5,
+   "net": -2.31,
+   "cost": 9.15
   }
  },
  "bench": [],
@@ -3768,6 +3760,12 @@
     1
    ],
    "0x2cfbc4f1ba6275c9b9f650c5fbe94f1b5454aa19fdf107925d49f7abe450b305": [
+    1
+   ],
+   "0xc1909ab6e27a0b6dc65118d8bd2723d659b3b76942754bbd5d22d0c7c26847ce": [
+    1
+   ],
+   "0x4db8b454f722ad83d7f40a82f84b3076745bd4c4075e88416346168d332e1b82": [
     1
    ]
   },
