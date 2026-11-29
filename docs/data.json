@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:17:14+00:00",
+ "updated": "2026-11-29T14:32:13+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2577,6 +2577,10 @@
     {
      "t": "2026-11-29T14:17:13+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T14:32:11+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3457,11 +3461,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 70.8,
+   "equity": 70.14,
    "cash": 7.22,
-   "pnl": -29.2,
-   "pnl_after_kalshi_fees": -33.51,
-   "return_pct": -29.2,
+   "pnl": -29.86,
+   "pnl_after_kalshi_fees": -34.17,
+   "return_pct": -29.9,
    "realized": -36.41,
    "kalshi_fees": 4.31,
    "settled": 26,
@@ -6025,6 +6029,10 @@
     {
      "t": "2026-11-29T14:17:13+00:00",
      "equity": 70.8
+    },
+    {
+     "t": "2026-11-29T14:32:11+00:00",
+     "equity": 70.14
     }
    ],
    "positions": [
@@ -6035,7 +6043,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.865,
+     "mark": 0.855,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -6045,7 +6053,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.8425,
+     "mark": 0.83,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6075,7 +6083,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8935,
+     "mark": 0.892,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6085,7 +6093,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.926,
+     "mark": 0.927,
      "opened": "2026-11-29T12:08:54+00:00"
     }
    ],
@@ -7086,20 +7094,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 57.29,
-   "cash": 38.24,
-   "pnl": -42.71,
-   "pnl_after_kalshi_fees": -57.8,
-   "return_pct": -42.7,
+   "equity": 57.23,
+   "cash": 34.8,
+   "pnl": -42.77,
+   "pnl_after_kalshi_fees": -57.98,
+   "return_pct": -42.8,
    "realized": -42.74,
-   "kalshi_fees": 15.09,
+   "kalshi_fees": 15.21,
    "settled": 117,
    "won": 62,
    "lost": 55,
    "sold_early": 0,
-   "open": 6,
-   "at_risk": 19.04,
-   "copied": 138,
+   "open": 7,
+   "at_risk": 22.48,
+   "copied": 139,
    "skipped": 125,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -9654,6 +9662,10 @@
     {
      "t": "2026-11-29T14:17:13+00:00",
      "equity": 57.29
+    },
+    {
+     "t": "2026-11-29T14:32:11+00:00",
+     "equity": 57.23
     }
    ],
    "positions": [
@@ -9716,6 +9728,16 @@
      "avg": 0.565,
      "mark": 0.555,
      "opened": "2026-11-29T13:03:16+00:00"
+    },
+    {
+     "title": "Spread: Nuggets (-3.5)",
+     "outcome": "Raptors",
+     "event_slug": "nba-den-tor-2026-11-29",
+     "cost": 3.44,
+     "shares": 6.43,
+     "avg": 0.535,
+     "mark": 0.525,
+     "opened": "2026-11-29T14:19:08+00:00"
     }
    ],
    "closed": [
@@ -10381,6 +10403,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T14:32:11+00:00",
+     "kind": "buy",
+     "title": "Spread: Nuggets (-3.5)",
+     "outcome": "Raptors",
+     "event_slug": "nba-den-tor-2026-11-29",
+     "leader_usd": 1621.9,
+     "stake": 3.44,
+     "price": 0.535,
+     "leader_price": 0.49,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T13:17:12+00:00",
      "kind": "buy",
@@ -11054,17 +11088,6 @@
      "reason": "out of cash",
      "price": 0.505,
      "leader_price": 0.46
-    },
-    {
-     "ts": "2026-11-27T20:47:11+00:00",
-     "kind": "skip",
-     "title": "Giants vs. Colts",
-     "outcome": "Colts",
-     "event_slug": "nfl-nyg-ind-2026-11-29",
-     "leader_usd": 30.8,
-     "reason": "out of cash",
-     "price": 0.275,
-     "leader_price": 0.28
     }
    ]
   },
@@ -13640,6 +13663,10 @@
     },
     {
      "t": "2026-11-29T14:17:13+00:00",
+     "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T14:32:11+00:00",
      "equity": 133.09
     }
    ],
@@ -16811,6 +16838,10 @@
     },
     {
      "t": "2026-11-29T14:17:13+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T14:32:11+00:00",
      "equity": 109.02
     }
    ],

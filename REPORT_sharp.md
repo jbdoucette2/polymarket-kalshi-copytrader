@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-29T14:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-29T14:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$111.34** (+11.34; after Kalshi fees +9.37) · 7-3 · sold early 0 · 5 open ($22.69) · max drawdown 7.5%
+**$111.34** (+11.34; after Kalshi fees +9.25) · 7-3 · sold early 0 · 6 open ($26.26) · max drawdown 7.5%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,11 +20,13 @@ Updated 2026-11-29T14:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Patriots vs. Chargers | Patriots | ic4cream | $5.39 | 62c |
 | Giants vs. Colts | Colts | CUTJALENHURTS | $2.38 | 32c |
 | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 | 56c |
+| Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 | 52c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-29 14:32 | buy | Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 at 52c |
 | 11-29 13:17 | buy | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 at 56c |
 | 11-29 05:17 | buy | Giants vs. Colts | Colts | CUTJALENHURTS | $2.38 at 32c |
 | 11-29 04:32 | skip | Spread: East Tennessee State Buccaneers (-13.5) | Morehead State Eagles | ic4cream | market didn't react |
@@ -64,7 +66,6 @@ Updated 2026-11-29T14:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-22 23:20 | skip | Vikings vs. 49ers | 49ers | gmpm2 | already have a bet on this game |
 | 11-22 23:20 | skip | Spread: 49ers (-3.5) | 49ers | gmpm2 | small bet for this wallet |
 | 11-22 23:20 | skip | Vikings vs. 49ers: O/U 44.5 | Under | gmpm2 | already have a bet on this game |
-| 11-22 23:20 | skip | Vikings vs. 49ers: O/U 46.5 | Under | gmpm2 | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 

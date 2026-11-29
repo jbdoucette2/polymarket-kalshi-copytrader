@@ -4,19 +4,19 @@
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
  "equity": 111.34,
- "cash": 88.52,
+ "cash": 84.95,
  "pnl": 11.34,
- "pnl_after_kalshi_fees": 9.37,
+ "pnl_after_kalshi_fees": 9.25,
  "return_pct": 11.3,
  "realized": 11.19,
- "kalshi_fees": 1.97,
+ "kalshi_fees": 2.09,
  "settled": 10,
  "won": 7,
  "lost": 3,
  "sold_early": 0,
- "open": 5,
- "at_risk": 22.69,
- "copied": 15,
+ "open": 6,
+ "at_risk": 26.26,
+ "copied": 16,
  "skipped": 40,
  "max_drawdown_pct": 7.5,
  "history": [
@@ -2555,6 +2555,10 @@
   {
    "t": "2026-11-29T14:17:14+00:00",
    "equity": 111.34
+  },
+  {
+   "t": "2026-11-29T14:32:13+00:00",
+   "equity": 111.34
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2649,6 +2653,14 @@
    "cost": 3.91,
    "avg": 0.565,
    "mark": 0.555
+  },
+  {
+   "title": "Spread: Nuggets (-3.5)",
+   "outcome": "Raptors",
+   "leader": "ic4cream",
+   "cost": 3.57,
+   "avg": 0.525,
+   "mark": 0.525
   }
  ],
  "closed": [
@@ -2764,6 +2776,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-29T14:32:13+00:00",
+   "kind": "buy",
+   "title": "Spread: Nuggets (-3.5)",
+   "outcome": "Raptors",
+   "event_slug": "nba-den-tor-2026-11-29",
+   "leader_usd": 1621.9,
+   "stake": 3.57,
+   "price": 0.525,
+   "leader_price": 0.49,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
   {
    "ts": "2026-11-29T13:17:13+00:00",
    "kind": "buy",
@@ -3455,6 +3481,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T14:17:15+00:00",
+ "updated": "2026-11-29T14:32:15+00:00",
  "start": 100.0
 }
