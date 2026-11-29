@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:47:13+00:00",
+ "updated": "2026-11-29T22:02:24+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 70.92,
+   "equity": 70.56,
    "cash": 67.81,
-   "pnl": -29.08,
-   "pnl_after_kalshi_fees": -34.14,
-   "return_pct": -29.1,
+   "pnl": -29.44,
+   "pnl_after_kalshi_fees": -34.5,
+   "return_pct": -29.4,
    "realized": -25.8,
    "kalshi_fees": 5.06,
    "settled": 30,
@@ -24,7 +24,7 @@
    "at_risk": 6.38,
    "copied": 35,
    "skipped": 27,
-   "max_drawdown_pct": 33.7,
+   "max_drawdown_pct": 34.0,
    "focus": "NFL, NBA",
    "risk": "High",
    "rivo": {
@@ -2697,6 +2697,10 @@
     {
      "t": "2026-11-29T21:47:12+00:00",
      "equity": 70.92
+    },
+    {
+     "t": "2026-11-29T22:02:21+00:00",
+     "equity": 70.56
     }
    ],
    "positions": [
@@ -2707,7 +2711,7 @@
      "cost": 1.96,
      "shares": 3.96,
      "avg": 0.495,
-     "mark": 0.555,
+     "mark": 0.465,
      "opened": "2026-11-29T20:28:41+00:00"
     },
     {
@@ -3754,11 +3758,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.55,
+   "equity": 77.63,
    "cash": -0.0,
-   "pnl": -22.45,
-   "pnl_after_kalshi_fees": -26.79,
-   "return_pct": -22.5,
+   "pnl": -22.37,
+   "pnl_after_kalshi_fees": -26.71,
+   "return_pct": -22.4,
    "realized": -36.41,
    "kalshi_fees": 4.34,
    "settled": 26,
@@ -6442,6 +6446,10 @@
     {
      "t": "2026-11-29T21:47:12+00:00",
      "equity": 77.55
+    },
+    {
+     "t": "2026-11-29T22:02:21+00:00",
+     "equity": 77.63
     }
    ],
    "positions": [
@@ -6462,7 +6470,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.983,
+     "mark": 0.984,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6492,7 +6500,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.992,
+     "mark": 0.9975,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6502,7 +6510,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9295,
+     "mark": 0.9315,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6512,7 +6520,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.977,
+     "mark": 0.9775,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -7521,19 +7529,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 48.79,
+   "equity": 49.0,
    "cash": 18.42,
-   "pnl": -51.21,
-   "pnl_after_kalshi_fees": -66.92,
-   "return_pct": -51.2,
-   "realized": -42.74,
+   "pnl": -51.0,
+   "pnl_after_kalshi_fees": -66.71,
+   "return_pct": -51.0,
+   "realized": -45.54,
    "kalshi_fees": 15.71,
-   "settled": 117,
+   "settled": 118,
    "won": 62,
-   "lost": 55,
+   "lost": 56,
    "sold_early": 0,
-   "open": 12,
-   "at_risk": 38.86,
+   "open": 11,
+   "at_risk": 36.06,
    "copied": 144,
    "skipped": 127,
    "max_drawdown_pct": 73.4,
@@ -10209,19 +10217,13 @@
     {
      "t": "2026-11-29T21:47:12+00:00",
      "equity": 48.79
+    },
+    {
+     "t": "2026-11-29T22:02:21+00:00",
+     "equity": 49.0
     }
    ],
    "positions": [
-    {
-     "title": "Ravens vs. Texans: O/U 46.5",
-     "outcome": "Under",
-     "event_slug": "nfl-bal-hou-2026-11-29",
-     "cost": 2.8,
-     "shares": 5.89,
-     "avg": 0.475,
-     "mark": 0.0005,
-     "opened": "2026-11-24T22:37:38+00:00"
-    },
     {
      "title": "Will Coritiba FBC win on 2026-11-29?",
      "outcome": "No",
@@ -10249,7 +10251,7 @@
      "cost": 3.66,
      "shares": 5.86,
      "avg": 0.625,
-     "mark": 0.535,
+     "mark": 0.785,
      "opened": "2026-11-29T00:18:38+00:00"
     },
     {
@@ -10319,7 +10321,7 @@
      "cost": 2.94,
      "shares": 4.94,
      "avg": 0.595,
-     "mark": 0.015,
+     "mark": 0.0005,
      "opened": "2026-11-29T19:44:10+00:00"
     },
     {
@@ -10329,11 +10331,22 @@
      "cost": 3.44,
      "shares": 7.4,
      "avg": 0.465,
-     "mark": 0.535,
+     "mark": 0.375,
      "opened": "2026-11-29T20:39:13+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T22:02:21+00:00",
+     "title": "Ravens vs. Texans: O/U 46.5",
+     "outcome": "Under",
+     "event_slug": "nfl-bal-hou-2026-11-29",
+     "cost": 2.8,
+     "pnl": -2.8,
+     "kfee": 0.11,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-29T05:32:11+00:00",
      "title": "Spread: UNLV (-3.5)",
@@ -10982,17 +10995,6 @@
      "kfee": 0.13,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-25T09:02:11+00:00",
-     "title": "Spread: St. John's Red Storm (-10.5)",
-     "outcome": "St. Johns Red Storm",
-     "event_slug": "cbb-stjohn-ore-2026-11-24",
-     "cost": 3.75,
-     "pnl": 3.26,
-     "kfee": 0.13,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
@@ -14380,6 +14382,10 @@
     },
     {
      "t": "2026-11-29T21:47:12+00:00",
+     "equity": 185.45
+    },
+    {
+     "t": "2026-11-29T22:02:21+00:00",
      "equity": 185.45
     }
    ],
@@ -17798,6 +17804,10 @@
     },
     {
      "t": "2026-11-29T21:47:12+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T22:02:21+00:00",
      "equity": 109.02
     }
    ],
