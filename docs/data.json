@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:17:15+00:00",
+ "updated": "2026-11-29T18:32:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 74.61,
+   "equity": 74.74,
    "cash": 68.55,
-   "pnl": -25.39,
-   "pnl_after_kalshi_fees": -30.18,
-   "return_pct": -25.4,
+   "pnl": -25.26,
+   "pnl_after_kalshi_fees": -30.05,
+   "return_pct": -25.3,
    "realized": -26.3,
    "kalshi_fees": 4.79,
    "settled": 28,
@@ -2641,6 +2641,10 @@
     {
      "t": "2026-11-29T18:17:13+00:00",
      "equity": 74.61
+    },
+    {
+     "t": "2026-11-29T18:32:11+00:00",
+     "equity": 74.74
     }
    ],
    "positions": [
@@ -2651,7 +2655,7 @@
      "cost": 2.46,
      "shares": 4.87,
      "avg": 0.505,
-     "mark": 0.625,
+     "mark": 0.65,
      "opened": "2026-11-29T17:33:47+00:00"
     },
     {
@@ -6253,6 +6257,10 @@
     {
      "t": "2026-11-29T18:17:13+00:00",
      "equity": 78.25
+    },
+    {
+     "t": "2026-11-29T18:32:11+00:00",
+     "equity": 78.25
     }
    ],
    "positions": [
@@ -6263,7 +6271,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.9865,
+     "mark": 0.987,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -6273,7 +6281,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9855,
+     "mark": 0.986,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6283,7 +6291,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.245,
+     "mark": 0.235,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -6293,7 +6301,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.74,
+     "mark": 0.765,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -6303,7 +6311,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8945,
+     "mark": 0.8835,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6313,7 +6321,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.926,
+     "mark": 0.9275,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6323,7 +6331,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.9775,
+     "mark": 0.978,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -7333,20 +7341,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 56.89,
-   "cash": 31.68,
-   "pnl": -43.11,
-   "pnl_after_kalshi_fees": -58.38,
-   "return_pct": -43.1,
+   "equity": 56.13,
+   "cash": 28.24,
+   "pnl": -43.87,
+   "pnl_after_kalshi_fees": -59.25,
+   "return_pct": -43.9,
    "realized": -42.74,
-   "kalshi_fees": 15.27,
+   "kalshi_fees": 15.38,
    "settled": 117,
    "won": 62,
    "lost": 55,
    "sold_early": 0,
-   "open": 8,
-   "at_risk": 25.6,
-   "copied": 140,
+   "open": 9,
+   "at_risk": 29.04,
+   "copied": 141,
    "skipped": 127,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -9965,6 +9973,10 @@
     {
      "t": "2026-11-29T18:17:13+00:00",
      "equity": 56.89
+    },
+    {
+     "t": "2026-11-29T18:32:11+00:00",
+     "equity": 56.13
     }
    ],
    "positions": [
@@ -9975,7 +9987,7 @@
      "cost": 2.8,
      "shares": 5.89,
      "avg": 0.475,
-     "mark": 0.435,
+     "mark": 0.305,
      "opened": "2026-11-24T22:37:38+00:00"
     },
     {
@@ -10025,7 +10037,7 @@
      "cost": 3.44,
      "shares": 6.09,
      "avg": 0.565,
-     "mark": 0.545,
+     "mark": 0.555,
      "opened": "2026-11-29T13:03:16+00:00"
     },
     {
@@ -10047,6 +10059,16 @@
      "avg": 0.745,
      "mark": 0.725,
      "opened": "2026-11-29T15:41:47+00:00"
+    },
+    {
+     "title": "Texas Tech vs. Utah",
+     "outcome": "Utah",
+     "event_slug": "cfb-txtech-utah-2026-12-04",
+     "cost": 3.44,
+     "shares": 5.98,
+     "avg": 0.575,
+     "mark": 0.565,
+     "opened": "2026-11-29T18:15:19+00:00"
     }
    ],
    "closed": [
@@ -10712,6 +10734,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T18:32:11+00:00",
+     "kind": "buy",
+     "title": "Texas Tech vs. Utah",
+     "outcome": "Utah",
+     "event_slug": "cfb-txtech-utah-2026-12-04",
+     "leader_usd": 2252.64,
+     "stake": 3.44,
+     "price": 0.575,
+     "leader_price": 0.57,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T18:17:13+00:00",
      "kind": "skip",
@@ -11387,17 +11421,6 @@
      "reason": "below $1 minimum",
      "price": 0.415,
      "leader_price": 0.42
-    },
-    {
-     "ts": "2026-11-27T23:32:13+00:00",
-     "kind": "skip",
-     "title": "Spread: Knicks (-2.5)",
-     "outcome": "Knicks",
-     "event_slug": "nba-mia-nyk-2026-11-27",
-     "leader_usd": 64.66,
-     "reason": "below $1 minimum",
-     "price": 0.525,
-     "leader_price": 0.53
     }
    ]
   },
@@ -11406,20 +11429,20 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 132.79,
-   "cash": 119.32,
-   "pnl": 32.79,
-   "pnl_after_kalshi_fees": 27.27,
-   "return_pct": 32.8,
+   "equity": 132.69,
+   "cash": 106.78,
+   "pnl": 32.69,
+   "pnl_after_kalshi_fees": 26.7,
+   "return_pct": 32.7,
    "realized": 33.1,
-   "kalshi_fees": 5.52,
+   "kalshi_fees": 5.99,
    "settled": 20,
    "won": 11,
    "lost": 9,
    "sold_early": 0,
    "open": 2,
-   "at_risk": 13.77,
-   "copied": 31,
+   "at_risk": 26.31,
+   "copied": 33,
    "skipped": 2,
    "max_drawdown_pct": 24.1,
    "focus": "Soccer (MLS, Brazil, Chile, Liga MX)",
@@ -14038,6 +14061,10 @@
     {
      "t": "2026-11-29T18:17:13+00:00",
      "equity": 132.79
+    },
+    {
+     "t": "2026-11-29T18:32:11+00:00",
+     "equity": 132.69
     }
    ],
    "positions": [
@@ -14045,18 +14072,18 @@
      "title": "Will CR Flamengo win on 2026-11-29?",
      "outcome": "No",
      "event_slug": "bra-cor-fla-2026-11-29",
-     "cost": 7.99,
-     "shares": 16.82,
-     "avg": 0.475,
-     "mark": 0.465,
+     "cost": 15.98,
+     "shares": 33.3,
+     "avg": 0.48,
+     "mark": 0.475,
      "opened": "2026-11-29T18:06:19+00:00"
     },
     {
      "title": "Will Santos FC win on 2026-11-29?",
      "outcome": "Yes",
      "event_slug": "bra-vit-san-2026-11-29",
-     "cost": 5.78,
-     "shares": 12.99,
+     "cost": 10.33,
+     "shares": 23.21,
      "avg": 0.445,
      "mark": 0.435,
      "opened": "2026-11-29T18:07:04+00:00"
@@ -14285,6 +14312,30 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T18:32:11+00:00",
+     "kind": "buy",
+     "title": "Will Santos FC win on 2026-11-29?",
+     "outcome": "Yes",
+     "event_slug": "bra-vit-san-2026-11-29",
+     "leader_usd": 5661.65,
+     "stake": 4.55,
+     "price": 0.445,
+     "leader_price": 0.44,
+     "mult": 1.14
+    },
+    {
+     "ts": "2026-11-29T18:32:11+00:00",
+     "kind": "buy",
+     "title": "Will CR Flamengo win on 2026-11-29?",
+     "outcome": "No",
+     "event_slug": "bra-cor-fla-2026-11-29",
+     "leader_usd": 17790.2,
+     "stake": 7.99,
+     "price": 0.485,
+     "leader_price": 0.479,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T18:17:13+00:00",
      "kind": "buy",
@@ -17317,6 +17368,10 @@
     },
     {
      "t": "2026-11-29T18:17:13+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T18:32:11+00:00",
      "equity": 109.02
     }
    ],

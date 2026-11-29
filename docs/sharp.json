@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.73,
+ "equity": 112.88,
  "cash": 84.95,
- "pnl": 12.73,
- "pnl_after_kalshi_fees": 10.64,
- "return_pct": 12.7,
+ "pnl": 12.88,
+ "pnl_after_kalshi_fees": 10.79,
+ "return_pct": 12.9,
  "realized": 11.19,
  "kalshi_fees": 2.09,
  "settled": 10,
@@ -2619,6 +2619,10 @@
   {
    "t": "2026-11-29T18:17:15+00:00",
    "equity": 112.73
+  },
+  {
+   "t": "2026-11-29T18:32:14+00:00",
+   "equity": 112.88
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2704,7 +2708,7 @@
    "leader": "CUTJALENHURTS",
    "cost": 2.38,
    "avg": 0.315,
-   "mark": 0.485
+   "mark": 0.495
   },
   {
    "title": "Spread: Timberwolves (-7.5)",
@@ -2712,7 +2716,7 @@
    "leader": "ic4cream",
    "cost": 3.91,
    "avg": 0.565,
-   "mark": 0.545
+   "mark": 0.555
   },
   {
    "title": "Spread: Nuggets (-3.5)",
@@ -3553,6 +3557,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T18:17:15+00:00",
+ "updated": "2026-11-29T18:32:15+00:00",
  "start": 100.0
 }
