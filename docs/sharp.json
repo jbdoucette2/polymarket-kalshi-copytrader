@@ -3,10 +3,10 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.96,
+ "equity": 113.04,
  "cash": 84.95,
- "pnl": 12.96,
- "pnl_after_kalshi_fees": 10.87,
+ "pnl": 13.04,
+ "pnl_after_kalshi_fees": 10.95,
  "return_pct": 13.0,
  "realized": 11.19,
  "kalshi_fees": 2.09,
@@ -2639,6 +2639,10 @@
   {
    "t": "2026-11-29T19:32:14+00:00",
    "equity": 112.96
+  },
+  {
+   "t": "2026-11-29T19:47:14+00:00",
+   "equity": 113.04
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2724,7 +2728,7 @@
    "leader": "CUTJALENHURTS",
    "cost": 2.38,
    "avg": 0.315,
-   "mark": 0.515
+   "mark": 0.525
   },
   {
    "title": "Spread: Timberwolves (-7.5)",
@@ -3573,6 +3577,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T19:32:14+00:00",
+ "updated": "2026-11-29T19:47:14+00:00",
  "start": 100.0
 }
