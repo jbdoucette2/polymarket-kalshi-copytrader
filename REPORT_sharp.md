@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-29T17:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-29T17:32:24+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$111.74** (+11.74; after Kalshi fees +9.65) · 7-3 · sold early 0 · 6 open ($26.26) · max drawdown 7.5%
+**$111.81** (+11.81; after Kalshi fees +9.72) · 7-3 · sold early 0 · 6 open ($26.26) · max drawdown 7.5%
 
 ## Wallets it copies (and in which sports)
 
@@ -26,6 +26,7 @@ Updated 2026-11-29T17:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-29 17:32 | skip | Celtics vs. Spurs: O/U 215.5 | Under | ic4cream | small bet for this wallet |
 | 11-29 14:32 | buy | Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 at 52c |
 | 11-29 13:17 | buy | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 at 56c |
 | 11-29 05:17 | buy | Giants vs. Colts | Colts | CUTJALENHURTS | $2.38 at 32c |
@@ -65,7 +66,6 @@ Updated 2026-11-29T17:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-23 00:13 | skip | Vikings vs. 49ers: O/U 46.5 | Under | gmpm2 | small bet for this wallet |
 | 11-22 23:20 | skip | Vikings vs. 49ers | 49ers | gmpm2 | already have a bet on this game |
 | 11-22 23:20 | skip | Spread: 49ers (-3.5) | 49ers | gmpm2 | small bet for this wallet |
-| 11-22 23:20 | skip | Vikings vs. 49ers: O/U 44.5 | Under | gmpm2 | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 

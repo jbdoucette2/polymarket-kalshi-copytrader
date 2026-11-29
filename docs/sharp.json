@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 111.74,
+ "equity": 111.81,
  "cash": 84.95,
- "pnl": 11.74,
- "pnl_after_kalshi_fees": 9.65,
- "return_pct": 11.7,
+ "pnl": 11.81,
+ "pnl_after_kalshi_fees": 9.72,
+ "return_pct": 11.8,
  "realized": 11.19,
  "kalshi_fees": 2.09,
  "settled": 10,
@@ -17,7 +17,7 @@
  "open": 6,
  "at_risk": 26.26,
  "copied": 16,
- "skipped": 40,
+ "skipped": 41,
  "max_drawdown_pct": 7.5,
  "history": [
   {
@@ -2603,6 +2603,10 @@
   {
    "t": "2026-11-29T17:17:14+00:00",
    "equity": 111.74
+  },
+  {
+   "t": "2026-11-29T17:32:23+00:00",
+   "equity": 111.81
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2688,7 +2692,7 @@
    "leader": "CUTJALENHURTS",
    "cost": 2.38,
    "avg": 0.315,
-   "mark": 0.335
+   "mark": 0.345
   },
   {
    "title": "Spread: Timberwolves (-7.5)",
@@ -2820,6 +2824,18 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-29T17:32:23+00:00",
+   "kind": "skip",
+   "title": "Celtics vs. Spurs: O/U 215.5",
+   "outcome": "Under",
+   "event_slug": "nba-bos-sas-2026-11-29",
+   "leader_usd": 75.72,
+   "reason": "small bet for this wallet",
+   "price": 0.495,
+   "leader_price": 0.5,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-11-29T14:32:13+00:00",
    "kind": "buy",
@@ -3525,6 +3541,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T17:17:15+00:00",
+ "updated": "2026-11-29T17:32:24+00:00",
  "start": 100.0
 }

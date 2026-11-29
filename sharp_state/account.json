@@ -73,7 +73,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 9495.06,
    "edge": 0.0573,
-   "mark": 0.335
+   "mark": 0.345
   },
   "20751320905993761536387221394013804918439682396817077401680418366843743845416": {
    "cond": "0xfcce3b5a460dedb026261fc20757886dd5f9d8e8d2446e27077f631ec3c0ae42",
@@ -928,6 +928,18 @@
    "leader": "ic4cream",
    "edge": 0.059,
    "agree": false
+  },
+  {
+   "ts": "2026-11-29T17:32:23+00:00",
+   "kind": "skip",
+   "title": "Celtics vs. Spurs: O/U 215.5",
+   "outcome": "Under",
+   "event_slug": "nba-bos-sas-2026-11-29",
+   "leader_usd": 75.72,
+   "reason": "small bet for this wallet",
+   "price": 0.495,
+   "leader_price": 0.5,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -3514,11 +3526,15 @@
   {
    "t": "2026-11-29T17:17:14+00:00",
    "equity": 111.74
+  },
+  {
+   "t": "2026-11-29T17:32:23+00:00",
+   "equity": 111.81
   }
  ],
  "kfees": 2.09,
  "copied": 16,
- "skipped": 40,
+ "skipped": 41,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -3530,7 +3546,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795939380,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1795966907
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1795973510
  },
  "day": {
   "2026-11-26": 5.36,
@@ -4427,6 +4443,9 @@
     1
    ],
    "0x862d4b52954e0b247df1ee6969accf95bcdf617fb7b5cad3c46de46f50bdd45f": [
+    1
+   ],
+   "0x5182794496c2c254c16becb3a1685ef6c3bb79d1a14a6d2d06fcf01463d6aaa8": [
     1
    ]
   }
