@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:47:14+00:00",
+ "updated": "2026-11-29T09:02:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2489,6 +2489,10 @@
     {
      "t": "2026-11-29T08:47:12+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T09:02:13+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3358,11 +3362,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 74.38,
+   "equity": 74.12,
    "cash": 11.04,
-   "pnl": -25.62,
-   "pnl_after_kalshi_fees": -29.91,
-   "return_pct": -25.6,
+   "pnl": -25.88,
+   "pnl_after_kalshi_fees": -30.17,
+   "return_pct": -25.9,
    "realized": -36.41,
    "kalshi_fees": 4.29,
    "settled": 26,
@@ -3372,7 +3376,7 @@
    "open": 5,
    "at_risk": 52.55,
    "copied": 45,
-   "skipped": 44,
+   "skipped": 45,
    "max_drawdown_pct": 41.7,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -5838,6 +5842,10 @@
     {
      "t": "2026-11-29T08:47:12+00:00",
      "equity": 74.38
+    },
+    {
+     "t": "2026-11-29T09:02:13+00:00",
+     "equity": 74.12
     }
    ],
    "positions": [
@@ -5858,7 +5866,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.908,
+     "mark": 0.899,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5888,7 +5896,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.9245,
+     "mark": 0.926,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6192,6 +6200,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T09:02:13+00:00",
+     "kind": "skip",
+     "title": "Will Labor win the second-most seats in the next Victorian state election?",
+     "outcome": "Yes",
+     "event_slug": "victoria-parliamentary-election-2nd-place",
+     "leader_usd": 69.62,
+     "reason": "below $1 minimum",
+     "price": 0.091,
+     "leader_price": 0.077
+    },
     {
      "ts": "2026-11-29T07:32:24+00:00",
      "kind": "skip",
@@ -6870,18 +6889,6 @@
      "price": 0.345,
      "leader_price": 0.33,
      "mult": 0.8
-    },
-    {
-     "ts": "2026-11-22T15:21:07+00:00",
-     "kind": "buy",
-     "title": "Spread: Ravens (-1.5)",
-     "outcome": "Ravens",
-     "event_slug": "nfl-bal-car-2026-11-22",
-     "leader_usd": 4829.87,
-     "stake": 6.92,
-     "price": 0.425,
-     "leader_price": 0.41,
-     "mult": 2.0
     }
    ]
   },
@@ -6890,11 +6897,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 57.35,
+   "equity": 57.33,
    "cash": 41.68,
-   "pnl": -42.65,
-   "pnl_after_kalshi_fees": -57.63,
-   "return_pct": -42.6,
+   "pnl": -42.67,
+   "pnl_after_kalshi_fees": -57.65,
+   "return_pct": -42.7,
    "realized": -42.74,
    "kalshi_fees": 14.98,
    "settled": 117,
@@ -9370,6 +9377,10 @@
     {
      "t": "2026-11-29T08:47:12+00:00",
      "equity": 57.35
+    },
+    {
+     "t": "2026-11-29T09:02:13+00:00",
+     "equity": 57.33
     }
    ],
    "positions": [
@@ -9390,7 +9401,7 @@
      "cost": 2.01,
      "shares": 2.54,
      "avg": 0.79,
-     "mark": 0.815,
+     "mark": 0.805,
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
@@ -13258,6 +13269,10 @@
     {
      "t": "2026-11-29T08:47:12+00:00",
      "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T09:02:13+00:00",
+     "equity": 133.09
     }
    ],
    "positions": [],
@@ -16340,6 +16355,10 @@
     },
     {
      "t": "2026-11-29T08:47:12+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T09:02:13+00:00",
      "equity": 109.02
     }
    ],
