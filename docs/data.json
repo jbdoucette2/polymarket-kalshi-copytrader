@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:17:21+00:00",
+ "updated": "2026-11-29T03:32:19+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2401,6 +2401,10 @@
     {
      "t": "2026-11-29T03:17:19+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T03:32:15+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3270,11 +3274,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.84,
+   "equity": 73.86,
    "cash": 11.04,
-   "pnl": -26.16,
-   "pnl_after_kalshi_fees": -30.45,
-   "return_pct": -26.2,
+   "pnl": -26.14,
+   "pnl_after_kalshi_fees": -30.43,
+   "return_pct": -26.1,
    "realized": -36.41,
    "kalshi_fees": 4.29,
    "settled": 26,
@@ -5662,6 +5666,10 @@
     {
      "t": "2026-11-29T03:17:19+00:00",
      "equity": 73.84
+    },
+    {
+     "t": "2026-11-29T03:32:15+00:00",
+     "equity": 73.86
     }
    ],
    "positions": [
@@ -5712,7 +5720,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8855,
+     "mark": 0.8895,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6717,11 +6725,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 57.55,
+   "equity": 58.47,
    "cash": 33.18,
-   "pnl": -42.45,
-   "pnl_after_kalshi_fees": -57.31,
-   "return_pct": -42.5,
+   "pnl": -41.53,
+   "pnl_after_kalshi_fees": -56.39,
+   "return_pct": -41.5,
    "realized": -40.32,
    "kalshi_fees": 14.86,
    "settled": 113,
@@ -9109,6 +9117,10 @@
     {
      "t": "2026-11-29T03:17:19+00:00",
      "equity": 57.55
+    },
+    {
+     "t": "2026-11-29T03:32:15+00:00",
+     "equity": 58.47
     }
    ],
    "positions": [
@@ -9139,7 +9151,7 @@
      "cost": 3.8,
      "shares": 7.38,
      "avg": 0.515,
-     "mark": 0.05,
+     "mark": 0.0005,
      "opened": "2026-11-28T14:55:55+00:00"
     },
     {
@@ -9159,7 +9171,7 @@
      "cost": 3.29,
      "shares": 5.77,
      "avg": 0.57,
-     "mark": 0.805,
+     "mark": 0.955,
      "opened": "2026-11-28T23:14:05+00:00"
     },
     {
@@ -9169,7 +9181,7 @@
      "cost": 3.41,
      "shares": 6.26,
      "avg": 0.545,
-     "mark": 0.77,
+     "mark": 0.9245,
      "opened": "2026-11-28T23:51:32+00:00"
     },
     {
@@ -9189,7 +9201,7 @@
      "cost": 3.95,
      "shares": 7.38,
      "avg": 0.535,
-     "mark": 0.335,
+     "mark": 0.26,
      "opened": "2026-11-29T01:46:30+00:00"
     }
    ],
@@ -12938,6 +12950,10 @@
     {
      "t": "2026-11-29T03:17:19+00:00",
      "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T03:32:15+00:00",
+     "equity": 133.09
     }
    ],
    "positions": [],
@@ -13555,7 +13571,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 19,
-   "skipped": 49,
+   "skipped": 52,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -15933,6 +15949,10 @@
     {
      "t": "2026-11-29T03:17:19+00:00",
      "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T03:32:15+00:00",
+     "equity": 109.02
     }
    ],
    "positions": [],
@@ -16148,6 +16168,39 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T03:32:15+00:00",
+     "kind": "skip",
+     "title": "Amen Thompson: Points O/U 19.5",
+     "outcome": "Yes",
+     "event_slug": "nba-phi-hou-2026-11-28",
+     "leader_usd": 38.39,
+     "reason": "price ran away (0.70 -> 0.95)",
+     "price": 0.95,
+     "leader_price": 0.7
+    },
+    {
+     "ts": "2026-11-29T03:32:15+00:00",
+     "kind": "skip",
+     "title": "Thunder vs. Bucks: O/U 229.5",
+     "outcome": "Over",
+     "event_slug": "nba-okc-mil-2026-11-28",
+     "leader_usd": 44.1,
+     "reason": "too late: outcome already decided",
+     "price": 1.0,
+     "leader_price": 0.88
+    },
+    {
+     "ts": "2026-11-29T03:32:15+00:00",
+     "kind": "skip",
+     "title": "Thunder vs. Bucks: O/U 227.5",
+     "outcome": "Over",
+     "event_slug": "nba-okc-mil-2026-11-28",
+     "leader_usd": 16.66,
+     "reason": "too late: outcome already decided",
+     "price": 1.0,
+     "leader_price": 0.98
+    },
     {
      "ts": "2026-11-29T02:02:12+00:00",
      "kind": "buy",
@@ -16786,40 +16839,6 @@
      "event_slug": "nba-mil-phi-2026-11-21",
      "leader_usd": 11.76,
      "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-11-21T06:20:50+00:00",
-     "kind": "skip",
-     "title": "Rockets vs. Nuggets: O/U 252.5",
-     "outcome": "Over",
-     "event_slug": "nba-hou-den-2026-11-20",
-     "leader_usd": 6.82,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.61
-    },
-    {
-     "ts": "2026-11-21T06:20:50+00:00",
-     "kind": "skip",
-     "title": "Rockets vs. Nuggets: O/U 250.5",
-     "outcome": "Over",
-     "event_slug": "nba-hou-den-2026-11-20",
-     "leader_usd": 45.34,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.907
-    },
-    {
-     "ts": "2026-11-21T05:20:38+00:00",
-     "kind": "buy",
-     "title": "Miles Bridges: Points O/U 19.5",
-     "outcome": "Yes",
-     "event_slug": "nba-phx-uta-2026-11-20",
-     "leader_usd": 122.5,
-     "stake": 6.22,
-     "price": 0.11,
-     "leader_price": 0.98,
-     "mult": 2.0
     }
    ]
   }
