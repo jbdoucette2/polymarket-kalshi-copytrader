@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:32:15+00:00",
+ "updated": "2026-11-29T04:47:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2420,6 +2420,10 @@
     },
     {
      "t": "2026-11-29T04:32:13+00:00",
+     "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T04:47:12+00:00",
      "equity": 73.69
     }
    ],
@@ -5702,6 +5706,10 @@
     {
      "t": "2026-11-29T04:32:13+00:00",
      "equity": 74.02
+    },
+    {
+     "t": "2026-11-29T04:47:12+00:00",
+     "equity": 74.02
     }
    ],
    "positions": [
@@ -5752,7 +5760,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8865,
+     "mark": 0.886,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6757,21 +6765,21 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 57.75,
-   "cash": 35.91,
-   "pnl": -42.25,
-   "pnl_after_kalshi_fees": -57.23,
-   "return_pct": -42.2,
-   "realized": -41.27,
+   "equity": 57.39,
+   "cash": 41.68,
+   "pnl": -42.61,
+   "pnl_after_kalshi_fees": -57.59,
+   "return_pct": -42.6,
+   "realized": -38.79,
    "kalshi_fees": 14.98,
-   "settled": 115,
-   "won": 61,
+   "settled": 116,
+   "won": 62,
    "lost": 54,
    "sold_early": 0,
-   "open": 7,
-   "at_risk": 22.84,
+   "open": 6,
+   "at_risk": 19.55,
    "copied": 137,
-   "skipped": 124,
+   "skipped": 125,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -9169,6 +9177,10 @@
     {
      "t": "2026-11-29T04:32:13+00:00",
      "equity": 57.75
+    },
+    {
+     "t": "2026-11-29T04:47:12+00:00",
+     "equity": 57.39
     }
    ],
    "positions": [
@@ -9203,16 +9215,6 @@
      "opened": "2026-11-28T22:51:14+00:00"
     },
     {
-     "title": "Spread: Alabama (-14.5)",
-     "outcome": "Auburn",
-     "event_slug": "cfb-aubrn-ala-2026-11-28",
-     "cost": 3.29,
-     "shares": 5.77,
-     "avg": 0.57,
-     "mark": 0.9995,
-     "opened": "2026-11-28T23:14:05+00:00"
-    },
-    {
      "title": "Patriots vs. Chargers",
      "outcome": "Patriots",
      "event_slug": "nfl-ne-lac-2026-11-30",
@@ -9229,7 +9231,7 @@
      "cost": 3.95,
      "shares": 7.38,
      "avg": 0.535,
-     "mark": 0.065,
+     "mark": 0.016,
      "opened": "2026-11-29T01:46:30+00:00"
     },
     {
@@ -9244,6 +9246,17 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T04:47:12+00:00",
+     "title": "Spread: Alabama (-14.5)",
+     "outcome": "Auburn",
+     "event_slug": "cfb-aubrn-ala-2026-11-28",
+     "cost": 3.29,
+     "pnl": 2.48,
+     "kfee": 0.1,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-29T04:02:12+00:00",
      "title": "Spread: Tennessee (-13.5)",
@@ -9892,20 +9905,20 @@
      "kfee": 0.13,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-25T05:02:12+00:00",
-     "title": "Central Michigan Chippewas vs. Notre Dame Fighting Irish: O/U 152.5",
-     "outcome": "Over",
-     "event_slug": "cbb-cmich-nd-2026-11-24",
-     "cost": 3.75,
-     "pnl": 3.53,
-     "kfee": 0.13,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T04:47:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: NIP vs MIBR (BO1) - PGL Major Singapore Stage 2",
+     "outcome": "NIP",
+     "event_slug": "cs2-nip-mibr-2026-11-29",
+     "leader_usd": 11.88,
+     "reason": "below $1 minimum",
+     "price": 0.535,
+     "leader_price": 0.54
+    },
     {
      "ts": "2026-11-29T04:32:13+00:00",
      "kind": "buy",
@@ -10578,17 +10591,6 @@
      "reason": "out of cash",
      "price": 0.495,
      "leader_price": 0.49
-    },
-    {
-     "ts": "2026-11-27T19:17:19+00:00",
-     "kind": "skip",
-     "title": "Spread: Suns (-1.5)",
-     "outcome": "Suns",
-     "event_slug": "nba-dal-phx-2026-11-27",
-     "leader_usd": 609.4,
-     "reason": "out of cash",
-     "price": 0.545,
-     "leader_price": 0.55
     }
    ]
   },
@@ -13008,6 +13010,10 @@
     },
     {
      "t": "2026-11-29T04:32:13+00:00",
+     "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T04:47:12+00:00",
      "equity": 133.09
     }
    ],
@@ -16023,6 +16029,10 @@
     },
     {
      "t": "2026-11-29T04:32:13+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T04:47:12+00:00",
      "equity": 109.02
     }
    ],
