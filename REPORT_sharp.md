@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-29T22:17:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-29T22:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$112.83** (+12.83; after Kalshi fees +10.74) · 7-4 · sold early 0 · 5 open ($23.88) · max drawdown 7.7%
+**$113.28** (+13.28; after Kalshi fees +11.07) · 7-4 · sold early 0 · 6 open ($27.23) · max drawdown 7.7%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,16 +15,18 @@ Updated 2026-11-29T22:17:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Seahawks vs. 49ers | Seahawks | ic4cream | $5.55 | 70c |
+| Seahawks vs. 49ers | Seahawks | ic4cream | $5.55 | 66c |
 | Spread: Browns (-3.5) | Browns | ic4cream | $5.46 | 57c |
-| Patriots vs. Chargers | Patriots | ic4cream | $5.39 | 82c |
+| Patriots vs. Chargers | Patriots | ic4cream | $5.39 | 94c |
 | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 | 56c |
 | Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 | 55c |
+| Spread: Pistons (-3.5) | Pistons | ic4cream | $3.35 | 50c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-29 22:32 | buy | Spread: Pistons (-3.5) | Pistons | ic4cream | $3.35 at 50c |
 | 11-29 17:32 | skip | Celtics vs. Spurs: O/U 215.5 | Under | ic4cream | small bet for this wallet |
 | 11-29 14:32 | buy | Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 at 52c |
 | 11-29 13:17 | buy | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 at 56c |
@@ -64,7 +66,6 @@ Updated 2026-11-29T22:17:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-23 00:13 | skip | Vikings vs. 49ers: O/U 44.5 | Under | gmpm2 | market didn't react |
 | 11-23 00:13 | skip | Vikings vs. 49ers: O/U 46.5 | Under | gmpm2 | small bet for this wallet |
 | 11-22 23:20 | skip | Vikings vs. 49ers | 49ers | gmpm2 | already have a bet on this game |
-| 11-22 23:20 | skip | Spread: 49ers (-3.5) | 49ers | gmpm2 | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
