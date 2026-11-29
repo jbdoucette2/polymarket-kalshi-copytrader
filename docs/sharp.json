@@ -3,20 +3,20 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 111.41,
- "cash": 92.43,
- "pnl": 11.41,
- "pnl_after_kalshi_fees": 9.56,
- "return_pct": 11.4,
+ "equity": 111.34,
+ "cash": 88.52,
+ "pnl": 11.34,
+ "pnl_after_kalshi_fees": 9.37,
+ "return_pct": 11.3,
  "realized": 11.19,
- "kalshi_fees": 1.85,
+ "kalshi_fees": 1.97,
  "settled": 10,
  "won": 7,
  "lost": 3,
  "sold_early": 0,
- "open": 4,
- "at_risk": 18.78,
- "copied": 14,
+ "open": 5,
+ "at_risk": 22.69,
+ "copied": 15,
  "skipped": 40,
  "max_drawdown_pct": 7.5,
  "history": [
@@ -2535,6 +2535,10 @@
   {
    "t": "2026-11-29T13:02:15+00:00",
    "equity": 111.41
+  },
+  {
+   "t": "2026-11-29T13:17:13+00:00",
+   "equity": 111.34
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2621,6 +2625,14 @@
    "cost": 2.38,
    "avg": 0.315,
    "mark": 0.315
+  },
+  {
+   "title": "Spread: Timberwolves (-7.5)",
+   "outcome": "Timberwolves",
+   "leader": "ic4cream",
+   "cost": 3.91,
+   "avg": 0.565,
+   "mark": 0.555
   }
  ],
  "closed": [
@@ -2736,6 +2748,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-29T13:17:13+00:00",
+   "kind": "buy",
+   "title": "Spread: Timberwolves (-7.5)",
+   "outcome": "Timberwolves",
+   "event_slug": "nba-min-sac-2026-11-29",
+   "leader_usd": 1358.1,
+   "stake": 3.91,
+   "price": 0.565,
+   "leader_price": 0.54,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
   {
    "ts": "2026-11-29T05:17:12+00:00",
    "kind": "buy",
@@ -3413,6 +3439,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T13:02:16+00:00",
+ "updated": "2026-11-29T13:17:13+00:00",
  "start": 100.0
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:02:15+00:00",
+ "updated": "2026-11-29T13:17:13+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2557,6 +2557,10 @@
     {
      "t": "2026-11-29T13:02:13+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T13:17:12+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3426,11 +3430,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 69.5,
+   "equity": 71.2,
    "cash": 7.22,
-   "pnl": -30.5,
-   "pnl_after_kalshi_fees": -34.81,
-   "return_pct": -30.5,
+   "pnl": -28.8,
+   "pnl_after_kalshi_fees": -33.11,
+   "return_pct": -28.8,
    "realized": -36.41,
    "kalshi_fees": 4.31,
    "settled": 26,
@@ -5974,6 +5978,10 @@
     {
      "t": "2026-11-29T13:02:13+00:00",
      "equity": 69.5
+    },
+    {
+     "t": "2026-11-29T13:17:12+00:00",
+     "equity": 71.2
     }
    ],
    "positions": [
@@ -5984,7 +5992,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.87,
+     "mark": 0.875,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -5994,7 +6002,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.7965,
+     "mark": 0.844,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6004,7 +6012,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.275,
+     "mark": 0.29,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -6014,7 +6022,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.725,
+     "mark": 0.715,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -6024,7 +6032,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.906,
+     "mark": 0.902,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6034,7 +6042,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.919,
+     "mark": 0.9335,
      "opened": "2026-11-29T12:08:54+00:00"
     }
    ],
@@ -7035,20 +7043,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 57.35,
-   "cash": 41.68,
-   "pnl": -42.65,
-   "pnl_after_kalshi_fees": -57.63,
-   "return_pct": -42.6,
+   "equity": 57.27,
+   "cash": 38.24,
+   "pnl": -42.73,
+   "pnl_after_kalshi_fees": -57.82,
+   "return_pct": -42.7,
    "realized": -42.74,
-   "kalshi_fees": 14.98,
+   "kalshi_fees": 15.09,
    "settled": 117,
    "won": 62,
    "lost": 55,
    "sold_early": 0,
-   "open": 5,
-   "at_risk": 15.6,
-   "copied": 137,
+   "open": 6,
+   "at_risk": 19.04,
+   "copied": 138,
    "skipped": 125,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -9583,6 +9591,10 @@
     {
      "t": "2026-11-29T13:02:13+00:00",
      "equity": 57.35
+    },
+    {
+     "t": "2026-11-29T13:17:12+00:00",
+     "equity": 57.27
     }
    ],
    "positions": [
@@ -9603,7 +9615,7 @@
      "cost": 2.01,
      "shares": 2.54,
      "avg": 0.79,
-     "mark": 0.815,
+     "mark": 0.805,
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
@@ -9635,6 +9647,16 @@
      "avg": 0.525,
      "mark": null,
      "opened": "2026-11-29T04:27:24+00:00"
+    },
+    {
+     "title": "Spread: Timberwolves (-7.5)",
+     "outcome": "Timberwolves",
+     "event_slug": "nba-min-sac-2026-11-29",
+     "cost": 3.44,
+     "shares": 6.09,
+     "avg": 0.565,
+     "mark": 0.555,
+     "opened": "2026-11-29T13:03:16+00:00"
     }
    ],
    "closed": [
@@ -10300,6 +10322,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T13:17:12+00:00",
+     "kind": "buy",
+     "title": "Spread: Timberwolves (-7.5)",
+     "outcome": "Timberwolves",
+     "event_slug": "nba-min-sac-2026-11-29",
+     "leader_usd": 1358.1,
+     "stake": 3.44,
+     "price": 0.565,
+     "leader_price": 0.54,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T04:47:12+00:00",
      "kind": "skip",
@@ -10972,17 +11006,6 @@
      "reason": "out of cash",
      "price": 0.275,
      "leader_price": 0.28
-    },
-    {
-     "ts": "2026-11-27T20:32:12+00:00",
-     "kind": "skip",
-     "title": "Spread: Memphis (-20.5)",
-     "outcome": "Memphis",
-     "event_slug": "cfb-templ-mphs-2026-11-27",
-     "leader_usd": 593.39,
-     "reason": "out of cash",
-     "price": 0.495,
-     "leader_price": 0.49
     }
    ]
   },
@@ -13538,6 +13561,10 @@
     },
     {
      "t": "2026-11-29T13:02:13+00:00",
+     "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T13:17:12+00:00",
      "equity": 133.09
     }
    ],
@@ -16689,6 +16716,10 @@
     },
     {
      "t": "2026-11-29T13:02:13+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T13:17:12+00:00",
      "equity": 109.02
     }
    ],
