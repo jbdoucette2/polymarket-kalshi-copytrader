@@ -1,13 +1,13 @@
 # Copy-5 paper accounts
 
-Updated 2026-11-29T18:32:14+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-11-29T18:47:16+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $74.74 | -25.26 | -30.05 | 12-16 | 0 | 2 ($5.14) | 31.2% |
-| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $78.25 | -21.75 | -26.08 | 7-19 | 1 | 8 ($59.99) | 42.1% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $56.13 | -43.87 | -59.25 | 62-55 | 0 | 9 ($29.04) | 73.4% |
-| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $132.69 | +32.69 | +26.70 | 11-9 | 0 | 2 ($26.31) | 24.1% |
+| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $74.04 | -25.96 | -30.75 | 12-16 | 0 | 2 ($5.14) | 31.2% |
+| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $78.18 | -21.82 | -26.15 | 7-19 | 1 | 8 ($59.99) | 42.1% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $56.60 | -43.40 | -58.78 | 62-55 | 0 | 9 ($29.04) | 73.4% |
+| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $132.98 | +32.98 | +26.50 | 11-9 | 0 | 2 ($39.38) | 24.1% |
 | E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $109.02 | +9.02 | +7.85 | 18-1 | 0 | 0 ($0.00) | 8.9% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
