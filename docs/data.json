@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:32:21+00:00",
+ "updated": "2026-11-29T01:47:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2373,6 +2373,10 @@
     {
      "t": "2026-11-29T01:32:20+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T01:47:12+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3242,10 +3246,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.84,
+   "equity": 73.83,
    "cash": 11.04,
-   "pnl": -26.16,
-   "pnl_after_kalshi_fees": -30.45,
+   "pnl": -26.17,
+   "pnl_after_kalshi_fees": -30.46,
    "return_pct": -26.2,
    "realized": -36.41,
    "kalshi_fees": 4.29,
@@ -5606,6 +5610,10 @@
     {
      "t": "2026-11-29T01:32:20+00:00",
      "equity": 73.84
+    },
+    {
+     "t": "2026-11-29T01:47:12+00:00",
+     "equity": 73.83
     }
    ],
    "positions": [
@@ -5626,7 +5634,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.903,
+     "mark": 0.9025,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5656,7 +5664,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.882,
+     "mark": 0.883,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6661,11 +6669,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 66.58,
+   "equity": 66.49,
    "cash": 37.13,
-   "pnl": -33.42,
-   "pnl_after_kalshi_fees": -48.15,
-   "return_pct": -33.4,
+   "pnl": -33.51,
+   "pnl_after_kalshi_fees": -48.24,
+   "return_pct": -33.5,
    "realized": -34.16,
    "kalshi_fees": 14.73,
    "settled": 111,
@@ -6675,7 +6683,7 @@
    "open": 9,
    "at_risk": 28.73,
    "copied": 135,
-   "skipped": 120,
+   "skipped": 121,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -9025,6 +9033,10 @@
     {
      "t": "2026-11-29T01:32:20+00:00",
      "equity": 66.58
+    },
+    {
+     "t": "2026-11-29T01:47:12+00:00",
+     "equity": 66.49
     }
    ],
    "positions": [
@@ -9035,7 +9047,7 @@
      "cost": 2.56,
      "shares": 4.57,
      "avg": 0.56,
-     "mark": 0.275,
+     "mark": 0.385,
      "opened": "2026-11-23T19:59:08+00:00"
     },
     {
@@ -9065,7 +9077,7 @@
      "cost": 3.8,
      "shares": 7.38,
      "avg": 0.515,
-     "mark": 0.385,
+     "mark": 0.485,
      "opened": "2026-11-28T14:55:55+00:00"
     },
     {
@@ -9075,7 +9087,7 @@
      "cost": 3.6,
      "shares": 8.09,
      "avg": 0.445,
-     "mark": 0.345,
+     "mark": 0.19,
      "opened": "2026-11-28T22:47:48+00:00"
     },
     {
@@ -9095,7 +9107,7 @@
      "cost": 3.29,
      "shares": 5.77,
      "avg": 0.57,
-     "mark": 0.88,
+     "mark": 0.835,
      "opened": "2026-11-28T23:14:05+00:00"
     },
     {
@@ -9105,7 +9117,7 @@
      "cost": 3.41,
      "shares": 6.26,
      "avg": 0.545,
-     "mark": 0.865,
+     "mark": 0.895,
      "opened": "2026-11-28T23:51:32+00:00"
     },
     {
@@ -9783,6 +9795,17 @@
    ],
    "log": [
     {
+     "ts": "2026-11-29T01:47:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Trail Blazers (-10.5)",
+     "outcome": "Pelicans",
+     "event_slug": "nba-nop-por-2026-11-29",
+     "leader_usd": 11.76,
+     "reason": "below $1 minimum",
+     "price": 0.505,
+     "leader_price": 0.56
+    },
+    {
      "ts": "2026-11-29T00:47:12+00:00",
      "kind": "skip",
      "title": "Counter-Strike: 100 Thieves vs Nemiga (BO1) - PGL Major Singapore Stage 2",
@@ -10452,17 +10475,6 @@
      "reason": "out of cash",
      "price": 0.595,
      "leader_price": 0.59
-    },
-    {
-     "ts": "2026-11-27T15:02:14+00:00",
-     "kind": "skip",
-     "title": "Texas Longhorns vs. Saint Mary's Gaels: O/U 159.5",
-     "outcome": "Over",
-     "event_slug": "cbb-tx-stmry-2026-11-27",
-     "leader_usd": 188.19,
-     "reason": "out of cash",
-     "price": 0.53,
-     "leader_price": 0.506
     }
    ]
   },
@@ -12834,6 +12846,10 @@
     },
     {
      "t": "2026-11-29T01:32:20+00:00",
+     "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T01:47:12+00:00",
      "equity": 133.09
     }
    ],
@@ -15801,6 +15817,10 @@
     },
     {
      "t": "2026-11-29T01:32:20+00:00",
+     "equity": 108.91
+    },
+    {
+     "t": "2026-11-29T01:47:12+00:00",
      "equity": 108.91
     }
    ],
