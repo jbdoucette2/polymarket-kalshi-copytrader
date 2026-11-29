@@ -3,20 +3,20 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 111.41,
- "cash": 94.81,
- "pnl": 11.41,
- "pnl_after_kalshi_fees": 9.68,
- "return_pct": 11.4,
+ "equity": 111.33,
+ "cash": 92.43,
+ "pnl": 11.33,
+ "pnl_after_kalshi_fees": 9.48,
+ "return_pct": 11.3,
  "realized": 11.19,
- "kalshi_fees": 1.73,
+ "kalshi_fees": 1.85,
  "settled": 10,
  "won": 7,
  "lost": 3,
  "sold_early": 0,
- "open": 3,
- "at_risk": 16.4,
- "copied": 13,
+ "open": 4,
+ "at_risk": 18.78,
+ "copied": 14,
  "skipped": 40,
  "max_drawdown_pct": 7.5,
  "history": [
@@ -2407,6 +2407,10 @@
   {
    "t": "2026-11-29T05:02:15+00:00",
    "equity": 111.41
+  },
+  {
+   "t": "2026-11-29T05:17:12+00:00",
+   "equity": 111.33
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2485,6 +2489,14 @@
    "cost": 5.39,
    "avg": 0.625,
    "mark": 0.625
+  },
+  {
+   "title": "Giants vs. Colts",
+   "outcome": "Colts",
+   "leader": "CUTJALENHURTS",
+   "cost": 2.38,
+   "avg": 0.315,
+   "mark": 0.305
   }
  ],
  "closed": [
@@ -2600,6 +2612,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-29T05:17:12+00:00",
+   "kind": "buy",
+   "title": "Giants vs. Colts",
+   "outcome": "Colts",
+   "event_slug": "nfl-nyg-ind-2026-11-29",
+   "leader_usd": 2848.52,
+   "stake": 2.38,
+   "price": 0.315,
+   "leader_price": 0.3,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.057,
+   "agree": false
+  },
   {
    "ts": "2026-11-29T04:32:16+00:00",
    "kind": "skip",
@@ -3263,6 +3289,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T05:02:16+00:00",
+ "updated": "2026-11-29T05:17:13+00:00",
  "start": 100.0
 }

@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-29T05:02:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-29T05:17:13+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$111.41** (+11.41; after Kalshi fees +9.68) · 7-3 · sold early 0 · 3 open ($16.40) · max drawdown 7.5%
+**$111.33** (+11.33; after Kalshi fees +9.48) · 7-3 · sold early 0 · 4 open ($18.78) · max drawdown 7.5%
 
 ## Wallets it copies (and in which sports)
 
@@ -18,11 +18,13 @@ Updated 2026-11-29T05:02:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Seahawks vs. 49ers | Seahawks | ic4cream | $5.55 | 52c |
 | Spread: Browns (-3.5) | Browns | ic4cream | $5.46 | 57c |
 | Patriots vs. Chargers | Patriots | ic4cream | $5.39 | 62c |
+| Giants vs. Colts | Colts | CUTJALENHURTS | $2.38 | 30c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-29 05:17 | buy | Giants vs. Colts | Colts | CUTJALENHURTS | $2.38 at 32c |
 | 11-29 04:32 | skip | Spread: East Tennessee State Buccaneers (-13.5) | Morehead State Eagles | ic4cream | market didn't react |
 | 11-29 01:47 | skip | Spread: Trail Blazers (-10.5) | Pelicans | ic4cream | small bet for this wallet |
 | 11-29 00:32 | buy | Patriots vs. Chargers | Patriots | ic4cream | $5.39 at 62c |
@@ -62,7 +64,6 @@ Updated 2026-11-29T05:02:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-22 23:20 | skip | Vikings vs. 49ers: O/U 44.5 | Under | gmpm2 | already have a bet on this game |
 | 11-22 23:20 | skip | Vikings vs. 49ers: O/U 46.5 | Under | gmpm2 | already have a bet on this game |
 | 11-22 17:20 | skip | Dolphins vs. Bills: O/U 44.5 | Over | gmpm2 | already have a bet on this game |
-| 11-22 17:20 | skip | Dolphins vs. Bills: O/U 46.5 | Over | gmpm2 | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 

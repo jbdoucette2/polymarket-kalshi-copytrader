@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 94.8054,
+ "cash": 92.4254,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -57,6 +57,23 @@
    "leader_shares": 25885.69,
    "edge": 0.0917,
    "mark": 0.625
+  },
+  "81972559078194208950810491300720422751495506986567898502959343590525311563496": {
+   "cond": "0x44af95c871127be21c2a6879c7887001f43b8d6789a6a884ab91f0b4c172493a",
+   "idx": 1,
+   "outcome": "Colts",
+   "title": "Giants vs. Colts",
+   "slug": "nfl-nyg-ind-2026-11-29",
+   "event_slug": "nfl-nyg-ind-2026-11-29",
+   "shares": 7.555555555555555,
+   "cost": 2.38,
+   "kfee": 0.12,
+   "opened": "2026-11-29T05:17:12+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 9495.06,
+   "edge": 0.0573,
+   "mark": 0.305
   }
  },
  "leader_shares": {},
@@ -835,6 +852,20 @@
    "price": 0.515,
    "leader_price": 0.518,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-11-29T05:17:12+00:00",
+   "kind": "buy",
+   "title": "Giants vs. Colts",
+   "outcome": "Colts",
+   "event_slug": "nfl-nyg-ind-2026-11-29",
+   "leader_usd": 2848.52,
+   "stake": 2.38,
+   "price": 0.315,
+   "leader_price": 0.3,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.057,
+   "agree": false
   }
  ],
  "history": [
@@ -3225,10 +3256,14 @@
   {
    "t": "2026-11-29T05:02:15+00:00",
    "equity": 111.41
+  },
+  {
+   "t": "2026-11-29T05:17:12+00:00",
+   "equity": 111.33
   }
  ],
- "kfees": 1.73,
- "copied": 13,
+ "kfees": 1.85,
+ "copied": 14,
  "skipped": 40,
  "lead": {},
  "seen": {
@@ -3240,14 +3275,14 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795927707,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795929222,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1795927457
  },
  "day": {
   "2026-11-26": 5.36,
   "2026-11-27": 9.44,
   "2026-11-28": 10.72,
-  "2026-11-29": 5.39
+  "2026-11-29": 7.77
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -3297,6 +3332,12 @@
    "0x2f221bc4af4f0dd3ccc238f73e6f16694d6ffe05da12c1ed77d62fd91e63a316",
    0,
    "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1795929432,
+   "0x44af95c871127be21c2a6879c7887001f43b8d6789a6a884ab91f0b4c172493a",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
  "sides": {
@@ -3917,6 +3958,12 @@
     1
    ],
    "0xeef0238c7dafb4a4158dc6a6992411a87ae6327ae3a9661d73fb44a3be7d99fa": [
+    1
+   ],
+   "0xf84f6a98e5952f93a2da74ec766804c12c6a2d440963c3f8eeb8dbdd4f26c936": [
+    1
+   ],
+   "0x44af95c871127be21c2a6879c7887001f43b8d6789a6a884ab91f0b4c172493a": [
     1
    ]
   },
