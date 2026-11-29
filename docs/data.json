@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:47:13+00:00",
+ "updated": "2026-11-29T04:02:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2409,6 +2409,10 @@
     {
      "t": "2026-11-29T03:47:11+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T04:02:12+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3278,11 +3282,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.93,
+   "equity": 74.03,
    "cash": 11.04,
-   "pnl": -26.07,
-   "pnl_after_kalshi_fees": -30.36,
-   "return_pct": -26.1,
+   "pnl": -25.97,
+   "pnl_after_kalshi_fees": -30.26,
+   "return_pct": -26.0,
    "realized": -36.41,
    "kalshi_fees": 4.29,
    "settled": 26,
@@ -5678,6 +5682,10 @@
     {
      "t": "2026-11-29T03:47:11+00:00",
      "equity": 73.93
+    },
+    {
+     "t": "2026-11-29T04:02:12+00:00",
+     "equity": 74.03
     }
    ],
    "positions": [
@@ -5698,7 +5706,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9025,
+     "mark": 0.906,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5728,7 +5736,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8925,
+     "mark": 0.893,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6733,21 +6741,21 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 59.11,
-   "cash": 33.18,
-   "pnl": -40.89,
-   "pnl_after_kalshi_fees": -55.75,
-   "return_pct": -40.9,
-   "realized": -44.12,
+   "equity": 61.05,
+   "cash": 39.44,
+   "pnl": -38.95,
+   "pnl_after_kalshi_fees": -53.81,
+   "return_pct": -39.0,
+   "realized": -41.27,
    "kalshi_fees": 14.86,
-   "settled": 114,
-   "won": 60,
+   "settled": 115,
+   "won": 61,
    "lost": 54,
    "sold_early": 0,
-   "open": 7,
-   "at_risk": 22.72,
+   "open": 6,
+   "at_risk": 19.31,
    "copied": 136,
-   "skipped": 122,
+   "skipped": 124,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -9133,6 +9141,10 @@
     {
      "t": "2026-11-29T03:47:11+00:00",
      "equity": 59.11
+    },
+    {
+     "t": "2026-11-29T04:02:12+00:00",
+     "equity": 61.05
     }
    ],
    "positions": [
@@ -9173,18 +9185,8 @@
      "cost": 3.29,
      "shares": 5.77,
      "avg": 0.57,
-     "mark": 0.979,
+     "mark": 0.9955,
      "opened": "2026-11-28T23:14:05+00:00"
-    },
-    {
-     "title": "Spread: Tennessee (-13.5)",
-     "outcome": "Tennessee",
-     "event_slug": "cfb-tenn-vand-2026-11-28",
-     "cost": 3.41,
-     "shares": 6.26,
-     "avg": 0.545,
-     "mark": 0.9995,
-     "opened": "2026-11-28T23:51:32+00:00"
     },
     {
      "title": "Patriots vs. Chargers",
@@ -9203,11 +9205,22 @@
      "cost": 3.95,
      "shares": 7.38,
      "avg": 0.535,
-     "mark": 0.265,
+     "mark": 0.515,
      "opened": "2026-11-29T01:46:30+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T04:02:12+00:00",
+     "title": "Spread: Tennessee (-13.5)",
+     "outcome": "Tennessee",
+     "event_slug": "cfb-tenn-vand-2026-11-28",
+     "cost": 3.41,
+     "pnl": 2.85,
+     "kfee": 0.11,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-29T03:47:11+00:00",
      "title": "Spread: Indiana (-23.5)",
@@ -9856,20 +9869,31 @@
      "kfee": 0.13,
      "how": "won",
      "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-25T04:17:15+00:00",
-     "title": "Spread: VMI Keydets (-4.5)",
-     "outcome": "Southern Indiana Screaming Eagles",
-     "event_slug": "cbb-usi-vamil-2026-11-24",
-     "cost": 2.68,
-     "pnl": 2.73,
-     "kfee": 0.1,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T04:02:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Stage 2",
+     "outcome": "THE ONE",
+     "event_slug": "cs2-g2-one6-2026-11-29",
+     "leader_usd": 98.8,
+     "reason": "below $1 minimum",
+     "price": 0.375,
+     "leader_price": 0.38
+    },
+    {
+     "ts": "2026-11-29T04:02:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: 100 Thieves vs Nemiga (BO1) - PGL Major Singapore Stage 2",
+     "outcome": "100 Thieves",
+     "event_slug": "cs2-100t-nemi1-2026-11-29",
+     "leader_usd": 99.0,
+     "reason": "below $1 minimum",
+     "price": 0.445,
+     "leader_price": 0.45
+    },
     {
      "ts": "2026-11-29T03:02:20+00:00",
      "kind": "skip",
@@ -10530,28 +10554,6 @@
      "reason": "out of cash",
      "price": 0.495,
      "leader_price": 0.5
-    },
-    {
-     "ts": "2026-11-27T18:32:14+00:00",
-     "kind": "skip",
-     "title": "Warriors vs. Trail Blazers",
-     "outcome": "Trail Blazers",
-     "event_slug": "nba-gsw-por-2026-11-27",
-     "leader_usd": 18.5,
-     "reason": "out of cash",
-     "price": 0.715,
-     "leader_price": 0.73
-    },
-    {
-     "ts": "2026-11-27T18:02:12+00:00",
-     "kind": "skip",
-     "title": "Spread: Penguins (-1.5)",
-     "outcome": "Penguins",
-     "event_slug": "nhl-pit-buf-2026-11-27",
-     "leader_usd": 8.97,
-     "reason": "out of cash",
-     "price": 0.235,
-     "leader_price": 0.23
     }
    ]
   },
@@ -12959,6 +12961,10 @@
     },
     {
      "t": "2026-11-29T03:47:11+00:00",
+     "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T04:02:12+00:00",
      "equity": 133.09
     }
    ],
@@ -15962,6 +15968,10 @@
     },
     {
      "t": "2026-11-29T03:47:11+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T04:02:12+00:00",
      "equity": 109.02
     }
    ],
