@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-29T00:17:23+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-29T00:32:21+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$111.31** (+11.31; after Kalshi fees +9.73) · 4-3 · sold early 0 · 5 open ($14.85) · max drawdown 7.5%
+**$111.32** (+11.32; after Kalshi fees +9.59) · 4-3 · sold early 0 · 6 open ($20.24) · max drawdown 7.5%
 
 ## Wallets it copies (and in which sports)
 
@@ -19,12 +19,14 @@ Updated 2026-11-29T00:17:23+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Spread: Stony Brook Seawolves (-6.5) | Delaware Fightin Blue Hens | ic4cream | $1.25 | 100c |
 | Spread: Utah Valley Wolverines (-6.5) | San Jose State Spartans | ic4cream | $1.28 | 100c |
 | Northern Colorado Bears vs. San Diego Toreros: O/U 147.5 | Under | ic4cream | $1.31 | 100c |
-| Spread: Browns (-3.5) | Browns | ic4cream | $5.46 | 56c |
+| Spread: Browns (-3.5) | Browns | ic4cream | $5.46 | 57c |
+| Patriots vs. Chargers | Patriots | ic4cream | $5.39 | 62c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-29 00:32 | buy | Patriots vs. Chargers | Patriots | ic4cream | $5.39 at 62c |
 | 11-28 23:02 | buy | Spread: Browns (-3.5) | Browns | ic4cream | $5.46 at 56c |
 | 11-28 20:32 | skip | Delaware Fightin' Blue Hens vs. Stony Brook Seawolves: O/U 137.5 | Under | ic4cream | small bet for this wallet |
 | 11-28 20:32 | buy | Northern Colorado Bears vs. San Diego Toreros: O/U 147.5 | Under | ic4cream | $1.31 at 55c |
@@ -64,7 +66,6 @@ Updated 2026-11-29T00:17:23+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-22 17:20 | skip | Dolphins vs. Bills: O/U 46.5 | Over | gmpm2 | already have a bet on this game |
 | 11-22 16:20 | buy | Spread: Bills (-16.5) | Bills | gmpm2 | $5.15 at 52c |
 | 11-22 16:20 | skip | Raiders vs. Broncos: O/U 40.5 | Over | gmpm2 | small bet for this wallet |
-| 11-22 15:21 | skip | Cardinals vs. Chiefs: O/U 40.5 | Over | gmpm2 | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 

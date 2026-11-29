@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:17:23+00:00",
+ "updated": "2026-11-29T00:32:20+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2353,6 +2353,10 @@
     {
      "t": "2026-11-29T00:17:21+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T00:32:19+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3222,10 +3226,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.82,
+   "equity": 73.85,
    "cash": 11.04,
-   "pnl": -26.18,
-   "pnl_after_kalshi_fees": -30.47,
+   "pnl": -26.15,
+   "pnl_after_kalshi_fees": -30.44,
    "return_pct": -26.2,
    "realized": -36.41,
    "kalshi_fees": 4.29,
@@ -5566,6 +5570,10 @@
     {
      "t": "2026-11-29T00:17:21+00:00",
      "equity": 73.82
+    },
+    {
+     "t": "2026-11-29T00:32:19+00:00",
+     "equity": 73.85
     }
    ],
    "positions": [
@@ -5586,7 +5594,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9025,
+     "mark": 0.9035,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5616,7 +5624,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.88,
+     "mark": 0.8795,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6621,20 +6629,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 66.77,
-   "cash": 30.34,
-   "pnl": -33.23,
-   "pnl_after_kalshi_fees": -47.86,
-   "return_pct": -33.2,
+   "equity": 65.15,
+   "cash": 26.68,
+   "pnl": -34.85,
+   "pnl_after_kalshi_fees": -49.58,
+   "return_pct": -34.8,
    "realized": -39.05,
-   "kalshi_fees": 14.63,
+   "kalshi_fees": 14.73,
    "settled": 109,
    "won": 58,
    "lost": 51,
    "sold_early": 0,
-   "open": 10,
-   "at_risk": 30.63,
-   "copied": 134,
+   "open": 11,
+   "at_risk": 34.29,
+   "copied": 135,
    "skipped": 118,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -8965,6 +8973,10 @@
     {
      "t": "2026-11-29T00:17:21+00:00",
      "equity": 66.77
+    },
+    {
+     "t": "2026-11-29T00:32:19+00:00",
+     "equity": 65.15
     }
    ],
    "positions": [
@@ -8975,7 +8987,7 @@
      "cost": 2.56,
      "shares": 4.57,
      "avg": 0.56,
-     "mark": 0.735,
+     "mark": 0.67,
      "opened": "2026-11-23T19:59:08+00:00"
     },
     {
@@ -9015,7 +9027,7 @@
      "cost": 3.8,
      "shares": 7.38,
      "avg": 0.515,
-     "mark": 0.585,
+     "mark": 0.54,
      "opened": "2026-11-28T14:55:55+00:00"
     },
     {
@@ -9035,7 +9047,7 @@
      "cost": 3.6,
      "shares": 8.09,
      "avg": 0.445,
-     "mark": 0.43,
+     "mark": 0.335,
      "opened": "2026-11-28T22:47:48+00:00"
     },
     {
@@ -9045,7 +9057,7 @@
      "cost": 3.6,
      "shares": 6.37,
      "avg": 0.565,
-     "mark": 0.565,
+     "mark": 0.575,
      "opened": "2026-11-28T22:51:14+00:00"
     },
     {
@@ -9065,8 +9077,18 @@
      "cost": 3.41,
      "shares": 6.26,
      "avg": 0.545,
-     "mark": 0.515,
+     "mark": 0.48,
      "opened": "2026-11-28T23:51:32+00:00"
+    },
+    {
+     "title": "Patriots vs. Chargers",
+     "outcome": "Patriots",
+     "event_slug": "nfl-ne-lac-2026-11-30",
+     "cost": 3.66,
+     "shares": 5.86,
+     "avg": 0.625,
+     "mark": 0.615,
+     "opened": "2026-11-29T00:18:38+00:00"
     }
    ],
    "closed": [
@@ -9732,6 +9754,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T00:32:19+00:00",
+     "kind": "buy",
+     "title": "Patriots vs. Chargers",
+     "outcome": "Patriots",
+     "event_slug": "nfl-ne-lac-2026-11-30",
+     "leader_usd": 15730.76,
+     "stake": 3.66,
+     "price": 0.625,
+     "leader_price": 0.608,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T00:02:12+00:00",
      "kind": "buy",
@@ -10402,17 +10436,6 @@
      "reason": "below $1 minimum",
      "price": 0.535,
      "leader_price": 0.53
-    },
-    {
-     "ts": "2026-11-27T14:32:13+00:00",
-     "kind": "skip",
-     "title": "Spread: 76ers (-3.5)",
-     "outcome": "Pacers",
-     "event_slug": "nba-phi-ind-2026-11-27",
-     "leader_usd": 21.84,
-     "reason": "below $1 minimum",
-     "price": 0.535,
-     "leader_price": 0.519
     }
    ]
   },
@@ -12765,6 +12788,10 @@
     {
      "t": "2026-11-29T00:17:21+00:00",
      "equity": 133.07
+    },
+    {
+     "t": "2026-11-29T00:32:19+00:00",
+     "equity": 133.07
     }
    ],
    "positions": [
@@ -13368,18 +13395,18 @@
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
    "equity": 108.91,
-   "cash": 104.15,
+   "cash": 108.91,
    "pnl": 8.91,
    "pnl_after_kalshi_fees": 7.75,
    "return_pct": 8.9,
-   "realized": 8.55,
+   "realized": 8.91,
    "kalshi_fees": 1.16,
-   "settled": 17,
-   "won": 16,
+   "settled": 18,
+   "won": 17,
    "lost": 1,
    "sold_early": 0,
-   "open": 1,
-   "at_risk": 4.41,
+   "open": 0,
+   "at_risk": 0,
    "copied": 18,
    "skipped": 49,
    "max_drawdown_pct": 8.9,
@@ -15711,21 +15738,25 @@
     {
      "t": "2026-11-29T00:17:21+00:00",
      "equity": 108.91
+    },
+    {
+     "t": "2026-11-29T00:32:19+00:00",
+     "equity": 108.91
     }
    ],
-   "positions": [
+   "positions": [],
+   "closed": [
     {
+     "ts": "2026-11-29T00:32:19+00:00",
      "title": "Egor Demin: 3-Pointers Made O/U 1.5",
      "outcome": "Yes",
      "event_slug": "nba-bkn-cha-2026-11-28",
      "cost": 4.41,
-     "shares": 4.77,
-     "avg": 0.925,
-     "mark": 0.9995,
-     "opened": "2026-11-28T23:39:30+00:00"
-    }
-   ],
-   "closed": [
+     "pnl": 0.36,
+     "kfee": 0.03,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-29T00:02:12+00:00",
      "title": "Nets vs. Hornets: Race to 10 Points",

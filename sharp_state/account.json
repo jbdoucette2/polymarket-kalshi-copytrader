@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 93.0182,
+ "cash": 87.6282,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -90,7 +90,24 @@
    "leader_name": "ic4cream",
    "leader_shares": 6613.0,
    "edge": 0.0917,
-   "mark": 0.565
+   "mark": 0.575
+  },
+  "15676796137270262638025698523139062883460167461171021056918764681848637876323": {
+   "cond": "0x2f221bc4af4f0dd3ccc238f73e6f16694d6ffe05da12c1ed77d62fd91e63a316",
+   "idx": 0,
+   "outcome": "Patriots",
+   "title": "Patriots vs. Chargers",
+   "slug": "nfl-ne-lac-2026-11-30",
+   "event_slug": "nfl-ne-lac-2026-11-30",
+   "shares": 8.623999999999999,
+   "cost": 5.39,
+   "kfee": 0.15,
+   "opened": "2026-11-29T00:32:20+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 25885.69,
+   "edge": 0.0917,
+   "mark": 0.615
   }
  },
  "leader_shares": {},
@@ -795,6 +812,20 @@
    "stake": 5.46,
    "price": 0.565,
    "leader_price": 0.53,
+   "leader": "ic4cream",
+   "edge": 0.092,
+   "agree": false
+  },
+  {
+   "ts": "2026-11-29T00:32:20+00:00",
+   "kind": "buy",
+   "title": "Patriots vs. Chargers",
+   "outcome": "Patriots",
+   "event_slug": "nfl-ne-lac-2026-11-30",
+   "leader_usd": 15730.76,
+   "stake": 5.39,
+   "price": 0.625,
+   "leader_price": 0.608,
    "leader": "ic4cream",
    "edge": 0.092,
    "agree": false
@@ -3112,10 +3143,14 @@
   {
    "t": "2026-11-29T00:17:23+00:00",
    "equity": 111.31
+  },
+  {
+   "t": "2026-11-29T00:32:20+00:00",
+   "equity": 111.32
   }
  ],
- "kfees": 1.58,
- "copied": 12,
+ "kfees": 1.73,
+ "copied": 13,
  "skipped": 38,
  "lead": {},
  "seen": {
@@ -3127,13 +3162,14 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795911321,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1795909892
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795912227,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1795911737
  },
  "day": {
   "2026-11-26": 5.36,
   "2026-11-27": 9.44,
-  "2026-11-28": 10.72
+  "2026-11-28": 10.72,
+  "2026-11-29": 5.39
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -3181,6 +3217,12 @@
   [
    1795906933,
    "0x86dc08d80986d0f07d050902e00dcab337e7f56ec1e363bdf56963451eec8620",
+   0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1795912340,
+   "0x2f221bc4af4f0dd3ccc238f73e6f16694d6ffe05da12c1ed77d62fd91e63a316",
    0,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
@@ -3717,6 +3759,12 @@
    ],
    "0x8efa957dcc7b10915049440efc6f6e29adc339fe8fa3026832be9cbea8fcb388": [
     0
+   ],
+   "0x76952d39baeed216b5d1a08f5f0d70b3b5ca53a17bf6f9a71979b0ea8a5ee73b": [
+    0
+   ],
+   "0x43975f6d3164790e33acf9461a2568922b7ba2bff836be87a44602e812ac6360": [
+    0
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -3868,6 +3916,9 @@
     1
    ],
    "0xe1cf818aa9d476d757699e47977b53a02f82a596ee38ea60c12ab7616ae88390": [
+    0
+   ],
+   "0x2f221bc4af4f0dd3ccc238f73e6f16694d6ffe05da12c1ed77d62fd91e63a316": [
     0
    ]
   }
