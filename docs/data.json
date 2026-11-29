@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:17:12+00:00",
+ "updated": "2026-11-29T05:32:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2433,6 +2433,10 @@
     {
      "t": "2026-11-29T05:17:11+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T05:32:11+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3302,10 +3306,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 74.3,
+   "equity": 74.32,
    "cash": 11.04,
-   "pnl": -25.7,
-   "pnl_after_kalshi_fees": -29.99,
+   "pnl": -25.68,
+   "pnl_after_kalshi_fees": -29.97,
    "return_pct": -25.7,
    "realized": -36.41,
    "kalshi_fees": 4.29,
@@ -5726,6 +5730,10 @@
     {
      "t": "2026-11-29T05:17:11+00:00",
      "equity": 74.3
+    },
+    {
+     "t": "2026-11-29T05:32:11+00:00",
+     "equity": 74.32
     }
    ],
    "positions": [
@@ -5746,7 +5754,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9105,
+     "mark": 0.911,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5776,7 +5784,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.9215,
+     "mark": 0.921,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6786,14 +6794,14 @@
    "pnl": -42.72,
    "pnl_after_kalshi_fees": -57.7,
    "return_pct": -42.7,
-   "realized": -38.79,
+   "realized": -42.74,
    "kalshi_fees": 14.98,
-   "settled": 116,
+   "settled": 117,
    "won": 62,
-   "lost": 54,
+   "lost": 55,
    "sold_early": 0,
-   "open": 6,
-   "at_risk": 19.55,
+   "open": 5,
+   "at_risk": 15.6,
    "copied": 137,
    "skipped": 125,
    "max_drawdown_pct": 73.4,
@@ -9205,6 +9213,10 @@
     {
      "t": "2026-11-29T05:17:11+00:00",
      "equity": 57.28
+    },
+    {
+     "t": "2026-11-29T05:32:11+00:00",
+     "equity": 57.28
     }
    ],
    "positions": [
@@ -9249,16 +9261,6 @@
      "opened": "2026-11-29T00:18:38+00:00"
     },
     {
-     "title": "Spread: UNLV (-3.5)",
-     "outcome": "Nevada",
-     "event_slug": "cfb-nevada-unlv-2026-11-28",
-     "cost": 3.95,
-     "shares": 7.38,
-     "avg": 0.535,
-     "mark": 0.0005,
-     "opened": "2026-11-29T01:46:30+00:00"
-    },
-    {
      "title": "Spread: East Tennessee State Buccaneers (-13.5)",
      "outcome": "Morehead State Eagles",
      "event_slug": "",
@@ -9270,6 +9272,17 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T05:32:11+00:00",
+     "title": "Spread: UNLV (-3.5)",
+     "outcome": "Nevada",
+     "event_slug": "cfb-nevada-unlv-2026-11-28",
+     "cost": 3.95,
+     "pnl": -3.95,
+     "kfee": 0.13,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-29T04:47:12+00:00",
      "title": "Spread: Alabama (-14.5)",
@@ -9918,17 +9931,6 @@
      "kfee": 0.13,
      "how": "won",
      "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-25T06:02:12+00:00",
-     "title": "Mavericks vs. Nuggets: O/U 233.5",
-     "outcome": "Over",
-     "event_slug": "nba-dal-den-2026-11-24",
-     "cost": 3.75,
-     "pnl": -3.75,
-     "kfee": 0.13,
-     "how": "lost",
-     "exit_price": 0.0
     }
    ],
    "log": [
@@ -13047,6 +13049,10 @@
     {
      "t": "2026-11-29T05:17:11+00:00",
      "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T05:32:11+00:00",
+     "equity": 133.09
     }
    ],
    "positions": [],
@@ -16073,6 +16079,10 @@
     },
     {
      "t": "2026-11-29T05:17:11+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T05:32:11+00:00",
      "equity": 109.02
     }
    ],
