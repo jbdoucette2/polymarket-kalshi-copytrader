@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:17:13+00:00",
+ "updated": "2026-11-29T16:32:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2609,6 +2609,10 @@
     {
      "t": "2026-11-29T16:17:11+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T16:32:13+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3489,21 +3493,21 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 71.11,
-   "cash": 7.22,
-   "pnl": -28.89,
-   "pnl_after_kalshi_fees": -33.2,
-   "return_pct": -28.9,
+   "equity": 77.91,
+   "cash": 3.6,
+   "pnl": -22.09,
+   "pnl_after_kalshi_fees": -26.42,
+   "return_pct": -22.1,
    "realized": -36.41,
-   "kalshi_fees": 4.31,
+   "kalshi_fees": 4.33,
    "settled": 26,
    "won": 7,
    "lost": 19,
    "sold_early": 1,
-   "open": 6,
-   "at_risk": 56.37,
-   "copied": 46,
-   "skipped": 45,
+   "open": 8,
+   "at_risk": 59.99,
+   "copied": 48,
+   "skipped": 48,
    "max_drawdown_pct": 42.1,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -6089,6 +6093,10 @@
     {
      "t": "2026-11-29T16:17:11+00:00",
      "equity": 71.11
+    },
+    {
+     "t": "2026-11-29T16:32:13+00:00",
+     "equity": 77.91
     }
    ],
    "positions": [
@@ -6099,7 +6107,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.875,
+     "mark": 0.992,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -6109,7 +6117,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.856,
+     "mark": 0.9725,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6119,7 +6127,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.205,
+     "mark": 0.195,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -6129,7 +6137,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.795,
+     "mark": 0.815,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -6139,7 +6147,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.9045,
+     "mark": 0.9125,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6149,8 +6157,28 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.928,
+     "mark": 0.9265,
      "opened": "2026-11-29T12:08:54+00:00"
+    },
+    {
+     "title": "Sweden snap election called in 2026?",
+     "outcome": "No",
+     "event_slug": "sweden-snap-election-called-in-2026",
+     "cost": 1.48,
+     "shares": 1.51,
+     "avg": 0.979,
+     "mark": 0.967,
+     "opened": "2026-11-29T16:18:59+00:00"
+    },
+    {
+     "title": "Will the Swedish Social Democratic Party (S) be in the next Swedish government?",
+     "outcome": "No",
+     "event_slug": "which-parties-will-be-in-next-swedish-government",
+     "cost": 2.14,
+     "shares": 2.17,
+     "avg": 0.986,
+     "mark": 0.976,
+     "opened": "2026-11-29T16:21:01+00:00"
     }
    ],
    "closed": [
@@ -6453,6 +6481,63 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T16:32:13+00:00",
+     "kind": "skip",
+     "title": "Will Ebba Busch be the next Prime Minister of Sweden?",
+     "outcome": "No",
+     "event_slug": "next-prime-minister-of-sweden",
+     "leader_usd": 11405.9,
+     "reason": "too late: outcome already decided",
+     "price": 0.997,
+     "leader_price": 0.998
+    },
+    {
+     "ts": "2026-11-29T16:32:13+00:00",
+     "kind": "buy",
+     "title": "Will the Swedish Social Democratic Party (S) be in the next Swedish government?",
+     "outcome": "No",
+     "event_slug": "which-parties-will-be-in-next-swedish-government",
+     "leader_usd": 1347.03,
+     "stake": 2.14,
+     "price": 0.986,
+     "leader_price": 0.96,
+     "mult": 1.12
+    },
+    {
+     "ts": "2026-11-29T16:32:13+00:00",
+     "kind": "skip",
+     "title": "Will the Green Party (MP) be in the next Swedish government?",
+     "outcome": "No",
+     "event_slug": "which-parties-will-be-in-next-swedish-government",
+     "leader_usd": 16.53,
+     "reason": "price ran away (0.87 -> 0.97)",
+     "price": 0.97,
+     "leader_price": 0.87
+    },
+    {
+     "ts": "2026-11-29T16:32:13+00:00",
+     "kind": "skip",
+     "title": "Will the Moderate Party (M) be in the next Swedish government?",
+     "outcome": "Yes",
+     "event_slug": "which-parties-will-be-in-next-swedish-government",
+     "leader_usd": 19.2,
+     "reason": "below $1 minimum",
+     "price": 0.97,
+     "leader_price": 0.96
+    },
+    {
+     "ts": "2026-11-29T16:32:13+00:00",
+     "kind": "buy",
+     "title": "Sweden snap election called in 2026?",
+     "outcome": "No",
+     "event_slug": "sweden-snap-election-called-in-2026",
+     "leader_usd": 926.82,
+     "stake": 1.48,
+     "price": 0.979,
+     "leader_price": 0.91,
+     "mult": 0.77
+    },
     {
      "ts": "2026-11-29T12:17:17+00:00",
      "kind": "buy",
@@ -7084,64 +7169,6 @@
      "reason": "too late: outcome already decided",
      "price": 0.981,
      "leader_price": 0.977
-    },
-    {
-     "ts": "2026-11-22T18:21:08+00:00",
-     "kind": "skip",
-     "title": "Spread: Jaguars (-1.5)",
-     "outcome": "Jaguars",
-     "event_slug": "nfl-jax-nyg-2026-11-22",
-     "leader_usd": 36.18,
-     "reason": "below $1 minimum",
-     "price": 0.675,
-     "leader_price": 0.67
-    },
-    {
-     "ts": "2026-11-22T18:21:08+00:00",
-     "kind": "skip",
-     "title": "Ravens vs. Panthers: O/U 42.5",
-     "outcome": "Over",
-     "event_slug": "nfl-bal-car-2026-11-22",
-     "leader_usd": 589.16,
-     "reason": "price ran away (0.57 -> 0.77)",
-     "price": 0.77,
-     "leader_price": 0.57
-    },
-    {
-     "ts": "2026-11-22T17:20:40+00:00",
-     "kind": "buy",
-     "title": "Spread: Panthers (-1.5)",
-     "outcome": "Ravens",
-     "event_slug": "nfl-bal-car-2026-11-22",
-     "leader_usd": 1509.64,
-     "stake": 4.09,
-     "price": 0.475,
-     "leader_price": 0.47,
-     "mult": 1.18
-    },
-    {
-     "ts": "2026-11-22T17:20:40+00:00",
-     "kind": "buy",
-     "title": "Spread: Steelers (-7.5)",
-     "outcome": "Steelers",
-     "event_slug": "nfl-pit-phi-2026-11-22",
-     "leader_usd": 1050.0,
-     "stake": 2.85,
-     "price": 0.365,
-     "leader_price": 0.35,
-     "mult": 0.82
-    },
-    {
-     "ts": "2026-11-22T17:20:40+00:00",
-     "kind": "buy",
-     "title": "Spread: Steelers (-1.5)",
-     "outcome": "Steelers",
-     "event_slug": "nfl-pit-phi-2026-11-22",
-     "leader_usd": 1267.9,
-     "stake": 3.44,
-     "price": 0.625,
-     "leader_price": 0.62,
-     "mult": 0.99
     }
    ]
   },
@@ -7150,11 +7177,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 57.12,
+   "equity": 57.21,
    "cash": 31.68,
-   "pnl": -42.88,
-   "pnl_after_kalshi_fees": -58.15,
-   "return_pct": -42.9,
+   "pnl": -42.79,
+   "pnl_after_kalshi_fees": -58.06,
+   "return_pct": -42.8,
    "realized": -42.74,
    "kalshi_fees": 15.27,
    "settled": 117,
@@ -9750,6 +9777,10 @@
     {
      "t": "2026-11-29T16:17:11+00:00",
      "equity": 57.12
+    },
+    {
+     "t": "2026-11-29T16:32:13+00:00",
+     "equity": 57.21
     }
    ],
    "positions": [
@@ -9770,7 +9801,7 @@
      "cost": 2.01,
      "shares": 2.54,
      "avg": 0.79,
-     "mark": 0.815,
+     "mark": 0.825,
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
@@ -9820,7 +9851,7 @@
      "cost": 3.44,
      "shares": 6.43,
      "avg": 0.535,
-     "mark": 0.515,
+     "mark": 0.525,
      "opened": "2026-11-29T14:19:08+00:00"
     },
     {
@@ -13791,6 +13822,10 @@
     {
      "t": "2026-11-29T16:17:11+00:00",
      "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T16:32:13+00:00",
+     "equity": 133.09
     }
    ],
    "positions": [],
@@ -16993,6 +17028,10 @@
     },
     {
      "t": "2026-11-29T16:17:11+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T16:32:13+00:00",
      "equity": 109.02
     }
    ],
