@@ -1,13 +1,13 @@
 # Copy-5 paper accounts
 
-Updated 2026-11-29T20:47:18+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-11-29T21:02:15+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $74.40 | -25.60 | -30.46 | 12-16 | 0 | 3 ($7.10) | 31.2% |
-| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $77.44 | -22.56 | -26.90 | 7-19 | 1 | 8 ($63.59) | 42.1% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $55.63 | -44.37 | -60.08 | 62-55 | 0 | 12 ($38.86) | 73.4% |
-| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $171.33 | +71.33 | +64.40 | 11-9 | 0 | 3 ($50.72) | 24.1% |
+| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $73.82 | -26.18 | -31.04 | 12-16 | 0 | 3 ($7.10) | 31.2% |
+| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $77.49 | -22.51 | -26.85 | 7-19 | 1 | 8 ($63.59) | 42.1% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $52.53 | -47.47 | -63.18 | 62-55 | 0 | 12 ($38.86) | 73.4% |
+| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $181.15 | +81.15 | +74.22 | 11-9 | 0 | 3 ($50.72) | 24.1% |
 | E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $109.02 | +9.02 | +7.85 | 18-1 | 0 | 0 ($0.00) | 8.9% |
 
 ## Backtest: 30 days, instant copy (leader's own price)

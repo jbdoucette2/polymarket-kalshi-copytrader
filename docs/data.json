@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:47:18+00:00",
+ "updated": "2026-11-29T21:02:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 74.4,
+   "equity": 73.82,
    "cash": 66.59,
-   "pnl": -25.6,
-   "pnl_after_kalshi_fees": -30.46,
-   "return_pct": -25.6,
+   "pnl": -26.18,
+   "pnl_after_kalshi_fees": -31.04,
+   "return_pct": -26.2,
    "realized": -26.3,
    "kalshi_fees": 4.86,
    "settled": 28,
@@ -23,7 +23,7 @@
    "open": 3,
    "at_risk": 7.1,
    "copied": 34,
-   "skipped": 26,
+   "skipped": 27,
    "max_drawdown_pct": 31.2,
    "focus": "NFL, NBA",
    "risk": "High",
@@ -2681,6 +2681,10 @@
     {
      "t": "2026-11-29T20:47:15+00:00",
      "equity": 74.4
+    },
+    {
+     "t": "2026-11-29T21:02:12+00:00",
+     "equity": 73.82
     }
    ],
    "positions": [
@@ -2691,7 +2695,7 @@
      "cost": 2.46,
      "shares": 4.87,
      "avg": 0.505,
-     "mark": 0.375,
+     "mark": 0.035,
      "opened": "2026-11-29T17:33:47+00:00"
     },
     {
@@ -2701,7 +2705,7 @@
      "cost": 2.68,
      "shares": 5.64,
      "avg": 0.475,
-     "mark": 0.72,
+     "mark": 0.91,
      "opened": "2026-11-29T17:38:04+00:00"
     },
     {
@@ -3026,6 +3030,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T21:02:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Suns (-3.5)",
+     "outcome": "Jazz",
+     "event_slug": "nba-phx-uta-2026-11-29",
+     "leader_usd": 349.44,
+     "reason": "below $1 minimum",
+     "price": 0.455,
+     "leader_price": 0.45
+    },
     {
      "ts": "2026-11-29T20:47:15+00:00",
      "kind": "buy",
@@ -3707,18 +3722,6 @@
      "price": 0.495,
      "leader_price": 0.46,
      "mult": 0.43
-    },
-    {
-     "ts": "2026-11-21T00:20:50+00:00",
-     "kind": "buy",
-     "title": "Spread: Hawks (-7.5)",
-     "outcome": "Hornets",
-     "event_slug": "nba-cha-atl-2026-11-20",
-     "leader_usd": 69571.51,
-     "stake": 6.0,
-     "price": 0.545,
-     "leader_price": 0.5,
-     "mult": 2.0
     }
    ]
   },
@@ -3727,11 +3730,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.44,
+   "equity": 77.49,
    "cash": -0.0,
-   "pnl": -22.56,
-   "pnl_after_kalshi_fees": -26.9,
-   "return_pct": -22.6,
+   "pnl": -22.51,
+   "pnl_after_kalshi_fees": -26.85,
+   "return_pct": -22.5,
    "realized": -36.41,
    "kalshi_fees": 4.34,
    "settled": 26,
@@ -3741,7 +3744,7 @@
    "open": 8,
    "at_risk": 63.59,
    "copied": 49,
-   "skipped": 51,
+   "skipped": 52,
    "max_drawdown_pct": 42.1,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -6399,6 +6402,10 @@
     {
      "t": "2026-11-29T20:47:15+00:00",
      "equity": 77.44
+    },
+    {
+     "t": "2026-11-29T21:02:12+00:00",
+     "equity": 77.49
     }
    ],
    "positions": [
@@ -6409,7 +6416,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.9855,
+     "mark": 0.986,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -6419,7 +6426,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.983,
+     "mark": 0.982,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6429,7 +6436,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.0035,
+     "mark": 0.0015,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -6439,7 +6446,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.9955,
+     "mark": 0.9985,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -6449,7 +6456,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.9795,
+     "mark": 0.986,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6459,7 +6466,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.932,
+     "mark": 0.9365,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6783,6 +6790,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T21:02:12+00:00",
+     "kind": "skip",
+     "title": "Will Ebba Busch be the next Prime Minister of Sweden?",
+     "outcome": "No",
+     "event_slug": "next-prime-minister-of-sweden",
+     "leader_usd": 3848.46,
+     "reason": "too late: outcome already decided",
+     "price": 0.996,
+     "leader_price": 0.996
+    },
     {
      "ts": "2026-11-29T20:47:15+00:00",
      "kind": "skip",
@@ -7459,18 +7477,6 @@
      "price": 0.565,
      "leader_price": 0.546,
      "mult": 2.0
-    },
-    {
-     "ts": "2026-11-23T11:21:07+00:00",
-     "kind": "buy",
-     "title": "Will Jensen Huang rejoin NVIDIA by November 30, 2026?",
-     "outcome": "No",
-     "event_slug": "jensen-huang-rejoins-nvidia-byptptpt",
-     "leader_usd": 11969.73,
-     "stake": 5.16,
-     "price": 0.988,
-     "leader_price": 0.972,
-     "mult": 2.0
     }
    ]
   },
@@ -7479,11 +7485,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 55.63,
+   "equity": 52.53,
    "cash": 18.42,
-   "pnl": -44.37,
-   "pnl_after_kalshi_fees": -60.08,
-   "return_pct": -44.4,
+   "pnl": -47.47,
+   "pnl_after_kalshi_fees": -63.18,
+   "return_pct": -47.5,
    "realized": -42.74,
    "kalshi_fees": 15.71,
    "settled": 117,
@@ -10151,6 +10157,10 @@
     {
      "t": "2026-11-29T20:47:15+00:00",
      "equity": 55.63
+    },
+    {
+     "t": "2026-11-29T21:02:12+00:00",
+     "equity": 52.53
     }
    ],
    "positions": [
@@ -10161,7 +10171,7 @@
      "cost": 2.8,
      "shares": 5.89,
      "avg": 0.475,
-     "mark": 0.455,
+     "mark": 0.005,
      "opened": "2026-11-24T22:37:38+00:00"
     },
     {
@@ -10171,7 +10181,7 @@
      "cost": 2.01,
      "shares": 2.54,
      "avg": 0.79,
-     "mark": 0.8545,
+     "mark": 0.9825,
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
@@ -10251,7 +10261,7 @@
      "cost": 3.44,
      "shares": 6.31,
      "avg": 0.545,
-     "mark": 0.305,
+     "mark": 0.135,
      "opened": "2026-11-29T18:47:19+00:00"
     },
     {
@@ -10261,7 +10271,7 @@
      "cost": 2.94,
      "shares": 4.94,
      "avg": 0.595,
-     "mark": 0.575,
+     "mark": 0.695,
      "opened": "2026-11-29T19:44:10+00:00"
     },
     {
@@ -10271,7 +10281,7 @@
      "cost": 3.44,
      "shares": 7.4,
      "avg": 0.465,
-     "mark": 0.465,
+     "mark": 0.425,
      "opened": "2026-11-29T20:39:13+00:00"
     }
    ],
@@ -11635,11 +11645,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 171.33,
+   "equity": 181.15,
    "cash": 82.37,
-   "pnl": 71.33,
-   "pnl_after_kalshi_fees": 64.4,
-   "return_pct": 71.3,
+   "pnl": 81.15,
+   "pnl_after_kalshi_fees": 74.22,
+   "return_pct": 81.2,
    "realized": 33.1,
    "kalshi_fees": 6.93,
    "settled": 20,
@@ -14307,6 +14317,10 @@
     {
      "t": "2026-11-29T20:47:15+00:00",
      "equity": 171.33
+    },
+    {
+     "t": "2026-11-29T21:02:12+00:00",
+     "equity": 181.15
     }
    ],
    "positions": [
@@ -14317,7 +14331,7 @@
      "cost": 21.06,
      "shares": 43.56,
      "avg": 0.483,
-     "mark": 0.695,
+     "mark": 0.865,
      "opened": "2026-11-29T18:06:19+00:00"
     },
     {
@@ -14327,7 +14341,7 @@
      "cost": 26.31,
      "shares": 59.57,
      "avg": 0.442,
-     "mark": 0.93,
+     "mark": 0.9705,
      "opened": "2026-11-29T18:07:04+00:00"
     },
     {
@@ -17708,6 +17722,10 @@
     },
     {
      "t": "2026-11-29T20:47:15+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T21:02:12+00:00",
      "equity": 109.02
     }
    ],
