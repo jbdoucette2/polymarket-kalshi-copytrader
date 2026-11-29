@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 111.81,
+ "equity": 111.74,
  "cash": 84.95,
- "pnl": 11.81,
- "pnl_after_kalshi_fees": 9.72,
- "return_pct": 11.8,
+ "pnl": 11.74,
+ "pnl_after_kalshi_fees": 9.65,
+ "return_pct": 11.7,
  "realized": 11.19,
  "kalshi_fees": 2.09,
  "settled": 10,
@@ -2607,6 +2607,10 @@
   {
    "t": "2026-11-29T17:32:23+00:00",
    "equity": 111.81
+  },
+  {
+   "t": "2026-11-29T17:47:14+00:00",
+   "equity": 111.74
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2700,7 +2704,7 @@
    "leader": "ic4cream",
    "cost": 3.91,
    "avg": 0.565,
-   "mark": 0.565
+   "mark": 0.555
   },
   {
    "title": "Spread: Nuggets (-3.5)",
@@ -3541,6 +3545,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T17:32:24+00:00",
+ "updated": "2026-11-29T17:47:15+00:00",
  "start": 100.0
 }
