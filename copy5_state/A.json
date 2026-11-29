@@ -18,20 +18,7 @@
    "cost": 1.96,
    "kfee": 0.07,
    "opened": "2026-11-29T20:28:41+00:00",
-   "mark": 0.065
-  },
-  "30033774999256034670215044089378310558605787656516791568171317236374424044785": {
-   "cond": "0x7a58bf7255ef1eab1b450b3dbc90d6549f0142be338d11625715133325a4eef3",
-   "idx": 1,
-   "outcome": "Grizzlies",
-   "title": "Lakers vs. Grizzlies",
-   "slug": "nba-lal-mem-2026-11-29",
-   "event_slug": "nba-lal-mem-2026-11-29",
-   "shares": 12.10958904109589,
-   "cost": 4.42,
-   "kfee": 0.2,
-   "opened": "2026-11-29T21:10:16+00:00",
-   "mark": 0.0005
+   "mark": 0.165
   }
  },
  "leader_shares": {
@@ -419,6 +406,17 @@
    "kfee": 0.1,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-29T23:47:13+00:00",
+   "title": "Lakers vs. Grizzlies",
+   "outcome": "Grizzlies",
+   "event_slug": "nba-lal-mem-2026-11-29",
+   "cost": 4.42,
+   "pnl": -4.42,
+   "kfee": 0.2,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -3839,6 +3837,10 @@
   {
    "t": "2026-11-29T23:32:12+00:00",
    "equity": 68.08
+  },
+  {
+   "t": "2026-11-29T23:47:13+00:00",
+   "equity": 68.47
   }
  ],
  "kfees": 5.06,

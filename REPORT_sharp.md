@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-29T23:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-29T23:47:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$116.56** (+16.56; after Kalshi fees +14.35) · 7-4 · sold early 0 · 6 open ($27.23) · max drawdown 7.7%
+**$114.02** (+14.02; after Kalshi fees +11.71) · 7-4 · sold early 0 · 7 open ($30.40) · max drawdown 7.7%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,17 +15,19 @@ Updated 2026-11-29T23:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Seahawks vs. 49ers | Seahawks | ic4cream | $5.55 | 94c |
+| Seahawks vs. 49ers | Seahawks | ic4cream | $5.55 | 84c |
 | Spread: Browns (-3.5) | Browns | ic4cream | $5.46 | 57c |
 | Patriots vs. Chargers | Patriots | ic4cream | $5.39 | 100c |
 | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 | 56c |
-| Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 | 66c |
-| Spread: Pistons (-3.5) | Pistons | ic4cream | $3.35 | 34c |
+| Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 | 52c |
+| Spread: Pistons (-3.5) | Pistons | ic4cream | $3.35 | 28c |
+| Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 56c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-29 23:47 | buy | Nuggets vs. Pistons | Pistons | ic4cream | $3.17 at 57c |
 | 11-29 22:32 | buy | Spread: Pistons (-3.5) | Pistons | ic4cream | $3.35 at 50c |
 | 11-29 17:32 | skip | Celtics vs. Spurs: O/U 215.5 | Under | ic4cream | small bet for this wallet |
 | 11-29 14:32 | buy | Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 at 52c |
@@ -65,7 +67,6 @@ Updated 2026-11-29T23:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-23 22:14 | buy | Spread: Bengals (-6.5) | Bengals | gmpm2 | $5.64 at 50c |
 | 11-23 00:13 | skip | Vikings vs. 49ers: O/U 44.5 | Under | gmpm2 | market didn't react |
 | 11-23 00:13 | skip | Vikings vs. 49ers: O/U 46.5 | Under | gmpm2 | small bet for this wallet |
-| 11-22 23:20 | skip | Vikings vs. 49ers | 49ers | gmpm2 | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 

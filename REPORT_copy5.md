@@ -1,14 +1,14 @@
 # Copy-5 paper accounts
 
-Updated 2026-11-29T23:32:14+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-11-29T23:47:17+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $68.08 | -31.92 | -36.98 | 13-17 | 0 | 2 ($6.38) | 36.3% |
-| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $77.52 | -22.48 | -26.82 | 7-19 | 1 | 8 ($63.59) | 42.1% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $48.93 | -51.07 | -66.95 | 63-59 | 0 | 9 ($28.81) | 73.4% |
-| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $185.57 | +85.57 | +78.45 | 13-9 | 0 | 2 ($10.92) | 24.1% |
-| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $111.49 | +11.49 | +10.19 | 18-1 | 0 | 1 ($6.54) | 8.9% |
+| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $68.47 | -31.53 | -36.59 | 13-18 | 0 | 1 ($1.96) | 36.3% |
+| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $77.63 | -22.37 | -26.71 | 7-19 | 1 | 8 ($63.59) | 42.1% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $48.32 | -51.68 | -67.56 | 63-59 | 0 | 9 ($28.81) | 73.4% |
+| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $185.51 | +85.51 | +78.39 | 13-9 | 0 | 2 ($10.92) | 24.1% |
+| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $111.50 | +11.50 | +10.20 | 19-1 | 0 | 0 ($0.00) | 8.9% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
 
