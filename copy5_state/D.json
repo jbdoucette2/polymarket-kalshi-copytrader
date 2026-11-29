@@ -3,37 +3,10 @@
  "name": "GetsOnBase",
  "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
  "start": 100.0,
- "cash": 96.0588,
+ "cash": 133.0913,
  "since": 1795198438,
  "last_ts": 1795906974,
- "positions": {
-  "18096065429798666740406316088651708368821618496194241650503784597801625442873": {
-   "cond": "0xfadfd289ddcd7c50118772edbbe8e125f0165fc2fc18a9d9e206465515852656",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "Vit\u00f3ria SC vs. CF Estrela da Amadora: O/U 2.5",
-   "slug": "por-gui-ama-2026-11-28-total-2pt5",
-   "event_slug": "por-gui-ama-2026-11-28-more-markets",
-   "shares": 16.674113856068743,
-   "cost": 8.05,
-   "kfee": 0.31,
-   "opened": "2026-11-28T19:22:03+00:00",
-   "mark": 0.9995
-  },
-  "83204475581438669879498676021425349876663332533391736584046091284379528596922": {
-   "cond": "0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Will Vit\u00f3ria SC win on 2026-11-28?",
-   "slug": "por-gui-ama-2026-11-28-gui",
-   "event_slug": "por-gui-ama-2026-11-28",
-   "shares": 20.358429573886653,
-   "cost": 10.51,
-   "kfee": 0.37,
-   "opened": "2026-11-28T19:26:42+00:00",
-   "mark": 0.9995
-  }
- },
+ "positions": {},
  "leader_shares": {
   "109090588122297430394175736899765206609534016797445232777650409227773163736730": 50930.04,
   "76070716752577941172978098364335251332912022126907755947426841080091907348874": 14181.11,
@@ -256,6 +229,28 @@
    "kfee": 0.29,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-11-29T00:47:12+00:00",
+   "title": "Vit\u00f3ria SC vs. CF Estrela da Amadora: O/U 2.5",
+   "outcome": "Under",
+   "event_slug": "por-gui-ama-2026-11-28-more-markets",
+   "cost": 8.05,
+   "pnl": 8.62,
+   "kfee": 0.31,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-29T00:47:12+00:00",
+   "title": "Will Vit\u00f3ria SC win on 2026-11-28?",
+   "outcome": "No",
+   "event_slug": "por-gui-ama-2026-11-28",
+   "cost": 10.51,
+   "pnl": 9.85,
+   "kfee": 0.37,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -2950,6 +2945,10 @@
   {
    "t": "2026-11-29T00:32:19+00:00",
    "equity": 133.07
+  },
+  {
+   "t": "2026-11-29T00:47:12+00:00",
+   "equity": 133.09
   }
  ],
  "kfees": 4.99,

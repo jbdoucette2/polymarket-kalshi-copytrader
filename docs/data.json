@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:32:20+00:00",
+ "updated": "2026-11-29T00:47:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2357,6 +2357,10 @@
     {
      "t": "2026-11-29T00:32:19+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T00:47:12+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3226,11 +3230,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.85,
+   "equity": 73.9,
    "cash": 11.04,
-   "pnl": -26.15,
-   "pnl_after_kalshi_fees": -30.44,
-   "return_pct": -26.2,
+   "pnl": -26.1,
+   "pnl_after_kalshi_fees": -30.39,
+   "return_pct": -26.1,
    "realized": -36.41,
    "kalshi_fees": 4.29,
    "settled": 26,
@@ -5574,6 +5578,10 @@
     {
      "t": "2026-11-29T00:32:19+00:00",
      "equity": 73.85
+    },
+    {
+     "t": "2026-11-29T00:47:12+00:00",
+     "equity": 73.9
     }
    ],
    "positions": [
@@ -5594,7 +5602,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9035,
+     "mark": 0.9045,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5624,7 +5632,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.8795,
+     "mark": 0.8845,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6629,11 +6637,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 65.15,
+   "equity": 66.34,
    "cash": 26.68,
-   "pnl": -34.85,
-   "pnl_after_kalshi_fees": -49.58,
-   "return_pct": -34.8,
+   "pnl": -33.66,
+   "pnl_after_kalshi_fees": -48.39,
+   "return_pct": -33.7,
    "realized": -39.05,
    "kalshi_fees": 14.73,
    "settled": 109,
@@ -6643,7 +6651,7 @@
    "open": 11,
    "at_risk": 34.29,
    "copied": 135,
-   "skipped": 118,
+   "skipped": 120,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -8977,6 +8985,10 @@
     {
      "t": "2026-11-29T00:32:19+00:00",
      "equity": 65.15
+    },
+    {
+     "t": "2026-11-29T00:47:12+00:00",
+     "equity": 66.34
     }
    ],
    "positions": [
@@ -8987,7 +8999,7 @@
      "cost": 2.56,
      "shares": 4.57,
      "avg": 0.56,
-     "mark": 0.67,
+     "mark": 0.61,
      "opened": "2026-11-23T19:59:08+00:00"
     },
     {
@@ -9027,7 +9039,7 @@
      "cost": 3.8,
      "shares": 7.38,
      "avg": 0.515,
-     "mark": 0.54,
+     "mark": 0.715,
      "opened": "2026-11-28T14:55:55+00:00"
     },
     {
@@ -9047,7 +9059,7 @@
      "cost": 3.6,
      "shares": 8.09,
      "avg": 0.445,
-     "mark": 0.335,
+     "mark": 0.36,
      "opened": "2026-11-28T22:47:48+00:00"
     },
     {
@@ -9077,7 +9089,7 @@
      "cost": 3.41,
      "shares": 6.26,
      "avg": 0.545,
-     "mark": 0.48,
+     "mark": 0.475,
      "opened": "2026-11-28T23:51:32+00:00"
     },
     {
@@ -9755,6 +9767,28 @@
    ],
    "log": [
     {
+     "ts": "2026-11-29T00:47:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: 100 Thieves vs Nemiga (BO1) - PGL Major Singapore Stage 2",
+     "outcome": "Nemiga",
+     "event_slug": "cs2-100t-nemi1-2026-11-29",
+     "leader_usd": 2.75,
+     "reason": "below $1 minimum",
+     "price": 0.545,
+     "leader_price": 0.55
+    },
+    {
+     "ts": "2026-11-29T00:47:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: NIP vs MIBR (BO1) - PGL Major Singapore Stage 2",
+     "outcome": "NIP",
+     "event_slug": "cs2-nip-mibr-2026-11-29",
+     "leader_usd": 2.7,
+     "reason": "below $1 minimum",
+     "price": 0.535,
+     "leader_price": 0.54
+    },
+    {
      "ts": "2026-11-29T00:32:19+00:00",
      "kind": "buy",
      "title": "Patriots vs. Chargers",
@@ -10413,29 +10447,6 @@
      "reason": "out of cash",
      "price": 0.53,
      "leader_price": 0.506
-    },
-    {
-     "ts": "2026-11-27T14:47:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Suns (-1.5)",
-     "outcome": "Mavericks",
-     "event_slug": "nba-dal-phx-2026-11-27",
-     "leader_usd": 2082.72,
-     "stake": 3.47,
-     "price": 0.485,
-     "leader_price": 0.48,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-27T14:47:11+00:00",
-     "kind": "skip",
-     "title": "Spread: 76ers (-3.5)",
-     "outcome": "Pacers",
-     "event_slug": "nba-phi-ind-2026-11-27",
-     "leader_usd": 57.77,
-     "reason": "below $1 minimum",
-     "price": 0.535,
-     "leader_price": 0.53
     }
    ]
   },
@@ -10444,19 +10455,19 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 133.07,
-   "cash": 96.06,
-   "pnl": 33.07,
-   "pnl_after_kalshi_fees": 28.08,
+   "equity": 133.09,
+   "cash": 133.09,
+   "pnl": 33.09,
+   "pnl_after_kalshi_fees": 28.1,
    "return_pct": 33.1,
-   "realized": 14.63,
+   "realized": 33.1,
    "kalshi_fees": 4.99,
-   "settled": 18,
-   "won": 9,
+   "settled": 20,
+   "won": 11,
    "lost": 9,
    "sold_early": 0,
-   "open": 2,
-   "at_risk": 18.56,
+   "open": 0,
+   "at_risk": 0,
    "copied": 29,
    "skipped": 2,
    "max_drawdown_pct": 24.1,
@@ -12792,31 +12803,36 @@
     {
      "t": "2026-11-29T00:32:19+00:00",
      "equity": 133.07
-    }
-   ],
-   "positions": [
-    {
-     "title": "Vit\u00f3ria SC vs. CF Estrela da Amadora: O/U 2.5",
-     "outcome": "Under",
-     "event_slug": "por-gui-ama-2026-11-28-more-markets",
-     "cost": 8.05,
-     "shares": 16.67,
-     "avg": 0.483,
-     "mark": 0.9995,
-     "opened": "2026-11-28T19:22:03+00:00"
     },
     {
+     "t": "2026-11-29T00:47:12+00:00",
+     "equity": 133.09
+    }
+   ],
+   "positions": [],
+   "closed": [
+    {
+     "ts": "2026-11-29T00:47:12+00:00",
      "title": "Will Vit\u00f3ria SC win on 2026-11-28?",
      "outcome": "No",
      "event_slug": "por-gui-ama-2026-11-28",
      "cost": 10.51,
-     "shares": 20.36,
-     "avg": 0.516,
-     "mark": 0.9995,
-     "opened": "2026-11-28T19:26:42+00:00"
-    }
-   ],
-   "closed": [
+     "pnl": 9.85,
+     "kfee": 0.37,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-29T00:47:12+00:00",
+     "title": "Vit\u00f3ria SC vs. CF Estrela da Amadora: O/U 2.5",
+     "outcome": "Under",
+     "event_slug": "por-gui-ama-2026-11-28-more-markets",
+     "cost": 8.05,
+     "pnl": 8.62,
+     "kfee": 0.31,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-28T20:02:11+00:00",
      "title": "Will Chicago Fire FC win on 2026-11-28?",
@@ -15741,6 +15757,10 @@
     },
     {
      "t": "2026-11-29T00:32:19+00:00",
+     "equity": 108.91
+    },
+    {
+     "t": "2026-11-29T00:47:12+00:00",
      "equity": 108.91
     }
    ],

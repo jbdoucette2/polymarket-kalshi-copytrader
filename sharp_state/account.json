@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 87.6282,
+ "cash": 90.0319,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -55,23 +55,6 @@
    "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
    "leader_name": "ic4cream",
    "leader_shares": 1908.26,
-   "edge": 0.021,
-   "mark": 0.9995
-  },
-  "18206996271925929276164600749298914885471746258251352343122571918445382899084": {
-   "cond": "0x380b03e170812abc3d37234e6a2c09a0f39b0544b7db575a73302647e5bf66fe",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "Northern Colorado Bears vs. San Diego Toreros: O/U 147.5",
-   "slug": "cbb-ncol-sd-2026-11-28-total-147pt5",
-   "event_slug": "cbb-ncol-sd-2026-11-28",
-   "shares": 2.403669724770642,
-   "cost": 1.31,
-   "kfee": 0.05,
-   "opened": "2026-11-28T20:32:15+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 969.0,
    "edge": 0.021,
    "mark": 0.9995
   },
@@ -189,6 +172,17 @@
    "kfee": 0.05,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-11-29T00:47:15+00:00",
+   "title": "Northern Colorado Bears vs. San Diego Toreros: O/U 147.5",
+   "outcome": "Under",
+   "event_slug": "cbb-ncol-sd-2026-11-28",
+   "cost": 1.31,
+   "pnl": 1.09,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -3147,6 +3141,10 @@
   {
    "t": "2026-11-29T00:32:20+00:00",
    "equity": 111.32
+  },
+  {
+   "t": "2026-11-29T00:47:15+00:00",
+   "equity": 111.32
   }
  ],
  "kfees": 1.73,
@@ -3162,8 +3160,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795912227,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1795911737
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795912806,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1795912844
  },
  "day": {
   "2026-11-26": 5.36,
@@ -3183,9 +3181,9 @@
    "cost": 21.3
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
-   "n": 2,
-   "net": -5.49,
-   "cost": 5.31
+   "n": 3,
+   "net": -4.45,
+   "cost": 6.62
   }
  },
  "bench": [],
@@ -3765,6 +3763,12 @@
    ],
    "0x43975f6d3164790e33acf9461a2568922b7ba2bff836be87a44602e812ac6360": [
     0
+   ],
+   "0xf76bd3fbfe05227ad5b05fee355355cd7094d575a8ea2143e4f6ae58b4aa8fe7": [
+    1
+   ],
+   "0x2cfbc4f1ba6275c9b9f650c5fbe94f1b5454aa19fdf107925d49f7abe450b305": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -3920,6 +3924,12 @@
    ],
    "0x2f221bc4af4f0dd3ccc238f73e6f16694d6ffe05da12c1ed77d62fd91e63a316": [
     0
+   ],
+   "0xb4d2c0e334cf3ba0355d65f370c5ed9b880c9b5030458fce690e052d830670f7": [
+    0
+   ],
+   "0x6d71bf4bc9fa1cd6a089a0c188b5bc07be96f423876e2010d755989b1e2ae53a": [
+    1
    ]
   }
  }
