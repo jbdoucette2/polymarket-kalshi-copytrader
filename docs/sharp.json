@@ -17,7 +17,7 @@
  "open": 3,
  "at_risk": 16.4,
  "copied": 13,
- "skipped": 39,
+ "skipped": 40,
  "max_drawdown_pct": 7.5,
  "history": [
   {
@@ -2395,6 +2395,10 @@
   {
    "t": "2026-11-29T04:17:15+00:00",
    "equity": 111.41
+  },
+  {
+   "t": "2026-11-29T04:32:16+00:00",
+   "equity": 111.41
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2588,6 +2592,18 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-29T04:32:16+00:00",
+   "kind": "skip",
+   "title": "Spread: East Tennessee State Buccaneers (-13.5)",
+   "outcome": "Morehead State Eagles",
+   "event_slug": "",
+   "leader_usd": 1034.8,
+   "reason": "market didn't react",
+   "price": 0.515,
+   "leader_price": 0.518,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-11-29T01:47:14+00:00",
    "kind": "skip",
@@ -3239,6 +3255,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T04:17:15+00:00",
+ "updated": "2026-11-29T04:32:17+00:00",
  "start": 100.0
 }

@@ -823,6 +823,18 @@
    "price": 0.505,
    "leader_price": 0.56,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-11-29T04:32:16+00:00",
+   "kind": "skip",
+   "title": "Spread: East Tennessee State Buccaneers (-13.5)",
+   "outcome": "Morehead State Eagles",
+   "event_slug": "",
+   "leader_usd": 1034.8,
+   "reason": "market didn't react",
+   "price": 0.515,
+   "leader_price": 0.518,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -3201,11 +3213,15 @@
   {
    "t": "2026-11-29T04:17:15+00:00",
    "equity": 111.41
+  },
+  {
+   "t": "2026-11-29T04:32:16+00:00",
+   "equity": 111.41
   }
  ],
  "kfees": 1.73,
  "copied": 13,
- "skipped": 39,
+ "skipped": 40,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -3216,8 +3232,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795924577,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1795923960
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1795925862,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1795926444
  },
  "day": {
   "2026-11-26": 5.36,
@@ -3865,7 +3881,8 @@
     0
    ],
    "0xf4f5fa80986a4d35a86074afde691fca53e19780b7625b460e9f154e492c0cbd": [
-    0
+    0,
+    1
    ],
    "0x03aac87c501478dedeb39ffec779422f13c27c94686181f2fcabcbe1f7f419f7": [
     0
@@ -3893,6 +3910,9 @@
    ],
    "0xc705ba8fa8f113815ad61164e8fd23b8ce7db7ab4285b223d8e0919f0ac51f86": [
     0
+   ],
+   "0x0a32cb06bc4c418e2db0efcd5aa167111af38e365fe9b70bbba32d5c363d7d8f": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -4067,6 +4087,9 @@
    ],
    "0x25c6ac0abd7a47146cacd0441f1ff7d58f297af20f19cec7008473f9e3628758": [
     1
+   ],
+   "0x6cfa53a6eed321b4f6443b6671225e4daea03df096434f9351b29dc3e5d1b302": [
+    999
    ]
   }
  }

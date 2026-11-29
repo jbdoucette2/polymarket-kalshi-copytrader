@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:17:14+00:00",
+ "updated": "2026-11-29T04:32:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2417,6 +2417,10 @@
     {
      "t": "2026-11-29T04:17:13+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T04:32:13+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3286,10 +3290,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 74.03,
+   "equity": 74.02,
    "cash": 11.04,
-   "pnl": -25.97,
-   "pnl_after_kalshi_fees": -30.26,
+   "pnl": -25.98,
+   "pnl_after_kalshi_fees": -30.27,
    "return_pct": -26.0,
    "realized": -36.41,
    "kalshi_fees": 4.29,
@@ -5694,6 +5698,10 @@
     {
      "t": "2026-11-29T04:17:13+00:00",
      "equity": 74.03
+    },
+    {
+     "t": "2026-11-29T04:32:13+00:00",
+     "equity": 74.02
     }
    ],
    "positions": [
@@ -5714,7 +5722,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.906,
+     "mark": 0.9065,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5744,7 +5752,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.893,
+     "mark": 0.8865,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6749,20 +6757,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 60.23,
-   "cash": 39.44,
-   "pnl": -39.77,
-   "pnl_after_kalshi_fees": -54.63,
-   "return_pct": -39.8,
+   "equity": 57.75,
+   "cash": 35.91,
+   "pnl": -42.25,
+   "pnl_after_kalshi_fees": -57.23,
+   "return_pct": -42.2,
    "realized": -41.27,
-   "kalshi_fees": 14.86,
+   "kalshi_fees": 14.98,
    "settled": 115,
    "won": 61,
    "lost": 54,
    "sold_early": 0,
-   "open": 6,
-   "at_risk": 19.31,
-   "copied": 136,
+   "open": 7,
+   "at_risk": 22.84,
+   "copied": 137,
    "skipped": 124,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -9157,6 +9165,10 @@
     {
      "t": "2026-11-29T04:17:13+00:00",
      "equity": 60.23
+    },
+    {
+     "t": "2026-11-29T04:32:13+00:00",
+     "equity": 57.75
     }
    ],
    "positions": [
@@ -9217,8 +9229,18 @@
      "cost": 3.95,
      "shares": 7.38,
      "avg": 0.535,
-     "mark": 0.4,
+     "mark": 0.065,
      "opened": "2026-11-29T01:46:30+00:00"
+    },
+    {
+     "title": "Spread: East Tennessee State Buccaneers (-13.5)",
+     "outcome": "Morehead State Eagles",
+     "event_slug": "",
+     "cost": 3.53,
+     "shares": 6.72,
+     "avg": 0.525,
+     "mark": null,
+     "opened": "2026-11-29T04:27:24+00:00"
     }
    ],
    "closed": [
@@ -9884,6 +9906,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T04:32:13+00:00",
+     "kind": "buy",
+     "title": "Spread: East Tennessee State Buccaneers (-13.5)",
+     "outcome": "Morehead State Eagles",
+     "event_slug": "",
+     "leader_usd": 1034.8,
+     "stake": 3.53,
+     "price": 0.525,
+     "leader_price": 0.518,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T04:02:12+00:00",
      "kind": "skip",
@@ -10555,17 +10589,6 @@
      "reason": "out of cash",
      "price": 0.545,
      "leader_price": 0.55
-    },
-    {
-     "ts": "2026-11-27T18:47:12+00:00",
-     "kind": "skip",
-     "title": "Warriors vs. Trail Blazers: O/U 217.5",
-     "outcome": "Over",
-     "event_slug": "nba-gsw-por-2026-11-27",
-     "leader_usd": 100.0,
-     "reason": "out of cash",
-     "price": 0.495,
-     "leader_price": 0.5
     }
    ]
   },
@@ -12981,6 +13004,10 @@
     },
     {
      "t": "2026-11-29T04:17:13+00:00",
+     "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T04:32:13+00:00",
      "equity": 133.09
     }
    ],
@@ -15992,6 +16019,10 @@
     },
     {
      "t": "2026-11-29T04:17:13+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T04:32:13+00:00",
      "equity": 109.02
     }
    ],
