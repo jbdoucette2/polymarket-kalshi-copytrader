@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:02:22+00:00",
+ "updated": "2026-11-29T23:17:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 69.73,
+   "equity": 70.86,
    "cash": 67.81,
-   "pnl": -30.27,
-   "pnl_after_kalshi_fees": -35.33,
-   "return_pct": -30.3,
+   "pnl": -29.14,
+   "pnl_after_kalshi_fees": -34.2,
+   "return_pct": -29.1,
    "realized": -25.8,
    "kalshi_fees": 5.06,
    "settled": 30,
@@ -2717,6 +2717,10 @@
     {
      "t": "2026-11-29T23:02:21+00:00",
      "equity": 69.73
+    },
+    {
+     "t": "2026-11-29T23:17:12+00:00",
+     "equity": 70.86
     }
    ],
    "positions": [
@@ -2727,7 +2731,7 @@
      "cost": 1.96,
      "shares": 3.96,
      "avg": 0.495,
-     "mark": 0.095,
+     "mark": 0.075,
      "opened": "2026-11-29T20:28:41+00:00"
     },
     {
@@ -2737,7 +2741,7 @@
      "cost": 4.42,
      "shares": 12.11,
      "avg": 0.365,
-     "mark": 0.127,
+     "mark": 0.2275,
      "opened": "2026-11-29T21:10:16+00:00"
     }
    ],
@@ -3774,10 +3778,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.63,
+   "equity": 77.56,
    "cash": -0.0,
-   "pnl": -22.37,
-   "pnl_after_kalshi_fees": -26.71,
+   "pnl": -22.44,
+   "pnl_after_kalshi_fees": -26.78,
    "return_pct": -22.4,
    "realized": -36.41,
    "kalshi_fees": 4.34,
@@ -6482,6 +6486,10 @@
     {
      "t": "2026-11-29T23:02:21+00:00",
      "equity": 77.63
+    },
+    {
+     "t": "2026-11-29T23:17:12+00:00",
+     "equity": 77.56
     }
    ],
    "positions": [
@@ -6532,7 +6540,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.9965,
+     "mark": 0.9935,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6542,7 +6550,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.929,
+     "mark": 0.9185,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7559,19 +7567,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 49.41,
-   "cash": 13.84,
-   "pnl": -50.59,
-   "pnl_after_kalshi_fees": -66.47,
-   "return_pct": -50.6,
-   "realized": -48.48,
+   "equity": 48.25,
+   "cash": 16.39,
+   "pnl": -51.75,
+   "pnl_after_kalshi_fees": -67.63,
+   "return_pct": -51.8,
+   "realized": -51.39,
    "kalshi_fees": 15.88,
-   "settled": 119,
-   "won": 62,
-   "lost": 57,
+   "settled": 121,
+   "won": 63,
+   "lost": 58,
    "sold_early": 0,
-   "open": 12,
-   "at_risk": 37.7,
+   "open": 10,
+   "at_risk": 32.25,
    "copied": 146,
    "skipped": 127,
    "max_drawdown_pct": 73.4,
@@ -10267,19 +10275,13 @@
     {
      "t": "2026-11-29T23:02:21+00:00",
      "equity": 49.41
+    },
+    {
+     "t": "2026-11-29T23:17:12+00:00",
+     "equity": 48.25
     }
    ],
    "positions": [
-    {
-     "title": "Will Coritiba FBC win on 2026-11-29?",
-     "outcome": "No",
-     "event_slug": "bra-cor-fla-2026-11-29",
-     "cost": 2.01,
-     "shares": 2.54,
-     "avg": 0.79,
-     "mark": 0.9995,
-     "opened": "2026-11-27T00:20:39+00:00"
-    },
     {
      "title": "Spread: Browns (-3.5)",
      "outcome": "Browns",
@@ -10297,7 +10299,7 @@
      "cost": 3.66,
      "shares": 5.86,
      "avg": 0.625,
-     "mark": 0.9835,
+     "mark": 0.994,
      "opened": "2026-11-29T00:18:38+00:00"
     },
     {
@@ -10337,7 +10339,7 @@
      "cost": 3.12,
      "shares": 4.19,
      "avg": 0.745,
-     "mark": 0.925,
+     "mark": 0.865,
      "opened": "2026-11-29T15:41:47+00:00"
     },
     {
@@ -10351,23 +10353,13 @@
      "opened": "2026-11-29T18:15:19+00:00"
     },
     {
-     "title": "Will CR Flamengo win on 2026-11-29?",
-     "outcome": "Yes",
-     "event_slug": "bra-cor-fla-2026-11-29",
-     "cost": 3.44,
-     "shares": 6.31,
-     "avg": 0.545,
-     "mark": 0.0005,
-     "opened": "2026-11-29T18:47:19+00:00"
-    },
-    {
      "title": "Spread: Cavaliers (-1.5)",
      "outcome": "Cavaliers",
      "event_slug": "nba-mia-cle-2026-11-29",
      "cost": 3.44,
      "shares": 7.4,
      "avg": 0.465,
-     "mark": 0.175,
+     "mark": 0.0005,
      "opened": "2026-11-29T20:39:13+00:00"
     },
     {
@@ -10377,7 +10369,7 @@
      "cost": 1.49,
      "shares": 2.95,
      "avg": 0.505,
-     "mark": 0.505,
+     "mark": 0.445,
      "opened": "2026-11-29T22:25:07+00:00"
     },
     {
@@ -10387,11 +10379,33 @@
      "cost": 3.09,
      "shares": 6.24,
      "avg": 0.495,
-     "mark": 0.485,
+     "mark": 0.565,
      "opened": "2026-11-29T22:46:42+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T23:17:12+00:00",
+     "title": "Will CR Flamengo win on 2026-11-29?",
+     "outcome": "Yes",
+     "event_slug": "bra-cor-fla-2026-11-29",
+     "cost": 3.44,
+     "pnl": -3.44,
+     "kfee": 0.11,
+     "how": "lost",
+     "exit_price": 0.0
+    },
+    {
+     "ts": "2026-11-29T23:17:12+00:00",
+     "title": "Will Coritiba FBC win on 2026-11-29?",
+     "outcome": "No",
+     "event_slug": "bra-cor-fla-2026-11-29",
+     "cost": 2.01,
+     "pnl": 0.53,
+     "kfee": 0.03,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-29T22:17:15+00:00",
      "title": "Olympique Lyonnais vs. AS Monaco FC: O/U 3.5",
@@ -11027,28 +11041,6 @@
      "cost": 1.65,
      "pnl": 1.49,
      "kfee": 0.06,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-26T02:02:13+00:00",
-     "title": "Spread: UC Riverside Highlanders (-3.5)",
-     "outcome": "Portland State Vikings",
-     "event_slug": "cbb-portst-ucrvs-2026-11-25",
-     "cost": 3.09,
-     "pnl": 2.63,
-     "kfee": 0.1,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-25T23:02:12+00:00",
-     "title": "Saint Peter's Peacocks vs. Columbia Lions: O/U 125.5",
-     "outcome": "Under",
-     "event_slug": "cbb-stpete-colmb-2026-11-25",
-     "cost": 3.65,
-     "pnl": 3.3,
-     "kfee": 0.13,
      "how": "won",
      "exit_price": 1.0
     }
@@ -11752,19 +11744,19 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 185.57,
-   "cash": 74.8,
-   "pnl": 85.57,
-   "pnl_after_kalshi_fees": 78.45,
+   "equity": 185.62,
+   "cash": 177.93,
+   "pnl": 85.62,
+   "pnl_after_kalshi_fees": 78.5,
    "return_pct": 85.6,
-   "realized": 33.1,
+   "realized": 88.86,
    "kalshi_fees": 7.12,
-   "settled": 20,
-   "won": 11,
+   "settled": 22,
+   "won": 13,
    "lost": 9,
    "sold_early": 0,
-   "open": 4,
-   "at_risk": 58.29,
+   "open": 2,
+   "at_risk": 10.92,
    "copied": 38,
    "skipped": 2,
    "max_drawdown_pct": 24.1,
@@ -14460,29 +14452,13 @@
     {
      "t": "2026-11-29T23:02:21+00:00",
      "equity": 185.57
+    },
+    {
+     "t": "2026-11-29T23:17:12+00:00",
+     "equity": 185.62
     }
    ],
    "positions": [
-    {
-     "title": "Will CR Flamengo win on 2026-11-29?",
-     "outcome": "No",
-     "event_slug": "bra-cor-fla-2026-11-29",
-     "cost": 21.06,
-     "shares": 43.56,
-     "avg": 0.483,
-     "mark": 0.9995,
-     "opened": "2026-11-29T18:06:19+00:00"
-    },
-    {
-     "title": "Will Santos FC win on 2026-11-29?",
-     "outcome": "Yes",
-     "event_slug": "bra-vit-san-2026-11-29",
-     "cost": 26.31,
-     "shares": 59.57,
-     "avg": 0.442,
-     "mark": 0.9995,
-     "opened": "2026-11-29T18:07:04+00:00"
-    },
     {
      "title": "CD Concepci\u00f3n vs. CF Universidad de Chile: O/U 2.5",
      "outcome": "Under",
@@ -14505,6 +14481,28 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T23:17:12+00:00",
+     "title": "Will Santos FC win on 2026-11-29?",
+     "outcome": "Yes",
+     "event_slug": "bra-vit-san-2026-11-29",
+     "cost": 26.31,
+     "pnl": 33.26,
+     "kfee": 1.05,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-29T23:17:12+00:00",
+     "title": "Will CR Flamengo win on 2026-11-29?",
+     "outcome": "No",
+     "event_slug": "bra-cor-fla-2026-11-29",
+     "cost": 21.06,
+     "pnl": 22.5,
+     "kfee": 0.77,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-29T00:47:12+00:00",
      "title": "Will Vit\u00f3ria SC win on 2026-11-28?",
@@ -15212,20 +15210,20 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 109.02,
-   "cash": 109.02,
-   "pnl": 9.02,
-   "pnl_after_kalshi_fees": 7.85,
-   "return_pct": 9.0,
+   "equity": 105.81,
+   "cash": 102.48,
+   "pnl": 5.81,
+   "pnl_after_kalshi_fees": 4.51,
+   "return_pct": 5.8,
    "realized": 9.01,
-   "kalshi_fees": 1.17,
+   "kalshi_fees": 1.3,
    "settled": 19,
    "won": 18,
    "lost": 1,
    "sold_early": 0,
-   "open": 0,
-   "at_risk": 0,
-   "copied": 19,
+   "open": 1,
+   "at_risk": 6.54,
+   "copied": 20,
    "skipped": 55,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
@@ -17920,9 +17918,24 @@
     {
      "t": "2026-11-29T23:02:21+00:00",
      "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T23:17:12+00:00",
+     "equity": 105.81
     }
    ],
-   "positions": [],
+   "positions": [
+    {
+     "title": "Luka Don\u010di\u0107: Points O/U 34.5",
+     "outcome": "Yes",
+     "event_slug": "nba-lal-mem-2026-11-29",
+     "cost": 6.54,
+     "shares": 9.02,
+     "avg": 0.725,
+     "mark": 0.37,
+     "opened": "2026-11-29T23:16:21+00:00"
+    }
+   ],
    "closed": [
     {
      "ts": "2026-11-29T02:32:13+00:00",
@@ -18135,6 +18148,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T23:17:12+00:00",
+     "kind": "buy",
+     "title": "Luka Don\u010di\u0107: Points O/U 34.5",
+     "outcome": "Yes",
+     "event_slug": "nba-lal-mem-2026-11-29",
+     "leader_usd": 317.61,
+     "stake": 6.54,
+     "price": 0.725,
+     "leader_price": 0.92,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T23:02:21+00:00",
      "kind": "skip",
@@ -18798,18 +18823,6 @@
      "price": 0.905,
      "leader_price": 0.96,
      "mult": 0.55
-    },
-    {
-     "ts": "2026-11-22T02:38:04+00:00",
-     "kind": "buy",
-     "title": "Stephon Castle: Points O/U 9.5",
-     "outcome": "Yes",
-     "event_slug": "nba-nop-sas-2026-11-21",
-     "leader_usd": 19.0,
-     "stake": 2.33,
-     "price": 0.985,
-     "leader_price": 0.95,
-     "mult": 0.78
     }
    ]
   }
