@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:17:20+00:00",
+ "updated": "2026-11-29T21:32:17+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,22 +9,22 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.73,
+   "equity": 71.97,
    "cash": 62.17,
-   "pnl": -26.27,
-   "pnl_after_kalshi_fees": -31.33,
-   "return_pct": -26.3,
-   "realized": -26.3,
+   "pnl": -28.03,
+   "pnl_after_kalshi_fees": -33.09,
+   "return_pct": -28.0,
+   "realized": -28.76,
    "kalshi_fees": 5.06,
-   "settled": 28,
+   "settled": 29,
    "won": 12,
-   "lost": 16,
+   "lost": 17,
    "sold_early": 0,
-   "open": 4,
-   "at_risk": 11.52,
+   "open": 3,
+   "at_risk": 9.06,
    "copied": 35,
    "skipped": 27,
-   "max_drawdown_pct": 31.2,
+   "max_drawdown_pct": 32.7,
    "focus": "NFL, NBA",
    "risk": "High",
    "rivo": {
@@ -2689,19 +2689,13 @@
     {
      "t": "2026-11-29T21:17:18+00:00",
      "equity": 73.73
+    },
+    {
+     "t": "2026-11-29T21:32:13+00:00",
+     "equity": 71.97
     }
    ],
    "positions": [
-    {
-     "title": "Spread: Giants (-3.5)",
-     "outcome": "Colts",
-     "event_slug": "nfl-nyg-ind-2026-11-29",
-     "cost": 2.46,
-     "shares": 4.87,
-     "avg": 0.505,
-     "mark": 0.0005,
-     "opened": "2026-11-29T17:33:47+00:00"
-    },
     {
      "title": "Jets vs. Dolphins: O/U 38.5",
      "outcome": "Under",
@@ -2709,7 +2703,7 @@
      "cost": 2.68,
      "shares": 5.64,
      "avg": 0.475,
-     "mark": 0.9385,
+     "mark": 0.9995,
      "opened": "2026-11-29T17:38:04+00:00"
     },
     {
@@ -2719,7 +2713,7 @@
      "cost": 1.96,
      "shares": 3.96,
      "avg": 0.495,
-     "mark": 0.495,
+     "mark": 0.545,
      "opened": "2026-11-29T20:28:41+00:00"
     },
     {
@@ -2729,11 +2723,22 @@
      "cost": 4.42,
      "shares": 12.11,
      "avg": 0.365,
-     "mark": 0.355,
+     "mark": 0.165,
      "opened": "2026-11-29T21:10:16+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T21:32:13+00:00",
+     "title": "Spread: Giants (-3.5)",
+     "outcome": "Colts",
+     "event_slug": "nfl-nyg-ind-2026-11-29",
+     "cost": 2.46,
+     "pnl": -2.46,
+     "kfee": 0.09,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-27T23:17:11+00:00",
      "title": "Spread: Broncos (-4.5)",
@@ -3744,10 +3749,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.46,
+   "equity": 77.51,
    "cash": -0.0,
-   "pnl": -22.54,
-   "pnl_after_kalshi_fees": -26.88,
+   "pnl": -22.49,
+   "pnl_after_kalshi_fees": -26.83,
    "return_pct": -22.5,
    "realized": -36.41,
    "kalshi_fees": 4.34,
@@ -6424,6 +6429,10 @@
     {
      "t": "2026-11-29T21:17:18+00:00",
      "equity": 77.46
+    },
+    {
+     "t": "2026-11-29T21:32:13+00:00",
+     "equity": 77.51
     }
    ],
    "positions": [
@@ -6454,7 +6463,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.0015,
+     "mark": 0.0005,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -6464,7 +6473,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.9985,
+     "mark": 0.9995,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -6474,7 +6483,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.9875,
+     "mark": 0.9925,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6484,7 +6493,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.923,
+     "mark": 0.9265,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7503,11 +7512,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 51.92,
+   "equity": 50.18,
    "cash": 18.42,
-   "pnl": -48.08,
-   "pnl_after_kalshi_fees": -63.79,
-   "return_pct": -48.1,
+   "pnl": -49.82,
+   "pnl_after_kalshi_fees": -65.53,
+   "return_pct": -49.8,
    "realized": -42.74,
    "kalshi_fees": 15.71,
    "settled": 117,
@@ -10183,6 +10192,10 @@
     {
      "t": "2026-11-29T21:17:18+00:00",
      "equity": 51.92
+    },
+    {
+     "t": "2026-11-29T21:32:13+00:00",
+     "equity": 50.18
     }
    ],
    "positions": [
@@ -10193,7 +10206,7 @@
      "cost": 2.8,
      "shares": 5.89,
      "avg": 0.475,
-     "mark": 0.063,
+     "mark": 0.0005,
      "opened": "2026-11-24T22:37:38+00:00"
     },
     {
@@ -10223,7 +10236,7 @@
      "cost": 3.66,
      "shares": 5.86,
      "avg": 0.625,
-     "mark": 0.635,
+     "mark": 0.485,
      "opened": "2026-11-29T00:18:38+00:00"
     },
     {
@@ -10253,7 +10266,7 @@
      "cost": 3.44,
      "shares": 6.43,
      "avg": 0.535,
-     "mark": 0.525,
+     "mark": 0.545,
      "opened": "2026-11-29T14:19:08+00:00"
     },
     {
@@ -10263,7 +10276,7 @@
      "cost": 3.12,
      "shares": 4.19,
      "avg": 0.745,
-     "mark": 0.725,
+     "mark": 0.735,
      "opened": "2026-11-29T15:41:47+00:00"
     },
     {
@@ -10293,7 +10306,7 @@
      "cost": 2.94,
      "shares": 4.94,
      "avg": 0.595,
-     "mark": 0.855,
+     "mark": 0.7,
      "opened": "2026-11-29T19:44:10+00:00"
     },
     {
@@ -10303,7 +10316,7 @@
      "cost": 3.44,
      "shares": 7.4,
      "avg": 0.465,
-     "mark": 0.29,
+     "mark": 0.305,
      "opened": "2026-11-29T20:39:13+00:00"
     }
    ],
@@ -11667,11 +11680,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 188.87,
+   "equity": 186.2,
    "cash": 82.37,
-   "pnl": 88.87,
-   "pnl_after_kalshi_fees": 81.94,
-   "return_pct": 88.9,
+   "pnl": 86.2,
+   "pnl_after_kalshi_fees": 79.27,
+   "return_pct": 86.2,
    "realized": 33.1,
    "kalshi_fees": 6.93,
    "settled": 20,
@@ -14347,6 +14360,10 @@
     {
      "t": "2026-11-29T21:17:18+00:00",
      "equity": 188.87
+    },
+    {
+     "t": "2026-11-29T21:32:13+00:00",
+     "equity": 186.2
     }
    ],
    "positions": [
@@ -14377,7 +14394,7 @@
      "cost": 3.35,
      "shares": 6.5,
      "avg": 0.515,
-     "mark": 0.525,
+     "mark": 0.115,
      "opened": "2026-11-29T20:08:53+00:00"
     }
    ],
@@ -17756,6 +17773,10 @@
     },
     {
      "t": "2026-11-29T21:17:18+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T21:32:13+00:00",
      "equity": 109.02
     }
    ],
