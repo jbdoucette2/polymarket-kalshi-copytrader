@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:17:13+00:00",
+ "updated": "2026-11-29T07:32:25+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2465,6 +2465,10 @@
     {
      "t": "2026-11-29T07:17:11+00:00",
      "equity": 73.69
+    },
+    {
+     "t": "2026-11-29T07:32:24+00:00",
+     "equity": 73.69
     }
    ],
    "positions": [],
@@ -3334,11 +3338,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 74.36,
+   "equity": 74.68,
    "cash": 11.04,
-   "pnl": -25.64,
-   "pnl_after_kalshi_fees": -29.93,
-   "return_pct": -25.6,
+   "pnl": -25.32,
+   "pnl_after_kalshi_fees": -29.61,
+   "return_pct": -25.3,
    "realized": -36.41,
    "kalshi_fees": 4.29,
    "settled": 26,
@@ -3348,7 +3352,7 @@
    "open": 5,
    "at_risk": 52.55,
    "copied": 45,
-   "skipped": 41,
+   "skipped": 44,
    "max_drawdown_pct": 41.7,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -5790,6 +5794,10 @@
     {
      "t": "2026-11-29T07:17:11+00:00",
      "equity": 74.36
+    },
+    {
+     "t": "2026-11-29T07:32:24+00:00",
+     "equity": 74.68
     }
    ],
    "positions": [
@@ -5800,7 +5808,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.915,
+     "mark": 0.925,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -5810,7 +5818,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.9145,
+     "mark": 0.9155,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -5840,7 +5848,7 @@
      "cost": 4.1,
      "shares": 4.66,
      "avg": 0.879,
-     "mark": 0.909,
+     "mark": 0.9085,
      "opened": "2026-11-27T22:48:31+00:00"
     }
    ],
@@ -6144,6 +6152,39 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T07:32:24+00:00",
+     "kind": "skip",
+     "title": "Will Greens win the third-most seats in the next Victorian state election?",
+     "outcome": "Yes",
+     "event_slug": "victoria-parliamentary-election-3rd-place",
+     "leader_usd": 307.43,
+     "reason": "below $1 minimum",
+     "price": 0.11,
+     "leader_price": 0.089
+    },
+    {
+     "ts": "2026-11-29T07:32:24+00:00",
+     "kind": "skip",
+     "title": "Will Labor win the third-most seats in the next Victorian state election?",
+     "outcome": "No",
+     "event_slug": "victoria-parliamentary-election-3rd-place",
+     "leader_usd": 39.71,
+     "reason": "below $1 minimum",
+     "price": 0.112,
+     "leader_price": 0.1
+    },
+    {
+     "ts": "2026-11-29T07:32:24+00:00",
+     "kind": "skip",
+     "title": "Will Labor win the second-most seats in the next Victorian state election?",
+     "outcome": "Yes",
+     "event_slug": "victoria-parliamentary-election-2nd-place",
+     "leader_usd": 211.63,
+     "reason": "below $1 minimum",
+     "price": 0.084,
+     "leader_price": 0.086
+    },
     {
      "ts": "2026-11-28T22:02:12+00:00",
      "kind": "skip",
@@ -6800,42 +6841,6 @@
      "stake": 6.92,
      "price": 0.425,
      "leader_price": 0.41,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-22T15:21:07+00:00",
-     "kind": "buy",
-     "title": "Titans vs. Cowboys: O/U 50.5",
-     "outcome": "Over",
-     "event_slug": "nfl-ten-dal-2026-11-22",
-     "leader_usd": 1198.62,
-     "stake": 3.25,
-     "price": 0.655,
-     "leader_price": 0.64,
-     "mult": 0.94
-    },
-    {
-     "ts": "2026-11-22T15:21:07+00:00",
-     "kind": "buy",
-     "title": "Spread: Jaguars (-6.5)",
-     "outcome": "Jaguars",
-     "event_slug": "nfl-jax-nyg-2026-11-22",
-     "leader_usd": 526.87,
-     "stake": 1.43,
-     "price": 0.475,
-     "leader_price": 0.46,
-     "mult": 0.41
-    },
-    {
-     "ts": "2026-11-22T14:20:22+00:00",
-     "kind": "buy",
-     "title": "Spread: Jaguars (-1.5)",
-     "outcome": "Jaguars",
-     "event_slug": "nfl-jax-nyg-2026-11-22",
-     "leader_usd": 10050.0,
-     "stake": 6.92,
-     "price": 0.675,
-     "leader_price": 0.67,
      "mult": 2.0
     }
    ]
@@ -9300,6 +9305,10 @@
     },
     {
      "t": "2026-11-29T07:17:11+00:00",
+     "equity": 57.33
+    },
+    {
+     "t": "2026-11-29T07:32:24+00:00",
      "equity": 57.33
     }
    ],
@@ -13165,6 +13174,10 @@
     {
      "t": "2026-11-29T07:17:11+00:00",
      "equity": 133.09
+    },
+    {
+     "t": "2026-11-29T07:32:24+00:00",
+     "equity": 133.09
     }
    ],
    "positions": [],
@@ -16223,6 +16236,10 @@
     },
     {
      "t": "2026-11-29T07:17:11+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T07:32:24+00:00",
      "equity": 109.02
     }
    ],
