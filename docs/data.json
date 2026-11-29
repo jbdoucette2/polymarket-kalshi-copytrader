@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:32:13+00:00",
+ "updated": "2026-11-29T20:47:18+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,20 +9,20 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.23,
-   "cash": 68.55,
-   "pnl": -22.77,
-   "pnl_after_kalshi_fees": -27.56,
-   "return_pct": -22.8,
+   "equity": 74.4,
+   "cash": 66.59,
+   "pnl": -25.6,
+   "pnl_after_kalshi_fees": -30.46,
+   "return_pct": -25.6,
    "realized": -26.3,
-   "kalshi_fees": 4.79,
+   "kalshi_fees": 4.86,
    "settled": 28,
    "won": 12,
    "lost": 16,
    "sold_early": 0,
-   "open": 2,
-   "at_risk": 5.14,
-   "copied": 33,
+   "open": 3,
+   "at_risk": 7.1,
+   "copied": 34,
    "skipped": 26,
    "max_drawdown_pct": 31.2,
    "focus": "NFL, NBA",
@@ -2677,6 +2677,10 @@
     {
      "t": "2026-11-29T20:32:12+00:00",
      "equity": 77.23
+    },
+    {
+     "t": "2026-11-29T20:47:15+00:00",
+     "equity": 74.4
     }
    ],
    "positions": [
@@ -2687,7 +2691,7 @@
      "cost": 2.46,
      "shares": 4.87,
      "avg": 0.505,
-     "mark": 0.895,
+     "mark": 0.375,
      "opened": "2026-11-29T17:33:47+00:00"
     },
     {
@@ -2697,8 +2701,18 @@
      "cost": 2.68,
      "shares": 5.64,
      "avg": 0.475,
-     "mark": 0.765,
+     "mark": 0.72,
      "opened": "2026-11-29T17:38:04+00:00"
+    },
+    {
+     "title": "Seahawks vs. 49ers",
+     "outcome": "49ers",
+     "event_slug": "nfl-sea-sf-2026-11-29",
+     "cost": 1.96,
+     "shares": 3.96,
+     "avg": 0.495,
+     "mark": 0.485,
+     "opened": "2026-11-29T20:28:41+00:00"
     }
    ],
    "closed": [
@@ -3012,6 +3026,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T20:47:15+00:00",
+     "kind": "buy",
+     "title": "Seahawks vs. 49ers",
+     "outcome": "49ers",
+     "event_slug": "nfl-sea-sf-2026-11-29",
+     "leader_usd": 14560.16,
+     "stake": 1.96,
+     "price": 0.495,
+     "leader_price": 0.48,
+     "mult": 0.88
+    },
     {
      "ts": "2026-11-29T20:02:14+00:00",
      "kind": "skip",
@@ -3701,11 +3727,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.27,
+   "equity": 77.44,
    "cash": -0.0,
-   "pnl": -22.73,
-   "pnl_after_kalshi_fees": -27.07,
-   "return_pct": -22.7,
+   "pnl": -22.56,
+   "pnl_after_kalshi_fees": -26.9,
+   "return_pct": -22.6,
    "realized": -36.41,
    "kalshi_fees": 4.34,
    "settled": 26,
@@ -3715,7 +3741,7 @@
    "open": 8,
    "at_risk": 63.59,
    "copied": 49,
-   "skipped": 49,
+   "skipped": 51,
    "max_drawdown_pct": 42.1,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -6369,6 +6395,10 @@
     {
      "t": "2026-11-29T20:32:12+00:00",
      "equity": 77.27
+    },
+    {
+     "t": "2026-11-29T20:47:15+00:00",
+     "equity": 77.44
     }
    ],
    "positions": [
@@ -6379,7 +6409,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.986,
+     "mark": 0.9855,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -6389,7 +6419,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.982,
+     "mark": 0.983,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6419,7 +6449,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.963,
+     "mark": 0.9795,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6429,7 +6459,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9295,
+     "mark": 0.932,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6439,7 +6469,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.9785,
+     "mark": 0.978,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -6753,6 +6783,28 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T20:47:15+00:00",
+     "kind": "skip",
+     "title": "Will Pedro S\u00e1nchez receive the first mandate to form a government after the 2026 Spanish election?",
+     "outcome": "No",
+     "event_slug": "who-will-receive-the-first-mandate-to-form-spains-next-government",
+     "leader_usd": 400.71,
+     "reason": "out of cash",
+     "price": 0.98,
+     "leader_price": 0.97
+    },
+    {
+     "ts": "2026-11-29T20:47:15+00:00",
+     "kind": "skip",
+     "title": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o receive the first mandate to form a government after the 2026 Spanish election?",
+     "outcome": "Yes",
+     "event_slug": "who-will-receive-the-first-mandate-to-form-spains-next-government",
+     "leader_usd": 595.92,
+     "reason": "out of cash",
+     "price": 0.972,
+     "leader_price": 0.97
+    },
     {
      "ts": "2026-11-29T20:32:12+00:00",
      "kind": "buy",
@@ -7419,28 +7471,6 @@
      "price": 0.988,
      "leader_price": 0.972,
      "mult": 2.0
-    },
-    {
-     "ts": "2026-11-23T09:21:32+00:00",
-     "kind": "skip",
-     "title": "Will National Party win the most seats in the New Zealand House of Representatives in the 2026 New Zealand legislative election?",
-     "outcome": "Yes",
-     "event_slug": "new-zealand-legislative-election-winner",
-     "leader_usd": 1710.82,
-     "reason": "too late: outcome already decided",
-     "price": 0.994,
-     "leader_price": 0.993
-    },
-    {
-     "ts": "2026-11-23T09:21:32+00:00",
-     "kind": "skip",
-     "title": "Will Labour Party win the most seats in the New Zealand House of Representatives in the 2026 New Zealand legislative election?",
-     "outcome": "No",
-     "event_slug": "new-zealand-legislative-election-winner",
-     "leader_usd": 26243.44,
-     "reason": "too late: outcome already decided",
-     "price": 0.994,
-     "leader_price": 0.994
     }
    ]
   },
@@ -7449,20 +7479,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 58.68,
-   "cash": 21.86,
-   "pnl": -41.32,
-   "pnl_after_kalshi_fees": -56.9,
-   "return_pct": -41.3,
+   "equity": 55.63,
+   "cash": 18.42,
+   "pnl": -44.37,
+   "pnl_after_kalshi_fees": -60.08,
+   "return_pct": -44.4,
    "realized": -42.74,
-   "kalshi_fees": 15.58,
+   "kalshi_fees": 15.71,
    "settled": 117,
    "won": 62,
    "lost": 55,
    "sold_early": 0,
-   "open": 11,
-   "at_risk": 35.42,
-   "copied": 143,
+   "open": 12,
+   "at_risk": 38.86,
+   "copied": 144,
    "skipped": 127,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -10117,6 +10147,10 @@
     {
      "t": "2026-11-29T20:32:12+00:00",
      "equity": 58.68
+    },
+    {
+     "t": "2026-11-29T20:47:15+00:00",
+     "equity": 55.63
     }
    ],
    "positions": [
@@ -10127,7 +10161,7 @@
      "cost": 2.8,
      "shares": 5.89,
      "avg": 0.475,
-     "mark": 0.395,
+     "mark": 0.455,
      "opened": "2026-11-24T22:37:38+00:00"
     },
     {
@@ -10137,7 +10171,7 @@
      "cost": 2.01,
      "shares": 2.54,
      "avg": 0.79,
-     "mark": 0.965,
+     "mark": 0.8545,
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
@@ -10217,7 +10251,7 @@
      "cost": 3.44,
      "shares": 6.31,
      "avg": 0.545,
-     "mark": 0.815,
+     "mark": 0.305,
      "opened": "2026-11-29T18:47:19+00:00"
     },
     {
@@ -10227,8 +10261,18 @@
      "cost": 2.94,
      "shares": 4.94,
      "avg": 0.595,
-     "mark": 0.555,
+     "mark": 0.575,
      "opened": "2026-11-29T19:44:10+00:00"
+    },
+    {
+     "title": "Spread: Cavaliers (-1.5)",
+     "outcome": "Cavaliers",
+     "event_slug": "nba-mia-cle-2026-11-29",
+     "cost": 3.44,
+     "shares": 7.4,
+     "avg": 0.465,
+     "mark": 0.465,
+     "opened": "2026-11-29T20:39:13+00:00"
     }
    ],
    "closed": [
@@ -10894,6 +10938,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T20:47:15+00:00",
+     "kind": "buy",
+     "title": "Spread: Cavaliers (-1.5)",
+     "outcome": "Cavaliers",
+     "event_slug": "nba-mia-cle-2026-11-29",
+     "leader_usd": 860.76,
+     "stake": 3.44,
+     "price": 0.465,
+     "leader_price": 0.522,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T20:02:14+00:00",
      "kind": "buy",
@@ -11571,17 +11627,6 @@
      "reason": "below $1 minimum",
      "price": 0.49,
      "leader_price": 0.52
-    },
-    {
-     "ts": "2026-11-28T01:02:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Northwestern Wildcats (-12.5)",
-     "outcome": "Northeastern Huskies",
-     "event_slug": "cbb-neast-nw-2026-11-27",
-     "leader_usd": 2.55,
-     "reason": "below $1 minimum",
-     "price": 0.51,
-     "leader_price": 0.51
     }
    ]
   },
@@ -11590,11 +11635,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 138.1,
+   "equity": 171.33,
    "cash": 82.37,
-   "pnl": 38.1,
-   "pnl_after_kalshi_fees": 31.17,
-   "return_pct": 38.1,
+   "pnl": 71.33,
+   "pnl_after_kalshi_fees": 64.4,
+   "return_pct": 71.3,
    "realized": 33.1,
    "kalshi_fees": 6.93,
    "settled": 20,
@@ -14258,6 +14303,10 @@
     {
      "t": "2026-11-29T20:32:12+00:00",
      "equity": 138.1
+    },
+    {
+     "t": "2026-11-29T20:47:15+00:00",
+     "equity": 171.33
     }
    ],
    "positions": [
@@ -14268,7 +14317,7 @@
      "cost": 21.06,
      "shares": 43.56,
      "avg": 0.483,
-     "mark": 0.185,
+     "mark": 0.695,
      "opened": "2026-11-29T18:06:19+00:00"
     },
     {
@@ -14278,7 +14327,7 @@
      "cost": 26.31,
      "shares": 59.57,
      "avg": 0.442,
-     "mark": 0.745,
+     "mark": 0.93,
      "opened": "2026-11-29T18:07:04+00:00"
     },
     {
@@ -17655,6 +17704,10 @@
     },
     {
      "t": "2026-11-29T20:32:12+00:00",
+     "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T20:47:15+00:00",
      "equity": 109.02
     }
    ],
