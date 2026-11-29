@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 109.11,
+ "equity": 108.9,
  "cash": 84.95,
- "pnl": 9.11,
- "pnl_after_kalshi_fees": 7.02,
- "return_pct": 9.1,
+ "pnl": 8.9,
+ "pnl_after_kalshi_fees": 6.81,
+ "return_pct": 8.9,
  "realized": 11.19,
  "kalshi_fees": 2.09,
  "settled": 10,
@@ -2663,6 +2663,10 @@
   {
    "t": "2026-11-29T21:02:15+00:00",
    "equity": 109.11
+  },
+  {
+   "t": "2026-11-29T21:17:20+00:00",
+   "equity": 108.9
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2724,7 +2728,7 @@
    "leader": "ic4cream",
    "cost": 5.55,
    "avg": 0.515,
-   "mark": 0.515
+   "mark": 0.505
   },
   {
    "title": "Spread: Browns (-3.5)",
@@ -2740,7 +2744,7 @@
    "leader": "ic4cream",
    "cost": 5.39,
    "avg": 0.625,
-   "mark": 0.625
+   "mark": 0.635
   },
   {
    "title": "Giants vs. Colts",
@@ -2748,7 +2752,7 @@
    "leader": "CUTJALENHURTS",
    "cost": 2.38,
    "avg": 0.315,
-   "mark": 0.025
+   "mark": 0.0005
   },
   {
    "title": "Spread: Timberwolves (-7.5)",
@@ -3597,6 +3601,6 @@
    "agree": false
   }
  ],
- "updated": "2026-11-29T21:02:16+00:00",
+ "updated": "2026-11-29T21:17:21+00:00",
  "start": 100.0
 }

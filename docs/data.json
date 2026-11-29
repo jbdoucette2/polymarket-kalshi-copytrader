@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:02:15+00:00",
+ "updated": "2026-11-29T21:17:20+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,20 +9,20 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 73.82,
-   "cash": 66.59,
-   "pnl": -26.18,
-   "pnl_after_kalshi_fees": -31.04,
-   "return_pct": -26.2,
+   "equity": 73.73,
+   "cash": 62.17,
+   "pnl": -26.27,
+   "pnl_after_kalshi_fees": -31.33,
+   "return_pct": -26.3,
    "realized": -26.3,
-   "kalshi_fees": 4.86,
+   "kalshi_fees": 5.06,
    "settled": 28,
    "won": 12,
    "lost": 16,
    "sold_early": 0,
-   "open": 3,
-   "at_risk": 7.1,
-   "copied": 34,
+   "open": 4,
+   "at_risk": 11.52,
+   "copied": 35,
    "skipped": 27,
    "max_drawdown_pct": 31.2,
    "focus": "NFL, NBA",
@@ -2685,6 +2685,10 @@
     {
      "t": "2026-11-29T21:02:12+00:00",
      "equity": 73.82
+    },
+    {
+     "t": "2026-11-29T21:17:18+00:00",
+     "equity": 73.73
     }
    ],
    "positions": [
@@ -2695,7 +2699,7 @@
      "cost": 2.46,
      "shares": 4.87,
      "avg": 0.505,
-     "mark": 0.035,
+     "mark": 0.0005,
      "opened": "2026-11-29T17:33:47+00:00"
     },
     {
@@ -2705,7 +2709,7 @@
      "cost": 2.68,
      "shares": 5.64,
      "avg": 0.475,
-     "mark": 0.91,
+     "mark": 0.9385,
      "opened": "2026-11-29T17:38:04+00:00"
     },
     {
@@ -2715,8 +2719,18 @@
      "cost": 1.96,
      "shares": 3.96,
      "avg": 0.495,
-     "mark": 0.485,
+     "mark": 0.495,
      "opened": "2026-11-29T20:28:41+00:00"
+    },
+    {
+     "title": "Lakers vs. Grizzlies",
+     "outcome": "Grizzlies",
+     "event_slug": "nba-lal-mem-2026-11-29",
+     "cost": 4.42,
+     "shares": 12.11,
+     "avg": 0.365,
+     "mark": 0.355,
+     "opened": "2026-11-29T21:10:16+00:00"
     }
    ],
    "closed": [
@@ -3030,6 +3044,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T21:17:18+00:00",
+     "kind": "buy",
+     "title": "Lakers vs. Grizzlies",
+     "outcome": "Grizzlies",
+     "event_slug": "nba-lal-mem-2026-11-29",
+     "leader_usd": 149623.07,
+     "stake": 4.42,
+     "price": 0.365,
+     "leader_price": 0.35,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T21:02:12+00:00",
      "kind": "skip",
@@ -3710,18 +3736,6 @@
      "reason": "below $1 minimum",
      "price": 0.475,
      "leader_price": 0.42
-    },
-    {
-     "ts": "2026-11-21T00:20:50+00:00",
-     "kind": "buy",
-     "title": "Spread: Hawks (-6.5)",
-     "outcome": "Hornets",
-     "event_slug": "nba-cha-atl-2026-11-20",
-     "leader_usd": 7261.78,
-     "stake": 1.28,
-     "price": 0.495,
-     "leader_price": 0.46,
-     "mult": 0.43
     }
    ]
   },
@@ -3730,10 +3744,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.49,
+   "equity": 77.46,
    "cash": -0.0,
-   "pnl": -22.51,
-   "pnl_after_kalshi_fees": -26.85,
+   "pnl": -22.54,
+   "pnl_after_kalshi_fees": -26.88,
    "return_pct": -22.5,
    "realized": -36.41,
    "kalshi_fees": 4.34,
@@ -6406,6 +6420,10 @@
     {
      "t": "2026-11-29T21:02:12+00:00",
      "equity": 77.49
+    },
+    {
+     "t": "2026-11-29T21:17:18+00:00",
+     "equity": 77.46
     }
    ],
    "positions": [
@@ -6426,7 +6444,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.982,
+     "mark": 0.9825,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6456,7 +6474,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.986,
+     "mark": 0.9875,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6466,7 +6484,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9365,
+     "mark": 0.923,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7485,11 +7503,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 52.53,
+   "equity": 51.92,
    "cash": 18.42,
-   "pnl": -47.47,
-   "pnl_after_kalshi_fees": -63.18,
-   "return_pct": -47.5,
+   "pnl": -48.08,
+   "pnl_after_kalshi_fees": -63.79,
+   "return_pct": -48.1,
    "realized": -42.74,
    "kalshi_fees": 15.71,
    "settled": 117,
@@ -10161,6 +10179,10 @@
     {
      "t": "2026-11-29T21:02:12+00:00",
      "equity": 52.53
+    },
+    {
+     "t": "2026-11-29T21:17:18+00:00",
+     "equity": 51.92
     }
    ],
    "positions": [
@@ -10171,7 +10193,7 @@
      "cost": 2.8,
      "shares": 5.89,
      "avg": 0.475,
-     "mark": 0.005,
+     "mark": 0.063,
      "opened": "2026-11-24T22:37:38+00:00"
     },
     {
@@ -10181,7 +10203,7 @@
      "cost": 2.01,
      "shares": 2.54,
      "avg": 0.79,
-     "mark": 0.9825,
+     "mark": 0.9995,
      "opened": "2026-11-27T00:20:39+00:00"
     },
     {
@@ -10201,7 +10223,7 @@
      "cost": 3.66,
      "shares": 5.86,
      "avg": 0.625,
-     "mark": 0.625,
+     "mark": 0.635,
      "opened": "2026-11-29T00:18:38+00:00"
     },
     {
@@ -10261,7 +10283,7 @@
      "cost": 3.44,
      "shares": 6.31,
      "avg": 0.545,
-     "mark": 0.135,
+     "mark": 0.0005,
      "opened": "2026-11-29T18:47:19+00:00"
     },
     {
@@ -10271,7 +10293,7 @@
      "cost": 2.94,
      "shares": 4.94,
      "avg": 0.595,
-     "mark": 0.695,
+     "mark": 0.855,
      "opened": "2026-11-29T19:44:10+00:00"
     },
     {
@@ -10281,7 +10303,7 @@
      "cost": 3.44,
      "shares": 7.4,
      "avg": 0.465,
-     "mark": 0.425,
+     "mark": 0.29,
      "opened": "2026-11-29T20:39:13+00:00"
     }
    ],
@@ -11645,11 +11667,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 181.15,
+   "equity": 188.87,
    "cash": 82.37,
-   "pnl": 81.15,
-   "pnl_after_kalshi_fees": 74.22,
-   "return_pct": 81.2,
+   "pnl": 88.87,
+   "pnl_after_kalshi_fees": 81.94,
+   "return_pct": 88.9,
    "realized": 33.1,
    "kalshi_fees": 6.93,
    "settled": 20,
@@ -14321,6 +14343,10 @@
     {
      "t": "2026-11-29T21:02:12+00:00",
      "equity": 181.15
+    },
+    {
+     "t": "2026-11-29T21:17:18+00:00",
+     "equity": 188.87
     }
    ],
    "positions": [
@@ -14331,7 +14357,7 @@
      "cost": 21.06,
      "shares": 43.56,
      "avg": 0.483,
-     "mark": 0.865,
+     "mark": 0.9995,
      "opened": "2026-11-29T18:06:19+00:00"
     },
     {
@@ -14341,7 +14367,7 @@
      "cost": 26.31,
      "shares": 59.57,
      "avg": 0.442,
-     "mark": 0.9705,
+     "mark": 0.9995,
      "opened": "2026-11-29T18:07:04+00:00"
     },
     {
@@ -14351,7 +14377,7 @@
      "cost": 3.35,
      "shares": 6.5,
      "avg": 0.515,
-     "mark": 0.505,
+     "mark": 0.525,
      "opened": "2026-11-29T20:08:53+00:00"
     }
    ],
@@ -15065,7 +15091,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 19,
-   "skipped": 52,
+   "skipped": 53,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -17727,6 +17753,10 @@
     {
      "t": "2026-11-29T21:02:12+00:00",
      "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T21:17:18+00:00",
+     "equity": 109.02
     }
    ],
    "positions": [],
@@ -17942,6 +17972,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T21:17:18+00:00",
+     "kind": "skip",
+     "title": "Celtics vs. Spurs: Race to 10 Points",
+     "outcome": "Celtics",
+     "event_slug": "nba-bos-sas-2026-11-29",
+     "leader_usd": 3.0,
+     "reason": "below $1 minimum",
+     "price": 0.07,
+     "leader_price": 0.6
+    },
     {
      "ts": "2026-11-29T03:32:15+00:00",
      "kind": "skip",
@@ -18603,15 +18644,6 @@
      "outcome": "Over",
      "event_slug": "nba-mil-phi-2026-11-21",
      "leader_usd": 26.24,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-11-21T21:20:47+00:00",
-     "kind": "skip",
-     "title": "Bucks vs. 76ers: O/U 251.5",
-     "outcome": "Over",
-     "event_slug": "nba-mil-phi-2026-11-21",
-     "leader_usd": 11.76,
      "reason": "no current price (market closed?)"
     }
    ]
