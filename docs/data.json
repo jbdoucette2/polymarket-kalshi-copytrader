@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:02:24+00:00",
+ "updated": "2026-11-29T22:17:18+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 70.56,
+   "equity": 69.89,
    "cash": 67.81,
-   "pnl": -29.44,
-   "pnl_after_kalshi_fees": -34.5,
-   "return_pct": -29.4,
+   "pnl": -30.11,
+   "pnl_after_kalshi_fees": -35.17,
+   "return_pct": -30.1,
    "realized": -25.8,
    "kalshi_fees": 5.06,
    "settled": 30,
@@ -24,7 +24,7 @@
    "at_risk": 6.38,
    "copied": 35,
    "skipped": 27,
-   "max_drawdown_pct": 34.0,
+   "max_drawdown_pct": 34.6,
    "focus": "NFL, NBA",
    "risk": "High",
    "rivo": {
@@ -2701,6 +2701,10 @@
     {
      "t": "2026-11-29T22:02:21+00:00",
      "equity": 70.56
+    },
+    {
+     "t": "2026-11-29T22:17:15+00:00",
+     "equity": 69.89
     }
    ],
    "positions": [
@@ -2711,7 +2715,7 @@
      "cost": 1.96,
      "shares": 3.96,
      "avg": 0.495,
-     "mark": 0.465,
+     "mark": 0.295,
      "opened": "2026-11-29T20:28:41+00:00"
     },
     {
@@ -3758,10 +3762,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.63,
+   "equity": 77.64,
    "cash": -0.0,
-   "pnl": -22.37,
-   "pnl_after_kalshi_fees": -26.71,
+   "pnl": -22.36,
+   "pnl_after_kalshi_fees": -26.7,
    "return_pct": -22.4,
    "realized": -36.41,
    "kalshi_fees": 4.34,
@@ -6450,6 +6454,10 @@
     {
      "t": "2026-11-29T22:02:21+00:00",
      "equity": 77.63
+    },
+    {
+     "t": "2026-11-29T22:17:15+00:00",
+     "equity": 77.64
     }
    ],
    "positions": [
@@ -6460,7 +6468,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.9865,
+     "mark": 0.987,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -6510,7 +6518,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9315,
+     "mark": 0.931,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7529,19 +7537,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 49.0,
+   "equity": 48.06,
    "cash": 18.42,
-   "pnl": -51.0,
-   "pnl_after_kalshi_fees": -66.71,
-   "return_pct": -51.0,
-   "realized": -45.54,
+   "pnl": -51.94,
+   "pnl_after_kalshi_fees": -67.65,
+   "return_pct": -51.9,
+   "realized": -48.48,
    "kalshi_fees": 15.71,
-   "settled": 118,
+   "settled": 119,
    "won": 62,
-   "lost": 56,
+   "lost": 57,
    "sold_early": 0,
-   "open": 11,
-   "at_risk": 36.06,
+   "open": 10,
+   "at_risk": 33.12,
    "copied": 144,
    "skipped": 127,
    "max_drawdown_pct": 73.4,
@@ -10221,6 +10229,10 @@
     {
      "t": "2026-11-29T22:02:21+00:00",
      "equity": 49.0
+    },
+    {
+     "t": "2026-11-29T22:17:15+00:00",
+     "equity": 48.06
     }
    ],
    "positions": [
@@ -10251,7 +10263,7 @@
      "cost": 3.66,
      "shares": 5.86,
      "avg": 0.625,
-     "mark": 0.785,
+     "mark": 0.825,
      "opened": "2026-11-29T00:18:38+00:00"
     },
     {
@@ -10291,7 +10303,7 @@
      "cost": 3.12,
      "shares": 4.19,
      "avg": 0.745,
-     "mark": 0.735,
+     "mark": 0.835,
      "opened": "2026-11-29T15:41:47+00:00"
     },
     {
@@ -10315,27 +10327,28 @@
      "opened": "2026-11-29T18:47:19+00:00"
     },
     {
-     "title": "Olympique Lyonnais vs. AS Monaco FC: O/U 3.5",
-     "outcome": "Under",
-     "event_slug": "fl1-lyo-asm-2026-11-29-more-markets",
-     "cost": 2.94,
-     "shares": 4.94,
-     "avg": 0.595,
-     "mark": 0.0005,
-     "opened": "2026-11-29T19:44:10+00:00"
-    },
-    {
      "title": "Spread: Cavaliers (-1.5)",
      "outcome": "Cavaliers",
      "event_slug": "nba-mia-cle-2026-11-29",
      "cost": 3.44,
      "shares": 7.4,
      "avg": 0.465,
-     "mark": 0.375,
+     "mark": 0.16,
      "opened": "2026-11-29T20:39:13+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-29T22:17:15+00:00",
+     "title": "Olympique Lyonnais vs. AS Monaco FC: O/U 3.5",
+     "outcome": "Under",
+     "event_slug": "fl1-lyo-asm-2026-11-29-more-markets",
+     "cost": 2.94,
+     "pnl": -2.94,
+     "kfee": 0.09,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-29T22:02:21+00:00",
      "title": "Ravens vs. Texans: O/U 46.5",
@@ -10984,17 +10997,6 @@
      "kfee": 0.13,
      "how": "won",
      "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-25T21:32:13+00:00",
-     "title": "Northern Colorado Bears vs. Detroit Titans: O/U 147.5",
-     "outcome": "Under",
-     "event_slug": "cbb-ncol-det-2026-11-25",
-     "cost": 3.65,
-     "pnl": -3.65,
-     "kfee": 0.13,
-     "how": "lost",
-     "exit_price": 0.0
     }
    ],
    "log": [
@@ -14387,6 +14389,10 @@
     {
      "t": "2026-11-29T22:02:21+00:00",
      "equity": 185.45
+    },
+    {
+     "t": "2026-11-29T22:17:15+00:00",
+     "equity": 185.45
     }
    ],
    "positions": [
@@ -15131,7 +15137,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 19,
-   "skipped": 53,
+   "skipped": 54,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -17809,6 +17815,10 @@
     {
      "t": "2026-11-29T22:02:21+00:00",
      "equity": 109.02
+    },
+    {
+     "t": "2026-11-29T22:17:15+00:00",
+     "equity": 109.02
     }
    ],
    "positions": [],
@@ -18024,6 +18034,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-29T22:17:15+00:00",
+     "kind": "skip",
+     "title": "Suns vs. Jazz: Race to 10 Points",
+     "outcome": "Jazz",
+     "event_slug": "nba-phx-uta-2026-11-29",
+     "leader_usd": 9.29,
+     "reason": "too late: outcome already decided",
+     "price": 0.985,
+     "leader_price": 0.96
+    },
     {
      "ts": "2026-11-29T21:17:18+00:00",
      "kind": "skip",
@@ -18688,15 +18709,6 @@
      "reason": "too late: outcome already decided",
      "price": 0.995,
      "leader_price": 0.78
-    },
-    {
-     "ts": "2026-11-21T21:20:47+00:00",
-     "kind": "skip",
-     "title": "Bucks vs. 76ers: O/U 257.5",
-     "outcome": "Over",
-     "event_slug": "nba-mil-phi-2026-11-21",
-     "leader_usd": 26.24,
-     "reason": "no current price (market closed?)"
     }
    ]
   }
