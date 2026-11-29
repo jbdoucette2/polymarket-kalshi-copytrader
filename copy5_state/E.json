@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 101.65,
+ "cash": 104.1454,
  "since": 1795198438,
  "last_ts": 1795909170,
  "positions": {
-  "52995810522436892664742412560392797032216257669898568634860444292950553848173": {
-   "cond": "0xfb7c7115547338d38d9aa3c5853470da1aa16a2d547554be7a1e01d4a23b8bc8",
-   "idx": 0,
-   "outcome": "Nets",
-   "title": "Nets vs. Hornets: Race to 10 Points",
-   "slug": "nba-bkn-cha-2026-11-28-race-to-10",
-   "event_slug": "nba-bkn-cha-2026-11-28",
-   "shares": 2.4954128440366974,
-   "cost": 1.36,
-   "kfee": 0.05,
-   "opened": "2026-11-28T23:13:56+00:00",
-   "mark": 0.996
-  },
   "67559149245064878212362149770248252756530748009312664405200189676295745359224": {
    "cond": "0xebe6ef63b15ce70b0b00e84cd241090a6fb6ab1706a978c7d7bb67d84afa9d3e",
    "idx": 0,
@@ -276,6 +263,17 @@
    "cost": 6.38,
    "pnl": 1.08,
    "kfee": 0.07,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-29T00:02:12+00:00",
+   "title": "Nets vs. Hornets: Race to 10 Points",
+   "outcome": "Nets",
+   "event_slug": "nba-bkn-cha-2026-11-28",
+   "cost": 1.36,
+   "pnl": 1.14,
+   "kfee": 0.05,
    "how": "won",
    "exit_price": 1.0
   }
@@ -3341,6 +3339,10 @@
   {
    "t": "2026-11-28T23:47:11+00:00",
    "equity": 108.5
+  },
+  {
+   "t": "2026-11-29T00:02:12+00:00",
+   "equity": 108.51
   }
  ],
  "kfees": 1.16,
