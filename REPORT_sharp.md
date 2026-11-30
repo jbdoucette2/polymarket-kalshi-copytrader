@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-30T22:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-30T22:32:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$103.99** (+3.99; after Kalshi fees +0.99) · 10-7 · sold early 0 · 7 open ($23.96) · max drawdown 11.2%
+**$103.92** (+3.92; after Kalshi fees +0.92) · 10-7 · sold early 0 · 7 open ($23.96) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -19,7 +19,7 @@ Updated 2026-11-30T22:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 | 55c |
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 66c |
 | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 56c |
-| Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 | 64c |
+| Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 | 63c |
 | Spread: Celtics (-2.5) | Celtics | ic4cream | $3.07 | 50c |
 | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | $1.92 | 34c |
 
@@ -27,6 +27,7 @@ Updated 2026-11-30T22:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-30 22:32 | skip | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | already have a bet on this game |
 | 11-30 22:17 | buy | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | $1.92 at 35c |
 | 11-30 21:02 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | small bet for this wallet |
 | 11-30 21:02 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | small bet for this wallet |
@@ -66,7 +67,6 @@ Updated 2026-11-30T22:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-27 23:32 | skip | Spread: Knicks (-2.5) | Knicks | ic4cream | small bet for this wallet |
 | 11-27 22:32 | skip | Spread: 49ers (-1.5) | Seahawks | ic4cream | already have a bet on this game |
 | 11-27 22:32 | skip | Spread: 49ers (-2.5) | Seahawks | ic4cream | already have a bet on this game |
-| 11-27 22:32 | buy | Seahawks vs. 49ers | Seahawks | ic4cream | $5.55 at 52c |
 
 ## Walk-forward test (2026-11-24)
 

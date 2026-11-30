@@ -90,7 +90,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1694.518492,
    "edge": 0.0588,
-   "mark": 0.645
+   "mark": 0.63
   },
   "80748444194651834465466129053271206964623634810304016704230834799366351932988": {
    "cond": "0xec98ef52f282dbe3ff73aa2496e9ca37973ed15c2f68ec8561dd9b010f87e5fe",
@@ -124,7 +124,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 9725.0,
    "edge": 0.0573,
-   "mark": 0.34
+   "mark": 0.345
   }
  },
  "leader_shares": {},
@@ -1302,6 +1302,18 @@
    "leader": "CUTJALENHURTS",
    "edge": 0.057,
    "agree": false
+  },
+  {
+   "ts": "2026-11-30T22:32:14+00:00",
+   "kind": "skip",
+   "title": "Panthers vs. Buccaneers: O/U 38.5",
+   "outcome": "Under",
+   "event_slug": "nfl-car-tb-2026-12-01",
+   "leader_usd": 7231.53,
+   "reason": "already have a bet on this game",
+   "price": 0.345,
+   "leader_price": 0.33,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -4352,11 +4364,15 @@
   {
    "t": "2026-11-30T22:17:15+00:00",
    "equity": 103.99
+  },
+  {
+   "t": "2026-11-30T22:32:14+00:00",
+   "equity": 103.92
   }
  ],
  "kfees": 3.0,
  "copied": 24,
- "skipped": 54,
+ "skipped": 55,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -4367,7 +4383,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796076978,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796077169,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796072405
  },
  "day": {
@@ -4474,6 +4490,12 @@
   ],
   [
    1796077035,
+   "0x2894c090aa5380e592a9810f3774a88f6d523390c4aef41393759f339195a375",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796077934,
    "0x2894c090aa5380e592a9810f3774a88f6d523390c4aef41393759f339195a375",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
