@@ -3,21 +3,21 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 106.83,
- "cash": 87.05,
- "pnl": 6.83,
- "pnl_after_kalshi_fees": 4.52,
- "return_pct": 6.8,
- "realized": 6.49,
+ "equity": 106.91,
+ "cash": 93.85,
+ "pnl": 6.91,
+ "pnl_after_kalshi_fees": 4.6,
+ "return_pct": 6.9,
+ "realized": 9.72,
  "kalshi_fees": 2.31,
- "settled": 13,
- "won": 8,
+ "settled": 14,
+ "won": 9,
  "lost": 5,
  "sold_early": 0,
- "open": 5,
- "at_risk": 19.46,
+ "open": 4,
+ "at_risk": 15.89,
  "copied": 18,
- "skipped": 42,
+ "skipped": 43,
  "max_drawdown_pct": 10.6,
  "history": [
   {
@@ -2735,6 +2735,10 @@
   {
    "t": "2026-11-30T01:32:15+00:00",
    "equity": 106.83
+  },
+  {
+   "t": "2026-11-30T01:47:15+00:00",
+   "equity": 106.91
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2796,7 +2800,7 @@
    "leader": "ic4cream",
    "cost": 5.46,
    "avg": 0.565,
-   "mark": 0.595
+   "mark": 0.61
   },
   {
    "title": "Spread: Timberwolves (-7.5)",
@@ -2807,20 +2811,12 @@
    "mark": 0.585
   },
   {
-   "title": "Spread: Nuggets (-3.5)",
-   "outcome": "Raptors",
-   "leader": "ic4cream",
-   "cost": 3.57,
-   "avg": 0.525,
-   "mark": 0.9995
-  },
-  {
    "title": "Spread: Pistons (-3.5)",
    "outcome": "Pistons",
    "leader": "ic4cream",
    "cost": 3.35,
    "avg": 0.505,
-   "mark": 0.0105
+   "mark": 0.0005
   },
   {
    "title": "Nuggets vs. Pistons",
@@ -2832,6 +2828,17 @@
   }
  ],
  "closed": [
+  {
+   "ts": "2026-11-30T01:47:15+00:00",
+   "title": "Spread: Nuggets (-3.5)",
+   "outcome": "Raptors",
+   "event_slug": "nba-den-tor-2026-11-29",
+   "cost": 3.57,
+   "pnl": 3.23,
+   "kfee": 0.12,
+   "how": "won",
+   "exit_price": 1.0
+  },
   {
    "ts": "2026-11-30T01:02:12+00:00",
    "title": "Seahawks vs. 49ers",
@@ -2977,6 +2984,18 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-30T01:47:15+00:00",
+   "kind": "skip",
+   "title": "Spread: Texans (-4.5)",
+   "outcome": "Texans",
+   "event_slug": "nfl-hou-pit-2026-12-07",
+   "leader_usd": 29.7,
+   "reason": "small bet for this wallet",
+   "price": 0.445,
+   "leader_price": 0.45,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-11-30T00:47:14+00:00",
    "kind": "skip",
@@ -3718,22 +3737,8 @@
    "price": 0.485,
    "leader_price": 0.49,
    "leader": "omnibus-076daa"
-  },
-  {
-   "ts": "2026-11-20T18:56:15+00:00",
-   "kind": "buy",
-   "title": "Rockets vs. Nuggets",
-   "outcome": "Nuggets",
-   "event_slug": "nba-hou-den-2026-11-20",
-   "leader_usd": 502.43,
-   "stake": 3.57,
-   "price": 0.545,
-   "leader_price": 0.53,
-   "leader": "omnibus-076daa",
-   "edge": 0.062,
-   "agree": false
   }
  ],
- "updated": "2026-11-30T01:32:16+00:00",
+ "updated": "2026-11-30T01:47:16+00:00",
  "start": 100.0
 }

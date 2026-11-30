@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:32:15+00:00",
+ "updated": "2026-11-30T01:47:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2757,6 +2757,10 @@
     {
      "t": "2026-11-30T01:32:13+00:00",
      "equity": 71.77
+    },
+    {
+     "t": "2026-11-30T01:47:12+00:00",
+     "equity": 71.77
     }
    ],
    "positions": [],
@@ -3815,10 +3819,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.78,
+   "equity": 77.79,
    "cash": -0.0,
-   "pnl": -22.22,
-   "pnl_after_kalshi_fees": -26.56,
+   "pnl": -22.21,
+   "pnl_after_kalshi_fees": -26.55,
    "return_pct": -22.2,
    "realized": -36.41,
    "kalshi_fees": 4.34,
@@ -6563,6 +6567,10 @@
     {
      "t": "2026-11-30T01:32:13+00:00",
      "equity": 77.78
+    },
+    {
+     "t": "2026-11-30T01:47:12+00:00",
+     "equity": 77.79
     }
    ],
    "positions": [
@@ -6593,7 +6601,7 @@
      "cost": 2.36,
      "shares": 9.25,
      "avg": 0.255,
-     "mark": 0.001,
+     "mark": 0.0015,
      "opened": "2026-11-23T22:56:41+00:00"
     },
     {
@@ -6623,7 +6631,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.92,
+     "mark": 0.9205,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6633,7 +6641,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.977,
+     "mark": 0.976,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -7639,21 +7647,21 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 49.82,
-   "cash": 18.19,
-   "pnl": -50.18,
-   "pnl_after_kalshi_fees": -66.33,
-   "return_pct": -50.2,
-   "realized": -55.09,
+   "equity": 50.6,
+   "cash": 30.86,
+   "pnl": -49.4,
+   "pnl_after_kalshi_fees": -65.55,
+   "return_pct": -49.4,
+   "realized": -48.95,
    "kalshi_fees": 16.15,
-   "settled": 125,
-   "won": 65,
+   "settled": 127,
+   "won": 67,
    "lost": 60,
    "sold_early": 0,
-   "open": 9,
-   "at_risk": 26.74,
+   "open": 7,
+   "at_risk": 20.21,
    "copied": 149,
-   "skipped": 128,
+   "skipped": 129,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -10387,6 +10395,10 @@
     {
      "t": "2026-11-30T01:32:13+00:00",
      "equity": 49.82
+    },
+    {
+     "t": "2026-11-30T01:47:12+00:00",
+     "equity": 50.6
     }
    ],
    "positions": [
@@ -10397,7 +10409,7 @@
      "cost": 3.6,
      "shares": 6.37,
      "avg": 0.565,
-     "mark": 0.595,
+     "mark": 0.61,
      "opened": "2026-11-28T22:51:14+00:00"
     },
     {
@@ -10409,16 +10421,6 @@
      "avg": 0.565,
      "mark": 0.585,
      "opened": "2026-11-29T13:03:16+00:00"
-    },
-    {
-     "title": "Spread: Nuggets (-3.5)",
-     "outcome": "Raptors",
-     "event_slug": "nba-den-tor-2026-11-29",
-     "cost": 3.44,
-     "shares": 6.43,
-     "avg": 0.535,
-     "mark": 0.9995,
-     "opened": "2026-11-29T14:19:08+00:00"
     },
     {
      "title": "Texas Tech vs. Utah",
@@ -10437,18 +10439,8 @@
      "cost": 1.49,
      "shares": 2.95,
      "avg": 0.505,
-     "mark": 0.0105,
+     "mark": 0.0005,
      "opened": "2026-11-29T22:25:07+00:00"
-    },
-    {
-     "title": "Spread: Knicks (-4.5)",
-     "outcome": "Hawks",
-     "event_slug": "nba-atl-nyk-2026-11-29",
-     "cost": 3.09,
-     "shares": 6.24,
-     "avg": 0.495,
-     "mark": 0.9995,
-     "opened": "2026-11-29T22:46:42+00:00"
     },
     {
      "title": "Spread: Buccaneers (-2.5)",
@@ -10457,7 +10449,7 @@
      "cost": 2.84,
      "shares": 4.94,
      "avg": 0.575,
-     "mark": 0.565,
+     "mark": 0.575,
      "opened": "2026-11-30T00:39:07+00:00"
     },
     {
@@ -10467,7 +10459,7 @@
      "cost": 2.7,
      "shares": 4.32,
      "avg": 0.625,
-     "mark": 0.625,
+     "mark": 0.735,
      "opened": "2026-11-30T01:17:40+00:00"
     },
     {
@@ -10477,11 +10469,33 @@
      "cost": 2.7,
      "shares": 5.35,
      "avg": 0.505,
-     "mark": 0.495,
+     "mark": 0.53,
      "opened": "2026-11-30T01:21:52+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-30T01:47:12+00:00",
+     "title": "Spread: Knicks (-4.5)",
+     "outcome": "Hawks",
+     "event_slug": "nba-atl-nyk-2026-11-29",
+     "cost": 3.09,
+     "pnl": 3.15,
+     "kfee": 0.11,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-30T01:47:12+00:00",
+     "title": "Spread: Nuggets (-3.5)",
+     "outcome": "Raptors",
+     "event_slug": "nba-den-tor-2026-11-29",
+     "cost": 3.44,
+     "pnl": 2.99,
+     "kfee": 0.12,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-30T01:17:14+00:00",
      "title": "Canucks vs. Bruins",
@@ -11119,31 +11133,20 @@
      "kfee": 0.12,
      "how": "won",
      "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-26T04:32:12+00:00",
-     "title": "Suns vs. Rockets: O/U 223.5",
-     "outcome": "Under",
-     "event_slug": "nba-phx-hou-2026-11-25",
-     "cost": 3.65,
-     "pnl": 3.3,
-     "kfee": 0.13,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-26T03:47:15+00:00",
-     "title": "Predators vs. Stars",
-     "outcome": "Predators",
-     "event_slug": "nhl-nsh-dal-2026-11-25",
-     "cost": 1.12,
-     "pnl": 1.72,
-     "kfee": 0.05,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T01:47:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Texans (-4.5)",
+     "outcome": "Texans",
+     "event_slug": "nfl-hou-pit-2026-12-07",
+     "leader_usd": 29.7,
+     "reason": "below $1 minimum",
+     "price": 0.445,
+     "leader_price": 0.45
+    },
     {
      "ts": "2026-11-30T01:32:13+00:00",
      "kind": "buy",
@@ -11821,18 +11824,6 @@
      "stake": 3.8,
      "price": 0.665,
      "leader_price": 0.65,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-28T13:32:22+00:00",
-     "kind": "buy",
-     "title": "UCF vs. Colorado: O/U 47.5",
-     "outcome": "Under",
-     "event_slug": "cfb-ucf-col-2026-11-28",
-     "leader_usd": 3032.99,
-     "stake": 3.8,
-     "price": 0.545,
-     "leader_price": 0.53,
      "mult": 2.0
     }
    ]
@@ -14589,6 +14580,10 @@
     },
     {
      "t": "2026-11-30T01:32:13+00:00",
+     "equity": 189.66
+    },
+    {
+     "t": "2026-11-30T01:47:12+00:00",
      "equity": 189.66
     }
    ],
@@ -18092,6 +18087,10 @@
     },
     {
      "t": "2026-11-30T01:32:13+00:00",
+     "equity": 111.5
+    },
+    {
+     "t": "2026-11-30T01:47:12+00:00",
      "equity": 111.5
     }
    ],
