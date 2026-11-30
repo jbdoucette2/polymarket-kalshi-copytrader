@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:32:21+00:00",
+ "updated": "2026-11-30T04:47:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2805,6 +2805,10 @@
     {
      "t": "2026-11-30T04:32:19+00:00",
      "equity": 71.77
+    },
+    {
+     "t": "2026-11-30T04:47:12+00:00",
+     "equity": 71.77
     }
    ],
    "positions": [],
@@ -3863,10 +3867,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.88,
+   "equity": 77.87,
    "cash": -0.0,
-   "pnl": -22.12,
-   "pnl_after_kalshi_fees": -26.46,
+   "pnl": -22.13,
+   "pnl_after_kalshi_fees": -26.47,
    "return_pct": -22.1,
    "realized": -36.41,
    "kalshi_fees": 4.34,
@@ -6659,6 +6663,10 @@
     {
      "t": "2026-11-30T04:32:19+00:00",
      "equity": 77.88
+    },
+    {
+     "t": "2026-11-30T04:47:12+00:00",
+     "equity": 77.87
     }
    ],
    "positions": [
@@ -6679,7 +6687,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.992,
+     "mark": 0.9915,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -7736,20 +7744,20 @@
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
    "equity": 47.6,
-   "cash": 30.86,
+   "cash": 41.27,
    "pnl": -52.4,
    "pnl_after_kalshi_fees": -68.55,
    "return_pct": -52.4,
-   "realized": -50.44,
+   "realized": -52.47,
    "kalshi_fees": 16.15,
-   "settled": 128,
-   "won": 67,
-   "lost": 61,
+   "settled": 132,
+   "won": 69,
+   "lost": 63,
    "sold_early": 0,
-   "open": 6,
-   "at_risk": 18.72,
+   "open": 2,
+   "at_risk": 6.28,
    "copied": 149,
-   "skipped": 129,
+   "skipped": 130,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -10531,29 +10539,13 @@
     {
      "t": "2026-11-30T04:32:19+00:00",
      "equity": 47.6
+    },
+    {
+     "t": "2026-11-30T04:47:12+00:00",
+     "equity": 47.6
     }
    ],
    "positions": [
-    {
-     "title": "Spread: Browns (-3.5)",
-     "outcome": "Browns",
-     "event_slug": "nfl-lv-cle-2026-11-29",
-     "cost": 3.6,
-     "shares": 6.37,
-     "avg": 0.565,
-     "mark": 0.0005,
-     "opened": "2026-11-28T22:51:14+00:00"
-    },
-    {
-     "title": "Spread: Timberwolves (-7.5)",
-     "outcome": "Timberwolves",
-     "event_slug": "nba-min-sac-2026-11-29",
-     "cost": 3.44,
-     "shares": 6.09,
-     "avg": 0.565,
-     "mark": 0.9995,
-     "opened": "2026-11-29T13:03:16+00:00"
-    },
     {
      "title": "Texas Tech vs. Utah",
      "outcome": "Utah",
@@ -10573,29 +10565,53 @@
      "avg": 0.575,
      "mark": 0.585,
      "opened": "2026-11-30T00:39:07+00:00"
-    },
+    }
+   ],
+   "closed": [
     {
-     "title": "Raiders vs. Browns: O/U 38.5",
-     "outcome": "Under",
-     "event_slug": "nfl-lv-cle-2026-11-29",
-     "cost": 2.7,
-     "shares": 4.32,
-     "avg": 0.625,
-     "mark": 0.9995,
-     "opened": "2026-11-30T01:17:40+00:00"
-    },
-    {
+     "ts": "2026-11-30T04:47:12+00:00",
      "title": "Spread: Browns (-6.5)",
      "outcome": "Browns",
      "event_slug": "nfl-lv-cle-2026-11-29",
      "cost": 2.7,
-     "shares": 5.35,
-     "avg": 0.505,
-     "mark": 0.0005,
-     "opened": "2026-11-30T01:21:52+00:00"
-    }
-   ],
-   "closed": [
+     "pnl": -2.7,
+     "kfee": 0.1,
+     "how": "lost",
+     "exit_price": 0.0
+    },
+    {
+     "ts": "2026-11-30T04:47:12+00:00",
+     "title": "Raiders vs. Browns: O/U 38.5",
+     "outcome": "Under",
+     "event_slug": "nfl-lv-cle-2026-11-29",
+     "cost": 2.7,
+     "pnl": 1.62,
+     "kfee": 0.08,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-30T04:47:12+00:00",
+     "title": "Spread: Timberwolves (-7.5)",
+     "outcome": "Timberwolves",
+     "event_slug": "nba-min-sac-2026-11-29",
+     "cost": 3.44,
+     "pnl": 2.65,
+     "kfee": 0.11,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-30T04:47:12+00:00",
+     "title": "Spread: Browns (-3.5)",
+     "outcome": "Browns",
+     "event_slug": "nfl-lv-cle-2026-11-29",
+     "cost": 3.6,
+     "pnl": -3.6,
+     "kfee": 0.11,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-30T02:02:12+00:00",
      "title": "Spread: Pistons (-3.5)",
@@ -11211,53 +11227,20 @@
      "kfee": 0.17,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-26T07:17:13+00:00",
-     "title": "Will CF Monterrey win on 2026-11-25?",
-     "outcome": "No",
-     "event_slug": "mex-mon1-ame-2026-11-25",
-     "cost": 3.78,
-     "pnl": 3.16,
-     "kfee": 0.13,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-26T06:02:23+00:00",
-     "title": "Sharks vs. Ducks: O/U 7.5",
-     "outcome": "Over",
-     "event_slug": "nhl-sj-ana-2026-11-25",
-     "cost": 1.94,
-     "pnl": -1.94,
-     "kfee": 0.09,
-     "how": "lost",
-     "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-26T05:02:16+00:00",
-     "title": "Deportivo Toluca FC vs. Atlas FC: O/U 3.5",
-     "outcome": "Under",
-     "event_slug": "mex-tol-atl-2026-11-25-more-markets",
-     "cost": 6.52,
-     "pnl": 4.73,
-     "kfee": 0.2,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-26T04:47:12+00:00",
-     "title": "Packers vs. Rams: O/U 44.5",
-     "outcome": "Under",
-     "event_slug": "nfl-gb-la-2026-11-26",
-     "cost": 3.65,
-     "pnl": 3.17,
-     "kfee": 0.12,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T04:47:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
+     "outcome": "MIBR",
+     "event_slug": "cs2-tl1-mibr-2026-11-30",
+     "leader_usd": 9.54,
+     "reason": "below $1 minimum",
+     "price": 0.525,
+     "leader_price": 0.53
+    },
     {
      "ts": "2026-11-30T01:47:12+00:00",
      "kind": "skip",
@@ -11935,18 +11918,6 @@
      "price": 0.675,
      "leader_price": 0.65,
      "mult": 0.74
-    },
-    {
-     "ts": "2026-11-28T14:32:14+00:00",
-     "kind": "buy",
-     "title": "Kansas State vs. Iowa State",
-     "outcome": "Iowa State",
-     "event_slug": "cfb-kanst-iowast-2026-11-28",
-     "leader_usd": 2215.85,
-     "stake": 3.8,
-     "price": 0.665,
-     "leader_price": 0.65,
-     "mult": 2.0
     }
    ]
   },
@@ -14751,6 +14722,10 @@
     {
      "t": "2026-11-30T04:32:19+00:00",
      "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T04:47:12+00:00",
+     "equity": 189.67
     }
    ],
    "positions": [],
@@ -15506,19 +15481,19 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 111.85,
-   "cash": 103.11,
-   "pnl": 11.85,
-   "pnl_after_kalshi_fees": 10.38,
-   "return_pct": 11.8,
-   "realized": 11.96,
+   "equity": 114.67,
+   "cash": 110.5,
+   "pnl": 14.67,
+   "pnl_after_kalshi_fees": 13.2,
+   "return_pct": 14.7,
+   "realized": 12.62,
    "kalshi_fees": 1.47,
-   "settled": 21,
-   "won": 20,
+   "settled": 22,
+   "won": 21,
    "lost": 1,
    "sold_early": 0,
-   "open": 2,
-   "at_risk": 8.85,
+   "open": 1,
+   "at_risk": 2.13,
    "copied": 23,
    "skipped": 56,
    "max_drawdown_pct": 8.9,
@@ -18302,6 +18277,10 @@
     {
      "t": "2026-11-30T04:32:19+00:00",
      "equity": 111.85
+    },
+    {
+     "t": "2026-11-30T04:47:12+00:00",
+     "equity": 114.67
     }
    ],
    "positions": [
@@ -18312,21 +18291,22 @@
      "cost": 2.13,
      "shares": 4.18,
      "avg": 0.51,
-     "mark": 0.5,
+     "mark": 0.9995,
      "opened": "2026-11-30T02:16:55+00:00"
-    },
+    }
+   ],
+   "closed": [
     {
+     "ts": "2026-11-30T04:47:12+00:00",
      "title": "Ayo Dosunmu: Assists O/U 5.5",
      "outcome": "Yes",
      "event_slug": "nba-min-sac-2026-11-29",
      "cost": 6.72,
-     "shares": 7.38,
-     "avg": 0.91,
-     "mark": 0.9,
-     "opened": "2026-11-30T04:23:58+00:00"
-    }
-   ],
-   "closed": [
+     "pnl": 0.66,
+     "kfee": 0.05,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-30T04:17:12+00:00",
      "title": "Brandon Ingram: Assists O/U 3.5",
