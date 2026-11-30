@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 103.52,
+ "equity": 103.7,
  "cash": 92.47,
- "pnl": 3.52,
- "pnl_after_kalshi_fees": 0.97,
- "return_pct": 3.5,
+ "pnl": 3.7,
+ "pnl_after_kalshi_fees": 1.15,
+ "return_pct": 3.7,
  "realized": 3.92,
  "kalshi_fees": 2.55,
  "settled": 17,
@@ -2999,6 +2999,10 @@
   {
    "t": "2026-11-30T18:02:17+00:00",
    "equity": 103.52
+  },
+  {
+   "t": "2026-11-30T18:17:17+00:00",
+   "equity": 103.7
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -3060,7 +3064,7 @@
    "leader": "ic4cream",
    "cost": 3.17,
    "avg": 0.575,
-   "mark": 0.535
+   "mark": 0.555
   },
   {
    "title": "Spread: Hornets (-2.5)",
@@ -3076,7 +3080,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.645
+   "mark": 0.655
   }
  ],
  "closed": [
@@ -4028,6 +4032,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-11-30T18:02:18+00:00",
+ "updated": "2026-11-30T18:17:18+00:00",
  "start": 100.0
 }
