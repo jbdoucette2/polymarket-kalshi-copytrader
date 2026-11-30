@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:02:11+00:00",
+ "updated": "2026-11-30T01:17:16+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2749,6 +2749,10 @@
     {
      "t": "2026-11-30T01:02:10+00:00",
      "equity": 71.77
+    },
+    {
+     "t": "2026-11-30T01:17:14+00:00",
+     "equity": 71.77
     }
    ],
    "positions": [],
@@ -3807,11 +3811,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.71,
+   "equity": 77.75,
    "cash": -0.0,
-   "pnl": -22.29,
-   "pnl_after_kalshi_fees": -26.63,
-   "return_pct": -22.3,
+   "pnl": -22.25,
+   "pnl_after_kalshi_fees": -26.59,
+   "return_pct": -22.2,
    "realized": -36.41,
    "kalshi_fees": 4.34,
    "settled": 26,
@@ -6547,6 +6551,10 @@
     {
      "t": "2026-11-30T01:02:10+00:00",
      "equity": 77.71
+    },
+    {
+     "t": "2026-11-30T01:17:14+00:00",
+     "equity": 77.75
     }
    ],
    "positions": [
@@ -6557,7 +6565,7 @@
      "cost": 20.08,
      "shares": 28.44,
      "avg": 0.706,
-     "mark": 0.988,
+     "mark": 0.9885,
      "opened": "2026-11-23T11:33:11+00:00"
     },
     {
@@ -6567,7 +6575,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.987,
+     "mark": 0.988,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6587,7 +6595,7 @@
      "cost": 3.2,
      "shares": 4.24,
      "avg": 0.755,
-     "mark": 0.9995,
+     "mark": 0.999,
      "opened": "2026-11-27T00:35:28+00:00"
     },
     {
@@ -6607,7 +6615,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9205,
+     "mark": 0.9185,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6617,7 +6625,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.9765,
+     "mark": 0.976,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -7623,19 +7631,19 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 51.06,
-   "cash": 19.4,
-   "pnl": -48.94,
-   "pnl_after_kalshi_fees": -64.91,
-   "return_pct": -48.9,
-   "realized": -52.63,
+   "equity": 48.84,
+   "cash": 23.59,
+   "pnl": -51.16,
+   "pnl_after_kalshi_fees": -67.13,
+   "return_pct": -51.2,
+   "realized": -55.09,
    "kalshi_fees": 15.97,
-   "settled": 123,
-   "won": 64,
-   "lost": 59,
+   "settled": 125,
+   "won": 65,
+   "lost": 60,
    "sold_early": 0,
-   "open": 9,
-   "at_risk": 27.99,
+   "open": 7,
+   "at_risk": 21.34,
    "copied": 147,
    "skipped": 128,
    "max_drawdown_pct": 73.4,
@@ -10363,6 +10371,10 @@
     {
      "t": "2026-11-30T01:02:10+00:00",
      "equity": 51.06
+    },
+    {
+     "t": "2026-11-30T01:17:14+00:00",
+     "equity": 48.84
     }
    ],
    "positions": [
@@ -10375,16 +10387,6 @@
      "avg": 0.565,
      "mark": 0.595,
      "opened": "2026-11-28T22:51:14+00:00"
-    },
-    {
-     "title": "Spread: East Tennessee State Buccaneers (-13.5)",
-     "outcome": "Morehead State Eagles",
-     "event_slug": "",
-     "cost": 3.53,
-     "shares": 6.72,
-     "avg": 0.525,
-     "mark": null,
-     "opened": "2026-11-29T04:27:24+00:00"
     },
     {
      "title": "Spread: Timberwolves (-7.5)",
@@ -10403,18 +10405,8 @@
      "cost": 3.44,
      "shares": 6.43,
      "avg": 0.535,
-     "mark": 0.625,
+     "mark": 0.795,
      "opened": "2026-11-29T14:19:08+00:00"
-    },
-    {
-     "title": "Canucks vs. Bruins",
-     "outcome": "Bruins",
-     "event_slug": "nhl-van-bos-2026-11-29",
-     "cost": 3.12,
-     "shares": 4.19,
-     "avg": 0.745,
-     "mark": 0.9995,
-     "opened": "2026-11-29T15:41:47+00:00"
     },
     {
      "title": "Texas Tech vs. Utah",
@@ -10433,7 +10425,7 @@
      "cost": 1.49,
      "shares": 2.95,
      "avg": 0.505,
-     "mark": 0.045,
+     "mark": 0.105,
      "opened": "2026-11-29T22:25:07+00:00"
     },
     {
@@ -10443,7 +10435,7 @@
      "cost": 3.09,
      "shares": 6.24,
      "avg": 0.495,
-     "mark": 0.9865,
+     "mark": 0.9995,
      "opened": "2026-11-29T22:46:42+00:00"
     },
     {
@@ -10453,11 +10445,33 @@
      "cost": 2.84,
      "shares": 4.94,
      "avg": 0.575,
-     "mark": 0.575,
+     "mark": 0.565,
      "opened": "2026-11-30T00:39:07+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-30T01:17:14+00:00",
+     "title": "Canucks vs. Bruins",
+     "outcome": "Bruins",
+     "event_slug": "nhl-van-bos-2026-11-29",
+     "cost": 3.12,
+     "pnl": 1.07,
+     "kfee": 0.06,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-30T01:17:14+00:00",
+     "title": "Spread: East Tennessee State Buccaneers (-13.5)",
+     "outcome": "Morehead State Eagles",
+     "event_slug": "",
+     "cost": 3.53,
+     "pnl": -3.53,
+     "kfee": 0.12,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-30T00:32:12+00:00",
      "title": "Patriots vs. Chargers",
@@ -11095,28 +11109,6 @@
      "kfee": 0.05,
      "how": "won",
      "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-26T03:32:10+00:00",
-     "title": "Timberwolves vs. Thunder: O/U 222.5",
-     "outcome": "Under",
-     "event_slug": "nba-min-okc-2026-11-25",
-     "cost": 2.31,
-     "pnl": 2.18,
-     "kfee": 0.08,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-26T03:32:10+00:00",
-     "title": "Timberwolves vs. Thunder: O/U 222.5",
-     "outcome": "Over",
-     "event_slug": "nba-min-okc-2026-11-25",
-     "cost": 3.65,
-     "pnl": -3.65,
-     "kfee": 0.13,
-     "how": "lost",
-     "exit_price": 0.0
     }
    ],
    "log": [
@@ -11817,19 +11809,19 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 185.98,
+   "equity": 189.26,
    "cash": 177.93,
-   "pnl": 85.98,
-   "pnl_after_kalshi_fees": 78.86,
-   "return_pct": 86.0,
-   "realized": 88.86,
+   "pnl": 89.26,
+   "pnl_after_kalshi_fees": 82.14,
+   "return_pct": 89.3,
+   "realized": 85.51,
    "kalshi_fees": 7.12,
-   "settled": 22,
+   "settled": 23,
    "won": 13,
-   "lost": 9,
+   "lost": 10,
    "sold_early": 0,
-   "open": 2,
-   "at_risk": 10.92,
+   "open": 1,
+   "at_risk": 7.57,
    "copied": 38,
    "skipped": 2,
    "max_drawdown_pct": 24.1,
@@ -14557,19 +14549,13 @@
     {
      "t": "2026-11-30T01:02:10+00:00",
      "equity": 185.98
+    },
+    {
+     "t": "2026-11-30T01:17:14+00:00",
+     "equity": 189.26
     }
    ],
    "positions": [
-    {
-     "title": "CD Concepci\u00f3n vs. CF Universidad de Chile: O/U 2.5",
-     "outcome": "Under",
-     "event_slug": "chi1-cd1-cud-2026-11-29-more-markets",
-     "cost": 3.35,
-     "shares": 6.5,
-     "avg": 0.515,
-     "mark": 0.0005,
-     "opened": "2026-11-29T20:08:53+00:00"
-    },
     {
      "title": "Will CD \u00d1ublense win on 2026-11-29?",
      "outcome": "Yes",
@@ -14577,11 +14563,22 @@
      "cost": 7.57,
      "shares": 11.74,
      "avg": 0.645,
-     "mark": 0.685,
+     "mark": 0.965,
      "opened": "2026-11-29T22:41:39+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-30T01:17:14+00:00",
+     "title": "CD Concepci\u00f3n vs. CF Universidad de Chile: O/U 2.5",
+     "outcome": "Under",
+     "event_slug": "chi1-cd1-cud-2026-11-29-more-markets",
+     "cost": 3.35,
+     "pnl": -3.35,
+     "kfee": 0.12,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-29T23:17:12+00:00",
      "title": "Will Santos FC win on 2026-11-29?",
@@ -18050,6 +18047,10 @@
     },
     {
      "t": "2026-11-30T01:02:10+00:00",
+     "equity": 111.5
+    },
+    {
+     "t": "2026-11-30T01:17:14+00:00",
      "equity": 111.5
     }
    ],
