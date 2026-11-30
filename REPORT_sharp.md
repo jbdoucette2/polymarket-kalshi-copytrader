@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-30T00:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-30T01:02:12+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$104.19** (+4.19; after Kalshi fees +1.88) · 8-4 · sold early 0 · 6 open ($25.01) · max drawdown 10.6%
+**$104.51** (+4.51; after Kalshi fees +2.20) · 8-5 · sold early 0 · 5 open ($19.46) · max drawdown 10.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,11 +15,10 @@ Updated 2026-11-30T00:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Seahawks vs. 49ers | Seahawks | ic4cream | $5.55 | 0c |
-| Spread: Browns (-3.5) | Browns | ic4cream | $5.46 | 58c |
+| Spread: Browns (-3.5) | Browns | ic4cream | $5.46 | 60c |
 | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 | 58c |
-| Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 | 26c |
-| Spread: Pistons (-3.5) | Pistons | ic4cream | $3.35 | 38c |
+| Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 | 62c |
+| Spread: Pistons (-3.5) | Pistons | ic4cream | $3.35 | 4c |
 | Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 56c |
 
 ## Recent decisions
