@@ -3,10 +3,10 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 104.61,
+ "equity": 104.64,
  "cash": 79.98,
- "pnl": 4.61,
- "pnl_after_kalshi_fees": 1.61,
+ "pnl": 4.64,
+ "pnl_after_kalshi_fees": 1.64,
  "return_pct": 4.6,
  "realized": 3.92,
  "kalshi_fees": 3.0,
@@ -879,6 +879,10 @@
   {
    "t": "2026-11-30T23:02:16+00:00",
    "equity": 104.61
+  },
+  {
+   "t": "2026-11-30T23:17:16+00:00",
+   "equity": 104.64
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -972,7 +976,7 @@
    "leader": "ic4cream",
    "cost": 3.66,
    "avg": 0.565,
-   "mark": 0.66
+   "mark": 0.665
   },
   {
    "title": "Spread: Celtics (-2.5)",
@@ -1944,6 +1948,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-11-30T23:02:17+00:00",
+ "updated": "2026-11-30T23:17:17+00:00",
  "start": 100.0
 }
