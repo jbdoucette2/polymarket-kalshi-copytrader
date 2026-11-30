@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-30T19:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-30T19:32:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$103.57** (+3.57; after Kalshi fees +0.78) · 10-7 · sold early 0 · 5 open ($18.97) · max drawdown 11.2%
+**$103.90** (+3.90; after Kalshi fees +0.99) · 10-7 · sold early 0 · 6 open ($22.04) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,16 +15,18 @@ Updated 2026-11-30T19:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 56c |
+| Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 55c |
 | Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 | 55c |
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 66c |
 | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 57c |
-| Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 | 56c |
+| Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 | 62c |
+| Spread: Celtics (-2.5) | Celtics | ic4cream | $3.07 | 48c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-30 19:32 | buy | Spread: Celtics (-2.5) | Celtics | ic4cream | $3.07 at 48c |
 | 11-30 19:17 | skip | Spurs vs. Bucks | Bucks | ic4cream | small bet for this wallet |
 | 11-30 19:17 | buy | Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 at 56c |
 | 11-30 19:17 | buy | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 at 58c |
@@ -64,7 +66,6 @@ Updated 2026-11-30T19:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-26 21:17 | skip | Spread: Cowboys (-3.5) | Eagles | gmpm2 | market didn't react |
 | 11-26 21:02 | skip | Spread: Cowboys (-3.5) | Eagles | gmpm2 | small bet for this wallet |
 | 11-26 21:02 | skip | Spread: Cowboys (-2.5) | Eagles | gmpm2 | small bet for this wallet |
-| 11-26 15:17 | skip | Commanders vs. Cardinals | Cardinals | gmpm2 | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
