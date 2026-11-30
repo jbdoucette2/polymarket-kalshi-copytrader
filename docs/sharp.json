@@ -3,20 +3,20 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 103.88,
- "cash": 100.77,
- "pnl": 3.88,
- "pnl_after_kalshi_fees": 1.57,
- "return_pct": 3.9,
+ "equity": 103.65,
+ "cash": 97.11,
+ "pnl": 3.65,
+ "pnl_after_kalshi_fees": 1.22,
+ "return_pct": 3.7,
  "realized": 3.92,
- "kalshi_fees": 2.31,
+ "kalshi_fees": 2.43,
  "settled": 17,
  "won": 10,
  "lost": 7,
  "sold_early": 0,
- "open": 1,
- "at_risk": 3.17,
- "copied": 18,
+ "open": 2,
+ "at_risk": 6.83,
+ "copied": 19,
  "skipped": 43,
  "max_drawdown_pct": 11.2,
  "history": [
@@ -2919,6 +2919,10 @@
   {
    "t": "2026-11-30T13:02:15+00:00",
    "equity": 103.88
+  },
+  {
+   "t": "2026-11-30T13:17:16+00:00",
+   "equity": 103.65
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2980,7 +2984,15 @@
    "leader": "ic4cream",
    "cost": 3.17,
    "avg": 0.575,
-   "mark": 0.565
+   "mark": 0.535
+  },
+  {
+   "title": "Spread: Hornets (-2.5)",
+   "outcome": "Hornets",
+   "leader": "ic4cream",
+   "cost": 3.66,
+   "avg": 0.565,
+   "mark": 0.555
   }
  ],
  "closed": [
@@ -3173,6 +3185,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-30T13:17:16+00:00",
+   "kind": "buy",
+   "title": "Spread: Hornets (-2.5)",
+   "outcome": "Hornets",
+   "event_slug": "nba-was-cha-2026-11-30",
+   "leader_usd": 2705.92,
+   "stake": 3.66,
+   "price": 0.565,
+   "leader_price": 0.53,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
   {
    "ts": "2026-11-30T01:47:15+00:00",
    "kind": "skip",
@@ -3914,20 +3940,8 @@
    "price": 0.495,
    "leader_price": 0.48,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-20T18:56:15+00:00",
-   "kind": "skip",
-   "title": "Magic vs. Nets: O/U 222.5",
-   "outcome": "Under",
-   "event_slug": "nba-orl-bkn-2026-11-20",
-   "leader_usd": 47.88,
-   "reason": "market didn't react",
-   "price": 0.485,
-   "leader_price": 0.49,
-   "leader": "omnibus-076daa"
   }
  ],
- "updated": "2026-11-30T13:02:15+00:00",
+ "updated": "2026-11-30T13:17:17+00:00",
  "start": 100.0
 }

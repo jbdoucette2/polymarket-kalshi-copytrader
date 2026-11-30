@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-30T13:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-30T13:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$103.88** (+3.88; after Kalshi fees +1.57) · 10-7 · sold early 0 · 1 open ($3.17) · max drawdown 11.2%
+**$103.65** (+3.65; after Kalshi fees +1.22) · 10-7 · sold early 0 · 2 open ($6.83) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,12 +15,14 @@ Updated 2026-11-30T13:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 56c |
+| Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 54c |
+| Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 | 56c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-30 13:17 | buy | Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 at 56c |
 | 11-30 01:47 | skip | Spread: Texans (-4.5) | Texans | ic4cream | small bet for this wallet |
 | 11-30 00:47 | skip | Spread: Buccaneers (-2.5) | Buccaneers | ic4cream | market didn't react |
 | 11-29 23:47 | buy | Nuggets vs. Pistons | Pistons | ic4cream | $3.17 at 57c |
@@ -60,7 +62,6 @@ Updated 2026-11-30T13:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-25 23:47 | skip | Seahawks vs. 49ers | 49ers | gmpm2 | market didn't react |
 | 11-25 23:47 | skip | Spread: 49ers (-3.5) | 49ers | gmpm2 | small bet for this wallet |
 | 11-25 15:47 | skip | Packers vs. Rams | Rams | gmpm2 | market didn't react |
-| 11-23 22:14 | buy | Spread: Bengals (-6.5) | Bengals | gmpm2 | $5.64 at 50c |
 
 ## Walk-forward test (2026-11-24)
 
