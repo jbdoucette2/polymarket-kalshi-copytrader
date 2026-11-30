@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:32:17+00:00",
+ "updated": "2026-11-30T18:47:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -3028,6 +3028,10 @@
     },
     {
      "t": "2026-11-30T18:32:14+00:00",
+     "equity": 71.56
+    },
+    {
+     "t": "2026-11-30T18:47:13+00:00",
      "equity": 71.56
     }
    ],
@@ -7136,6 +7140,10 @@
     {
      "t": "2026-11-30T18:32:14+00:00",
      "equity": 78.4
+    },
+    {
+     "t": "2026-11-30T18:47:13+00:00",
+     "equity": 78.4
     }
    ],
    "positions": [
@@ -7146,7 +7154,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.9945,
+     "mark": 0.9955,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -7156,7 +7164,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.917,
+     "mark": 0.9165,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -8222,20 +8230,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 47.51,
-   "cash": 32.0,
-   "pnl": -52.49,
-   "pnl_after_kalshi_fees": -68.94,
+   "equity": 47.46,
+   "cash": 29.15,
+   "pnl": -52.54,
+   "pnl_after_kalshi_fees": -69.06,
    "return_pct": -52.5,
    "realized": -52.47,
-   "kalshi_fees": 16.45,
+   "kalshi_fees": 16.52,
    "settled": 132,
    "won": 69,
    "lost": 63,
    "sold_early": 0,
    "open": 6,
-   "at_risk": 15.55,
-   "copied": 153,
+   "at_risk": 18.4,
+   "copied": 154,
    "skipped": 137,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -11242,6 +11250,10 @@
     {
      "t": "2026-11-30T18:32:14+00:00",
      "equity": 47.51
+    },
+    {
+     "t": "2026-11-30T18:47:13+00:00",
+     "equity": 47.46
     }
    ],
    "positions": [
@@ -11299,9 +11311,9 @@
      "title": "Grizzlies vs. 76ers",
      "outcome": "76ers",
      "event_slug": "nba-mem-phi-2026-12-01",
-     "cost": 2.33,
-     "shares": 3.56,
-     "avg": 0.655,
+     "cost": 5.18,
+     "shares": 7.84,
+     "avg": 0.66,
      "mark": 0.655,
      "opened": "2026-11-30T17:50:44+00:00"
     }
@@ -11969,6 +11981,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T18:47:13+00:00",
+     "kind": "buy",
+     "title": "Grizzlies vs. 76ers",
+     "outcome": "76ers",
+     "event_slug": "nba-mem-phi-2026-12-01",
+     "leader_usd": 1119.36,
+     "stake": 2.85,
+     "price": 0.665,
+     "leader_price": 0.66,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-30T18:32:14+00:00",
      "kind": "skip",
@@ -12641,17 +12665,6 @@
      "reason": "out of cash",
      "price": 0.51,
      "leader_price": 0.53
-    },
-    {
-     "ts": "2026-11-28T18:02:14+00:00",
-     "kind": "skip",
-     "title": "Florida Atlantic vs. East Carolina",
-     "outcome": "East Carolina",
-     "event_slug": "cfb-flatl-ecar-2026-11-28",
-     "leader_usd": 1411.89,
-     "reason": "out of cash",
-     "price": 0.575,
-     "leader_price": 0.57
     }
    ]
   },
@@ -15679,6 +15692,10 @@
     },
     {
      "t": "2026-11-30T18:32:14+00:00",
+     "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T18:47:13+00:00",
      "equity": 189.67
     }
    ],
@@ -19454,6 +19471,10 @@
     },
     {
      "t": "2026-11-30T18:32:14+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T18:47:13+00:00",
      "equity": 114.67
     }
    ],
