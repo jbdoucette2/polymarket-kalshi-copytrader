@@ -3,24 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 110.4976,
+ "cash": 114.6741,
  "since": 1795198438,
  "last_ts": 1796012638,
- "positions": {
-  "103836935441941492316509052362868369104378710760561615648892047756975087862802": {
-   "cond": "0xfc15b9152e3dfcf6c0d9ca01cd7c86c5ddab236efecbb087e025833091a15c76",
-   "idx": 1,
-   "outcome": "Kings",
-   "title": "Timberwolves vs. Kings: Race to 10 Points",
-   "slug": "nba-min-sac-2026-11-29-race-to-10",
-   "event_slug": "nba-min-sac-2026-11-29",
-   "shares": 4.1764705882352935,
-   "cost": 2.13,
-   "kfee": 0.08,
-   "opened": "2026-11-30T02:16:55+00:00",
-   "mark": 0.9995
-  }
- },
+ "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
   "57719040965472522531956495398689865168713413938727998823243271399081423543218": 5.051547,
@@ -341,6 +327,17 @@
    "cost": 6.72,
    "pnl": 0.66,
    "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-30T05:02:17+00:00",
+   "title": "Timberwolves vs. Kings: Race to 10 Points",
+   "outcome": "Kings",
+   "event_slug": "nba-min-sac-2026-11-29",
+   "cost": 2.13,
+   "pnl": 2.05,
+   "kfee": 0.08,
    "how": "won",
    "exit_price": 1.0
   }
@@ -4006,6 +4003,10 @@
   },
   {
    "t": "2026-11-30T04:47:12+00:00",
+   "equity": 114.67
+  },
+  {
+   "t": "2026-11-30T05:02:17+00:00",
    "equity": 114.67
   }
  ],
