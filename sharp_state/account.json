@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 81.8998,
+ "cash": 79.9798,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 931.0,
    "edge": 0.0588,
-   "mark": 0.645
+   "mark": 0.655
   },
   "21472324680996687106635949634123701910660870286849302024658715047879733772245": {
    "cond": "0xf01d6e0f5405a63c2d36c84fa7605e0e480dcd4fb6fd23a110c42ab7317bbc8c",
@@ -108,6 +108,23 @@
    "leader_shares": 1112.0,
    "edge": 0.0588,
    "mark": 0.495
+  },
+  "113299335496832145207184145440857424596251031994983869771258875155949510711084": {
+   "cond": "0x2894c090aa5380e592a9810f3774a88f6d523390c4aef41393759f339195a375",
+   "idx": 1,
+   "outcome": "Under",
+   "title": "Panthers vs. Buccaneers: O/U 38.5",
+   "slug": "nfl-car-tb-2026-12-01-total-38pt5",
+   "event_slug": "nfl-car-tb-2026-12-01",
+   "shares": 5.485714285714285,
+   "cost": 1.92,
+   "kfee": 0.09,
+   "opened": "2026-11-30T22:17:15+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 9725.0,
+   "edge": 0.0573,
+   "mark": 0.34
   }
  },
  "leader_shares": {},
@@ -1271,6 +1288,20 @@
    "price": 0.675,
    "leader_price": 0.68,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-11-30T22:17:15+00:00",
+   "kind": "buy",
+   "title": "Panthers vs. Buccaneers: O/U 38.5",
+   "outcome": "Under",
+   "event_slug": "nfl-car-tb-2026-12-01",
+   "leader_usd": 3209.25,
+   "stake": 1.92,
+   "price": 0.35,
+   "leader_price": 0.33,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.057,
+   "agree": false
   }
  ],
  "history": [
@@ -4317,10 +4348,14 @@
   {
    "t": "2026-11-30T22:02:15+00:00",
    "equity": 103.97
+  },
+  {
+   "t": "2026-11-30T22:17:15+00:00",
+   "equity": 103.99
   }
  ],
- "kfees": 2.91,
- "copied": 23,
+ "kfees": 3.0,
+ "copied": 24,
  "skipped": 54,
  "lead": {},
  "seen": {
@@ -4332,14 +4367,14 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796012268,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796076978,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796072405
  },
  "day": {
   "2026-11-27": 9.44,
   "2026-11-28": 10.72,
   "2026-11-29": 21.77,
-  "2026-11-30": 18.87
+  "2026-11-30": 20.79
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -4436,6 +4471,12 @@
    "0xc1eebc6b53ea4cb6871cb155cccbbacafab1d4a05d83ecdda4c4ae70c399ec1e",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796077035,
+   "0x2894c090aa5380e592a9810f3774a88f6d523390c4aef41393759f339195a375",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
  "sides": {
@@ -5334,6 +5375,12 @@
     0
    ],
    "0xe0f12f51bd8b75845bcbd5ca1aa68937864b2c050193e3c8f94c88859360061c": [
+    1
+   ],
+   "0xf7ebf808ee4c59897d07cd5584c3b608c96b91f4f3ec546c41735868823e13f1": [
+    0
+   ],
+   "0x2894c090aa5380e592a9810f3774a88f6d523390c4aef41393759f339195a375": [
     1
    ]
   },

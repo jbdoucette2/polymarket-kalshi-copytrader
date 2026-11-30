@@ -3,20 +3,20 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 103.97,
- "cash": 81.9,
- "pnl": 3.97,
- "pnl_after_kalshi_fees": 1.06,
+ "equity": 103.99,
+ "cash": 79.98,
+ "pnl": 3.99,
+ "pnl_after_kalshi_fees": 0.99,
  "return_pct": 4.0,
  "realized": 3.92,
- "kalshi_fees": 2.91,
+ "kalshi_fees": 3.0,
  "settled": 17,
  "won": 10,
  "lost": 7,
  "sold_early": 0,
- "open": 6,
- "at_risk": 22.04,
- "copied": 23,
+ "open": 7,
+ "at_risk": 23.96,
+ "copied": 24,
  "skipped": 54,
  "max_drawdown_pct": 11.2,
  "history": [
@@ -3063,6 +3063,10 @@
   {
    "t": "2026-11-30T22:02:15+00:00",
    "equity": 103.97
+  },
+  {
+   "t": "2026-11-30T22:17:15+00:00",
+   "equity": 103.99
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -3140,7 +3144,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.645
+   "mark": 0.655
   },
   {
    "title": "Pacers vs. Cavaliers",
@@ -3165,6 +3169,14 @@
    "cost": 3.07,
    "avg": 0.485,
    "mark": 0.495
+  },
+  {
+   "title": "Panthers vs. Buccaneers: O/U 38.5",
+   "outcome": "Under",
+   "leader": "CUTJALENHURTS",
+   "cost": 1.92,
+   "avg": 0.35,
+   "mark": 0.34
   }
  ],
  "closed": [
@@ -3357,6 +3369,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-30T22:17:15+00:00",
+   "kind": "buy",
+   "title": "Panthers vs. Buccaneers: O/U 38.5",
+   "outcome": "Under",
+   "event_slug": "nfl-car-tb-2026-12-01",
+   "leader_usd": 3209.25,
+   "stake": 1.92,
+   "price": 0.35,
+   "leader_price": 0.33,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.057,
+   "agree": false
+  },
   {
    "ts": "2026-11-30T21:02:14+00:00",
    "kind": "skip",
@@ -4104,20 +4130,8 @@
    "price": 0.655,
    "leader_price": 0.65,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-22T23:20:52+00:00",
-   "kind": "skip",
-   "title": "Spread: 49ers (-3.5)",
-   "outcome": "49ers",
-   "event_slug": "nfl-min-sf-2026-11-23",
-   "leader_usd": 419.12,
-   "reason": "small bet for this wallet",
-   "price": 0.525,
-   "leader_price": 0.52,
-   "leader": "gmpm2"
   }
  ],
- "updated": "2026-11-30T22:02:16+00:00",
+ "updated": "2026-11-30T22:17:17+00:00",
  "start": 100.0
 }
