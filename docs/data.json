@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:32:16+00:00",
+ "updated": "2026-11-30T20:47:13+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -3061,6 +3061,10 @@
     {
      "t": "2026-11-30T20:32:14+00:00",
      "equity": 71.48
+    },
+    {
+     "t": "2026-11-30T20:47:11+00:00",
+     "equity": 71.48
     }
    ],
    "positions": [
@@ -4150,11 +4154,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.36,
+   "equity": 78.35,
    "cash": 58.02,
-   "pnl": -21.64,
-   "pnl_after_kalshi_fees": -25.99,
-   "return_pct": -21.6,
+   "pnl": -21.65,
+   "pnl_after_kalshi_fees": -26.0,
+   "return_pct": -21.7,
    "realized": -22.16,
    "kalshi_fees": 4.35,
    "settled": 30,
@@ -7202,6 +7206,10 @@
     {
      "t": "2026-11-30T20:32:14+00:00",
      "equity": 78.36
+    },
+    {
+     "t": "2026-11-30T20:47:11+00:00",
+     "equity": 78.35
     }
    ],
    "positions": [
@@ -7222,7 +7230,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9085,
+     "mark": 0.9055,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7232,7 +7240,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.9835,
+     "mark": 0.9825,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -8288,20 +8296,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 47.64,
-   "cash": 19.64,
-   "pnl": -52.36,
-   "pnl_after_kalshi_fees": -69.18,
-   "return_pct": -52.4,
+   "equity": 47.75,
+   "cash": 17.49,
+   "pnl": -52.25,
+   "pnl_after_kalshi_fees": -69.12,
+   "return_pct": -52.2,
    "realized": -52.47,
-   "kalshi_fees": 16.82,
+   "kalshi_fees": 16.87,
    "settled": 132,
    "won": 69,
    "lost": 63,
    "sold_early": 0,
-   "open": 10,
-   "at_risk": 27.91,
-   "copied": 159,
+   "open": 11,
+   "at_risk": 30.06,
+   "copied": 160,
    "skipped": 140,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -11340,6 +11348,10 @@
     {
      "t": "2026-11-30T20:32:14+00:00",
      "equity": 47.64
+    },
+    {
+     "t": "2026-11-30T20:47:11+00:00",
+     "equity": 47.75
     }
    ],
    "positions": [
@@ -11400,7 +11412,7 @@
      "cost": 5.18,
      "shares": 7.84,
      "avg": 0.66,
-     "mark": 0.645,
+     "mark": 0.655,
      "opened": "2026-11-30T17:50:44+00:00"
     },
     {
@@ -11430,7 +11442,7 @@
      "cost": 2.1,
      "shares": 4.33,
      "avg": 0.485,
-     "mark": 0.485,
+     "mark": 0.495,
      "opened": "2026-11-30T19:17:21+00:00"
     },
     {
@@ -11440,8 +11452,18 @@
      "cost": 3.41,
      "shares": 5.21,
      "avg": 0.655,
-     "mark": 0.65,
+     "mark": 0.655,
      "opened": "2026-11-30T19:52:09+00:00"
+    },
+    {
+     "title": "Spread: Spurs (-15.5)",
+     "outcome": "Bucks",
+     "event_slug": "nba-sas-mil-2026-11-30",
+     "cost": 2.15,
+     "shares": 3.14,
+     "avg": 0.685,
+     "mark": 0.675,
+     "opened": "2026-11-30T20:34:27+00:00"
     }
    ],
    "closed": [
@@ -12107,6 +12129,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T20:47:11+00:00",
+     "kind": "buy",
+     "title": "Spread: Spurs (-15.5)",
+     "outcome": "Bucks",
+     "event_slug": "nba-sas-mil-2026-11-30",
+     "leader_usd": 558.96,
+     "stake": 2.15,
+     "price": 0.685,
+     "leader_price": 0.68,
+     "mult": 1.51
+    },
     {
      "ts": "2026-11-30T20:32:14+00:00",
      "kind": "skip",
@@ -12785,17 +12819,6 @@
      "reason": "out of cash",
      "price": 0.565,
      "leader_price": 0.55
-    },
-    {
-     "ts": "2026-11-28T19:47:18+00:00",
-     "kind": "skip",
-     "title": "SE Palmeiras vs. Estudiantes de La Plata: O/U 1.5",
-     "outcome": "Over",
-     "event_slug": "lib-pal-est-2026-11-28-more-markets",
-     "leader_usd": 64.31,
-     "reason": "out of cash",
-     "price": 0.585,
-     "leader_price": 0.59
     }
    ]
   },
@@ -15855,6 +15878,10 @@
     },
     {
      "t": "2026-11-30T20:32:14+00:00",
+     "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T20:47:11+00:00",
      "equity": 189.67
     }
    ],
@@ -19662,6 +19689,10 @@
     },
     {
      "t": "2026-11-30T20:32:14+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T20:47:11+00:00",
      "equity": 114.67
     }
    ],

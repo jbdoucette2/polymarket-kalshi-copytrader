@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-30T20:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-30T20:47:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$104.03** (+4.03; after Kalshi fees +1.12) · 10-7 · sold early 0 · 6 open ($22.04) · max drawdown 11.2%
+**$104.16** (+4.16; after Kalshi fees +1.25) · 10-7 · sold early 0 · 6 open ($22.04) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,15 +17,16 @@ Updated 2026-11-30T20:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 55c |
 | Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 | 55c |
-| Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 64c |
+| Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 66c |
 | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 60c |
 | Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 | 62c |
-| Spread: Celtics (-2.5) | Celtics | ic4cream | $3.07 | 48c |
+| Spread: Celtics (-2.5) | Celtics | ic4cream | $3.07 | 50c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-30 20:47 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | already have a bet on this game |
 | 11-30 20:32 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | small bet for this wallet |
 | 11-30 20:17 | skip | Spread: Spurs (-14.5) | Bucks | ic4cream | already have a bet on this game |
 | 11-30 20:02 | skip | Spread: Spurs (-14.5) | Bucks | ic4cream | already have a bet on this game |
@@ -65,7 +66,6 @@ Updated 2026-11-30T20:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-27 20:47 | skip | Giants vs. Colts | Colts | ic4cream | small bet for this wallet |
 | 11-27 19:17 | buy | Spread: Suns (-1.5) | Suns | ic4cream | $3.89 at 56c |
 | 11-27 19:17 | skip | Warriors vs. Trail Blazers: O/U 217.5 | Over | ic4cream | small bet for this wallet |
-| 11-27 19:17 | skip | Warriors vs. Trail Blazers | Trail Blazers | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
