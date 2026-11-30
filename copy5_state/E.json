@@ -3,7 +3,7 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 102.6779,
+ "cash": 109.833,
  "since": 1795198438,
  "last_ts": 1796009457,
  "positions": {
@@ -19,19 +19,6 @@
    "kfee": 0.08,
    "opened": "2026-11-30T02:16:55+00:00",
    "mark": 0.525
-  },
-  "11737443724064435621694317958568444838732135498662029329507182100482058563865": {
-   "cond": "0x9193481e44b96e1f491d88826e1a21ddb71ca7d9d5ca5c30d879c0a74ef0adda",
-   "idx": 0,
-   "outcome": "Yes",
-   "title": "Brandon Ingram: Assists O/U 3.5",
-   "slug": "nba-lac-gsw-2026-11-29-assists-brandon-ingram-3pt5",
-   "event_slug": "nba-lac-gsw-2026-11-29",
-   "shares": 7.1550802139037435,
-   "cost": 6.69,
-   "kfee": 0.04,
-   "opened": "2026-11-30T03:30:57+00:00",
-   "mark": 0.9995
   }
  },
  "leader_shares": {
@@ -331,6 +318,17 @@
    "cost": 6.54,
    "pnl": 2.48,
    "kfee": 0.13,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-30T04:17:12+00:00",
+   "title": "Brandon Ingram: Assists O/U 3.5",
+   "outcome": "Yes",
+   "event_slug": "nba-lac-gsw-2026-11-29",
+   "cost": 6.69,
+   "pnl": 0.47,
+   "kfee": 0.04,
    "how": "won",
    "exit_price": 1.0
   }
@@ -3973,6 +3971,10 @@
   {
    "t": "2026-11-30T04:02:12+00:00",
    "equity": 112.02
+  },
+  {
+   "t": "2026-11-30T04:17:12+00:00",
+   "equity": 112.03
   }
  ],
  "kfees": 1.42,
