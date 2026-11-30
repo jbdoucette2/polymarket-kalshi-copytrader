@@ -366,6 +366,20 @@ def cycle(st, ts, max_pages=MAX_PAGES, replay=False, delay=0):
 
 
 # ---------------- output ----------------
+CHART_POINTS = 300  # per account in docs/*.json: the Claude page stores each file as one document, max 256 KB
+
+
+def thin_history(h, n=CHART_POINTS):
+    """Equity points for the page's chart: drop repeats where nothing changed (the line looks the same),
+    then if more than n remain keep n evenly spaced ones, always including the first and the latest."""
+    keep = [p for i, p in enumerate(h) if i in (0, len(h) - 1)
+            or p["equity"] != h[i - 1]["equity"] or p["equity"] != h[i + 1]["equity"]]
+    if len(keep) > n:
+        step = (len(keep) - 1) / (n - 1)
+        keep = [keep[round(i * step)] for i in range(n)]
+    return keep
+
+
 def write_outputs(states, backtests, accounts):
     meta = {a["id"]: {k: a.get(k) for k in ("focus", "risk", "rivo", "why")} for a in accounts}
     data = {"updated": iso(now_ts()), "start": START, "base_pct": BASE_PCT, "slip": SLIP,
@@ -373,7 +387,7 @@ def write_outputs(states, backtests, accounts):
     for st in states:
         s = summary(st)
         s.update(meta.get(st["id"], {}))
-        s["history"] = st["history"][-1500:]
+        s["history"] = thin_history(st["history"])
         s["positions"] = [{"title": p["title"], "outcome": p["outcome"], "event_slug": p["event_slug"],
                            "cost": round(p["cost"], 2), "shares": round(p["shares"], 2),
                            "avg": round(p["cost"] / p["shares"], 3) if p["shares"] else None,
