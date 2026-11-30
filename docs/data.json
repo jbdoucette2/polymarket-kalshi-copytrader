@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:17:13+00:00",
+ "updated": "2026-11-30T04:32:21+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2801,6 +2801,10 @@
     {
      "t": "2026-11-30T04:17:12+00:00",
      "equity": 71.77
+    },
+    {
+     "t": "2026-11-30T04:32:19+00:00",
+     "equity": 71.77
     }
    ],
    "positions": [],
@@ -3859,10 +3863,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.89,
+   "equity": 77.88,
    "cash": -0.0,
-   "pnl": -22.11,
-   "pnl_after_kalshi_fees": -26.45,
+   "pnl": -22.12,
+   "pnl_after_kalshi_fees": -26.46,
    "return_pct": -22.1,
    "realized": -36.41,
    "kalshi_fees": 4.34,
@@ -6651,6 +6655,10 @@
     {
      "t": "2026-11-30T04:17:12+00:00",
      "equity": 77.89
+    },
+    {
+     "t": "2026-11-30T04:32:19+00:00",
+     "equity": 77.88
     }
    ],
    "positions": [
@@ -6711,7 +6719,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.921,
+     "mark": 0.92,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6721,7 +6729,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.9645,
+     "mark": 0.9655,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -7727,11 +7735,11 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 48.48,
+   "equity": 47.6,
    "cash": 30.86,
-   "pnl": -51.52,
-   "pnl_after_kalshi_fees": -67.67,
-   "return_pct": -51.5,
+   "pnl": -52.4,
+   "pnl_after_kalshi_fees": -68.55,
+   "return_pct": -52.4,
    "realized": -50.44,
    "kalshi_fees": 16.15,
    "settled": 128,
@@ -10519,6 +10527,10 @@
     {
      "t": "2026-11-30T04:17:12+00:00",
      "equity": 48.48
+    },
+    {
+     "t": "2026-11-30T04:32:19+00:00",
+     "equity": 47.6
     }
    ],
    "positions": [
@@ -10529,7 +10541,7 @@
      "cost": 3.6,
      "shares": 6.37,
      "avg": 0.565,
-     "mark": 0.185,
+     "mark": 0.0005,
      "opened": "2026-11-28T22:51:14+00:00"
     },
     {
@@ -10539,7 +10551,7 @@
      "cost": 3.44,
      "shares": 6.09,
      "avg": 0.565,
-     "mark": 0.965,
+     "mark": 0.9995,
      "opened": "2026-11-29T13:03:16+00:00"
     },
     {
@@ -10569,7 +10581,7 @@
      "cost": 2.7,
      "shares": 4.32,
      "avg": 0.625,
-     "mark": 0.925,
+     "mark": 0.9995,
      "opened": "2026-11-30T01:17:40+00:00"
     },
     {
@@ -10579,7 +10591,7 @@
      "cost": 2.7,
      "shares": 5.35,
      "avg": 0.505,
-     "mark": 0.045,
+     "mark": 0.0005,
      "opened": "2026-11-30T01:21:52+00:00"
     }
    ],
@@ -14735,6 +14747,10 @@
     {
      "t": "2026-11-30T04:17:12+00:00",
      "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T04:32:19+00:00",
+     "equity": 189.67
     }
    ],
    "positions": [],
@@ -15490,20 +15506,20 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 112.03,
-   "cash": 109.83,
-   "pnl": 12.03,
-   "pnl_after_kalshi_fees": 10.61,
-   "return_pct": 12.0,
+   "equity": 111.85,
+   "cash": 103.11,
+   "pnl": 11.85,
+   "pnl_after_kalshi_fees": 10.38,
+   "return_pct": 11.8,
    "realized": 11.96,
-   "kalshi_fees": 1.42,
+   "kalshi_fees": 1.47,
    "settled": 21,
    "won": 20,
    "lost": 1,
    "sold_early": 0,
-   "open": 1,
-   "at_risk": 2.13,
-   "copied": 22,
+   "open": 2,
+   "at_risk": 8.85,
+   "copied": 23,
    "skipped": 56,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
@@ -18282,6 +18298,10 @@
     {
      "t": "2026-11-30T04:17:12+00:00",
      "equity": 112.03
+    },
+    {
+     "t": "2026-11-30T04:32:19+00:00",
+     "equity": 111.85
     }
    ],
    "positions": [
@@ -18292,8 +18312,18 @@
      "cost": 2.13,
      "shares": 4.18,
      "avg": 0.51,
-     "mark": 0.525,
+     "mark": 0.5,
      "opened": "2026-11-30T02:16:55+00:00"
+    },
+    {
+     "title": "Ayo Dosunmu: Assists O/U 5.5",
+     "outcome": "Yes",
+     "event_slug": "nba-min-sac-2026-11-29",
+     "cost": 6.72,
+     "shares": 7.38,
+     "avg": 0.91,
+     "mark": 0.9,
+     "opened": "2026-11-30T04:23:58+00:00"
     }
    ],
    "closed": [
@@ -18530,6 +18560,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T04:32:19+00:00",
+     "kind": "buy",
+     "title": "Ayo Dosunmu: Assists O/U 5.5",
+     "outcome": "Yes",
+     "event_slug": "nba-min-sac-2026-11-29",
+     "leader_usd": 56.84,
+     "stake": 6.72,
+     "price": 0.91,
+     "leader_price": 0.963,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-30T03:32:14+00:00",
      "kind": "buy",
@@ -19193,18 +19235,6 @@
      "reason": "too late: outcome already decided",
      "price": 1.0,
      "leader_price": 0.96
-    },
-    {
-     "ts": "2026-11-22T03:21:00+00:00",
-     "kind": "buy",
-     "title": "Zaccharie Risacher: Points O/U 9.5",
-     "outcome": "Yes",
-     "event_slug": "nba-lac-dal-2026-11-21",
-     "leader_usd": 91.75,
-     "stake": 6.0,
-     "price": 0.925,
-     "leader_price": 0.966,
-     "mult": 2.0
     }
    ]
   }
