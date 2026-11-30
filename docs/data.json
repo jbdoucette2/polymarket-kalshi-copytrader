@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:47:16+00:00",
+ "updated": "2026-11-30T20:02:16+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -3049,6 +3049,10 @@
     {
      "t": "2026-11-30T19:47:14+00:00",
      "equity": 71.48
+    },
+    {
+     "t": "2026-11-30T20:02:14+00:00",
+     "equity": 71.48
     }
    ],
    "positions": [
@@ -4138,10 +4142,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.39,
+   "equity": 78.37,
    "cash": 58.02,
-   "pnl": -21.61,
-   "pnl_after_kalshi_fees": -25.96,
+   "pnl": -21.63,
+   "pnl_after_kalshi_fees": -25.98,
    "return_pct": -21.6,
    "realized": -22.16,
    "kalshi_fees": 4.35,
@@ -7178,6 +7182,10 @@
     {
      "t": "2026-11-30T19:47:14+00:00",
      "equity": 78.39
+    },
+    {
+     "t": "2026-11-30T20:02:14+00:00",
+     "equity": 78.37
     }
    ],
    "positions": [
@@ -7198,7 +7206,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.915,
+     "mark": 0.91,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -8264,20 +8272,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 47.74,
-   "cash": 23.05,
-   "pnl": -52.26,
-   "pnl_after_kalshi_fees": -68.99,
+   "equity": 47.72,
+   "cash": 21.65,
+   "pnl": -52.28,
+   "pnl_after_kalshi_fees": -69.05,
    "return_pct": -52.3,
    "realized": -52.47,
-   "kalshi_fees": 16.73,
+   "kalshi_fees": 16.77,
    "settled": 132,
    "won": 69,
    "lost": 63,
    "sold_early": 0,
-   "open": 9,
-   "at_risk": 24.5,
-   "copied": 157,
+   "open": 10,
+   "at_risk": 25.9,
+   "copied": 158,
    "skipped": 139,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -11304,6 +11312,10 @@
     {
      "t": "2026-11-30T19:47:14+00:00",
      "equity": 47.74
+    },
+    {
+     "t": "2026-11-30T20:02:14+00:00",
+     "equity": 47.72
     }
    ],
    "positions": [
@@ -11396,6 +11408,16 @@
      "avg": 0.485,
      "mark": 0.485,
      "opened": "2026-11-30T19:17:21+00:00"
+    },
+    {
+     "title": "Spread: Spurs (-14.5)",
+     "outcome": "Bucks",
+     "event_slug": "nba-sas-mil-2026-11-30",
+     "cost": 1.4,
+     "shares": 2.14,
+     "avg": 0.655,
+     "mark": 0.645,
+     "opened": "2026-11-30T19:52:09+00:00"
     }
    ],
    "closed": [
@@ -12061,6 +12083,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T20:02:14+00:00",
+     "kind": "buy",
+     "title": "Spread: Spurs (-14.5)",
+     "outcome": "Bucks",
+     "event_slug": "nba-sas-mil-2026-11-30",
+     "leader_usd": 364.0,
+     "stake": 1.4,
+     "price": 0.655,
+     "leader_price": 0.65,
+     "mult": 0.98
+    },
     {
      "ts": "2026-11-30T19:32:11+00:00",
      "kind": "buy",
@@ -12737,17 +12771,6 @@
      "reason": "out of cash",
      "price": 0.505,
      "leader_price": 0.51
-    },
-    {
-     "ts": "2026-11-28T19:32:13+00:00",
-     "kind": "skip",
-     "title": "Michigan State vs. Rutgers",
-     "outcome": "Michigan State",
-     "event_slug": "cfb-mst-rutger-2026-11-28",
-     "leader_usd": 3735.89,
-     "reason": "out of cash",
-     "price": 0.555,
-     "leader_price": 0.55
     }
    ]
   },
@@ -15795,6 +15818,10 @@
     },
     {
      "t": "2026-11-30T19:47:14+00:00",
+     "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T20:02:14+00:00",
      "equity": 189.67
     }
    ],
@@ -19590,6 +19617,10 @@
     },
     {
      "t": "2026-11-30T19:47:14+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T20:02:14+00:00",
      "equity": 114.67
     }
    ],
