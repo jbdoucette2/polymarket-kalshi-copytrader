@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:17:16+00:00",
+ "updated": "2026-11-30T01:32:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -2753,6 +2753,10 @@
     {
      "t": "2026-11-30T01:17:14+00:00",
      "equity": 71.77
+    },
+    {
+     "t": "2026-11-30T01:32:13+00:00",
+     "equity": 71.77
     }
    ],
    "positions": [],
@@ -3811,10 +3815,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.75,
+   "equity": 77.78,
    "cash": -0.0,
-   "pnl": -22.25,
-   "pnl_after_kalshi_fees": -26.59,
+   "pnl": -22.22,
+   "pnl_after_kalshi_fees": -26.56,
    "return_pct": -22.2,
    "realized": -36.41,
    "kalshi_fees": 4.34,
@@ -6555,6 +6559,10 @@
     {
      "t": "2026-11-30T01:17:14+00:00",
      "equity": 77.75
+    },
+    {
+     "t": "2026-11-30T01:32:13+00:00",
+     "equity": 77.78
     }
    ],
    "positions": [
@@ -6575,7 +6583,7 @@
      "cost": 22.81,
      "shares": 30.02,
      "avg": 0.76,
-     "mark": 0.988,
+     "mark": 0.989,
      "opened": "2026-11-23T21:40:19+00:00"
     },
     {
@@ -6615,7 +6623,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9185,
+     "mark": 0.92,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6625,7 +6633,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.976,
+     "mark": 0.977,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -7631,20 +7639,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 48.84,
-   "cash": 23.59,
-   "pnl": -51.16,
-   "pnl_after_kalshi_fees": -67.13,
-   "return_pct": -51.2,
+   "equity": 49.82,
+   "cash": 18.19,
+   "pnl": -50.18,
+   "pnl_after_kalshi_fees": -66.33,
+   "return_pct": -50.2,
    "realized": -55.09,
-   "kalshi_fees": 15.97,
+   "kalshi_fees": 16.15,
    "settled": 125,
    "won": 65,
    "lost": 60,
    "sold_early": 0,
-   "open": 7,
-   "at_risk": 21.34,
-   "copied": 147,
+   "open": 9,
+   "at_risk": 26.74,
+   "copied": 149,
    "skipped": 128,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -10375,6 +10383,10 @@
     {
      "t": "2026-11-30T01:17:14+00:00",
      "equity": 48.84
+    },
+    {
+     "t": "2026-11-30T01:32:13+00:00",
+     "equity": 49.82
     }
    ],
    "positions": [
@@ -10405,7 +10417,7 @@
      "cost": 3.44,
      "shares": 6.43,
      "avg": 0.535,
-     "mark": 0.795,
+     "mark": 0.9995,
      "opened": "2026-11-29T14:19:08+00:00"
     },
     {
@@ -10425,7 +10437,7 @@
      "cost": 1.49,
      "shares": 2.95,
      "avg": 0.505,
-     "mark": 0.105,
+     "mark": 0.0105,
      "opened": "2026-11-29T22:25:07+00:00"
     },
     {
@@ -10447,6 +10459,26 @@
      "avg": 0.575,
      "mark": 0.565,
      "opened": "2026-11-30T00:39:07+00:00"
+    },
+    {
+     "title": "Raiders vs. Browns: O/U 38.5",
+     "outcome": "Under",
+     "event_slug": "nfl-lv-cle-2026-11-29",
+     "cost": 2.7,
+     "shares": 4.32,
+     "avg": 0.625,
+     "mark": 0.625,
+     "opened": "2026-11-30T01:17:40+00:00"
+    },
+    {
+     "title": "Spread: Browns (-6.5)",
+     "outcome": "Browns",
+     "event_slug": "nfl-lv-cle-2026-11-29",
+     "cost": 2.7,
+     "shares": 5.35,
+     "avg": 0.505,
+     "mark": 0.495,
+     "opened": "2026-11-30T01:21:52+00:00"
     }
    ],
    "closed": [
@@ -11113,6 +11145,30 @@
    ],
    "log": [
     {
+     "ts": "2026-11-30T01:32:13+00:00",
+     "kind": "buy",
+     "title": "Spread: Browns (-6.5)",
+     "outcome": "Browns",
+     "event_slug": "nfl-lv-cle-2026-11-29",
+     "leader_usd": 1336.0,
+     "stake": 2.7,
+     "price": 0.505,
+     "leader_price": 0.5,
+     "mult": 2.0
+    },
+    {
+     "ts": "2026-11-30T01:32:13+00:00",
+     "kind": "buy",
+     "title": "Raiders vs. Browns: O/U 38.5",
+     "outcome": "Under",
+     "event_slug": "nfl-lv-cle-2026-11-29",
+     "leader_usd": 1019.16,
+     "stake": 2.7,
+     "price": 0.625,
+     "leader_price": 0.57,
+     "mult": 2.0
+    },
+    {
      "ts": "2026-11-30T00:47:12+00:00",
      "kind": "buy",
      "title": "Spread: Buccaneers (-2.5)",
@@ -11778,29 +11834,6 @@
      "price": 0.545,
      "leader_price": 0.53,
      "mult": 2.0
-    },
-    {
-     "ts": "2026-11-28T04:47:11+00:00",
-     "kind": "buy",
-     "title": "Fordham Rams vs. Harvard Crimson: O/U 138.5",
-     "outcome": "Over",
-     "event_slug": "cbb-fordm-harvrd-2026-11-28",
-     "leader_usd": 776.83,
-     "stake": 3.06,
-     "price": 0.565,
-     "leader_price": 0.507,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-28T04:32:12+00:00",
-     "kind": "skip",
-     "title": "Spread: Texas Tech Red Raiders (-8.5)",
-     "outcome": "Texas Tech Red Raiders",
-     "event_slug": "cbb-txtech-sdst-2026-11-27",
-     "leader_usd": 129.6,
-     "reason": "below $1 minimum",
-     "price": 0.545,
-     "leader_price": 0.539
     }
    ]
   },
@@ -11809,11 +11842,11 @@
    "name": "GetsOnBase",
    "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 189.26,
+   "equity": 189.66,
    "cash": 177.93,
-   "pnl": 89.26,
-   "pnl_after_kalshi_fees": 82.14,
-   "return_pct": 89.3,
+   "pnl": 89.66,
+   "pnl_after_kalshi_fees": 82.54,
+   "return_pct": 89.7,
    "realized": 85.51,
    "kalshi_fees": 7.12,
    "settled": 23,
@@ -14553,6 +14586,10 @@
     {
      "t": "2026-11-30T01:17:14+00:00",
      "equity": 189.26
+    },
+    {
+     "t": "2026-11-30T01:32:13+00:00",
+     "equity": 189.66
     }
    ],
    "positions": [
@@ -14563,7 +14600,7 @@
      "cost": 7.57,
      "shares": 11.74,
      "avg": 0.645,
-     "mark": 0.965,
+     "mark": 0.9995,
      "opened": "2026-11-29T22:41:39+00:00"
     }
    ],
@@ -18051,6 +18088,10 @@
     },
     {
      "t": "2026-11-30T01:17:14+00:00",
+     "equity": 111.5
+    },
+    {
+     "t": "2026-11-30T01:32:13+00:00",
      "equity": 111.5
     }
    ],
