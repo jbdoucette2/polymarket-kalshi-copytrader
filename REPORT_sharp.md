@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-30T13:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-30T13:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$103.65** (+3.65; after Kalshi fees +1.22) · 10-7 · sold early 0 · 2 open ($6.83) · max drawdown 11.2%
+**$103.60** (+3.60; after Kalshi fees +1.17) · 10-7 · sold early 0 · 2 open ($6.83) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,7 +15,7 @@ Updated 2026-11-30T13:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 54c |
+| Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 52c |
 | Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 | 56c |
 
 ## Recent decisions
