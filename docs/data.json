@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:32:13+00:00",
+ "updated": "2026-11-30T19:47:16+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -10,18 +10,18 @@
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
    "equity": 71.48,
-   "cash": 63.93,
+   "cash": 67.32,
    "pnl": -28.52,
    "pnl_after_kalshi_fees": -33.91,
    "return_pct": -28.5,
-   "realized": -28.22,
+   "realized": -28.36,
    "kalshi_fees": 5.39,
-   "settled": 32,
-   "won": 14,
-   "lost": 18,
+   "settled": 34,
+   "won": 15,
+   "lost": 19,
    "sold_early": 0,
-   "open": 3,
-   "at_risk": 7.84,
+   "open": 1,
+   "at_risk": 4.31,
    "copied": 39,
    "skipped": 33,
    "max_drawdown_pct": 36.3,
@@ -3045,29 +3045,13 @@
     {
      "t": "2026-11-30T19:32:11+00:00",
      "equity": 71.48
+    },
+    {
+     "t": "2026-11-30T19:47:14+00:00",
+     "equity": 71.48
     }
    ],
    "positions": [
-    {
-     "title": "Will Gukesh Dommaraju win on 2026-11-30 at FIDE World Chess Championship 2026?",
-     "outcome": "Yes",
-     "event_slug": "chess-gdomma-jsinda-2026-11-30-r6",
-     "cost": 2.26,
-     "shares": 11.04,
-     "avg": 0.205,
-     "mark": 0.0005,
-     "opened": "2026-11-30T13:00:40+00:00"
-    },
-    {
-     "title": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-11-30?",
-     "outcome": "No",
-     "event_slug": "chess-gdomma-jsinda-2026-11-30-r6",
-     "cost": 1.27,
-     "shares": 3.39,
-     "avg": 0.375,
-     "mark": 0.9995,
-     "opened": "2026-11-30T13:10:39+00:00"
-    },
     {
      "title": "Nuggets vs. Pistons",
      "outcome": "Pistons",
@@ -3080,6 +3064,28 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-30T19:47:14+00:00",
+     "title": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-11-30?",
+     "outcome": "No",
+     "event_slug": "chess-gdomma-jsinda-2026-11-30-r6",
+     "cost": 1.27,
+     "pnl": 2.12,
+     "kfee": 0.06,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-30T19:47:14+00:00",
+     "title": "Will Gukesh Dommaraju win on 2026-11-30 at FIDE World Chess Championship 2026?",
+     "outcome": "Yes",
+     "event_slug": "chess-gdomma-jsinda-2026-11-30-r6",
+     "cost": 2.26,
+     "pnl": -2.26,
+     "kfee": 0.13,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-11-30T01:02:10+00:00",
      "title": "Seahawks vs. 49ers",
@@ -7168,6 +7174,10 @@
     {
      "t": "2026-11-30T19:32:11+00:00",
      "equity": 78.39
+    },
+    {
+     "t": "2026-11-30T19:47:14+00:00",
+     "equity": 78.39
     }
    ],
    "positions": [
@@ -7188,7 +7198,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9155,
+     "mark": 0.915,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7198,7 +7208,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.9815,
+     "mark": 0.9835,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -8254,10 +8264,10 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 47.66,
+   "equity": 47.74,
    "cash": 23.05,
-   "pnl": -52.34,
-   "pnl_after_kalshi_fees": -69.07,
+   "pnl": -52.26,
+   "pnl_after_kalshi_fees": -68.99,
    "return_pct": -52.3,
    "realized": -52.47,
    "kalshi_fees": 16.73,
@@ -11290,6 +11300,10 @@
     {
      "t": "2026-11-30T19:32:11+00:00",
      "equity": 47.66
+    },
+    {
+     "t": "2026-11-30T19:47:14+00:00",
+     "equity": 47.74
     }
    ],
    "positions": [
@@ -11360,7 +11374,7 @@
      "cost": 1.15,
      "shares": 1.97,
      "avg": 0.585,
-     "mark": 0.575,
+     "mark": 0.595,
      "opened": "2026-11-30T19:06:15+00:00"
     },
     {
@@ -11380,7 +11394,7 @@
      "cost": 2.1,
      "shares": 4.33,
      "avg": 0.485,
-     "mark": 0.475,
+     "mark": 0.485,
      "opened": "2026-11-30T19:17:21+00:00"
     }
    ],
@@ -15778,6 +15792,10 @@
     {
      "t": "2026-11-30T19:32:11+00:00",
      "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T19:47:14+00:00",
+     "equity": 189.67
     }
    ],
    "positions": [],
@@ -19568,6 +19586,10 @@
     },
     {
      "t": "2026-11-30T19:32:11+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T19:47:14+00:00",
      "equity": 114.67
     }
    ],
