@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:47:13+00:00",
+ "updated": "2026-11-30T21:02:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 71.48,
+   "equity": 71.32,
    "cash": 67.32,
-   "pnl": -28.52,
-   "pnl_after_kalshi_fees": -33.91,
-   "return_pct": -28.5,
+   "pnl": -28.68,
+   "pnl_after_kalshi_fees": -34.07,
+   "return_pct": -28.7,
    "realized": -28.36,
    "kalshi_fees": 5.39,
    "settled": 34,
@@ -3065,6 +3065,10 @@
     {
      "t": "2026-11-30T20:47:11+00:00",
      "equity": 71.48
+    },
+    {
+     "t": "2026-11-30T21:02:11+00:00",
+     "equity": 71.32
     }
    ],
    "positions": [
@@ -3075,7 +3079,7 @@
      "cost": 4.31,
      "shares": 7.63,
      "avg": 0.565,
-     "mark": 0.545,
+     "mark": 0.525,
      "opened": "2026-11-30T18:18:48+00:00"
     }
    ],
@@ -4154,11 +4158,11 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.35,
+   "equity": 78.36,
    "cash": 58.02,
-   "pnl": -21.65,
-   "pnl_after_kalshi_fees": -26.0,
-   "return_pct": -21.7,
+   "pnl": -21.64,
+   "pnl_after_kalshi_fees": -25.99,
+   "return_pct": -21.6,
    "realized": -22.16,
    "kalshi_fees": 4.35,
    "settled": 30,
@@ -7210,6 +7214,10 @@
     {
      "t": "2026-11-30T20:47:11+00:00",
      "equity": 78.35
+    },
+    {
+     "t": "2026-11-30T21:02:11+00:00",
+     "equity": 78.36
     }
    ],
    "positions": [
@@ -7230,7 +7238,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9055,
+     "mark": 0.908,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -8310,7 +8318,7 @@
    "open": 11,
    "at_risk": 30.06,
    "copied": 160,
-   "skipped": 140,
+   "skipped": 142,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -11352,6 +11360,10 @@
     {
      "t": "2026-11-30T20:47:11+00:00",
      "equity": 47.75
+    },
+    {
+     "t": "2026-11-30T21:02:11+00:00",
+     "equity": 47.75
     }
    ],
    "positions": [
@@ -11402,7 +11414,7 @@
      "cost": 2.34,
      "shares": 4.29,
      "avg": 0.545,
-     "mark": 0.545,
+     "mark": 0.525,
      "opened": "2026-11-30T17:46:29+00:00"
     },
     {
@@ -11432,7 +11444,7 @@
      "cost": 2.85,
      "shares": 5.04,
      "avg": 0.565,
-     "mark": 0.625,
+     "mark": 0.63,
      "opened": "2026-11-30T19:11:59+00:00"
     },
     {
@@ -11452,7 +11464,7 @@
      "cost": 3.41,
      "shares": 5.21,
      "avg": 0.655,
-     "mark": 0.655,
+     "mark": 0.665,
      "opened": "2026-11-30T19:52:09+00:00"
     },
     {
@@ -12130,6 +12142,28 @@
    ],
    "log": [
     {
+     "ts": "2026-11-30T21:02:11+00:00",
+     "kind": "skip",
+     "title": "Spread: Spurs (-15.5)",
+     "outcome": "Bucks",
+     "event_slug": "nba-sas-mil-2026-11-30",
+     "leader_usd": 163.88,
+     "reason": "below $1 minimum",
+     "price": 0.675,
+     "leader_price": 0.68
+    },
+    {
+     "ts": "2026-11-30T21:02:11+00:00",
+     "kind": "skip",
+     "title": "Spread: Spurs (-15.5)",
+     "outcome": "Bucks",
+     "event_slug": "nba-sas-mil-2026-11-30",
+     "leader_usd": 93.84,
+     "reason": "below $1 minimum",
+     "price": 0.675,
+     "leader_price": 0.68
+    },
+    {
      "ts": "2026-11-30T20:47:11+00:00",
      "kind": "buy",
      "title": "Spread: Spurs (-15.5)",
@@ -12797,28 +12831,6 @@
      "reason": "price ran away (0.50 -> 0.72)",
      "price": 0.72,
      "leader_price": 0.5
-    },
-    {
-     "ts": "2026-11-28T20:17:12+00:00",
-     "kind": "skip",
-     "title": "Spread: Suns (-8.5)",
-     "outcome": "Jazz",
-     "event_slug": "nba-phx-uta-2026-11-29",
-     "leader_usd": 12.8,
-     "reason": "out of cash",
-     "price": 0.595,
-     "leader_price": 0.64
-    },
-    {
-     "ts": "2026-11-28T20:17:12+00:00",
-     "kind": "skip",
-     "title": "Spread: SMU (-6.5)",
-     "outcome": "SMU",
-     "event_slug": "cfb-smu-stan-2026-11-28",
-     "leader_usd": 749.65,
-     "reason": "out of cash",
-     "price": 0.565,
-     "leader_price": 0.55
     }
    ]
   },
@@ -15882,6 +15894,10 @@
     },
     {
      "t": "2026-11-30T20:47:11+00:00",
+     "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T21:02:11+00:00",
      "equity": 189.67
     }
    ],
@@ -19693,6 +19709,10 @@
     },
     {
      "t": "2026-11-30T20:47:11+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T21:02:11+00:00",
      "equity": 114.67
     }
    ],
