@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:02:15+00:00",
+ "updated": "2026-11-30T14:17:17+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 71.89,
+   "equity": 72.16,
    "cash": 68.24,
-   "pnl": -28.11,
-   "pnl_after_kalshi_fees": -33.36,
-   "return_pct": -28.1,
+   "pnl": -27.84,
+   "pnl_after_kalshi_fees": -33.09,
+   "return_pct": -27.8,
    "realized": -28.22,
    "kalshi_fees": 5.25,
    "settled": 32,
@@ -2957,6 +2957,10 @@
     {
      "t": "2026-11-30T14:02:13+00:00",
      "equity": 71.89
+    },
+    {
+     "t": "2026-11-30T14:17:14+00:00",
+     "equity": 72.16
     }
    ],
    "positions": [
@@ -2967,7 +2971,7 @@
      "cost": 2.26,
      "shares": 11.04,
      "avg": 0.205,
-     "mark": 0.215,
+     "mark": 0.22,
      "opened": "2026-11-30T13:00:40+00:00"
     },
     {
@@ -2977,7 +2981,7 @@
      "cost": 1.27,
      "shares": 3.39,
      "avg": 0.375,
-     "mark": 0.375,
+     "mark": 0.44,
      "opened": "2026-11-30T13:10:39+00:00"
     }
    ],
@@ -4050,7 +4054,7 @@
    "open": 6,
    "at_risk": 58.03,
    "copied": 49,
-   "skipped": 58,
+   "skipped": 59,
    "max_drawdown_pct": 42.1,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -6984,6 +6988,10 @@
     {
      "t": "2026-11-30T14:02:13+00:00",
      "equity": 78.48
+    },
+    {
+     "t": "2026-11-30T14:17:14+00:00",
+     "equity": 78.48
     }
    ],
    "positions": [
@@ -7024,7 +7032,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.925,
+     "mark": 0.927,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7370,6 +7378,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T14:17:14+00:00",
+     "kind": "skip",
+     "title": "Will the Left Party (V) be in the next Swedish government?",
+     "outcome": "No",
+     "event_slug": "which-parties-will-be-in-next-swedish-government",
+     "leader_usd": 19.92,
+     "reason": "too late: outcome already decided",
+     "price": 0.998,
+     "leader_price": 0.996
+    },
     {
      "ts": "2026-11-30T13:17:13+00:00",
      "kind": "skip",
@@ -8039,18 +8058,6 @@
      "price": 0.755,
      "leader_price": 0.72,
      "mult": 1.24
-    },
-    {
-     "ts": "2026-11-24T16:17:22+00:00",
-     "kind": "buy",
-     "title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
-     "outcome": "No",
-     "event_slug": "next-prime-minister-of-sweden",
-     "leader_usd": 3736.75,
-     "stake": 4.36,
-     "price": 0.755,
-     "leader_price": 0.747,
-     "mult": 2.0
     }
    ]
   },
@@ -11006,6 +11013,10 @@
     },
     {
      "t": "2026-11-30T14:02:13+00:00",
+     "equity": 47.55
+    },
+    {
+     "t": "2026-11-30T14:17:14+00:00",
      "equity": 47.55
     }
    ],
@@ -15348,6 +15359,10 @@
     {
      "t": "2026-11-30T14:02:13+00:00",
      "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T14:17:14+00:00",
+     "equity": 189.67
     }
    ],
    "positions": [],
@@ -19050,6 +19065,10 @@
     },
     {
      "t": "2026-11-30T14:02:13+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T14:17:14+00:00",
      "equity": 114.67
     }
    ],
