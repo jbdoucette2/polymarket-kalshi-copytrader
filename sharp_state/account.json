@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 92.4698,
+ "cash": 84.9698,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -57,6 +57,40 @@
    "leader_shares": 931.0,
    "edge": 0.0588,
    "mark": 0.655
+  },
+  "21472324680996687106635949634123701910660870286849302024658715047879733772245": {
+   "cond": "0xf01d6e0f5405a63c2d36c84fa7605e0e480dcd4fb6fd23a110c42ab7317bbc8c",
+   "idx": 1,
+   "outcome": "Cavaliers",
+   "title": "Pacers vs. Cavaliers",
+   "slug": "nba-ind-cle-2026-12-01",
+   "event_slug": "nba-ind-cle-2026-12-01",
+   "shares": 6.564102564102564,
+   "cost": 3.84,
+   "kfee": 0.12,
+   "opened": "2026-11-30T19:17:16+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 476.0,
+   "edge": 0.0588,
+   "mark": 0.575
+  },
+  "71682075705629833793770818091444123928711786643104270623068898170131139077880": {
+   "cond": "0x86d8d36cea1d1bf063a05320fcff7313d35e967e0a94b9593d6a625cd9384ab2",
+   "idx": 1,
+   "outcome": "Bucks",
+   "title": "Spread: Spurs (-13.5)",
+   "slug": "nba-sas-mil-2026-11-30-spread-away-13pt5",
+   "event_slug": "nba-sas-mil-2026-11-30",
+   "shares": 6.47787610619469,
+   "cost": 3.66,
+   "kfee": 0.12,
+   "opened": "2026-11-30T19:17:16+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 1694.518492,
+   "edge": 0.0588,
+   "mark": 0.555
   }
  },
  "leader_shares": {},
@@ -1093,6 +1127,46 @@
    "reason": "already have a bet on this game",
    "price": 0.655,
    "leader_price": 0.66,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-11-30T19:17:16+00:00",
+   "kind": "buy",
+   "title": "Pacers vs. Cavaliers",
+   "outcome": "Cavaliers",
+   "event_slug": "nba-ind-cle-2026-12-01",
+   "leader_usd": 299.88,
+   "stake": 3.84,
+   "price": 0.585,
+   "leader_price": 0.63,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
+  {
+   "ts": "2026-11-30T19:17:16+00:00",
+   "kind": "buy",
+   "title": "Spread: Spurs (-13.5)",
+   "outcome": "Bucks",
+   "event_slug": "nba-sas-mil-2026-11-30",
+   "leader_usd": 980.61,
+   "stake": 3.66,
+   "price": 0.565,
+   "leader_price": 0.579,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
+  {
+   "ts": "2026-11-30T19:17:16+00:00",
+   "kind": "skip",
+   "title": "Spurs vs. Bucks",
+   "outcome": "Bucks",
+   "event_slug": "nba-sas-mil-2026-11-30",
+   "leader_usd": 97.23,
+   "reason": "small bet for this wallet",
+   "price": 0.225,
+   "leader_price": 0.21,
    "leader": "ic4cream"
   }
  ],
@@ -4092,11 +4166,15 @@
   {
    "t": "2026-11-30T19:02:18+00:00",
    "equity": 103.7
+  },
+  {
+   "t": "2026-11-30T19:17:16+00:00",
+   "equity": 103.57
   }
  ],
- "kfees": 2.55,
- "copied": 20,
- "skipped": 47,
+ "kfees": 2.79,
+ "copied": 22,
+ "skipped": 48,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -4108,13 +4186,13 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796012268,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796063367
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796065925
  },
  "day": {
   "2026-11-27": 9.44,
   "2026-11-28": 10.72,
   "2026-11-29": 21.77,
-  "2026-11-30": 8.3
+  "2026-11-30": 15.8
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -4173,6 +4251,18 @@
   [
    1796064435,
    "0xe2ab5ad4102270f87753f6d5922cb3e913b1d6cfe1b8ed3fe03cfbb8e51db8bc",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796066236,
+   "0xf01d6e0f5405a63c2d36c84fa7605e0e480dcd4fb6fd23a110c42ab7317bbc8c",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796066236,
+   "0x86d8d36cea1d1bf063a05320fcff7313d35e967e0a94b9593d6a625cd9384ab2",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
@@ -5316,6 +5406,16 @@
     1
    ],
    "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333": [
+    1
+   ],
+   "0xf01d6e0f5405a63c2d36c84fa7605e0e480dcd4fb6fd23a110c42ab7317bbc8c": [
+    1,
+    0
+   ],
+   "0x86d8d36cea1d1bf063a05320fcff7313d35e967e0a94b9593d6a625cd9384ab2": [
+    1
+   ],
+   "0x51bc9dea0b00c0556e75e51f0113a3eb9a68546e71f7e5130579c6ffd3b34266": [
     1
    ]
   }

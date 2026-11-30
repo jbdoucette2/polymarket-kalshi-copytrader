@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:02:18+00:00",
+ "updated": "2026-11-30T19:17:16+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -3036,6 +3036,10 @@
     },
     {
      "t": "2026-11-30T19:02:16+00:00",
+     "equity": 71.56
+    },
+    {
+     "t": "2026-11-30T19:17:13+00:00",
      "equity": 71.56
     }
    ],
@@ -7152,6 +7156,10 @@
     {
      "t": "2026-11-30T19:02:16+00:00",
      "equity": 78.41
+    },
+    {
+     "t": "2026-11-30T19:17:13+00:00",
+     "equity": 78.41
     }
    ],
    "positions": [
@@ -7172,7 +7180,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9165,
+     "mark": 0.9155,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -8238,21 +8246,21 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 47.46,
-   "cash": 29.15,
-   "pnl": -52.54,
-   "pnl_after_kalshi_fees": -69.06,
-   "return_pct": -52.5,
+   "equity": 47.39,
+   "cash": 25.15,
+   "pnl": -52.61,
+   "pnl_after_kalshi_fees": -69.26,
+   "return_pct": -52.6,
    "realized": -52.47,
-   "kalshi_fees": 16.52,
+   "kalshi_fees": 16.65,
    "settled": 132,
    "won": 69,
    "lost": 63,
    "sold_early": 0,
-   "open": 6,
-   "at_risk": 18.4,
-   "copied": 154,
-   "skipped": 137,
+   "open": 8,
+   "at_risk": 22.4,
+   "copied": 156,
+   "skipped": 139,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -11266,6 +11274,10 @@
     {
      "t": "2026-11-30T19:02:16+00:00",
      "equity": 47.46
+    },
+    {
+     "t": "2026-11-30T19:17:13+00:00",
+     "equity": 47.39
     }
    ],
    "positions": [
@@ -11328,6 +11340,26 @@
      "avg": 0.66,
      "mark": 0.655,
      "opened": "2026-11-30T17:50:44+00:00"
+    },
+    {
+     "title": "Pacers vs. Cavaliers",
+     "outcome": "Cavaliers",
+     "event_slug": "nba-ind-cle-2026-12-01",
+     "cost": 1.15,
+     "shares": 1.97,
+     "avg": 0.585,
+     "mark": 0.575,
+     "opened": "2026-11-30T19:06:15+00:00"
+    },
+    {
+     "title": "Spread: Spurs (-13.5)",
+     "outcome": "Bucks",
+     "event_slug": "nba-sas-mil-2026-11-30",
+     "cost": 2.85,
+     "shares": 5.04,
+     "avg": 0.565,
+     "mark": 0.555,
+     "opened": "2026-11-30T19:11:59+00:00"
     }
    ],
    "closed": [
@@ -11994,6 +12026,52 @@
    ],
    "log": [
     {
+     "ts": "2026-11-30T19:17:13+00:00",
+     "kind": "skip",
+     "title": "Spurs vs. Bucks",
+     "outcome": "Bucks",
+     "event_slug": "nba-sas-mil-2026-11-30",
+     "leader_usd": 97.23,
+     "reason": "below $1 minimum",
+     "price": 0.225,
+     "leader_price": 0.21
+    },
+    {
+     "ts": "2026-11-30T19:17:13+00:00",
+     "kind": "buy",
+     "title": "Spread: Spurs (-13.5)",
+     "outcome": "Bucks",
+     "event_slug": "nba-sas-mil-2026-11-30",
+     "leader_usd": 980.61,
+     "stake": 2.85,
+     "price": 0.565,
+     "leader_price": 0.579,
+     "mult": 2.0
+    },
+    {
+     "ts": "2026-11-30T19:17:13+00:00",
+     "kind": "skip",
+     "title": "Pacers vs. Cavaliers",
+     "outcome": "Pacers",
+     "event_slug": "nba-ind-cle-2026-12-01",
+     "leader_usd": 6.6,
+     "reason": "below $1 minimum",
+     "price": 0.425,
+     "leader_price": 0.43
+    },
+    {
+     "ts": "2026-11-30T19:17:13+00:00",
+     "kind": "buy",
+     "title": "Pacers vs. Cavaliers",
+     "outcome": "Cavaliers",
+     "event_slug": "nba-ind-cle-2026-12-01",
+     "leader_usd": 299.88,
+     "stake": 1.15,
+     "price": 0.585,
+     "leader_price": 0.63,
+     "mult": 0.81
+    },
+    {
      "ts": "2026-11-30T18:47:13+00:00",
      "kind": "buy",
      "title": "Grizzlies vs. 76ers",
@@ -12633,50 +12711,6 @@
      "reason": "out of cash",
      "price": 0.515,
      "leader_price": 0.5
-    },
-    {
-     "ts": "2026-11-28T19:32:13+00:00",
-     "kind": "skip",
-     "title": "Spread: Georgia (-35.5)",
-     "outcome": "Georgia",
-     "event_slug": "cfb-gtech-ga-2026-11-28",
-     "leader_usd": 7432.72,
-     "reason": "out of cash",
-     "price": 0.535,
-     "leader_price": 0.53
-    },
-    {
-     "ts": "2026-11-28T19:32:13+00:00",
-     "kind": "skip",
-     "title": "Spread: Georgia (-36.5)",
-     "outcome": "Georgia",
-     "event_slug": "cfb-gtech-ga-2026-11-28",
-     "leader_usd": 1780.8,
-     "reason": "out of cash",
-     "price": 0.515,
-     "leader_price": 0.517
-    },
-    {
-     "ts": "2026-11-28T19:17:12+00:00",
-     "kind": "skip",
-     "title": "SE Palmeiras vs. Estudiantes de La Plata: O/U 1.5",
-     "outcome": "Over",
-     "event_slug": "lib-pal-est-2026-11-28-more-markets",
-     "leader_usd": 1519.25,
-     "reason": "out of cash",
-     "price": 0.585,
-     "leader_price": 0.59
-    },
-    {
-     "ts": "2026-11-28T19:02:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Florida International (-13.5)",
-     "outcome": "Sam Houston",
-     "event_slug": "cfb-smho-flint-2026-11-28",
-     "leader_usd": 242.21,
-     "reason": "out of cash",
-     "price": 0.51,
-     "leader_price": 0.53
     }
    ]
   },
@@ -15712,6 +15746,10 @@
     },
     {
      "t": "2026-11-30T19:02:16+00:00",
+     "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T19:17:13+00:00",
      "equity": 189.67
     }
    ],
@@ -19495,6 +19533,10 @@
     },
     {
      "t": "2026-11-30T19:02:16+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T19:17:13+00:00",
      "equity": 114.67
     }
    ],

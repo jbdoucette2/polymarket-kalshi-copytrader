@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-11-30T19:02:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-30T19:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$103.70** (+3.70; after Kalshi fees +1.15) · 10-7 · sold early 0 · 3 open ($11.47) · max drawdown 11.2%
+**$103.57** (+3.57; after Kalshi fees +0.78) · 10-7 · sold early 0 · 5 open ($18.97) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -18,11 +18,16 @@ Updated 2026-11-30T19:02:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 56c |
 | Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 | 55c |
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 66c |
+| Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 57c |
+| Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 | 56c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-30 19:17 | skip | Spurs vs. Bucks | Bucks | ic4cream | small bet for this wallet |
+| 11-30 19:17 | buy | Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 at 56c |
+| 11-30 19:17 | buy | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 at 58c |
 | 11-30 18:47 | skip | Grizzlies vs. 76ers | 76ers | ic4cream | already have a bet on this game |
 | 11-30 18:32 | skip | Bengals vs. Browns | Browns | ic4cream | small bet for this wallet |
 | 11-30 18:32 | skip | Grizzlies vs. 76ers | 76ers | ic4cream | small bet for this wallet |
@@ -60,9 +65,6 @@ Updated 2026-11-30T19:02:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-26 21:02 | skip | Spread: Cowboys (-3.5) | Eagles | gmpm2 | small bet for this wallet |
 | 11-26 21:02 | skip | Spread: Cowboys (-2.5) | Eagles | gmpm2 | small bet for this wallet |
 | 11-26 15:17 | skip | Commanders vs. Cardinals | Cardinals | gmpm2 | small bet for this wallet |
-| 11-26 14:17 | skip | Chiefs vs. Bills: O/U 46.5 | Under | gmpm2 | small bet for this wallet |
-| 11-26 14:17 | skip | Chiefs vs. Bills: O/U 44.5 | Under | gmpm2 | small bet for this wallet |
-| 11-26 13:02 | skip | Spread: Bills (-2.5) | Bills | gmpm2 | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
