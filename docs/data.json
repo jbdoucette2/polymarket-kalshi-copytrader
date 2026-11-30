@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:47:14+00:00",
+ "updated": "2026-11-30T18:02:16+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -3016,6 +3016,10 @@
     },
     {
      "t": "2026-11-30T17:47:12+00:00",
+     "equity": 71.63
+    },
+    {
+     "t": "2026-11-30T18:02:13+00:00",
      "equity": 71.63
     }
    ],
@@ -7102,6 +7106,10 @@
     {
      "t": "2026-11-30T17:47:12+00:00",
      "equity": 78.41
+    },
+    {
+     "t": "2026-11-30T18:02:13+00:00",
+     "equity": 78.41
     }
    ],
    "positions": [
@@ -7112,7 +7120,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.9945,
+     "mark": 0.9955,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -7122,7 +7130,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.92,
+     "mark": 0.919,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7152,7 +7160,7 @@
      "cost": 4.67,
      "shares": 4.73,
      "avg": 0.988,
-     "mark": 0.9775,
+     "mark": 0.9785,
      "opened": "2026-11-30T17:44:56+00:00"
     }
    ],
@@ -8188,21 +8196,21 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 47.51,
-   "cash": 36.67,
-   "pnl": -52.49,
-   "pnl_after_kalshi_fees": -68.8,
-   "return_pct": -52.5,
+   "equity": 47.38,
+   "cash": 32.0,
+   "pnl": -52.62,
+   "pnl_after_kalshi_fees": -69.07,
+   "return_pct": -52.6,
    "realized": -52.47,
-   "kalshi_fees": 16.31,
+   "kalshi_fees": 16.45,
    "settled": 132,
    "won": 69,
    "lost": 63,
    "sold_early": 0,
-   "open": 4,
-   "at_risk": 10.88,
-   "copied": 151,
-   "skipped": 134,
+   "open": 6,
+   "at_risk": 15.55,
+   "copied": 153,
+   "skipped": 135,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -11196,6 +11204,10 @@
     {
      "t": "2026-11-30T17:47:12+00:00",
      "equity": 47.51
+    },
+    {
+     "t": "2026-11-30T18:02:13+00:00",
+     "equity": 47.38
     }
    ],
    "positions": [
@@ -11226,7 +11238,7 @@
      "cost": 2.85,
      "shares": 5.04,
      "avg": 0.565,
-     "mark": 0.555,
+     "mark": 0.545,
      "opened": "2026-11-30T13:09:49+00:00"
     },
     {
@@ -11238,6 +11250,26 @@
      "avg": 0.465,
      "mark": 0.455,
      "opened": "2026-11-30T16:47:41+00:00"
+    },
+    {
+     "title": "Nuggets vs. Pistons",
+     "outcome": "Pistons",
+     "event_slug": "nba-den-det-2026-11-30",
+     "cost": 2.34,
+     "shares": 4.29,
+     "avg": 0.545,
+     "mark": 0.535,
+     "opened": "2026-11-30T17:46:29+00:00"
+    },
+    {
+     "title": "Grizzlies vs. 76ers",
+     "outcome": "76ers",
+     "event_slug": "nba-mem-phi-2026-12-01",
+     "cost": 2.33,
+     "shares": 3.56,
+     "avg": 0.655,
+     "mark": 0.645,
+     "opened": "2026-11-30T17:50:44+00:00"
     }
    ],
    "closed": [
@@ -11904,6 +11936,41 @@
    ],
    "log": [
     {
+     "ts": "2026-11-30T18:02:13+00:00",
+     "kind": "buy",
+     "title": "Grizzlies vs. 76ers",
+     "outcome": "76ers",
+     "event_slug": "nba-mem-phi-2026-12-01",
+     "leader_usd": 605.15,
+     "stake": 2.33,
+     "price": 0.655,
+     "leader_price": 0.65,
+     "mult": 1.63
+    },
+    {
+     "ts": "2026-11-30T18:02:13+00:00",
+     "kind": "skip",
+     "title": "Spread: Predators (-1.5)",
+     "outcome": "Senators",
+     "event_slug": "nhl-ott-nsh-2026-11-30",
+     "leader_usd": 13.26,
+     "reason": "below $1 minimum",
+     "price": 0.79,
+     "leader_price": 0.78
+    },
+    {
+     "ts": "2026-11-30T18:02:13+00:00",
+     "kind": "buy",
+     "title": "Nuggets vs. Pistons",
+     "outcome": "Pistons",
+     "event_slug": "nba-den-det-2026-11-30",
+     "leader_usd": 606.85,
+     "stake": 2.34,
+     "price": 0.545,
+     "leader_price": 0.53,
+     "mult": 1.64
+    },
+    {
      "ts": "2026-11-30T17:02:14+00:00",
      "kind": "buy",
      "title": "Avalanche vs. Bruins",
@@ -12551,42 +12618,6 @@
      "stake": 3.72,
      "price": 0.51,
      "leader_price": 0.49,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-28T17:02:14+00:00",
-     "kind": "buy",
-     "title": "Navy vs. Charlotte: O/U 51.5",
-     "outcome": "Under",
-     "event_slug": "cfb-navy-charlt-2026-11-28",
-     "leader_usd": 633.88,
-     "stake": 3.72,
-     "price": 0.535,
-     "leader_price": 0.52,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-28T16:47:12+00:00",
-     "kind": "buy",
-     "title": "Spread: North Carolina (-5.5)",
-     "outcome": "North Carolina",
-     "event_slug": "cfb-ncst-ncar-2026-11-28",
-     "leader_usd": 1817.4,
-     "stake": 3.8,
-     "price": 0.535,
-     "leader_price": 0.52,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-28T16:02:19+00:00",
-     "kind": "buy",
-     "title": "Spread: Utah Valley Wolverines (-6.5)",
-     "outcome": "San Jose State Spartans",
-     "event_slug": "cbb-sjst-utahv-2026-11-28",
-     "leader_usd": 1028.71,
-     "stake": 3.8,
-     "price": 0.535,
-     "leader_price": 0.539,
      "mult": 2.0
     }
    ]
@@ -15603,6 +15634,10 @@
     },
     {
      "t": "2026-11-30T17:47:12+00:00",
+     "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T18:02:13+00:00",
      "equity": 189.67
     }
    ],
@@ -19366,6 +19401,10 @@
     },
     {
      "t": "2026-11-30T17:47:12+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T18:02:13+00:00",
      "equity": 114.67
     }
    ],

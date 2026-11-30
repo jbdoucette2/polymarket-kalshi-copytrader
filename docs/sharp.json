@@ -3,21 +3,21 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 103.65,
- "cash": 97.11,
- "pnl": 3.65,
- "pnl_after_kalshi_fees": 1.22,
- "return_pct": 3.7,
+ "equity": 103.52,
+ "cash": 92.47,
+ "pnl": 3.52,
+ "pnl_after_kalshi_fees": 0.97,
+ "return_pct": 3.5,
  "realized": 3.92,
- "kalshi_fees": 2.43,
+ "kalshi_fees": 2.55,
  "settled": 17,
  "won": 10,
  "lost": 7,
  "sold_early": 0,
- "open": 2,
- "at_risk": 6.83,
- "copied": 19,
- "skipped": 43,
+ "open": 3,
+ "at_risk": 11.47,
+ "copied": 20,
+ "skipped": 44,
  "max_drawdown_pct": 11.2,
  "history": [
   {
@@ -2995,6 +2995,10 @@
   {
    "t": "2026-11-30T17:47:14+00:00",
    "equity": 103.65
+  },
+  {
+   "t": "2026-11-30T18:02:17+00:00",
+   "equity": 103.52
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -3064,7 +3068,15 @@
    "leader": "ic4cream",
    "cost": 3.66,
    "avg": 0.565,
-   "mark": 0.555
+   "mark": 0.545
+  },
+  {
+   "title": "Grizzlies vs. 76ers",
+   "outcome": "76ers",
+   "leader": "ic4cream",
+   "cost": 4.64,
+   "avg": 0.655,
+   "mark": 0.645
   }
  ],
  "closed": [
@@ -3257,6 +3269,32 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-11-30T18:02:17+00:00",
+   "kind": "buy",
+   "title": "Grizzlies vs. 76ers",
+   "outcome": "76ers",
+   "event_slug": "nba-mem-phi-2026-12-01",
+   "leader_usd": 605.15,
+   "stake": 4.64,
+   "price": 0.655,
+   "leader_price": 0.65,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
+  {
+   "ts": "2026-11-30T18:02:17+00:00",
+   "kind": "skip",
+   "title": "Nuggets vs. Pistons",
+   "outcome": "Pistons",
+   "event_slug": "nba-den-det-2026-11-30",
+   "leader_usd": 606.85,
+   "reason": "already have a bet on this game",
+   "price": 0.535,
+   "leader_price": 0.53,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-11-30T13:17:16+00:00",
    "kind": "buy",
@@ -3988,32 +4026,8 @@
    "price": 0.235,
    "leader_price": 0.23,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-22T01:20:58+00:00",
-   "kind": "skip",
-   "title": "Bengals vs. Commanders: O/U 54.5",
-   "outcome": "Over",
-   "event_slug": "nfl-cin-was-2026-11-24",
-   "leader_usd": 967.2,
-   "reason": "small bet for this wallet",
-   "price": 0.515,
-   "leader_price": 0.51,
-   "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-21T18:20:51+00:00",
-   "kind": "skip",
-   "title": "Bengals vs. Commanders: O/U 54.5",
-   "outcome": "Over",
-   "event_slug": "nfl-cin-was-2026-11-24",
-   "leader_usd": 52.57,
-   "reason": "small bet for this wallet",
-   "price": 0.495,
-   "leader_price": 0.48,
-   "leader": "gmpm2"
   }
  ],
- "updated": "2026-11-30T17:47:14+00:00",
+ "updated": "2026-11-30T18:02:18+00:00",
  "start": 100.0
 }

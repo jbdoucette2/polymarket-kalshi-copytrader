@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 97.1098,
+ "cash": 92.4698,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -39,7 +39,24 @@
    "leader_name": "ic4cream",
    "leader_shares": 5103.0,
    "edge": 0.0588,
-   "mark": 0.555
+   "mark": 0.545
+  },
+  "114757348966198064590804890201476603100811321735731954107124837130396816763307": {
+   "cond": "0xe2ab5ad4102270f87753f6d5922cb3e913b1d6cfe1b8ed3fe03cfbb8e51db8bc",
+   "idx": 1,
+   "outcome": "76ers",
+   "title": "Grizzlies vs. 76ers",
+   "slug": "nba-mem-phi-2026-12-01",
+   "event_slug": "nba-mem-phi-2026-12-01",
+   "shares": 7.083969465648854,
+   "cost": 4.64,
+   "kfee": 0.12,
+   "opened": "2026-11-30T18:02:17+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 931.0,
+   "edge": 0.0588,
+   "mark": 0.645
   }
  },
  "leader_shares": {},
@@ -1012,6 +1029,32 @@
    "stake": 3.66,
    "price": 0.565,
    "leader_price": 0.53,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
+  {
+   "ts": "2026-11-30T18:02:17+00:00",
+   "kind": "skip",
+   "title": "Nuggets vs. Pistons",
+   "outcome": "Pistons",
+   "event_slug": "nba-den-det-2026-11-30",
+   "leader_usd": 606.85,
+   "reason": "already have a bet on this game",
+   "price": 0.535,
+   "leader_price": 0.53,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-11-30T18:02:17+00:00",
+   "kind": "buy",
+   "title": "Grizzlies vs. 76ers",
+   "outcome": "76ers",
+   "event_slug": "nba-mem-phi-2026-12-01",
+   "leader_usd": 605.15,
+   "stake": 4.64,
+   "price": 0.655,
+   "leader_price": 0.65,
    "leader": "ic4cream",
    "edge": 0.059,
    "agree": false
@@ -3993,11 +4036,15 @@
   {
    "t": "2026-11-30T17:47:14+00:00",
    "equity": 103.65
+  },
+  {
+   "t": "2026-11-30T18:02:17+00:00",
+   "equity": 103.52
   }
  ],
- "kfees": 2.43,
- "copied": 19,
- "skipped": 43,
+ "kfees": 2.55,
+ "copied": 20,
+ "skipped": 44,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -4009,13 +4056,13 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796012268,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796057261
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796061137
  },
  "day": {
   "2026-11-27": 9.44,
   "2026-11-28": 10.72,
   "2026-11-29": 21.77,
-  "2026-11-30": 3.66
+  "2026-11-30": 8.3
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -4057,6 +4104,18 @@
    1796044636,
    "0xbd47c029665943b4548ff3e54abd754115830543d36204c0fbfd06642fe77221",
    0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796061737,
+   "0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796061737,
+   "0xe2ab5ad4102270f87753f6d5922cb3e913b1d6cfe1b8ed3fe03cfbb8e51db8bc",
+   1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
@@ -5190,6 +5249,12 @@
     1
    ],
    "0xd3f65254f08be0c2c37487016e0ec08fc119107a6d53822e531ef413957f4d3a": [
+    1
+   ],
+   "0xb7bbee351ecfda617aeffa0b77b8c9d6bafb8131cde0185ae06a830b3cdcef5c": [
+    1
+   ],
+   "0xe2ab5ad4102270f87753f6d5922cb3e913b1d6cfe1b8ed3fe03cfbb8e51db8bc": [
     1
    ]
   }
