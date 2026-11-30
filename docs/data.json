@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:47:20+00:00",
+ "updated": "2026-11-30T17:02:16+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 70.02,
+   "equity": 71.13,
    "cash": 68.24,
-   "pnl": -29.98,
-   "pnl_after_kalshi_fees": -35.23,
-   "return_pct": -30.0,
+   "pnl": -28.87,
+   "pnl_after_kalshi_fees": -34.12,
+   "return_pct": -28.9,
    "realized": -28.22,
    "kalshi_fees": 5.25,
    "settled": 32,
@@ -23,7 +23,7 @@
    "open": 2,
    "at_risk": 3.53,
    "copied": 38,
-   "skipped": 32,
+   "skipped": 33,
    "max_drawdown_pct": 36.3,
    "focus": "NFL, NBA",
    "risk": "High",
@@ -3001,6 +3001,10 @@
     {
      "t": "2026-11-30T16:47:19+00:00",
      "equity": 70.02
+    },
+    {
+     "t": "2026-11-30T17:02:14+00:00",
+     "equity": 71.13
     }
    ],
    "positions": [
@@ -3011,7 +3015,7 @@
      "cost": 2.26,
      "shares": 11.04,
      "avg": 0.205,
-     "mark": 0.055,
+     "mark": 0.14,
      "opened": "2026-11-30T13:00:40+00:00"
     },
     {
@@ -3021,7 +3025,7 @@
      "cost": 1.27,
      "shares": 3.39,
      "avg": 0.375,
-     "mark": 0.345,
+     "mark": 0.395,
      "opened": "2026-11-30T13:10:39+00:00"
     }
    ],
@@ -3380,6 +3384,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T17:02:14+00:00",
+     "kind": "skip",
+     "title": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
+     "outcome": "No",
+     "event_slug": "2026-world-chess-championship-winner",
+     "leader_usd": 363.93,
+     "reason": "below $1 minimum",
+     "price": 0.12,
+     "leader_price": 0.12
+    },
     {
      "ts": "2026-11-30T16:47:19+00:00",
      "kind": "skip",
@@ -4059,18 +4074,6 @@
      "price": 0.395,
      "leader_price": 0.38,
      "mult": 0.66
-    },
-    {
-     "ts": "2026-11-21T16:44:36+00:00",
-     "kind": "buy",
-     "title": "UFC Fight Night: Jared Cannonier vs. Ikram Aliskerov (Middleweight, Main Card)",
-     "outcome": "Ikram Aliskerov",
-     "event_slug": "ufc-jar-ikr-2026-11-21",
-     "leader_usd": 32055.95,
-     "stake": 4.99,
-     "price": 0.775,
-     "leader_price": 0.76,
-     "mult": 1.89
     }
    ]
   },
@@ -4079,10 +4082,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.47,
+   "equity": 78.45,
    "cash": 4.23,
-   "pnl": -21.53,
-   "pnl_after_kalshi_fees": -25.87,
+   "pnl": -21.55,
+   "pnl_after_kalshi_fees": -25.89,
    "return_pct": -21.5,
    "realized": -37.73,
    "kalshi_fees": 4.34,
@@ -7071,6 +7074,10 @@
     {
      "t": "2026-11-30T16:47:19+00:00",
      "equity": 78.47
+    },
+    {
+     "t": "2026-11-30T17:02:14+00:00",
+     "equity": 78.45
     }
    ],
    "positions": [
@@ -7101,7 +7108,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.997,
+     "mark": 0.9955,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -7111,7 +7118,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.924,
+     "mark": 0.9225,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -8145,20 +8152,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 47.55,
-   "cash": 38.42,
-   "pnl": -52.45,
-   "pnl_after_kalshi_fees": -68.69,
+   "equity": 47.51,
+   "cash": 36.67,
+   "pnl": -52.49,
+   "pnl_after_kalshi_fees": -68.8,
    "return_pct": -52.5,
    "realized": -52.47,
-   "kalshi_fees": 16.24,
+   "kalshi_fees": 16.31,
    "settled": 132,
    "won": 69,
    "lost": 63,
    "sold_early": 0,
-   "open": 3,
-   "at_risk": 9.13,
-   "copied": 150,
+   "open": 4,
+   "at_risk": 10.88,
+   "copied": 151,
    "skipped": 134,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -11137,6 +11144,10 @@
     {
      "t": "2026-11-30T16:47:19+00:00",
      "equity": 47.55
+    },
+    {
+     "t": "2026-11-30T17:02:14+00:00",
+     "equity": 47.51
     }
    ],
    "positions": [
@@ -11169,6 +11180,16 @@
      "avg": 0.565,
      "mark": 0.555,
      "opened": "2026-11-30T13:09:49+00:00"
+    },
+    {
+     "title": "Avalanche vs. Bruins",
+     "outcome": "Bruins",
+     "event_slug": "nhl-col-bos-2026-12-01",
+     "cost": 1.75,
+     "shares": 3.76,
+     "avg": 0.465,
+     "mark": 0.455,
+     "opened": "2026-11-30T16:47:41+00:00"
     }
    ],
    "closed": [
@@ -11834,6 +11855,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T17:02:14+00:00",
+     "kind": "buy",
+     "title": "Avalanche vs. Bruins",
+     "outcome": "Bruins",
+     "event_slug": "nhl-col-bos-2026-12-01",
+     "leader_usd": 454.94,
+     "stake": 1.75,
+     "price": 0.465,
+     "leader_price": 0.46,
+     "mult": 1.23
+    },
     {
      "ts": "2026-11-30T16:47:19+00:00",
      "kind": "skip",
@@ -12507,17 +12540,6 @@
      "price": 0.535,
      "leader_price": 0.539,
      "mult": 2.0
-    },
-    {
-     "ts": "2026-11-28T16:02:19+00:00",
-     "kind": "skip",
-     "title": "Spread: Notre Dame (-23.5)",
-     "outcome": "Notre Dame",
-     "event_slug": "cfb-nd-syra-2026-11-28",
-     "leader_usd": 114.57,
-     "reason": "below $1 minimum",
-     "price": 0.565,
-     "leader_price": 0.57
     }
    ]
   },
@@ -15517,6 +15539,10 @@
     },
     {
      "t": "2026-11-30T16:47:19+00:00",
+     "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T17:02:14+00:00",
      "equity": 189.67
     }
    ],
@@ -19264,6 +19290,10 @@
     },
     {
      "t": "2026-11-30T16:47:19+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T17:02:14+00:00",
      "equity": 114.67
     }
    ],
