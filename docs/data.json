@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:47:14+00:00",
+ "updated": "2026-11-30T16:02:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 71.26,
+   "equity": 71.07,
    "cash": 68.24,
-   "pnl": -28.74,
-   "pnl_after_kalshi_fees": -33.99,
-   "return_pct": -28.7,
+   "pnl": -28.93,
+   "pnl_after_kalshi_fees": -34.18,
+   "return_pct": -28.9,
    "realized": -28.22,
    "kalshi_fees": 5.25,
    "settled": 32,
@@ -2985,6 +2985,10 @@
     {
      "t": "2026-11-30T15:47:12+00:00",
      "equity": 71.26
+    },
+    {
+     "t": "2026-11-30T16:02:13+00:00",
+     "equity": 71.07
     }
    ],
    "positions": [
@@ -2995,7 +2999,7 @@
      "cost": 2.26,
      "shares": 11.04,
      "avg": 0.205,
-     "mark": 0.105,
+     "mark": 0.08,
      "opened": "2026-11-30T13:00:40+00:00"
     },
     {
@@ -3005,7 +3009,7 @@
      "cost": 1.27,
      "shares": 3.39,
      "avg": 0.375,
-     "mark": 0.55,
+     "mark": 0.575,
      "opened": "2026-11-30T13:10:39+00:00"
     }
    ],
@@ -4064,10 +4068,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.46,
+   "equity": 78.47,
    "cash": 4.23,
-   "pnl": -21.54,
-   "pnl_after_kalshi_fees": -25.88,
+   "pnl": -21.53,
+   "pnl_after_kalshi_fees": -25.87,
    "return_pct": -21.5,
    "realized": -37.73,
    "kalshi_fees": 4.34,
@@ -7040,6 +7044,10 @@
     {
      "t": "2026-11-30T15:47:12+00:00",
      "equity": 78.46
+    },
+    {
+     "t": "2026-11-30T16:02:13+00:00",
+     "equity": 78.47
     }
    ],
    "positions": [
@@ -7070,7 +7078,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.9955,
+     "mark": 0.9965,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -8128,7 +8136,7 @@
    "open": 3,
    "at_risk": 9.13,
    "copied": 150,
-   "skipped": 132,
+   "skipped": 133,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -11090,6 +11098,10 @@
     {
      "t": "2026-11-30T15:47:12+00:00",
      "equity": 47.55
+    },
+    {
+     "t": "2026-11-30T16:02:13+00:00",
+     "equity": 47.55
     }
    ],
    "positions": [
@@ -11788,6 +11800,17 @@
    ],
    "log": [
     {
+     "ts": "2026-11-30T16:02:13+00:00",
+     "kind": "skip",
+     "title": "Senators vs. Predators: O/U 6.5",
+     "outcome": "Under",
+     "event_slug": "nhl-ott-nsh-2026-11-30",
+     "leader_usd": 4.48,
+     "reason": "below $1 minimum",
+     "price": 0.555,
+     "leader_price": 0.56
+    },
+    {
      "ts": "2026-11-30T15:32:17+00:00",
      "kind": "skip",
      "title": "Senators vs. Predators: O/U 6.5",
@@ -12460,18 +12483,6 @@
      "stake": 3.8,
      "price": 0.705,
      "leader_price": 0.69,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-28T15:17:19+00:00",
-     "kind": "buy",
-     "title": "Spread: South Carolina (-6.5)",
-     "outcome": "South Carolina",
-     "event_slug": "cfb-sc-clmsn-2026-11-28",
-     "leader_usd": 1396.34,
-     "stake": 3.8,
-     "price": 0.545,
-     "leader_price": 0.52,
      "mult": 2.0
     }
    ]
@@ -15456,6 +15467,10 @@
     },
     {
      "t": "2026-11-30T15:47:12+00:00",
+     "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T16:02:13+00:00",
      "equity": 189.67
     }
    ],
@@ -19187,6 +19202,10 @@
     },
     {
      "t": "2026-11-30T15:47:12+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T16:02:13+00:00",
      "equity": 114.67
     }
    ],
