@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:32:14+00:00",
+ "updated": "2026-11-30T00:47:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 71.63,
+   "equity": 71.77,
    "cash": 67.81,
-   "pnl": -28.37,
-   "pnl_after_kalshi_fees": -33.43,
-   "return_pct": -28.4,
+   "pnl": -28.23,
+   "pnl_after_kalshi_fees": -33.29,
+   "return_pct": -28.2,
    "realized": -30.22,
    "kalshi_fees": 5.06,
    "settled": 31,
@@ -2741,6 +2741,10 @@
     {
      "t": "2026-11-30T00:32:12+00:00",
      "equity": 71.63
+    },
+    {
+     "t": "2026-11-30T00:47:12+00:00",
+     "equity": 71.77
     }
    ],
    "positions": [
@@ -2751,7 +2755,7 @@
      "cost": 1.96,
      "shares": 3.96,
      "avg": 0.495,
-     "mark": 0.965,
+     "mark": 0.9995,
      "opened": "2026-11-29T20:28:41+00:00"
     }
    ],
@@ -3799,10 +3803,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 77.74,
+   "equity": 77.72,
    "cash": -0.0,
-   "pnl": -22.26,
-   "pnl_after_kalshi_fees": -26.6,
+   "pnl": -22.28,
+   "pnl_after_kalshi_fees": -26.62,
    "return_pct": -22.3,
    "realized": -36.41,
    "kalshi_fees": 4.34,
@@ -6531,6 +6535,10 @@
     {
      "t": "2026-11-30T00:32:12+00:00",
      "equity": 77.74
+    },
+    {
+     "t": "2026-11-30T00:47:12+00:00",
+     "equity": 77.72
     }
    ],
    "positions": [
@@ -6581,7 +6589,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.9975,
+     "mark": 0.9965,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -6591,7 +6599,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.924,
+     "mark": 0.923,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -6601,7 +6609,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.977,
+     "mark": 0.9765,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -7607,20 +7615,20 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 49.94,
-   "cash": 22.24,
-   "pnl": -50.06,
-   "pnl_after_kalshi_fees": -65.94,
-   "return_pct": -50.1,
+   "equity": 47.74,
+   "cash": 19.4,
+   "pnl": -52.26,
+   "pnl_after_kalshi_fees": -68.23,
+   "return_pct": -52.3,
    "realized": -52.63,
-   "kalshi_fees": 15.88,
+   "kalshi_fees": 15.97,
    "settled": 123,
    "won": 64,
    "lost": 59,
    "sold_early": 0,
-   "open": 8,
-   "at_risk": 25.15,
-   "copied": 146,
+   "open": 9,
+   "at_risk": 27.99,
+   "copied": 147,
    "skipped": 128,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
@@ -10339,6 +10347,10 @@
     {
      "t": "2026-11-30T00:32:12+00:00",
      "equity": 49.94
+    },
+    {
+     "t": "2026-11-30T00:47:12+00:00",
+     "equity": 47.74
     }
    ],
    "positions": [
@@ -10369,7 +10381,7 @@
      "cost": 3.44,
      "shares": 6.09,
      "avg": 0.565,
-     "mark": 0.565,
+     "mark": 0.585,
      "opened": "2026-11-29T13:03:16+00:00"
     },
     {
@@ -10379,7 +10391,7 @@
      "cost": 3.44,
      "shares": 6.43,
      "avg": 0.535,
-     "mark": 0.365,
+     "mark": 0.26,
      "opened": "2026-11-29T14:19:08+00:00"
     },
     {
@@ -10389,7 +10401,7 @@
      "cost": 3.12,
      "shares": 4.19,
      "avg": 0.745,
-     "mark": 0.925,
+     "mark": 0.585,
      "opened": "2026-11-29T15:41:47+00:00"
     },
     {
@@ -10409,7 +10421,7 @@
      "cost": 1.49,
      "shares": 2.95,
      "avg": 0.505,
-     "mark": 0.595,
+     "mark": 0.385,
      "opened": "2026-11-29T22:25:07+00:00"
     },
     {
@@ -10419,8 +10431,18 @@
      "cost": 3.09,
      "shares": 6.24,
      "avg": 0.495,
-     "mark": 0.895,
+     "mark": 0.9655,
      "opened": "2026-11-29T22:46:42+00:00"
+    },
+    {
+     "title": "Spread: Buccaneers (-2.5)",
+     "outcome": "Buccaneers",
+     "event_slug": "nfl-car-tb-2026-12-01",
+     "cost": 2.84,
+     "shares": 4.94,
+     "avg": 0.575,
+     "mark": 0.565,
+     "opened": "2026-11-30T00:39:07+00:00"
     }
    ],
    "closed": [
@@ -11086,6 +11108,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T00:47:12+00:00",
+     "kind": "buy",
+     "title": "Spread: Buccaneers (-2.5)",
+     "outcome": "Buccaneers",
+     "event_slug": "nfl-car-tb-2026-12-01",
+     "leader_usd": 801.39,
+     "stake": 2.84,
+     "price": 0.575,
+     "leader_price": 0.561,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-29T23:47:13+00:00",
      "kind": "skip",
@@ -11763,18 +11797,6 @@
      "reason": "below $1 minimum",
      "price": 0.545,
      "leader_price": 0.539
-    },
-    {
-     "ts": "2026-11-28T02:47:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Northwestern (-2.5)",
-     "outcome": "Northwestern",
-     "event_slug": "cfb-ill-nw-2026-11-28",
-     "leader_usd": 630.56,
-     "stake": 2.87,
-     "price": 0.575,
-     "leader_price": 0.56,
-     "mult": 2.0
     }
    ]
   },
@@ -14514,6 +14536,10 @@
     },
     {
      "t": "2026-11-30T00:32:12+00:00",
+     "equity": 185.39
+    },
+    {
+     "t": "2026-11-30T00:47:12+00:00",
      "equity": 185.39
     }
    ],
@@ -18000,6 +18026,10 @@
     },
     {
      "t": "2026-11-30T00:32:12+00:00",
+     "equity": 111.5
+    },
+    {
+     "t": "2026-11-30T00:47:12+00:00",
      "equity": 111.5
     }
    ],
