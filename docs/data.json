@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:32:16+00:00",
+ "updated": "2026-11-30T17:47:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -3013,6 +3013,10 @@
     {
      "t": "2026-11-30T17:32:13+00:00",
      "equity": 71.63
+    },
+    {
+     "t": "2026-11-30T17:47:12+00:00",
+     "equity": 71.63
     }
    ],
    "positions": [
@@ -4090,20 +4094,20 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.45,
-   "cash": 62.69,
-   "pnl": -21.55,
-   "pnl_after_kalshi_fees": -25.89,
-   "return_pct": -21.5,
+   "equity": 78.41,
+   "cash": 58.02,
+   "pnl": -21.59,
+   "pnl_after_kalshi_fees": -25.94,
+   "return_pct": -21.6,
    "realized": -22.16,
-   "kalshi_fees": 4.34,
+   "kalshi_fees": 4.35,
    "settled": 30,
    "won": 10,
    "lost": 20,
    "sold_early": 1,
-   "open": 4,
-   "at_risk": 15.14,
-   "copied": 49,
+   "open": 5,
+   "at_risk": 19.81,
+   "copied": 50,
    "skipped": 59,
    "max_drawdown_pct": 42.1,
    "focus": "College football, NFL",
@@ -7094,6 +7098,10 @@
     {
      "t": "2026-11-30T17:32:13+00:00",
      "equity": 78.45
+    },
+    {
+     "t": "2026-11-30T17:47:12+00:00",
+     "equity": 78.41
     }
    ],
    "positions": [
@@ -7114,7 +7122,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.9205,
+     "mark": 0.92,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -7136,6 +7144,16 @@
      "avg": 0.986,
      "mark": 0.9995,
      "opened": "2026-11-29T16:21:01+00:00"
+    },
+    {
+     "title": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
+     "outcome": "Yes",
+     "event_slug": "next-prime-minister-of-spain-20260625005215443",
+     "cost": 4.67,
+     "shares": 4.73,
+     "avg": 0.988,
+     "mark": 0.9775,
+     "opened": "2026-11-30T17:44:56+00:00"
     }
    ],
    "closed": [
@@ -7482,6 +7500,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T17:47:12+00:00",
+     "kind": "buy",
+     "title": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
+     "outcome": "Yes",
+     "event_slug": "next-prime-minister-of-spain-20260625005215443",
+     "leader_usd": 12441.35,
+     "stake": 4.67,
+     "price": 0.988,
+     "leader_price": 0.977,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-30T14:17:14+00:00",
      "kind": "skip",
@@ -8150,18 +8180,6 @@
      "price": 0.79,
      "leader_price": 0.764,
      "mult": 2.0
-    },
-    {
-     "ts": "2026-11-24T20:32:13+00:00",
-     "kind": "buy",
-     "title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
-     "outcome": "No",
-     "event_slug": "next-prime-minister-of-sweden",
-     "leader_usd": 1498.21,
-     "stake": 2.7,
-     "price": 0.755,
-     "leader_price": 0.72,
-     "mult": 1.24
     }
    ]
   },
@@ -11173,6 +11191,10 @@
     },
     {
      "t": "2026-11-30T17:32:13+00:00",
+     "equity": 47.51
+    },
+    {
+     "t": "2026-11-30T17:47:12+00:00",
      "equity": 47.51
     }
    ],
@@ -15578,6 +15600,10 @@
     {
      "t": "2026-11-30T17:32:13+00:00",
      "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T17:47:12+00:00",
+     "equity": 189.67
     }
    ],
    "positions": [],
@@ -19336,6 +19362,10 @@
     },
     {
      "t": "2026-11-30T17:32:13+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T17:47:12+00:00",
      "equity": 114.67
     }
    ],
