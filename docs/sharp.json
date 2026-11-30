@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 106.33,
+ "equity": 105.46,
  "cash": 93.85,
- "pnl": 6.33,
- "pnl_after_kalshi_fees": 4.02,
- "return_pct": 6.3,
+ "pnl": 5.46,
+ "pnl_after_kalshi_fees": 3.15,
+ "return_pct": 5.5,
  "realized": 6.37,
  "kalshi_fees": 2.31,
  "settled": 15,
@@ -2747,6 +2747,10 @@
   {
    "t": "2026-11-30T02:17:18+00:00",
    "equity": 106.33
+  },
+  {
+   "t": "2026-11-30T02:32:14+00:00",
+   "equity": 105.46
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -2808,7 +2812,7 @@
    "leader": "ic4cream",
    "cost": 5.46,
    "avg": 0.565,
-   "mark": 0.57
+   "mark": 0.535
   },
   {
    "title": "Spread: Timberwolves (-7.5)",
@@ -2816,7 +2820,7 @@
    "leader": "ic4cream",
    "cost": 3.91,
    "avg": 0.565,
-   "mark": 0.565
+   "mark": 0.505
   },
   {
    "title": "Nuggets vs. Pistons",
@@ -2824,7 +2828,7 @@
    "leader": "ic4cream",
    "cost": 3.17,
    "avg": 0.575,
-   "mark": 0.555
+   "mark": 0.535
   }
  ],
  "closed": [
@@ -3750,6 +3754,6 @@
    "leader": "omnibus-076daa"
   }
  ],
- "updated": "2026-11-30T02:17:18+00:00",
+ "updated": "2026-11-30T02:32:15+00:00",
  "start": 100.0
 }
