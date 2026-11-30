@@ -3,36 +3,10 @@
  "name": "Flipadelphia",
  "addr": "0x448861155279dbf833d041b963e3ac854599e319",
  "start": 100.0,
- "cash": 4.2343,
+ "cash": 62.6915,
  "since": 1795198438,
  "last_ts": 1796047831,
  "positions": {
-  "49952287244614575734723913757649087902024339238007187585607375183859292977482": {
-   "cond": "0x58d5cc2bf06a3289b127049239aee051f3b941f219efebbca02d3f50f0eb2a64",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
-   "slug": "will-magdalena-andersson-be-the-next-prime-minister-of-sweden",
-   "event_slug": "next-prime-minister-of-sweden",
-   "shares": 28.44145850202993,
-   "cost": 20.08,
-   "kfee": 0.42,
-   "opened": "2026-11-23T11:33:11+00:00",
-   "mark": 0.9995
-  },
-  "19884202204363090591845974364927513432419394537229594683046302661092511466716": {
-   "cond": "0x8a42bb4cb9b9f157b539611f6a8c122388f652570cfc3c07d538e7df2bb78894",
-   "idx": 0,
-   "outcome": "Yes",
-   "title": "Will Ulf Kristersson be the next Prime Minister of Sweden?",
-   "slug": "will-ulf-kristersson-be-the-next-prime-minister-of-sweden",
-   "event_slug": "next-prime-minister-of-sweden",
-   "shares": 30.015674580067515,
-   "cost": 22.81,
-   "kfee": 0.39999999999999997,
-   "opened": "2026-11-23T21:40:19+00:00",
-   "mark": 0.9995
-  },
   "35291645172588917457521605652032084946130296187859859151580316412122619317107": {
    "cond": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
    "idx": 1,
@@ -44,7 +18,7 @@
    "cost": 7.7,
    "kfee": 0.05,
    "opened": "2026-11-27T22:48:31+00:00",
-   "mark": 0.9955
+   "mark": 0.9945
   },
   "54533569528927082430133047556849600511985191158927477533124630301934489498530": {
    "cond": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
@@ -70,7 +44,7 @@
    "cost": 1.48,
    "kfee": 0.01,
    "opened": "2026-11-29T16:18:59+00:00",
-   "mark": 0.9855
+   "mark": 0.9825
   },
   "84751586908731327569135554750443044868891549335871979206121706213727043073940": {
    "cond": "0xf7c47c4e5a0344e9a17b616de5b5694ca8b8f739e1a9f8d7b4f42119f142b3f5",
@@ -483,6 +457,28 @@
    "cost": 3.2,
    "pnl": 1.04,
    "kfee": 0.06,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-30T17:17:13+00:00",
+   "title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
+   "outcome": "No",
+   "event_slug": "next-prime-minister-of-sweden",
+   "cost": 20.08,
+   "pnl": 8.36,
+   "kfee": 0.42,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-11-30T17:17:13+00:00",
+   "title": "Will Ulf Kristersson be the next Prime Minister of Sweden?",
+   "outcome": "Yes",
+   "event_slug": "next-prime-minister-of-sweden",
+   "cost": 22.81,
+   "pnl": 7.21,
+   "kfee": 0.4,
    "how": "won",
    "exit_price": 1.0
   }
@@ -4706,6 +4702,10 @@
   {
    "t": "2026-11-30T17:02:14+00:00",
    "equity": 78.45
+  },
+  {
+   "t": "2026-11-30T17:17:13+00:00",
+   "equity": 78.46
   }
  ],
  "kfees": 4.34,

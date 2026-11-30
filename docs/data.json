@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:02:16+00:00",
+ "updated": "2026-11-30T17:17:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,11 +9,11 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 71.13,
+   "equity": 71.2,
    "cash": 68.24,
-   "pnl": -28.87,
-   "pnl_after_kalshi_fees": -34.12,
-   "return_pct": -28.9,
+   "pnl": -28.8,
+   "pnl_after_kalshi_fees": -34.05,
+   "return_pct": -28.8,
    "realized": -28.22,
    "kalshi_fees": 5.25,
    "settled": 32,
@@ -3005,6 +3005,10 @@
     {
      "t": "2026-11-30T17:02:14+00:00",
      "equity": 71.13
+    },
+    {
+     "t": "2026-11-30T17:17:13+00:00",
+     "equity": 71.2
     }
    ],
    "positions": [
@@ -3015,7 +3019,7 @@
      "cost": 2.26,
      "shares": 11.04,
      "avg": 0.205,
-     "mark": 0.14,
+     "mark": 0.05,
      "opened": "2026-11-30T13:00:40+00:00"
     },
     {
@@ -3025,7 +3029,7 @@
      "cost": 1.27,
      "shares": 3.39,
      "avg": 0.375,
-     "mark": 0.395,
+     "mark": 0.71,
      "opened": "2026-11-30T13:10:39+00:00"
     }
    ],
@@ -4082,19 +4086,19 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.45,
-   "cash": 4.23,
-   "pnl": -21.55,
-   "pnl_after_kalshi_fees": -25.89,
+   "equity": 78.46,
+   "cash": 62.69,
+   "pnl": -21.54,
+   "pnl_after_kalshi_fees": -25.88,
    "return_pct": -21.5,
-   "realized": -37.73,
+   "realized": -22.16,
    "kalshi_fees": 4.34,
-   "settled": 28,
-   "won": 8,
+   "settled": 30,
+   "won": 10,
    "lost": 20,
    "sold_early": 1,
-   "open": 6,
-   "at_risk": 58.03,
+   "open": 4,
+   "at_risk": 15.14,
    "copied": 49,
    "skipped": 59,
    "max_drawdown_pct": 42.1,
@@ -7078,29 +7082,13 @@
     {
      "t": "2026-11-30T17:02:14+00:00",
      "equity": 78.45
+    },
+    {
+     "t": "2026-11-30T17:17:13+00:00",
+     "equity": 78.46
     }
    ],
    "positions": [
-    {
-     "title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
-     "outcome": "No",
-     "event_slug": "next-prime-minister-of-sweden",
-     "cost": 20.08,
-     "shares": 28.44,
-     "avg": 0.706,
-     "mark": 0.9995,
-     "opened": "2026-11-23T11:33:11+00:00"
-    },
-    {
-     "title": "Will Ulf Kristersson be the next Prime Minister of Sweden?",
-     "outcome": "Yes",
-     "event_slug": "next-prime-minister-of-sweden",
-     "cost": 22.81,
-     "shares": 30.02,
-     "avg": 0.76,
-     "mark": 0.9995,
-     "opened": "2026-11-23T21:40:19+00:00"
-    },
     {
      "title": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
      "outcome": "No",
@@ -7108,7 +7096,7 @@
      "cost": 7.7,
      "shares": 8.36,
      "avg": 0.921,
-     "mark": 0.9955,
+     "mark": 0.9945,
      "opened": "2026-11-27T22:48:31+00:00"
     },
     {
@@ -7128,7 +7116,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.9855,
+     "mark": 0.9825,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -7143,6 +7131,28 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-11-30T17:17:13+00:00",
+     "title": "Will Ulf Kristersson be the next Prime Minister of Sweden?",
+     "outcome": "Yes",
+     "event_slug": "next-prime-minister-of-sweden",
+     "cost": 22.81,
+     "pnl": 7.21,
+     "kfee": 0.4,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-11-30T17:17:13+00:00",
+     "title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
+     "outcome": "No",
+     "event_slug": "next-prime-minister-of-sweden",
+     "cost": 20.08,
+     "pnl": 8.36,
+     "kfee": 0.42,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-11-30T05:47:11+00:00",
      "title": "Will PP win the most seats in the 2026 Spanish general election?",
@@ -11147,6 +11157,10 @@
     },
     {
      "t": "2026-11-30T17:02:14+00:00",
+     "equity": 47.51
+    },
+    {
+     "t": "2026-11-30T17:17:13+00:00",
      "equity": 47.51
     }
    ],
@@ -15544,6 +15558,10 @@
     {
      "t": "2026-11-30T17:02:14+00:00",
      "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T17:17:13+00:00",
+     "equity": 189.67
     }
    ],
    "positions": [],
@@ -19294,6 +19312,10 @@
     },
     {
      "t": "2026-11-30T17:02:14+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T17:17:13+00:00",
      "equity": 114.67
     }
    ],
