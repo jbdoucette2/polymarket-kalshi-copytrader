@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:17:17+00:00",
+ "updated": "2026-11-30T18:32:17+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -9,20 +9,20 @@
    "name": "BreakTheBank",
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 71.63,
-   "cash": 68.24,
-   "pnl": -28.37,
-   "pnl_after_kalshi_fees": -33.62,
+   "equity": 71.56,
+   "cash": 63.93,
+   "pnl": -28.44,
+   "pnl_after_kalshi_fees": -33.83,
    "return_pct": -28.4,
    "realized": -28.22,
-   "kalshi_fees": 5.25,
+   "kalshi_fees": 5.39,
    "settled": 32,
    "won": 14,
    "lost": 18,
    "sold_early": 0,
-   "open": 2,
-   "at_risk": 3.53,
-   "copied": 38,
+   "open": 3,
+   "at_risk": 7.84,
+   "copied": 39,
    "skipped": 33,
    "max_drawdown_pct": 36.3,
    "focus": "NFL, NBA",
@@ -3025,6 +3025,10 @@
     {
      "t": "2026-11-30T18:17:15+00:00",
      "equity": 71.63
+    },
+    {
+     "t": "2026-11-30T18:32:14+00:00",
+     "equity": 71.56
     }
    ],
    "positions": [
@@ -3047,6 +3051,16 @@
      "avg": 0.375,
      "mark": 0.9995,
      "opened": "2026-11-30T13:10:39+00:00"
+    },
+    {
+     "title": "Nuggets vs. Pistons",
+     "outcome": "Pistons",
+     "event_slug": "nba-den-det-2026-11-30",
+     "cost": 4.31,
+     "shares": 7.63,
+     "avg": 0.565,
+     "mark": 0.555,
+     "opened": "2026-11-30T18:18:48+00:00"
     }
    ],
    "closed": [
@@ -3404,6 +3418,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-11-30T18:32:14+00:00",
+     "kind": "buy",
+     "title": "Nuggets vs. Pistons",
+     "outcome": "Pistons",
+     "event_slug": "nba-den-det-2026-11-30",
+     "leader_usd": 72792.37,
+     "stake": 4.31,
+     "price": 0.565,
+     "leader_price": 0.55,
+     "mult": 2.0
+    },
     {
      "ts": "2026-11-30T17:02:14+00:00",
      "kind": "skip",
@@ -4082,18 +4108,6 @@
      "price": 0.655,
      "leader_price": 0.64,
      "mult": 2.0
-    },
-    {
-     "ts": "2026-11-21T16:44:36+00:00",
-     "kind": "buy",
-     "title": "UFC Fight Night: Kyoji Horiguchi vs. Asu Almabayev (Flyweight, Main Card)",
-     "outcome": "Asu Almabayev",
-     "event_slug": "ufc-kyo-asu-2026-11-21",
-     "leader_usd": 11241.14,
-     "stake": 1.75,
-     "price": 0.395,
-     "leader_price": 0.38,
-     "mult": 0.66
     }
    ]
   },
@@ -4102,10 +4116,10 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.41,
+   "equity": 78.4,
    "cash": 58.02,
-   "pnl": -21.59,
-   "pnl_after_kalshi_fees": -25.94,
+   "pnl": -21.6,
+   "pnl_after_kalshi_fees": -25.95,
    "return_pct": -21.6,
    "realized": -22.16,
    "kalshi_fees": 4.35,
@@ -7118,6 +7132,10 @@
     {
      "t": "2026-11-30T18:17:15+00:00",
      "equity": 78.41
+    },
+    {
+     "t": "2026-11-30T18:32:14+00:00",
+     "equity": 78.4
     }
    ],
    "positions": [
@@ -7138,7 +7156,7 @@
      "cost": 3.82,
      "shares": 4.12,
      "avg": 0.926,
-     "mark": 0.919,
+     "mark": 0.917,
      "opened": "2026-11-29T12:08:54+00:00"
     },
     {
@@ -8218,7 +8236,7 @@
    "open": 6,
    "at_risk": 15.55,
    "copied": 153,
-   "skipped": 135,
+   "skipped": 137,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -11220,6 +11238,10 @@
     {
      "t": "2026-11-30T18:17:15+00:00",
      "equity": 47.51
+    },
+    {
+     "t": "2026-11-30T18:32:14+00:00",
+     "equity": 47.51
     }
    ],
    "positions": [
@@ -11948,6 +11970,28 @@
    ],
    "log": [
     {
+     "ts": "2026-11-30T18:32:14+00:00",
+     "kind": "skip",
+     "title": "Bengals vs. Browns",
+     "outcome": "Browns",
+     "event_slug": "nfl-cin-cle-2026-12-06",
+     "leader_usd": 237.82,
+     "reason": "below $1 minimum",
+     "price": 0.225,
+     "leader_price": 0.23
+    },
+    {
+     "ts": "2026-11-30T18:32:14+00:00",
+     "kind": "skip",
+     "title": "Grizzlies vs. 76ers",
+     "outcome": "76ers",
+     "event_slug": "nba-mem-phi-2026-12-01",
+     "leader_usd": 21.78,
+     "reason": "below $1 minimum",
+     "price": 0.655,
+     "leader_price": 0.66
+    },
+    {
      "ts": "2026-11-30T18:02:13+00:00",
      "kind": "buy",
      "title": "Grizzlies vs. 76ers",
@@ -12608,29 +12652,6 @@
      "reason": "out of cash",
      "price": 0.575,
      "leader_price": 0.57
-    },
-    {
-     "ts": "2026-11-28T17:17:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Ohio State (-10.5)",
-     "outcome": "Ohio State",
-     "event_slug": "cfb-mich-ohiost-2026-11-28",
-     "leader_usd": 431.5,
-     "reason": "out of cash",
-     "price": 0.495,
-     "leader_price": 0.5
-    },
-    {
-     "ts": "2026-11-28T17:02:14+00:00",
-     "kind": "buy",
-     "title": "Spread: North Carolina (-6.5)",
-     "outcome": "North Carolina",
-     "event_slug": "cfb-ncst-ncar-2026-11-28",
-     "leader_usd": 879.55,
-     "stake": 3.72,
-     "price": 0.51,
-     "leader_price": 0.49,
-     "mult": 2.0
     }
    ]
   },
@@ -15654,6 +15675,10 @@
     },
     {
      "t": "2026-11-30T18:17:15+00:00",
+     "equity": 189.67
+    },
+    {
+     "t": "2026-11-30T18:32:14+00:00",
      "equity": 189.67
     }
    ],
@@ -19425,6 +19450,10 @@
     },
     {
      "t": "2026-11-30T18:17:15+00:00",
+     "equity": 114.67
+    },
+    {
+     "t": "2026-11-30T18:32:14+00:00",
      "equity": 114.67
     }
    ],

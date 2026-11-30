@@ -1058,6 +1058,30 @@
    "leader": "ic4cream",
    "edge": 0.059,
    "agree": false
+  },
+  {
+   "ts": "2026-11-30T18:32:17+00:00",
+   "kind": "skip",
+   "title": "Grizzlies vs. 76ers",
+   "outcome": "76ers",
+   "event_slug": "nba-mem-phi-2026-12-01",
+   "leader_usd": 21.78,
+   "reason": "small bet for this wallet",
+   "price": 0.655,
+   "leader_price": 0.66,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-11-30T18:32:17+00:00",
+   "kind": "skip",
+   "title": "Bengals vs. Browns",
+   "outcome": "Browns",
+   "event_slug": "nfl-cin-cle-2026-12-06",
+   "leader_usd": 237.82,
+   "reason": "small bet for this wallet",
+   "price": 0.225,
+   "leader_price": 0.23,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -4044,11 +4068,15 @@
   {
    "t": "2026-11-30T18:17:17+00:00",
    "equity": 103.7
+  },
+  {
+   "t": "2026-11-30T18:32:17+00:00",
+   "equity": 103.7
   }
  ],
  "kfees": 2.55,
  "copied": 20,
- "skipped": 44,
+ "skipped": 46,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -4060,7 +4088,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796012268,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796061137
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796063265
  },
  "day": {
   "2026-11-27": 9.44,
@@ -5259,6 +5287,9 @@
     1
    ],
    "0xe2ab5ad4102270f87753f6d5922cb3e913b1d6cfe1b8ed3fe03cfbb8e51db8bc": [
+    1
+   ],
+   "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333": [
     1
    ]
   }

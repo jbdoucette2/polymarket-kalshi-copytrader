@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-11-30T18:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-11-30T18:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
 **$103.70** (+3.70; after Kalshi fees +1.15) · 10-7 · sold early 0 · 3 open ($11.47) · max drawdown 11.2%
 
@@ -23,6 +23,8 @@ Updated 2026-11-30T18:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 11-30 18:32 | skip | Bengals vs. Browns | Browns | ic4cream | small bet for this wallet |
+| 11-30 18:32 | skip | Grizzlies vs. 76ers | 76ers | ic4cream | small bet for this wallet |
 | 11-30 18:02 | buy | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 at 66c |
 | 11-30 18:02 | skip | Nuggets vs. Pistons | Pistons | ic4cream | already have a bet on this game |
 | 11-30 13:17 | buy | Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 at 56c |
@@ -61,8 +63,6 @@ Updated 2026-11-30T18:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-26 14:17 | skip | Chiefs vs. Bills: O/U 44.5 | Under | gmpm2 | small bet for this wallet |
 | 11-26 13:02 | skip | Spread: Bills (-2.5) | Bills | gmpm2 | small bet for this wallet |
 | 11-26 09:32 | skip | Chiefs vs. Bills: O/U 46.5 | Under | gmpm2 | already have a bet on this game |
-| 11-26 09:32 | buy | Chiefs vs. Bills: O/U 44.5 | Under | gmpm2 | $5.36 at 48c |
-| 11-25 23:47 | skip | Seahawks vs. 49ers | 49ers | gmpm2 | market didn't react |
 
 ## Walk-forward test (2026-11-24)
 
