@@ -533,7 +533,7 @@ def write_report(st, sc):
         wfd = {"run": w["run"], "days": w["days"], "equity": ws["equity"], "pnl": ws["pnl"],
                "pnl_after_kalshi_fees": ws["pnl_after_kalshi_fees"], "won": ws["won"], "lost": ws["lost"],
                "copied": ws["copied"], "skipped": ws["skipped"]}
-    s.update({"history": st["history"][-1500:], "scored": sc.get("scored"), "wallets": wallets, "walkforward": wfd,
+    s.update({"history": c5.thin_history(st["history"]), "scored": sc.get("scored"), "wallets": wallets, "walkforward": wfd,
               "positions": [{"title": p["title"], "outcome": p["outcome"], "leader": p.get("leader_name"),
                              "cost": round(p["cost"], 2), "avg": round(p["cost"] / p["shares"], 3) if p["shares"] else None,
                              "mark": p.get("mark")} for p in st["positions"].values()],
