@@ -969,7 +969,7 @@
    "equity": 113.29
   },
   {
-   "t": "2026-12-01T05:32:14+00:00",
+   "t": "2026-12-01T05:47:16+00:00",
    "equity": 113.29
   }
  ],
@@ -1040,7 +1040,7 @@
    "leader": "ic4cream",
    "cost": 3.84,
    "avg": 0.585,
-   "mark": 0.575
+   "mark": 0.585
   },
   {
    "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
@@ -1056,7 +1056,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.545
+   "mark": 0.535
   }
  ],
  "closed": [
@@ -2069,6 +2069,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T05:32:15+00:00",
+ "updated": "2026-12-01T05:47:17+00:00",
  "start": 100.0
 }
