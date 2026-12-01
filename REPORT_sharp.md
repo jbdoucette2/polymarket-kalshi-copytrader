@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-01T01:32:26+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-01T01:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$108.94** (+8.94; after Kalshi fees +5.94) · 10-7 · sold early 0 · 7 open ($23.96) · max drawdown 11.2%
+**$110.49** (+10.49; after Kalshi fees +7.49) · 10-7 · sold early 0 · 7 open ($23.96) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,13 +15,13 @@ Updated 2026-12-01T01:32:26+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 86c |
-| Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 | 89c |
+| Nuggets vs. Pistons | Pistons | ic4cream | $3.17 | 78c |
+| Spread: Hornets (-2.5) | Hornets | ic4cream | $3.66 | 97c |
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 66c |
 | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 56c |
-| Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 | 84c |
-| Spread: Celtics (-2.5) | Celtics | ic4cream | $3.07 | 46c |
-| Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | $1.92 | 32c |
+| Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 | 96c |
+| Spread: Celtics (-2.5) | Celtics | ic4cream | $3.07 | 52c |
+| Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | $1.92 | 38c |
 
 ## Recent decisions
 
