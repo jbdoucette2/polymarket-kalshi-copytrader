@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-01T04:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-01T04:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$113.19** (+13.19; after Kalshi fees +10.19) · 14-8 · sold early 0 · 2 open ($8.48) · max drawdown 11.2%
+**$113.17** (+13.17; after Kalshi fees +10.12) · 14-8 · sold early 0 · 3 open ($9.75) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,11 +17,14 @@ Updated 2026-12-01T04:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 66c |
 | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 57c |
+| Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 50c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-01 04:32 | skip | Pepperdine Waves vs. Abilene Christian Wildcats: O/U 153.5 | Under | ic4cream | market didn't react |
+| 12-01 04:32 | buy | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 at 52c |
 | 11-30 22:32 | skip | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | already have a bet on this game |
 | 11-30 22:17 | buy | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | $1.92 at 35c |
 | 11-30 21:02 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | small bet for this wallet |
@@ -60,8 +63,6 @@ Updated 2026-12-01T04:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-28 14:47 | buy | Spread: Stony Brook Seawolves (-6.5) | Delaware Fightin Blue Hens | ic4cream | $1.25 at 52c |
 | 11-28 04:47 | buy | Fordham Rams vs. Harvard Crimson: O/U 138.5 | Over | ic4cream | $1.42 at 56c |
 | 11-27 23:32 | skip | Spread: Knicks (-2.5) | Knicks | ic4cream | small bet for this wallet |
-| 11-27 22:32 | skip | Spread: 49ers (-1.5) | Seahawks | ic4cream | already have a bet on this game |
-| 11-27 22:32 | skip | Spread: 49ers (-2.5) | Seahawks | ic4cream | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 

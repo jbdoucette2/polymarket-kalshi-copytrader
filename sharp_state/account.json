@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 104.7785,
+ "cash": 103.5085,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -40,6 +40,23 @@
    "leader_shares": 476.0,
    "edge": 0.0588,
    "mark": 0.575
+  },
+  "61073955197310521247120093110193260306443723529657095160891814445670095006531": {
+   "cond": "0x22ccdc35be91a0ee17442b556a3ee4cf837bf905bf18f66445843e52f2a41aac",
+   "idx": 1,
+   "outcome": "Under",
+   "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
+   "slug": "cbb-wake-lsu-2026-12-01-total-154pt5",
+   "event_slug": "cbb-wake-lsu-2026-12-01",
+   "shares": 2.466019417475728,
+   "cost": 1.27,
+   "kfee": 0.05,
+   "opened": "2026-12-01T04:32:18+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 658.343847,
+   "edge": 0.021,
+   "mark": 0.505
   }
  },
  "leader_shares": {},
@@ -1284,6 +1301,32 @@
    "price": 0.345,
    "leader_price": 0.33,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-01T04:32:18+00:00",
+   "kind": "buy",
+   "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
+   "outcome": "Under",
+   "event_slug": "cbb-wake-lsu-2026-12-01",
+   "leader_usd": 339.56,
+   "stake": 1.27,
+   "price": 0.515,
+   "leader_price": 0.516,
+   "leader": "ic4cream",
+   "edge": 0.021,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-01T04:32:18+00:00",
+   "kind": "skip",
+   "title": "Pepperdine Waves vs. Abilene Christian Wildcats: O/U 153.5",
+   "outcome": "Under",
+   "event_slug": "cbb-pepp-abchr-2026-12-01",
+   "leader_usd": 1304.16,
+   "reason": "market didn't react",
+   "price": 0.515,
+   "leader_price": 0.516,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -4434,11 +4477,15 @@
   {
    "t": "2026-12-01T04:17:16+00:00",
    "equity": 113.19
+  },
+  {
+   "t": "2026-12-01T04:32:18+00:00",
+   "equity": 113.17
   }
  ],
- "kfees": 3.0,
- "copied": 24,
- "skipped": 55,
+ "kfees": 3.05,
+ "copied": 25,
+ "skipped": 56,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -4450,12 +4497,13 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796096118,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796091926
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796098860
  },
  "day": {
   "2026-11-28": 10.72,
   "2026-11-29": 21.77,
-  "2026-11-30": 20.79
+  "2026-11-30": 20.79,
+  "2026-12-01": 1.27
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -4552,6 +4600,12 @@
    "0x2894c090aa5380e592a9810f3774a88f6d523390c4aef41393759f339195a375",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796099538,
+   "0x22ccdc35be91a0ee17442b556a3ee4cf837bf905bf18f66445843e52f2a41aac",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
  "sides": {
@@ -5839,6 +5893,12 @@
     1
    ],
    "0x62ec68679dea3e205d1df0813929d08ec2e119b0c57217f16f34d0444f109f7b": [
+    1
+   ],
+   "0x22ccdc35be91a0ee17442b556a3ee4cf837bf905bf18f66445843e52f2a41aac": [
+    1
+   ],
+   "0x36576210b048b8b0300cccf98ee024683df46cf4c5aab82c4826a7e32d527439": [
     1
    ]
   }

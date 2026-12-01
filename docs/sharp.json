@@ -3,21 +3,21 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 113.19,
- "cash": 104.78,
- "pnl": 13.19,
- "pnl_after_kalshi_fees": 10.19,
+ "equity": 113.17,
+ "cash": 103.51,
+ "pnl": 13.17,
+ "pnl_after_kalshi_fees": 10.12,
  "return_pct": 13.2,
  "realized": 13.24,
- "kalshi_fees": 3.0,
+ "kalshi_fees": 3.05,
  "settled": 22,
  "won": 14,
  "lost": 8,
  "sold_early": 0,
- "open": 2,
- "at_risk": 8.48,
- "copied": 24,
- "skipped": 55,
+ "open": 3,
+ "at_risk": 9.75,
+ "copied": 25,
+ "skipped": 56,
  "max_drawdown_pct": 11.2,
  "history": [
   {
@@ -959,6 +959,10 @@
   {
    "t": "2026-12-01T04:17:16+00:00",
    "equity": 113.19
+  },
+  {
+   "t": "2026-12-01T04:32:18+00:00",
+   "equity": 113.17
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1029,6 +1033,14 @@
    "cost": 3.84,
    "avg": 0.585,
    "mark": 0.575
+  },
+  {
+   "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
+   "outcome": "Under",
+   "leader": "ic4cream",
+   "cost": 1.27,
+   "avg": 0.515,
+   "mark": 0.505
   }
  ],
  "closed": [
@@ -1276,6 +1288,32 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-01T04:32:18+00:00",
+   "kind": "skip",
+   "title": "Pepperdine Waves vs. Abilene Christian Wildcats: O/U 153.5",
+   "outcome": "Under",
+   "event_slug": "cbb-pepp-abchr-2026-12-01",
+   "leader_usd": 1304.16,
+   "reason": "market didn't react",
+   "price": 0.515,
+   "leader_price": 0.516,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-01T04:32:18+00:00",
+   "kind": "buy",
+   "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
+   "outcome": "Under",
+   "event_slug": "cbb-wake-lsu-2026-12-01",
+   "leader_usd": 339.56,
+   "stake": 1.27,
+   "price": 0.515,
+   "leader_price": 0.516,
+   "leader": "ic4cream",
+   "edge": 0.021,
+   "agree": false
+  },
   {
    "ts": "2026-11-30T22:32:14+00:00",
    "kind": "skip",
@@ -2013,32 +2051,8 @@
    "leader": "gmpm2",
    "edge": 0.141,
    "agree": false
-  },
-  {
-   "ts": "2026-11-23T00:13:49+00:00",
-   "kind": "skip",
-   "title": "Vikings vs. 49ers: O/U 44.5",
-   "outcome": "Under",
-   "event_slug": "nfl-min-sf-2026-11-23",
-   "leader_usd": 2403.45,
-   "reason": "market didn't react",
-   "price": 0.485,
-   "leader_price": 0.49,
-   "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-23T00:13:49+00:00",
-   "kind": "skip",
-   "title": "Vikings vs. 49ers: O/U 46.5",
-   "outcome": "Under",
-   "event_slug": "nfl-min-sf-2026-11-23",
-   "leader_usd": 4.48,
-   "reason": "small bet for this wallet",
-   "price": 0.555,
-   "leader_price": 0.56,
-   "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T04:17:16+00:00",
+ "updated": "2026-12-01T04:32:19+00:00",
  "start": 100.0
 }
