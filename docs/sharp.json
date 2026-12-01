@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 104.9,
+ "equity": 107.17,
  "cash": 79.98,
- "pnl": 4.9,
- "pnl_after_kalshi_fees": 1.9,
- "return_pct": 4.9,
+ "pnl": 7.17,
+ "pnl_after_kalshi_fees": 4.17,
+ "return_pct": 7.2,
  "realized": 3.92,
  "kalshi_fees": 3.0,
  "settled": 17,
@@ -903,6 +903,10 @@
   {
    "t": "2026-12-01T00:32:15+00:00",
    "equity": 104.9
+  },
+  {
+   "t": "2026-12-01T00:47:18+00:00",
+   "equity": 107.17
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -964,7 +968,7 @@
    "leader": "ic4cream",
    "cost": 3.17,
    "avg": 0.575,
-   "mark": 0.585
+   "mark": 0.755
   },
   {
    "title": "Spread: Hornets (-2.5)",
@@ -972,7 +976,7 @@
    "leader": "ic4cream",
    "cost": 3.66,
    "avg": 0.565,
-   "mark": 0.58
+   "mark": 0.78
   },
   {
    "title": "Grizzlies vs. 76ers",
@@ -996,7 +1000,7 @@
    "leader": "ic4cream",
    "cost": 3.66,
    "avg": 0.565,
-   "mark": 0.685
+   "mark": 0.69
   },
   {
    "title": "Spread: Celtics (-2.5)",
@@ -1968,6 +1972,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T00:32:16+00:00",
+ "updated": "2026-12-01T00:47:18+00:00",
  "start": 100.0
 }
