@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-01T22:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-01T22:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$112.36** (+12.36; after Kalshi fees +8.87) · 14-8 · sold early 0 · 7 open ($23.17) · max drawdown 11.2%
+**$112.50** (+12.50; after Kalshi fees +9.01) · 14-8 · sold early 0 · 7 open ($23.17) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -16,9 +16,9 @@ Updated 2026-12-01T22:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 62c |
-| Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 54c |
+| Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 55c |
 | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 63c |
-| Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 50c |
+| Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 52c |
 | North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 | 55c |
 | Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 | 50c |
 | Hawks vs. Heat | Heat | ic4cream | $4.52 | 60c |
