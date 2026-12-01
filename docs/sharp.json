@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.87,
+ "equity": 112.81,
  "cash": 98.25,
- "pnl": 12.87,
- "pnl_after_kalshi_fees": 9.64,
- "return_pct": 12.9,
+ "pnl": 12.81,
+ "pnl_after_kalshi_fees": 9.58,
+ "return_pct": 12.8,
  "realized": 13.24,
  "kalshi_fees": 3.23,
  "settled": 22,
@@ -17,7 +17,7 @@
  "open": 5,
  "at_risk": 15.01,
  "copied": 27,
- "skipped": 57,
+ "skipped": 59,
  "max_drawdown_pct": 11.2,
  "history": [
   {
@@ -1011,6 +1011,10 @@
   {
    "t": "2026-12-01T14:47:15+00:00",
    "equity": 112.87
+  },
+  {
+   "t": "2026-12-01T15:02:17+00:00",
+   "equity": 112.81
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1072,7 +1076,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.655
+   "mark": 0.645
   },
   {
    "title": "Pacers vs. Cavaliers",
@@ -1088,7 +1092,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.585
+   "mark": 0.59
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -1352,6 +1356,30 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-01T15:02:17+00:00",
+   "kind": "skip",
+   "title": "Spread: 76ers (-4.5)",
+   "outcome": "Grizzlies",
+   "event_slug": "nba-mem-phi-2026-12-01",
+   "leader_usd": 249.5,
+   "reason": "small bet for this wallet",
+   "price": 0.505,
+   "leader_price": 0.5,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-01T15:02:17+00:00",
+   "kind": "skip",
+   "title": "Spread: 76ers (-5.5)",
+   "outcome": "Grizzlies",
+   "event_slug": "nba-mem-phi-2026-12-01",
+   "leader_usd": 1028.56,
+   "reason": "already have a bet on this game",
+   "price": 0.535,
+   "leader_price": 0.52,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-12-01T14:17:16+00:00",
    "kind": "skip",
@@ -2091,34 +2119,8 @@
    "price": 0.535,
    "leader_price": 0.53,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-26T09:32:15+00:00",
-   "kind": "buy",
-   "title": "Chiefs vs. Bills: O/U 44.5",
-   "outcome": "Under",
-   "event_slug": "nfl-kc-buf-2026-11-27",
-   "leader_usd": 7520.35,
-   "stake": 5.36,
-   "price": 0.475,
-   "leader_price": 0.46,
-   "leader": "gmpm2",
-   "edge": 0.141,
-   "agree": false
-  },
-  {
-   "ts": "2026-11-25T23:47:16+00:00",
-   "kind": "skip",
-   "title": "Seahawks vs. 49ers",
-   "outcome": "49ers",
-   "event_slug": "nfl-sea-sf-2026-11-29",
-   "leader_usd": 2251.41,
-   "reason": "market didn't react",
-   "price": 0.565,
-   "leader_price": 0.56,
-   "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T14:47:16+00:00",
+ "updated": "2026-12-01T15:02:18+00:00",
  "start": 100.0
 }
