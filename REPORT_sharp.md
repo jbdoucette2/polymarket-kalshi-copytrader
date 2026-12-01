@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-01T14:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-01T14:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$113.01** (+13.01; after Kalshi fees +9.83) · 14-8 · sold early 0 · 4 open ($13.64) · max drawdown 11.2%
+**$112.94** (+12.94; after Kalshi fees +9.71) · 14-8 · sold early 0 · 5 open ($15.01) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,13 +17,16 @@ Updated 2026-12-01T14:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 66c |
 | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 58c |
-| Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 58c |
+| Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 59c |
 | Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 48c |
+| North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 | 55c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-01 14:17 | skip | Spread: Cavaliers (-3.5) | Pacers | ic4cream | already have a bet on this game |
+| 12-01 14:17 | buy | North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 at 55c |
 | 12-01 04:47 | buy | Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 at 56c |
 | 12-01 04:32 | skip | Pepperdine Waves vs. Abilene Christian Wildcats: O/U 153.5 | Under | ic4cream | market didn't react |
 | 12-01 04:32 | buy | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 at 52c |
@@ -62,8 +65,6 @@ Updated 2026-12-01T14:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-28 20:17 | skip | Spread: Suns (-8.5) | Jazz | ic4cream | small bet for this wallet |
 | 11-28 18:32 | skip | Michael Penix Jr.: Passing Touchdowns O/U 0.5 | Over | CUTJALENHURTS | small bet for this wallet |
 | 11-28 16:02 | buy | Spread: Utah Valley Wolverines (-6.5) | San Jose State Spartans | ic4cream | $1.28 at 54c |
-| 11-28 14:47 | buy | Spread: Stony Brook Seawolves (-6.5) | Delaware Fightin Blue Hens | ic4cream | $1.25 at 52c |
-| 11-28 04:47 | buy | Fordham Rams vs. Harvard Crimson: O/U 138.5 | Over | ic4cream | $1.42 at 56c |
 
 ## Walk-forward test (2026-11-24)
 
