@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.83,
+ "equity": 112.7,
  "cash": 98.25,
- "pnl": 12.83,
- "pnl_after_kalshi_fees": 9.6,
- "return_pct": 12.8,
+ "pnl": 12.7,
+ "pnl_after_kalshi_fees": 9.47,
+ "return_pct": 12.7,
  "realized": 13.24,
  "kalshi_fees": 3.23,
  "settled": 22,
@@ -1023,6 +1023,10 @@
   {
    "t": "2026-12-01T15:32:16+00:00",
    "equity": 112.83
+  },
+  {
+   "t": "2026-12-01T15:47:14+00:00",
+   "equity": 112.7
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1092,7 +1096,7 @@
    "leader": "ic4cream",
    "cost": 3.84,
    "avg": 0.585,
-   "mark": 0.595
+   "mark": 0.585
   },
   {
    "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
@@ -1108,7 +1112,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.475
+   "mark": 0.465
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -2129,6 +2133,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T15:32:16+00:00",
+ "updated": "2026-12-01T15:47:15+00:00",
  "start": 100.0
 }
