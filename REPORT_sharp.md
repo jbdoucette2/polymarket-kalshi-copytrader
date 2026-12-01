@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-01T04:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-01T04:47:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$113.17** (+13.17; after Kalshi fees +10.12) · 14-8 · sold early 0 · 3 open ($9.75) · max drawdown 11.2%
+**$113.29** (+13.29; after Kalshi fees +10.11) · 14-8 · sold early 0 · 4 open ($13.64) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,12 +17,14 @@ Updated 2026-12-01T04:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 66c |
 | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 57c |
-| Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 50c |
+| Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 56c |
+| Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 55c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-01 04:47 | buy | Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 at 56c |
 | 12-01 04:32 | skip | Pepperdine Waves vs. Abilene Christian Wildcats: O/U 153.5 | Under | ic4cream | market didn't react |
 | 12-01 04:32 | buy | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 at 52c |
 | 11-30 22:32 | skip | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | already have a bet on this game |
@@ -62,7 +64,6 @@ Updated 2026-12-01T04:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-28 16:02 | buy | Spread: Utah Valley Wolverines (-6.5) | San Jose State Spartans | ic4cream | $1.28 at 54c |
 | 11-28 14:47 | buy | Spread: Stony Brook Seawolves (-6.5) | Delaware Fightin Blue Hens | ic4cream | $1.25 at 52c |
 | 11-28 04:47 | buy | Fordham Rams vs. Harvard Crimson: O/U 138.5 | Over | ic4cream | $1.42 at 56c |
-| 11-27 23:32 | skip | Spread: Knicks (-2.5) | Knicks | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 

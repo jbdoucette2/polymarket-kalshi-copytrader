@@ -3,20 +3,20 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 113.17,
- "cash": 103.51,
- "pnl": 13.17,
- "pnl_after_kalshi_fees": 10.12,
- "return_pct": 13.2,
+ "equity": 113.29,
+ "cash": 99.62,
+ "pnl": 13.29,
+ "pnl_after_kalshi_fees": 10.11,
+ "return_pct": 13.3,
  "realized": 13.24,
- "kalshi_fees": 3.05,
+ "kalshi_fees": 3.18,
  "settled": 22,
  "won": 14,
  "lost": 8,
  "sold_early": 0,
- "open": 3,
- "at_risk": 9.75,
- "copied": 25,
+ "open": 4,
+ "at_risk": 13.64,
+ "copied": 26,
  "skipped": 56,
  "max_drawdown_pct": 11.2,
  "history": [
@@ -963,6 +963,10 @@
   {
    "t": "2026-12-01T04:32:18+00:00",
    "equity": 113.17
+  },
+  {
+   "t": "2026-12-01T04:47:18+00:00",
+   "equity": 113.29
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1024,7 +1028,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.655
+   "mark": 0.665
   },
   {
    "title": "Pacers vs. Cavaliers",
@@ -1040,7 +1044,15 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.505
+   "mark": 0.555
+  },
+  {
+   "title": "Knicks vs. Bulls: O/U 221.5",
+   "outcome": "Under",
+   "leader": "ic4cream",
+   "cost": 3.89,
+   "avg": 0.555,
+   "mark": 0.545
   }
  ],
  "closed": [
@@ -1288,6 +1300,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-01T04:47:18+00:00",
+   "kind": "buy",
+   "title": "Knicks vs. Bulls: O/U 221.5",
+   "outcome": "Under",
+   "event_slug": "nba-nyk-chi-2026-12-01",
+   "leader_usd": 724.42,
+   "stake": 3.89,
+   "price": 0.555,
+   "leader_price": 0.517,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
   {
    "ts": "2026-12-01T04:32:18+00:00",
    "kind": "skip",
@@ -2037,22 +2063,8 @@
    "price": 0.565,
    "leader_price": 0.56,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-23T22:14:48+00:00",
-   "kind": "buy",
-   "title": "Spread: Bengals (-6.5)",
-   "outcome": "Bengals",
-   "event_slug": "nfl-cin-was-2026-11-24",
-   "leader_usd": 34619.73,
-   "stake": 5.64,
-   "price": 0.505,
-   "leader_price": 0.49,
-   "leader": "gmpm2",
-   "edge": 0.141,
-   "agree": false
   }
  ],
- "updated": "2026-12-01T04:32:19+00:00",
+ "updated": "2026-12-01T04:47:19+00:00",
  "start": 100.0
 }
