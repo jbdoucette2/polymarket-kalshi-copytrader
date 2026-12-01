@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-01T08:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-01T08:47:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$113.22** (+13.22; after Kalshi fees +10.04) · 14-8 · sold early 0 · 4 open ($13.64) · max drawdown 11.2%
+**$113.01** (+13.01; after Kalshi fees +9.83) · 14-8 · sold early 0 · 4 open ($13.64) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -18,7 +18,7 @@ Updated 2026-12-01T08:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 66c |
 | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 58c |
 | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 56c |
-| Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 52c |
+| Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 50c |
 
 ## Recent decisions
 
