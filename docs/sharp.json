@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 110.99,
+ "equity": 113.95,
  "cash": 79.98,
- "pnl": 10.99,
- "pnl_after_kalshi_fees": 7.99,
- "return_pct": 11.0,
+ "pnl": 13.95,
+ "pnl_after_kalshi_fees": 10.95,
+ "return_pct": 14.0,
  "realized": 3.92,
  "kalshi_fees": 3.0,
  "settled": 17,
@@ -927,6 +927,10 @@
   {
    "t": "2026-12-01T02:02:26+00:00",
    "equity": 110.99
+  },
+  {
+   "t": "2026-12-01T02:17:15+00:00",
+   "equity": 113.95
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -988,7 +992,7 @@
    "leader": "ic4cream",
    "cost": 3.17,
    "avg": 0.575,
-   "mark": 0.875
+   "mark": 0.989
   },
   {
    "title": "Spread: Hornets (-2.5)",
@@ -996,7 +1000,7 @@
    "leader": "ic4cream",
    "cost": 3.66,
    "avg": 0.565,
-   "mark": 0.909
+   "mark": 0.994
   },
   {
    "title": "Grizzlies vs. 76ers",
@@ -1020,7 +1024,7 @@
    "leader": "ic4cream",
    "cost": 3.66,
    "avg": 0.565,
-   "mark": 0.9595
+   "mark": 0.954
   },
   {
    "title": "Spread: Celtics (-2.5)",
@@ -1028,7 +1032,7 @@
    "leader": "ic4cream",
    "cost": 3.07,
    "avg": 0.485,
-   "mark": 0.595
+   "mark": 0.735
   },
   {
    "title": "Panthers vs. Buccaneers: O/U 38.5",
@@ -1036,7 +1040,7 @@
    "leader": "CUTJALENHURTS",
    "cost": 1.92,
    "avg": 0.35,
-   "mark": 0.335
+   "mark": 0.505
   }
  ],
  "closed": [
@@ -1992,6 +1996,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T02:02:26+00:00",
+ "updated": "2026-12-01T02:17:15+00:00",
  "start": 100.0
 }
