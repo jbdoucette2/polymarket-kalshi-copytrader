@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-01T18:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-01T18:17:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$112.79** (+12.79; after Kalshi fees +9.43) · 14-8 · sold early 0 · 6 open ($18.65) · max drawdown 11.2%
+**$112.83** (+12.83; after Kalshi fees +9.34) · 14-8 · sold early 0 · 7 open ($23.17) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -16,16 +16,18 @@ Updated 2026-12-01T18:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 62c |
-| Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 58c |
-| Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 61c |
-| Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 50c |
+| Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 60c |
+| Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 62c |
+| Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 51c |
 | North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 | 55c |
 | Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 | 50c |
+| Hawks vs. Heat | Heat | ic4cream | $4.52 | 60c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-01 18:17 | buy | Hawks vs. Heat | Heat | ic4cream | $4.52 at 62c |
 | 12-01 16:47 | buy | Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 at 52c |
 | 12-01 16:47 | skip | Raptors vs. Rockets: O/U 215.5 | Under | ic4cream | small bet for this wallet |
 | 12-01 15:02 | skip | Spread: 76ers (-4.5) | Grizzlies | ic4cream | small bet for this wallet |
@@ -65,7 +67,6 @@ Updated 2026-12-01T18:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-29 01:47 | skip | Spread: Trail Blazers (-10.5) | Pelicans | ic4cream | small bet for this wallet |
 | 11-29 00:32 | buy | Patriots vs. Chargers | Patriots | ic4cream | $5.39 at 62c |
 | 11-28 23:02 | buy | Spread: Browns (-3.5) | Browns | ic4cream | $5.46 at 56c |
-| 11-28 20:32 | skip | Delaware Fightin' Blue Hens vs. Stony Brook Seawolves: O/U 137.5 | Under | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 

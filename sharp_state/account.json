@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 94.6085,
+ "cash": 90.0885,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -39,7 +39,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 476.0,
    "edge": 0.0588,
-   "mark": 0.585
+   "mark": 0.595
   },
   "61073955197310521247120093110193260306443723529657095160891814445670095006531": {
    "cond": "0x22ccdc35be91a0ee17442b556a3ee4cf837bf905bf18f66445843e52f2a41aac",
@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 658.343847,
    "edge": 0.021,
-   "mark": 0.61
+   "mark": 0.615
   },
   "40114470299133272587235963113015575019878608773181725819307370851548903839394": {
    "cond": "0x6aa562524e9428b70ba917fa81acb5dc61f1f0e4c5fae2140eae489595cdd07f",
@@ -73,7 +73,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1402.0,
    "edge": 0.0588,
-   "mark": 0.505
+   "mark": 0.51
   },
   "49996739288409367557849297804074604513053514586138828883813769327347334923268": {
    "cond": "0x9548c68f54cf6da15f01d5fc67a5567ef5fce6e3846906265ee67b600f3079e3",
@@ -108,6 +108,23 @@
    "leader_shares": 19963.44,
    "edge": 0.0588,
    "mark": 0.505
+  },
+  "74485199971804314990293655206893687733821087522046970152337408210371392683530": {
+   "cond": "0xb669f4f4b98d8f25ce4b3a5cb91cc5ace465a92eaa89eaab6881b0473f949b1c",
+   "idx": 1,
+   "outcome": "Heat",
+   "title": "Hawks vs. Heat",
+   "slug": "nba-atl-mia-2026-12-01",
+   "event_slug": "nba-atl-mia-2026-12-01",
+   "shares": 7.3495934959349585,
+   "cost": 4.52,
+   "kfee": 0.13,
+   "opened": "2026-12-01T18:17:18+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 525.0,
+   "edge": 0.0588,
+   "mark": 0.605
   }
  },
  "leader_shares": {},
@@ -1465,6 +1482,20 @@
    "stake": 3.64,
    "price": 0.525,
    "leader_price": 0.5,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-01T18:17:18+00:00",
+   "kind": "buy",
+   "title": "Hawks vs. Heat",
+   "outcome": "Heat",
+   "event_slug": "nba-atl-mia-2026-12-01",
+   "leader_usd": 299.25,
+   "stake": 4.52,
+   "price": 0.615,
+   "leader_price": 0.57,
    "leader": "ic4cream",
    "edge": 0.059,
    "agree": false
@@ -4838,10 +4869,14 @@
   {
    "t": "2026-12-01T18:02:16+00:00",
    "equity": 112.79
+  },
+  {
+   "t": "2026-12-01T18:17:18+00:00",
+   "equity": 112.83
   }
  ],
- "kfees": 3.36,
- "copied": 28,
+ "kfees": 3.49,
+ "copied": 29,
  "skipped": 60,
  "lead": {},
  "seen": {
@@ -4854,13 +4889,13 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796096118,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796147381
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796148340
  },
  "day": {
   "2026-11-28": 10.72,
   "2026-11-29": 21.77,
   "2026-11-30": 20.79,
-  "2026-12-01": 10.17
+  "2026-12-01": 14.69
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -4886,18 +4921,6 @@
  },
  "bench": [],
  "recent": [
-  [
-   1796061737,
-   "0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda",
-   1,
-   "0x27f738fe203827445690339104aae35b20bc44b0"
-  ],
-  [
-   1796061737,
-   "0xe2ab5ad4102270f87753f6d5922cb3e913b1d6cfe1b8ed3fe03cfbb8e51db8bc",
-   1,
-   "0x27f738fe203827445690339104aae35b20bc44b0"
-  ],
   [
    1796064435,
    "0xe2ab5ad4102270f87753f6d5922cb3e913b1d6cfe1b8ed3fe03cfbb8e51db8bc",
@@ -4985,6 +5008,12 @@
   [
    1796143636,
    "0x3a543d5a5c9a4058206a39b74867ae705e580fa400adbaf6a306b76e901949c7",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796149038,
+   "0xb669f4f4b98d8f25ce4b3a5cb91cc5ace465a92eaa89eaab6881b0473f949b1c",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
@@ -6305,6 +6334,9 @@
    ],
    "0x287e0189d2d920ec68d3c1d69164fa74ae7cfdcfaa1abdd139f5263459b0fef8": [
     0
+   ],
+   "0xb669f4f4b98d8f25ce4b3a5cb91cc5ace465a92eaa89eaab6881b0473f949b1c": [
+    1
    ]
   }
  }

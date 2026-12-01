@@ -3,20 +3,20 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.79,
- "cash": 94.61,
- "pnl": 12.79,
- "pnl_after_kalshi_fees": 9.43,
+ "equity": 112.83,
+ "cash": 90.09,
+ "pnl": 12.83,
+ "pnl_after_kalshi_fees": 9.34,
  "return_pct": 12.8,
  "realized": 13.24,
- "kalshi_fees": 3.36,
+ "kalshi_fees": 3.49,
  "settled": 22,
  "won": 14,
  "lost": 8,
  "sold_early": 0,
- "open": 6,
- "at_risk": 18.65,
- "copied": 28,
+ "open": 7,
+ "at_risk": 23.17,
+ "copied": 29,
  "skipped": 60,
  "max_drawdown_pct": 11.2,
  "history": [
@@ -1063,6 +1063,10 @@
   {
    "t": "2026-12-01T18:02:16+00:00",
    "equity": 112.79
+  },
+  {
+   "t": "2026-12-01T18:17:18+00:00",
+   "equity": 112.83
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1132,7 +1136,7 @@
    "leader": "ic4cream",
    "cost": 3.84,
    "avg": 0.585,
-   "mark": 0.585
+   "mark": 0.595
   },
   {
    "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
@@ -1140,7 +1144,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.61
+   "mark": 0.615
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -1148,7 +1152,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.505
+   "mark": 0.51
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1165,6 +1169,14 @@
    "cost": 3.64,
    "avg": 0.525,
    "mark": 0.505
+  },
+  {
+   "title": "Hawks vs. Heat",
+   "outcome": "Heat",
+   "leader": "ic4cream",
+   "cost": 4.52,
+   "avg": 0.615,
+   "mark": 0.605
   }
  ],
  "closed": [
@@ -1412,6 +1424,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-01T18:17:18+00:00",
+   "kind": "buy",
+   "title": "Hawks vs. Heat",
+   "outcome": "Heat",
+   "event_slug": "nba-atl-mia-2026-12-01",
+   "leader_usd": 299.25,
+   "stake": 4.52,
+   "price": 0.615,
+   "leader_price": 0.57,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
   {
    "ts": "2026-12-01T16:47:16+00:00",
    "kind": "buy",
@@ -2165,20 +2191,8 @@
    "price": 0.525,
    "leader_price": 0.52,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-26T14:17:15+00:00",
-   "kind": "skip",
-   "title": "Chiefs vs. Bills: O/U 44.5",
-   "outcome": "Under",
-   "event_slug": "nfl-kc-buf-2026-11-27",
-   "leader_usd": 13.63,
-   "reason": "small bet for this wallet",
-   "price": 0.465,
-   "leader_price": 0.47,
-   "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T18:02:17+00:00",
+ "updated": "2026-12-01T18:17:19+00:00",
  "start": 100.0
 }
