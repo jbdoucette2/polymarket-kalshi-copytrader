@@ -3,19 +3,19 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 113.43,
- "cash": 79.98,
- "pnl": 13.43,
- "pnl_after_kalshi_fees": 10.43,
- "return_pct": 13.4,
- "realized": 3.92,
+ "equity": 114.01,
+ "cash": 91.97,
+ "pnl": 14.01,
+ "pnl_after_kalshi_fees": 11.01,
+ "return_pct": 14.0,
+ "realized": 9.08,
  "kalshi_fees": 3.0,
- "settled": 17,
- "won": 10,
+ "settled": 19,
+ "won": 12,
  "lost": 7,
  "sold_early": 0,
- "open": 7,
- "at_risk": 23.96,
+ "open": 5,
+ "at_risk": 17.13,
  "copied": 24,
  "skipped": 55,
  "max_drawdown_pct": 11.2,
@@ -935,6 +935,10 @@
   {
    "t": "2026-12-01T02:32:17+00:00",
    "equity": 113.43
+  },
+  {
+   "t": "2026-12-01T02:47:14+00:00",
+   "equity": 114.01
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -991,22 +995,6 @@
  },
  "positions": [
   {
-   "title": "Nuggets vs. Pistons",
-   "outcome": "Pistons",
-   "leader": "ic4cream",
-   "cost": 3.17,
-   "avg": 0.575,
-   "mark": 0.9995
-  },
-  {
-   "title": "Spread: Hornets (-2.5)",
-   "outcome": "Hornets",
-   "leader": "ic4cream",
-   "cost": 3.66,
-   "avg": 0.565,
-   "mark": 0.9995
-  },
-  {
    "title": "Grizzlies vs. 76ers",
    "outcome": "76ers",
    "leader": "ic4cream",
@@ -1028,7 +1016,7 @@
    "leader": "ic4cream",
    "cost": 3.66,
    "avg": 0.565,
-   "mark": 0.987
+   "mark": 0.9965
   },
   {
    "title": "Spread: Celtics (-2.5)",
@@ -1036,7 +1024,7 @@
    "leader": "ic4cream",
    "cost": 3.07,
    "avg": 0.485,
-   "mark": 0.785
+   "mark": 0.966
   },
   {
    "title": "Panthers vs. Buccaneers: O/U 38.5",
@@ -1044,10 +1032,32 @@
    "leader": "CUTJALENHURTS",
    "cost": 1.92,
    "avg": 0.35,
-   "mark": 0.295
+   "mark": 0.18
   }
  ],
  "closed": [
+  {
+   "ts": "2026-12-01T02:47:14+00:00",
+   "title": "Spread: Hornets (-2.5)",
+   "outcome": "Hornets",
+   "event_slug": "nba-was-cha-2026-11-30",
+   "cost": 3.66,
+   "pnl": 2.82,
+   "kfee": 0.12,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-01T02:47:14+00:00",
+   "title": "Nuggets vs. Pistons",
+   "outcome": "Pistons",
+   "event_slug": "nba-den-det-2026-11-30",
+   "cost": 3.17,
+   "pnl": 2.34,
+   "kfee": 0.1,
+   "how": "won",
+   "exit_price": 1.0
+  },
   {
    "ts": "2026-11-30T04:47:14+00:00",
    "title": "Spread: Timberwolves (-7.5)",
@@ -2000,6 +2010,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T02:32:17+00:00",
+ "updated": "2026-12-01T02:47:15+00:00",
  "start": 100.0
 }

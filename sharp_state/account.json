@@ -3,44 +3,10 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 79.9798,
+ "cash": 91.9707,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
-  "105669297936904737175373880951575053033613075437504467423321399743648509199398": {
-   "cond": "0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda",
-   "idx": 1,
-   "outcome": "Pistons",
-   "title": "Nuggets vs. Pistons",
-   "slug": "nba-den-det-2026-11-30",
-   "event_slug": "nba-den-det-2026-11-30",
-   "shares": 5.51304347826087,
-   "cost": 3.17,
-   "kfee": 0.1,
-   "opened": "2026-11-29T23:47:17+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 506.88,
-   "edge": 0.0588,
-   "mark": 0.9995
-  },
-  "54959880769558330779931762766276652344786676935716635930042295604732475751247": {
-   "cond": "0xbd47c029665943b4548ff3e54abd754115830543d36204c0fbfd06642fe77221",
-   "idx": 0,
-   "outcome": "Hornets",
-   "title": "Spread: Hornets (-2.5)",
-   "slug": "nba-was-cha-2026-11-30-spread-home-2pt5",
-   "event_slug": "nba-was-cha-2026-11-30",
-   "shares": 6.47787610619469,
-   "cost": 3.66,
-   "kfee": 0.12,
-   "opened": "2026-11-30T13:17:16+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 5103.0,
-   "edge": 0.0588,
-   "mark": 0.9995
-  },
   "114757348966198064590804890201476603100811321735731954107124837130396816763307": {
    "cond": "0xe2ab5ad4102270f87753f6d5922cb3e913b1d6cfe1b8ed3fe03cfbb8e51db8bc",
    "idx": 1,
@@ -90,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1694.518492,
    "edge": 0.0588,
-   "mark": 0.987
+   "mark": 0.9965
   },
   "80748444194651834465466129053271206964623634810304016704230834799366351932988": {
    "cond": "0xec98ef52f282dbe3ff73aa2496e9ca37973ed15c2f68ec8561dd9b010f87e5fe",
@@ -107,7 +73,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1112.0,
    "edge": 0.0588,
-   "mark": 0.785
+   "mark": 0.966
   },
   "113299335496832145207184145440857424596251031994983869771258875155949510711084": {
    "cond": "0x2894c090aa5380e592a9810f3774a88f6d523390c4aef41393759f339195a375",
@@ -124,7 +90,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 9725.0,
    "edge": 0.0573,
-   "mark": 0.295
+   "mark": 0.18
   }
  },
  "leader_shares": {},
@@ -313,6 +279,28 @@
    "event_slug": "nba-min-sac-2026-11-29",
    "cost": 3.91,
    "pnl": 3.01,
+   "kfee": 0.12,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-01T02:47:14+00:00",
+   "title": "Nuggets vs. Pistons",
+   "outcome": "Pistons",
+   "event_slug": "nba-den-det-2026-11-30",
+   "cost": 3.17,
+   "pnl": 2.34,
+   "kfee": 0.1,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-01T02:47:14+00:00",
+   "title": "Spread: Hornets (-2.5)",
+   "outcome": "Hornets",
+   "event_slug": "nba-was-cha-2026-11-30",
+   "cost": 3.66,
+   "pnl": 2.82,
    "kfee": 0.12,
    "how": "won",
    "exit_price": 1.0
@@ -4436,6 +4424,10 @@
   {
    "t": "2026-12-01T02:32:17+00:00",
    "equity": 113.43
+  },
+  {
+   "t": "2026-12-01T02:47:14+00:00",
+   "equity": 114.01
   }
  ],
  "kfees": 3.0,
@@ -4451,7 +4443,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796092079,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796093081,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796091926
  },
  "day": {
@@ -4471,9 +4463,9 @@
    "cost": 21.3
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
-   "n": 11,
-   "net": -8.07,
-   "cost": 36.38
+   "n": 13,
+   "net": -3.13,
+   "cost": 43.21
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
    "n": 1,
@@ -5544,7 +5536,8 @@
     1
    ],
    "0x51bc9dea0b00c0556e75e51f0113a3eb9a68546e71f7e5130579c6ffd3b34266": [
-    1
+    1,
+    0
    ],
    "0x461c1b6d81b895d14eeee746bad6f647f4cd43923837348335d8696021abda23": [
     1
@@ -5553,6 +5546,15 @@
     1
    ],
    "0x93ced5581137ceb162576223eb02238dbf1d56b99ca299f7047f92050038f01e": [
+    1
+   ],
+   "0xaa99191b026813e28eb48be8d3424045a7d1fac60f834790d6b52b2bb2170f55": [
+    1
+   ],
+   "0x98091ed3cae60a092cf401755a91e35c6b5629d4b2e5beba6250ad0273801d17": [
+    1
+   ],
+   "0xc99ddf684e3f66c3c7225ac9c770b16fbc43c67de3dc7edefca17addd72f48bf": [
     1
    ]
   },

@@ -3,49 +3,10 @@
  "name": "BreakTheBank",
  "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
  "start": 100.0,
- "cash": 38.9927,
+ "cash": 66.2637,
  "since": 1795198438,
  "last_ts": 1796088231,
  "positions": {
-  "105669297936904737175373880951575053033613075437504467423321399743648509199398": {
-   "cond": "0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda",
-   "idx": 1,
-   "outcome": "Pistons",
-   "title": "Nuggets vs. Pistons",
-   "slug": "nba-den-det-2026-11-30",
-   "event_slug": "nba-den-det-2026-11-30",
-   "shares": 24.319469952387518,
-   "cost": 15.39,
-   "kfee": 0.41000000000000003,
-   "opened": "2026-11-30T18:18:48+00:00",
-   "mark": 0.9995
-  },
-  "14856666665162526979337423583583900008544730314023321859485833484823119465831": {
-   "cond": "0x951d907e1be51458dbf245209c26226d21d806aa0a6da893c0706c47cbcdb168",
-   "idx": 0,
-   "outcome": "Pistons",
-   "title": "Spread: Pistons (-4.5)",
-   "slug": "nba-den-det-2026-11-30-spread-home-4pt5",
-   "event_slug": "nba-den-det-2026-11-30",
-   "shares": 2.9514563106796117,
-   "cost": 1.52,
-   "kfee": 0.06,
-   "opened": "2026-11-30T23:18:53+00:00",
-   "mark": 0.9995
-  },
-  "6251196236612782203380031742432036177755067179596773221463359454205357671474": {
-   "cond": "0xb037bad6facfa27e6d6f82a8c2116fd32ae1f9c262faacc5a5097fc82e3075e3",
-   "idx": 0,
-   "outcome": "Wizards",
-   "title": "Wizards vs. Hornets",
-   "slug": "nba-was-cha-2026-11-30",
-   "event_slug": "nba-was-cha-2026-11-30",
-   "shares": 10.008978037008529,
-   "cost": 4.253815665728625,
-   "kfee": 0.17806670228631455,
-   "opened": "2026-11-30T23:31:21+00:00",
-   "mark": 0.0005
-  },
   "22655042967370559072579956643937541145083729180510566150178754006728055434288": {
    "cond": "0x35f14720e382df5ec8dddda113ba188d17fdf183108909a334c576babeefd55f",
    "idx": 1,
@@ -57,7 +18,7 @@
    "cost": 2.87,
    "kfee": 0.12,
    "opened": "2026-12-01T01:14:26+00:00",
-   "mark": 0.86
+   "mark": 0.755
   },
   "88575966511100694816795067293810120368794168372139198606403123716058092074059": {
    "cond": "0x83facbba0b00b0b92f0c249ff3774a2a8d413b17769dd669feeb1fa83344d8a9",
@@ -70,7 +31,7 @@
    "cost": 4.3,
    "kfee": 0.15,
    "opened": "2026-12-01T01:14:53+00:00",
-   "mark": 0.91
+   "mark": 0.835
   },
   "85340161720019873838486164968554865535415648825540419709314361747889257815275": {
    "cond": "0xe5b053ad780524af3cb1789a70e5269db7cd9ecbe1f25b4d4f02bce3ed896bbc",
@@ -83,7 +44,7 @@
    "cost": 4.3,
    "kfee": 0.19,
    "opened": "2026-12-01T01:15:15+00:00",
-   "mark": 0.815
+   "mark": 0.715
   }
  },
  "leader_shares": {
@@ -540,6 +501,39 @@
    "kfee": 0.01,
    "how": "sold with leader",
    "exit_price": 0.405
+  },
+  {
+   "ts": "2026-12-01T02:47:12+00:00",
+   "title": "Nuggets vs. Pistons",
+   "outcome": "Pistons",
+   "event_slug": "nba-den-det-2026-11-30",
+   "cost": 15.39,
+   "pnl": 8.93,
+   "kfee": 0.41,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-01T02:47:12+00:00",
+   "title": "Spread: Pistons (-4.5)",
+   "outcome": "Pistons",
+   "event_slug": "nba-den-det-2026-11-30",
+   "cost": 1.52,
+   "pnl": 1.43,
+   "kfee": 0.06,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-01T02:47:12+00:00",
+   "title": "Wizards vs. Hornets",
+   "outcome": "Wizards",
+   "event_slug": "nba-was-cha-2026-11-30",
+   "cost": 4.25,
+   "pnl": -4.25,
+   "kfee": 0.18,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -4651,6 +4645,10 @@
   {
    "t": "2026-12-01T02:32:14+00:00",
    "equity": 88.62
+  },
+  {
+   "t": "2026-12-01T02:47:12+00:00",
+   "equity": 86.19
   }
  ],
  "kfees": 6.37,
