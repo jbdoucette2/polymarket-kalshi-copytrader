@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 61.6869,
  "since": 1795198438,
- "last_ts": 1796121620,
+ "last_ts": 1796126797,
  "positions": {
   "35291645172588917457521605652032084946130296187859859151580316412122619317107": {
    "cond": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -18,7 +18,7 @@
    "cost": 7.7,
    "kfee": 0.05,
    "opened": "2026-11-27T22:48:31+00:00",
-   "mark": 0.997
+   "mark": 0.9965
   },
   "71929106041537441152935178891642939587983150809486106878866726528853846281474": {
    "cond": "0x6ae014a58353a284fae3e74d38d096cb633ba2888eb9b10d8d88b16e84125cbd",
@@ -139,7 +139,15 @@
   "55555205450914326528835227418115939203442217725627614138172402785837244610595": 413.1,
   "114110407303392266441702159189351837119212769459265395637317731536531681198558": 20.0,
   "30446115040994756735976163960167805883187697808359254957130669387440187908610": 12734.24,
-  "112438242903269915345884728744158416183838497577617379436475340299582695128708": 0.0
+  "112438242903269915345884728744158416183838497577617379436475340299582695128708": 0.0,
+  "57060784315911700088135257758742959994990030909381672738239680419051923601562": 1296.3,
+  "78239665139837074836513531381404017235248643165188560941367388884211517795078": 30.0,
+  "47479131821201352175739778736099518562180077116228013557139249643330556544336": 30.0,
+  "21655662799556951952762526958622516235358966132379948006778359031130296239438": 3.86,
+  "2112800141588031384551764686676172343519052104926723686094544763465363335592": 30.0,
+  "35988932880476929103947837043384383996058522465274349754469944581173645522683": 30.0,
+  "95133411161529281610011378343410219742793584949659158605725248728520040804643": 30.0,
+  "86103003471500699998996041699697291416721594943833457138254276642254577487657": 30.0
  },
  "median_usd": 1050.0,
  "closed": [
@@ -1769,6 +1777,94 @@
    "price": 0.889,
    "leader_price": 0.857,
    "pnl": -0.15
+  },
+  {
+   "ts": "2026-12-01T12:17:14+00:00",
+   "kind": "skip",
+   "title": "Will the Democratic Party candidate win the 2026 Kansas gubernatorial election by 0%-3%?",
+   "outcome": "Yes",
+   "event_slug": "kansas-governor-margin-of-victory-2026",
+   "leader_usd": 1295.0,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.999
+  },
+  {
+   "ts": "2026-12-01T12:17:14+00:00",
+   "kind": "skip",
+   "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 12% or more?",
+   "outcome": "No",
+   "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
+   "leader_usd": 29.97,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.999
+  },
+  {
+   "ts": "2026-12-01T12:17:14+00:00",
+   "kind": "skip",
+   "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 9%-12%?",
+   "outcome": "No",
+   "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
+   "leader_usd": 29.97,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.999
+  },
+  {
+   "ts": "2026-12-01T12:17:14+00:00",
+   "kind": "skip",
+   "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 6%-9%?",
+   "outcome": "No",
+   "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
+   "leader_usd": 3.86,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.999
+  },
+  {
+   "ts": "2026-12-01T12:17:14+00:00",
+   "kind": "skip",
+   "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 3%-6%?",
+   "outcome": "No",
+   "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
+   "leader_usd": 29.97,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.999
+  },
+  {
+   "ts": "2026-12-01T12:17:14+00:00",
+   "kind": "skip",
+   "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 0%-3%?",
+   "outcome": "No",
+   "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
+   "leader_usd": 29.97,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.999
+  },
+  {
+   "ts": "2026-12-01T12:17:14+00:00",
+   "kind": "skip",
+   "title": "Will the Democratic Party candidate win the 2026 Kansas Senate election by 9%-12%?",
+   "outcome": "No",
+   "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
+   "leader_usd": 29.97,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.999
+  },
+  {
+   "ts": "2026-12-01T12:17:14+00:00",
+   "kind": "skip",
+   "title": "Will the Democratic Party candidate win the 2026 Kansas Senate election by 0%-3%?",
+   "outcome": "No",
+   "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
+   "leader_usd": 29.97,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.999
   }
  ],
  "history": [
@@ -5047,10 +5143,14 @@
   {
    "t": "2026-12-01T12:02:12+00:00",
    "equity": 78.28
+  },
+  {
+   "t": "2026-12-01T12:17:14+00:00",
+   "equity": 78.28
   }
  ],
  "kfees": 4.38,
  "copied": 50,
- "skipped": 59,
+ "skipped": 67,
  "median_ts": 1796072531
 }
