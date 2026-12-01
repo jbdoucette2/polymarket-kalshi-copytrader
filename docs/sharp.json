@@ -3,19 +3,19 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 114.05,
- "cash": 91.97,
- "pnl": 14.05,
- "pnl_after_kalshi_fees": 11.05,
- "return_pct": 14.0,
- "realized": 9.08,
+ "equity": 113.26,
+ "cash": 98.45,
+ "pnl": 13.26,
+ "pnl_after_kalshi_fees": 10.26,
+ "return_pct": 13.3,
+ "realized": 11.9,
  "kalshi_fees": 3.0,
- "settled": 19,
- "won": 12,
+ "settled": 20,
+ "won": 13,
  "lost": 7,
  "sold_early": 0,
- "open": 5,
- "at_risk": 17.13,
+ "open": 4,
+ "at_risk": 13.47,
  "copied": 24,
  "skipped": 55,
  "max_drawdown_pct": 11.2,
@@ -947,6 +947,10 @@
   {
    "t": "2026-12-01T03:17:15+00:00",
    "equity": 114.05
+  },
+  {
+   "t": "2026-12-01T03:32:18+00:00",
+   "equity": 113.26
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1019,20 +1023,12 @@
    "mark": 0.585
   },
   {
-   "title": "Spread: Spurs (-13.5)",
-   "outcome": "Bucks",
-   "leader": "ic4cream",
-   "cost": 3.66,
-   "avg": 0.565,
-   "mark": 0.9995
-  },
-  {
    "title": "Spread: Celtics (-2.5)",
    "outcome": "Celtics",
    "leader": "ic4cream",
    "cost": 3.07,
    "avg": 0.485,
-   "mark": 0.996
+   "mark": 0.9995
   },
   {
    "title": "Panthers vs. Buccaneers: O/U 38.5",
@@ -1040,10 +1036,21 @@
    "leader": "CUTJALENHURTS",
    "cost": 1.92,
    "avg": 0.35,
-   "mark": 0.1495
+   "mark": 0.0005
   }
  ],
  "closed": [
+  {
+   "ts": "2026-12-01T03:32:18+00:00",
+   "title": "Spread: Spurs (-13.5)",
+   "outcome": "Bucks",
+   "event_slug": "nba-sas-mil-2026-11-30",
+   "cost": 3.66,
+   "pnl": 2.82,
+   "kfee": 0.12,
+   "how": "won",
+   "exit_price": 1.0
+  },
   {
    "ts": "2026-12-01T02:47:14+00:00",
    "title": "Spread: Hornets (-2.5)",
@@ -2018,6 +2025,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T03:17:16+00:00",
+ "updated": "2026-12-01T03:32:19+00:00",
  "start": 100.0
 }
