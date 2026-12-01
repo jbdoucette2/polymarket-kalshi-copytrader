@@ -3,10 +3,10 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.78,
+ "equity": 112.8,
  "cash": 90.09,
- "pnl": 12.78,
- "pnl_after_kalshi_fees": 9.29,
+ "pnl": 12.8,
+ "pnl_after_kalshi_fees": 9.31,
  "return_pct": 12.8,
  "realized": 13.24,
  "kalshi_fees": 3.49,
@@ -1079,6 +1079,10 @@
   {
    "t": "2026-12-01T19:47:17+00:00",
    "equity": 112.78
+  },
+  {
+   "t": "2026-12-01T20:02:24+00:00",
+   "equity": 112.8
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1156,7 +1160,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.615
+   "mark": 0.62
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -2205,6 +2209,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T19:47:18+00:00",
+ "updated": "2026-12-01T20:02:24+00:00",
  "start": 100.0
 }
