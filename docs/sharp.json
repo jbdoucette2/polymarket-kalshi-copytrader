@@ -3,21 +3,21 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.79,
- "cash": 98.25,
- "pnl": 12.79,
- "pnl_after_kalshi_fees": 9.56,
- "return_pct": 12.8,
+ "equity": 112.72,
+ "cash": 94.61,
+ "pnl": 12.72,
+ "pnl_after_kalshi_fees": 9.36,
+ "return_pct": 12.7,
  "realized": 13.24,
- "kalshi_fees": 3.23,
+ "kalshi_fees": 3.36,
  "settled": 22,
  "won": 14,
  "lost": 8,
  "sold_early": 0,
- "open": 5,
- "at_risk": 15.01,
- "copied": 27,
- "skipped": 59,
+ "open": 6,
+ "at_risk": 18.65,
+ "copied": 28,
+ "skipped": 60,
  "max_drawdown_pct": 11.2,
  "history": [
   {
@@ -1039,6 +1039,10 @@
   {
    "t": "2026-12-01T16:32:27+00:00",
    "equity": 112.79
+  },
+  {
+   "t": "2026-12-01T16:47:16+00:00",
+   "equity": 112.72
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1133,6 +1137,14 @@
    "cost": 1.37,
    "avg": 0.55,
    "mark": 0.545
+  },
+  {
+   "title": "Clippers vs. Suns: O/U 222.5",
+   "outcome": "Under",
+   "leader": "ic4cream",
+   "cost": 3.64,
+   "avg": 0.525,
+   "mark": 0.515
   }
  ],
  "closed": [
@@ -1380,6 +1392,32 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-01T16:47:16+00:00",
+   "kind": "buy",
+   "title": "Clippers vs. Suns: O/U 222.5",
+   "outcome": "Under",
+   "event_slug": "nba-lac-phx-2026-12-01",
+   "leader_usd": 9981.72,
+   "stake": 3.64,
+   "price": 0.525,
+   "leader_price": 0.5,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-01T16:47:16+00:00",
+   "kind": "skip",
+   "title": "Raptors vs. Rockets: O/U 215.5",
+   "outcome": "Under",
+   "event_slug": "nba-tor-hou-2026-12-01",
+   "leader_usd": 163.71,
+   "reason": "small bet for this wallet",
+   "price": 0.545,
+   "leader_price": 0.51,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-12-01T15:02:17+00:00",
    "kind": "skip",
@@ -2119,32 +2157,8 @@
    "price": 0.465,
    "leader_price": 0.47,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-26T13:02:16+00:00",
-   "kind": "skip",
-   "title": "Spread: Bills (-2.5)",
-   "outcome": "Bills",
-   "event_slug": "nfl-kc-buf-2026-11-27",
-   "leader_usd": 94.5,
-   "reason": "small bet for this wallet",
-   "price": 0.545,
-   "leader_price": 0.54,
-   "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-26T09:32:15+00:00",
-   "kind": "skip",
-   "title": "Chiefs vs. Bills: O/U 46.5",
-   "outcome": "Under",
-   "event_slug": "nfl-kc-buf-2026-11-27",
-   "leader_usd": 8945.28,
-   "reason": "already have a bet on this game",
-   "price": 0.535,
-   "leader_price": 0.53,
-   "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T16:32:28+00:00",
+ "updated": "2026-12-01T16:47:18+00:00",
  "start": 100.0
 }

@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 98.2485,
+ "cash": 94.6085,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -91,6 +91,23 @@
    "leader_shares": 1074.0,
    "edge": 0.021,
    "mark": 0.545
+  },
+  "110740132113693714967002077815264790112131799440124262617761940860664174267590": {
+   "cond": "0x3a543d5a5c9a4058206a39b74867ae705e580fa400adbaf6a306b76e901949c7",
+   "idx": 1,
+   "outcome": "Under",
+   "title": "Clippers vs. Suns: O/U 222.5",
+   "slug": "nba-lac-phx-2026-12-01-total-222pt5",
+   "event_slug": "nba-lac-phx-2026-12-01",
+   "shares": 6.933333333333334,
+   "cost": 3.64,
+   "kfee": 0.13,
+   "opened": "2026-12-01T16:47:16+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 19963.44,
+   "edge": 0.0588,
+   "mark": 0.515
   }
  },
  "leader_shares": {},
@@ -1425,6 +1442,32 @@
    "price": 0.505,
    "leader_price": 0.5,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-01T16:47:16+00:00",
+   "kind": "skip",
+   "title": "Raptors vs. Rockets: O/U 215.5",
+   "outcome": "Under",
+   "event_slug": "nba-tor-hou-2026-12-01",
+   "leader_usd": 163.71,
+   "reason": "small bet for this wallet",
+   "price": 0.545,
+   "leader_price": 0.51,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-01T16:47:16+00:00",
+   "kind": "buy",
+   "title": "Clippers vs. Suns: O/U 222.5",
+   "outcome": "Under",
+   "event_slug": "nba-lac-phx-2026-12-01",
+   "leader_usd": 9981.72,
+   "stake": 3.64,
+   "price": 0.525,
+   "leader_price": 0.5,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
   }
  ],
  "history": [
@@ -4771,11 +4814,15 @@
   {
    "t": "2026-12-01T16:32:27+00:00",
    "equity": 112.79
+  },
+  {
+   "t": "2026-12-01T16:47:16+00:00",
+   "equity": 112.72
   }
  ],
- "kfees": 3.23,
- "copied": 27,
- "skipped": 59,
+ "kfees": 3.36,
+ "copied": 28,
+ "skipped": 60,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -4787,13 +4834,13 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796096118,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796136929
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796143475
  },
  "day": {
   "2026-11-28": 10.72,
   "2026-11-29": 21.77,
   "2026-11-30": 20.79,
-  "2026-12-01": 6.53
+  "2026-12-01": 10.17
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -4912,6 +4959,12 @@
   [
    1796137337,
    "0x165720b2c5e83ec35adcd52ded6ce30912d3f648528ecfe03798b417fb02288c",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796143636,
+   "0x3a543d5a5c9a4058206a39b74867ae705e580fa400adbaf6a306b76e901949c7",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
@@ -6222,6 +6275,12 @@
     1
    ],
    "0x61c13d304cfb28ea6f793a39b983c4d6c0cbad4fd17172d054c7c1235a48045b": [
+    1
+   ],
+   "0x2a7bf7597515930df23a0a1ff1ac2c60004bbf62c4dacf21f118687b02138ebb": [
+    1
+   ],
+   "0x3a543d5a5c9a4058206a39b74867ae705e580fa400adbaf6a306b76e901949c7": [
     1
    ]
   }

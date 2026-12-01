@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-01T16:32:28+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-01T16:47:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$112.79** (+12.79; after Kalshi fees +9.56) · 14-8 · sold early 0 · 5 open ($15.01) · max drawdown 11.2%
+**$112.72** (+12.72; after Kalshi fees +9.36) · 14-8 · sold early 0 · 6 open ($18.65) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,11 +20,14 @@ Updated 2026-12-01T16:32:28+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 59c |
 | Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 48c |
 | North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 | 55c |
+| Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 | 52c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-01 16:47 | buy | Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 at 52c |
+| 12-01 16:47 | skip | Raptors vs. Rockets: O/U 215.5 | Under | ic4cream | small bet for this wallet |
 | 12-01 15:02 | skip | Spread: 76ers (-4.5) | Grizzlies | ic4cream | small bet for this wallet |
 | 12-01 15:02 | skip | Spread: 76ers (-5.5) | Grizzlies | ic4cream | already have a bet on this game |
 | 12-01 14:17 | skip | Spread: Cavaliers (-3.5) | Pacers | ic4cream | already have a bet on this game |
@@ -63,8 +66,6 @@ Updated 2026-12-01T16:32:28+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-29 00:32 | buy | Patriots vs. Chargers | Patriots | ic4cream | $5.39 at 62c |
 | 11-28 23:02 | buy | Spread: Browns (-3.5) | Browns | ic4cream | $5.46 at 56c |
 | 11-28 20:32 | skip | Delaware Fightin' Blue Hens vs. Stony Brook Seawolves: O/U 137.5 | Under | ic4cream | small bet for this wallet |
-| 11-28 20:32 | buy | Northern Colorado Bears vs. San Diego Toreros: O/U 147.5 | Under | ic4cream | $1.31 at 55c |
-| 11-28 20:17 | skip | Spread: Suns (-8.5) | Jazz | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
