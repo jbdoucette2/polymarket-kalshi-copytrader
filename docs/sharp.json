@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.65,
+ "equity": 112.79,
  "cash": 98.25,
- "pnl": 12.65,
- "pnl_after_kalshi_fees": 9.42,
- "return_pct": 12.7,
+ "pnl": 12.79,
+ "pnl_after_kalshi_fees": 9.56,
+ "return_pct": 12.8,
  "realized": 13.24,
  "kalshi_fees": 3.23,
  "settled": 22,
@@ -1035,6 +1035,10 @@
   {
    "t": "2026-12-01T16:17:16+00:00",
    "equity": 112.65
+  },
+  {
+   "t": "2026-12-01T16:32:27+00:00",
+   "equity": 112.79
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1120,7 +1124,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.465
+   "mark": 0.485
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -2141,6 +2145,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T16:17:16+00:00",
+ "updated": "2026-12-01T16:32:28+00:00",
  "start": 100.0
 }
