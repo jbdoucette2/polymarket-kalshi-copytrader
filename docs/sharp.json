@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.83,
+ "equity": 112.88,
  "cash": 90.09,
- "pnl": 12.83,
- "pnl_after_kalshi_fees": 9.34,
- "return_pct": 12.8,
+ "pnl": 12.88,
+ "pnl_after_kalshi_fees": 9.39,
+ "return_pct": 12.9,
  "realized": 13.24,
  "kalshi_fees": 3.49,
  "settled": 22,
@@ -1067,6 +1067,10 @@
   {
    "t": "2026-12-01T18:17:18+00:00",
    "equity": 112.83
+  },
+  {
+   "t": "2026-12-01T18:32:17+00:00",
+   "equity": 112.88
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1144,7 +1148,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.615
+   "mark": 0.62
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -1152,7 +1156,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.51
+   "mark": 0.505
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1176,7 +1180,7 @@
    "leader": "ic4cream",
    "cost": 4.52,
    "avg": 0.615,
-   "mark": 0.605
+   "mark": 0.615
   }
  ],
  "closed": [
@@ -2193,6 +2197,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T18:17:19+00:00",
+ "updated": "2026-12-01T18:32:18+00:00",
  "start": 100.0
 }
