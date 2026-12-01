@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 113.26,
+ "equity": 113.19,
  "cash": 104.78,
- "pnl": 13.26,
- "pnl_after_kalshi_fees": 10.26,
- "return_pct": 13.3,
+ "pnl": 13.19,
+ "pnl_after_kalshi_fees": 10.19,
+ "return_pct": 13.2,
  "realized": 13.24,
  "kalshi_fees": 3.0,
  "settled": 22,
@@ -955,6 +955,10 @@
   {
    "t": "2026-12-01T04:02:13+00:00",
    "equity": 113.26
+  },
+  {
+   "t": "2026-12-01T04:17:16+00:00",
+   "equity": 113.19
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1024,7 +1028,7 @@
    "leader": "ic4cream",
    "cost": 3.84,
    "avg": 0.585,
-   "mark": 0.585
+   "mark": 0.575
   }
  ],
  "closed": [
@@ -2035,6 +2039,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T04:02:14+00:00",
+ "updated": "2026-12-01T04:17:16+00:00",
  "start": 100.0
 }
