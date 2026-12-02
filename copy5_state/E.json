@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 114.7963,
  "since": 1795198438,
- "last_ts": 1796236808,
+ "last_ts": 1796237963,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -138,7 +138,11 @@
   "92931096893755844477445464147116428500161496976877070650882107387042517001807": 5.0,
   "45671448727259231849071291641693194882454651410564330920995921380155776062194": 5.0,
   "38416817288005318873328973060889682555339196918021012658659403178737000179796": 5.0,
-  "59306807615674635768896685796942523205377483305311426151874904393629260752026": 1.74
+  "59306807615674635768896685796942523205377483305311426151874904393629260752026": 1.74,
+  "34689401180540403652588108202944335498019931985835753066545039152284071373957": 5.0,
+  "106323858009155826515203364932066772146646000772724253819392753063184224739611": 10.3125,
+  "9677973355597965095663606538430668351431177834665791599305717326547107831676": 5.0,
+  "60156618895763679733531467953165297995011314966425686759560183788212742149549": 5.277778
  },
  "median_usd": 25.47999699870806,
  "closed": [
@@ -1991,6 +1995,50 @@
    "reason": "too late: outcome already decided",
    "price": 0.001,
    "leader_price": 0.22
+  },
+  {
+   "ts": "2026-12-02T19:02:16+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Butterfly vs MOUZ NXT (BO3) - CCT Europe Group Stage",
+   "outcome": "Butterfly",
+   "event_slug": "cs2-btf-mouzn-2026-12-02",
+   "leader_usd": 3.4,
+   "reason": "below $1 minimum",
+   "price": 0.455,
+   "leader_price": 0.68
+  },
+  {
+   "ts": "2026-12-02T19:02:16+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Fortress vs Vitality Academy - Map 2 Winner",
+   "outcome": "Fortress",
+   "event_slug": "cs2-for10-vita-2026-12-02",
+   "leader_usd": 3.0,
+   "reason": "price ran away (0.29 -> 0.46)",
+   "price": 0.455,
+   "leader_price": 0.291
+  },
+  {
+   "ts": "2026-12-02T19:02:16+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Butterfly vs MOUZ NXT (BO3) - CCT Europe Group Stage",
+   "outcome": "MOUZ NXT",
+   "event_slug": "cs2-btf-mouzn-2026-12-02",
+   "leader_usd": 2.25,
+   "reason": "price ran away (0.45 -> 0.55)",
+   "price": 0.545,
+   "leader_price": 0.45
+  },
+  {
+   "ts": "2026-12-02T19:02:16+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Leo Team vs Lunacy Team (BO3) - CCT Europe Series #15 Group Stage",
+   "outcome": "Lunacy Team",
+   "event_slug": "cs2-leo2-lt-2026-12-02",
+   "leader_usd": 1.9,
+   "reason": "below $1 minimum",
+   "price": 0.305,
+   "leader_price": 0.36
   }
  ],
  "history": [
@@ -5761,10 +5809,14 @@
   {
    "t": "2026-12-02T18:47:14+00:00",
    "equity": 114.8
+  },
+  {
+   "t": "2026-12-02T19:02:16+00:00",
+   "equity": 114.8
   }
  ],
  "kfees": 1.59,
  "copied": 25,
- "skipped": 114,
+ "skipped": 118,
  "median_ts": 1796158947
 }
