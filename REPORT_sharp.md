@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T15:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T15:32:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
 **$105.81** (+5.81; after Kalshi fees +1.85) · 17-14 · sold early 0 · 3 open ($7.44) · max drawdown 11.2%
 
@@ -23,6 +23,7 @@ Updated 2026-12-02T15:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-02 15:32 | skip | Spread: Ohio Bobcats (-3.5) | Toledo Rockets | ic4cream | market didn't react |
 | 12-02 14:32 | skip | Hornets vs. Celtics: O/U 207.5 | Under | ic4cream | already have a bet on this game |
 | 12-02 14:02 | buy | Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 at 55c |
 | 12-02 14:02 | skip | Pacers vs. Hawks: O/U 227.5 | Under | ic4cream | small bet for this wallet |
@@ -62,7 +63,6 @@ Updated 2026-12-02T15:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-30 01:47 | skip | Spread: Texans (-4.5) | Texans | ic4cream | small bet for this wallet |
 | 11-30 00:47 | skip | Spread: Buccaneers (-2.5) | Buccaneers | ic4cream | market didn't react |
 | 11-29 23:47 | buy | Nuggets vs. Pistons | Pistons | ic4cream | $3.17 at 57c |
-| 11-29 22:32 | buy | Spread: Pistons (-3.5) | Pistons | ic4cream | $3.35 at 50c |
 
 ## Walk-forward test (2026-11-24)
 

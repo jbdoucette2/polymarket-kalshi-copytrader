@@ -1636,6 +1636,18 @@
    "price": 0.525,
    "leader_price": 0.5,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-02T15:32:17+00:00",
+   "kind": "skip",
+   "title": "Spread: Ohio Bobcats (-3.5)",
+   "outcome": "Toledo Rockets",
+   "event_slug": "cbb-toledo-ohio-2026-12-02",
+   "leader_usd": 255.96,
+   "reason": "market didn't react",
+   "price": 0.535,
+   "leader_price": 0.54,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -5346,11 +5358,15 @@
   {
    "t": "2026-12-02T15:17:16+00:00",
    "equity": 105.81
+  },
+  {
+   "t": "2026-12-02T15:32:17+00:00",
+   "equity": 105.81
   }
  ],
  "kfees": 3.96,
  "copied": 34,
- "skipped": 63,
+ "skipped": 64,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -5362,7 +5378,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796203762,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796221568
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796225018
  },
  "day": {
   "2026-11-29": 21.77,
@@ -6879,6 +6895,9 @@
     1
    ],
    "0xc6e6f608d8e46424db18e84b66786160fd23b7c53d25e208cde98bb5b375c06f": [
+    1
+   ],
+   "0x41d763d97f41b59642b92d6b3c89b97b61ab8d5e3c15de191e20b0f90f4ec55d": [
     1
    ]
   }

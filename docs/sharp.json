@@ -17,7 +17,7 @@
  "open": 3,
  "at_risk": 7.44,
  "copied": 34,
- "skipped": 63,
+ "skipped": 64,
  "max_drawdown_pct": 11.2,
  "history": [
   {
@@ -1217,7 +1217,7 @@
    "equity": 105.81
   },
   {
-   "t": "2026-12-02T15:17:16+00:00",
+   "t": "2026-12-02T15:32:17+00:00",
    "equity": 105.81
   }
  ],
@@ -1643,6 +1643,18 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-02T15:32:17+00:00",
+   "kind": "skip",
+   "title": "Spread: Ohio Bobcats (-3.5)",
+   "outcome": "Toledo Rockets",
+   "event_slug": "cbb-toledo-ohio-2026-12-02",
+   "leader_usd": 255.96,
+   "reason": "market didn't react",
+   "price": 0.535,
+   "leader_price": 0.54,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-12-02T14:32:24+00:00",
    "kind": "skip",
@@ -2406,20 +2418,8 @@
    "leader": "ic4cream",
    "edge": 0.092,
    "agree": false
-  },
-  {
-   "ts": "2026-11-27T20:47:13+00:00",
-   "kind": "skip",
-   "title": "Giants vs. Colts",
-   "outcome": "Colts",
-   "event_slug": "nfl-nyg-ind-2026-11-29",
-   "leader_usd": 30.8,
-   "reason": "small bet for this wallet",
-   "price": 0.275,
-   "leader_price": 0.28,
-   "leader": "ic4cream"
   }
  ],
- "updated": "2026-12-02T15:17:16+00:00",
+ "updated": "2026-12-02T15:32:18+00:00",
  "start": 100.0
 }
