@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:32:18+00:00",
+ "updated": "2026-12-02T20:47:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -787,7 +787,7 @@
      "equity": 92.38
     },
     {
-     "t": "2026-12-02T20:32:16+00:00",
+     "t": "2026-12-02T20:47:14+00:00",
      "equity": 92.38
     }
    ],
@@ -3170,7 +3170,7 @@
      "equity": 78.25
     },
     {
-     "t": "2026-12-02T20:32:16+00:00",
+     "t": "2026-12-02T20:47:14+00:00",
      "equity": 78.23
     }
    ],
@@ -3192,7 +3192,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.9555,
+     "mark": 0.953,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -3212,7 +3212,7 @@
      "cost": 4.67,
      "shares": 4.73,
      "avg": 0.988,
-     "mark": 0.974,
+     "mark": 0.9735,
      "opened": "2026-11-30T17:44:56+00:00"
     }
    ],
@@ -5478,7 +5478,7 @@
      "equity": 58.66
     },
     {
-     "t": "2026-12-02T20:32:16+00:00",
+     "t": "2026-12-02T20:47:14+00:00",
      "equity": 58.48
     }
    ],
@@ -7548,7 +7548,7 @@
      "equity": 189.44
     },
     {
-     "t": "2026-12-02T20:32:16+00:00",
+     "t": "2026-12-02T20:47:14+00:00",
      "equity": 189.44
     }
    ],
@@ -8342,7 +8342,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 25,
-   "skipped": 133,
+   "skipped": 134,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -8646,7 +8646,7 @@
      "equity": 114.8
     },
     {
-     "t": "2026-12-02T20:32:16+00:00",
+     "t": "2026-12-02T20:47:14+00:00",
      "equity": 114.8
     }
    ],
@@ -8940,6 +8940,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-02T20:47:14+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: SINQU vs Al Ahli - Map 2 Winner",
+     "outcome": "SINQU",
+     "event_slug": "cs2-sinqu-alahli-2026-12-02",
+     "leader_usd": 1.15,
+     "reason": "too late: outcome already decided",
+     "price": 0.002,
+     "leader_price": 0.23
+    },
     {
      "ts": "2026-12-02T20:32:16+00:00",
      "kind": "skip",
@@ -9590,17 +9601,6 @@
      "reason": "below $1 minimum",
      "price": 0.135,
      "leader_price": 0.291
-    },
-    {
-     "ts": "2026-12-02T12:17:14+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Butterfly vs XMETA - Map 1 Winner",
-     "outcome": "Butterfly",
-     "event_slug": "cs2-btf-xmeta-2026-12-02",
-     "leader_usd": 3.65,
-     "reason": "price ran away (0.73 -> 0.86)",
-     "price": 0.865,
-     "leader_price": 0.73
     }
    ]
   }
