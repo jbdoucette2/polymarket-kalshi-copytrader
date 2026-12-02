@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:02:15+00:00",
+ "updated": "2026-12-02T11:17:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -787,7 +787,7 @@
      "equity": 92.38
     },
     {
-     "t": "2026-12-02T11:02:13+00:00",
+     "t": "2026-12-02T11:17:12+00:00",
      "equity": 92.38
     }
    ],
@@ -3171,7 +3171,7 @@
      "equity": 78.25
     },
     {
-     "t": "2026-12-02T11:02:13+00:00",
+     "t": "2026-12-02T11:17:12+00:00",
      "equity": 78.23
     }
    ],
@@ -5479,7 +5479,7 @@
      "equity": 58.74
     },
     {
-     "t": "2026-12-02T11:02:13+00:00",
+     "t": "2026-12-02T11:17:12+00:00",
      "equity": 58.7
     }
    ],
@@ -7493,7 +7493,7 @@
      "equity": 189.67
     },
     {
-     "t": "2026-12-02T11:02:13+00:00",
+     "t": "2026-12-02T11:17:12+00:00",
      "equity": 189.67
     }
    ],
@@ -8264,7 +8264,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 24,
-   "skipped": 64,
+   "skipped": 65,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -8556,7 +8556,7 @@
      "equity": 115.52
     },
     {
-     "t": "2026-12-02T11:02:13+00:00",
+     "t": "2026-12-02T11:17:12+00:00",
      "equity": 115.52
     }
    ],
@@ -8828,6 +8828,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-02T11:17:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: DO KONCA vs LEGION - Game 1 Winner",
+     "outcome": "LEGION",
+     "event_slug": "dota2-konca-legion1-2026-12-02",
+     "leader_usd": 1.6,
+     "reason": "below $1 minimum",
+     "price": 0.295,
+     "leader_price": 0.32
+    },
     {
      "ts": "2026-12-02T11:02:13+00:00",
      "kind": "skip",
@@ -9491,17 +9502,6 @@
      "price": 0.575,
      "leader_price": 0.885,
      "mult": 1.46
-    },
-    {
-     "ts": "2026-11-23T00:13:47+00:00",
-     "kind": "skip",
-     "title": "Thunder vs. Heat: Race to 20 Points",
-     "outcome": "Heat",
-     "event_slug": "nba-okc-mia-2026-11-22",
-     "leader_usd": 57.82,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.973
     }
    ]
   }
