@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 90.0885,
+ "cash": 87.8385,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -22,7 +22,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 931.0,
    "edge": 0.0588,
-   "mark": 0.675
+   "mark": 0.705
   },
   "21472324680996687106635949634123701910660870286849302024658715047879733772245": {
    "cond": "0xf01d6e0f5405a63c2d36c84fa7605e0e480dcd4fb6fd23a110c42ab7317bbc8c",
@@ -39,7 +39,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 476.0,
    "edge": 0.0588,
-   "mark": 0.555
+   "mark": 0.735
   },
   "61073955197310521247120093110193260306443723529657095160891814445670095006531": {
    "cond": "0x22ccdc35be91a0ee17442b556a3ee4cf837bf905bf18f66445843e52f2a41aac",
@@ -90,7 +90,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1074.0,
    "edge": 0.021,
-   "mark": 0.555
+   "mark": 0.56
   },
   "110740132113693714967002077815264790112131799440124262617761940860664174267590": {
    "cond": "0x3a543d5a5c9a4058206a39b74867ae705e580fa400adbaf6a306b76e901949c7",
@@ -124,7 +124,24 @@
    "leader_name": "ic4cream",
    "leader_shares": 525.0,
    "edge": 0.0588,
-   "mark": 0.585
+   "mark": 0.595
+  },
+  "98232299183185237184407605892264387940882973943729207270621048407924386520619": {
+   "cond": "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333",
+   "idx": 1,
+   "outcome": "Browns",
+   "title": "Bengals vs. Browns",
+   "slug": "nfl-cin-cle-2026-12-06",
+   "event_slug": "nfl-cin-cle-2026-12-06",
+   "shares": 8.49056603773585,
+   "cost": 2.25,
+   "kfee": 0.12,
+   "opened": "2026-12-02T00:32:18+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 6865.61,
+   "edge": 0.0573,
+   "mark": 0.255
   }
  },
  "leader_shares": {},
@@ -1498,6 +1515,20 @@
    "leader_price": 0.57,
    "leader": "ic4cream",
    "edge": 0.059,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-02T00:32:18+00:00",
+   "kind": "buy",
+   "title": "Bengals vs. Browns",
+   "outcome": "Browns",
+   "event_slug": "nfl-cin-cle-2026-12-06",
+   "leader_usd": 1716.4,
+   "stake": 2.25,
+   "price": 0.265,
+   "leader_price": 0.25,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.057,
    "agree": false
   }
  ],
@@ -4969,10 +5000,14 @@
   {
    "t": "2026-12-02T00:17:26+00:00",
    "equity": 112.94
+  },
+  {
+   "t": "2026-12-02T00:32:18+00:00",
+   "equity": 114.34
   }
  ],
- "kfees": 3.49,
- "copied": 29,
+ "kfees": 3.61,
+ "copied": 30,
  "skipped": 60,
  "lead": {},
  "seen": {
@@ -4984,13 +5019,14 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796170367,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796171356,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796167619
  },
  "day": {
   "2026-11-29": 21.77,
   "2026-11-30": 20.79,
-  "2026-12-01": 14.69
+  "2026-12-01": 14.69,
+  "2026-12-02": 2.25
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -5057,6 +5093,12 @@
    "0xb669f4f4b98d8f25ce4b3a5cb91cc5ace465a92eaa89eaab6881b0473f949b1c",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796171538,
+   "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
  "sides": {
@@ -6091,7 +6133,11 @@
     1
    ],
    "0xf01d6e0f5405a63c2d36c84fa7605e0e480dcd4fb6fd23a110c42ab7317bbc8c": [
-    0
+    0,
+    1
+   ],
+   "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {

@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T00:17:26+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T00:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$112.94** (+12.94; after Kalshi fees +9.45) · 14-8 · sold early 0 · 7 open ($23.17) · max drawdown 11.2%
+**$114.34** (+14.34; after Kalshi fees +10.73) · 14-8 · sold early 0 · 8 open ($25.42) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,18 +15,20 @@ Updated 2026-12-02T00:17:26+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 68c |
-| Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 56c |
+| Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 70c |
+| Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 74c |
 | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 64c |
 | Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 52c |
 | North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 | 56c |
 | Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 | 50c |
-| Hawks vs. Heat | Heat | ic4cream | $4.52 | 58c |
+| Hawks vs. Heat | Heat | ic4cream | $4.52 | 60c |
+| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 26c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-02 00:32 | buy | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 at 26c |
 | 12-01 18:17 | buy | Hawks vs. Heat | Heat | ic4cream | $4.52 at 62c |
 | 12-01 16:47 | buy | Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 at 52c |
 | 12-01 16:47 | skip | Raptors vs. Rockets: O/U 215.5 | Under | ic4cream | small bet for this wallet |
@@ -66,7 +68,6 @@ Updated 2026-12-02T00:17:26+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-29 04:32 | skip | Spread: East Tennessee State Buccaneers (-13.5) | Morehead State Eagles | ic4cream | market didn't react |
 | 11-29 01:47 | skip | Spread: Trail Blazers (-10.5) | Pelicans | ic4cream | small bet for this wallet |
 | 11-29 00:32 | buy | Patriots vs. Chargers | Patriots | ic4cream | $5.39 at 62c |
-| 11-28 23:02 | buy | Spread: Browns (-3.5) | Browns | ic4cream | $5.46 at 56c |
 
 ## Walk-forward test (2026-11-24)
 
