@@ -20,19 +20,6 @@
    "opened": "2026-11-29T18:15:19+00:00",
    "mark": 0.565
   },
-  "61073955197310521247120093110193260306443723529657095160891814445670095006531": {
-   "cond": "0x22ccdc35be91a0ee17442b556a3ee4cf837bf905bf18f66445843e52f2a41aac",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
-   "slug": "cbb-wake-lsu-2026-12-01-total-154pt5",
-   "event_slug": "cbb-wake-lsu-2026-12-01",
-   "shares": 3.4174757281553396,
-   "cost": 1.76,
-   "kfee": 0.06,
-   "opened": "2026-12-01T04:19:06+00:00",
-   "mark": 0.0005
-  },
   "63874033001053396685612343219307095765685633368739949199977126888497644188628": {
    "cond": "0x0f2c7b46141f8c32afbe3d61acc85bedaeadd729a512ae24cd3da25b2f029175",
    "idx": 0,
@@ -83,7 +70,7 @@
    "cost": 2.33,
    "kfee": 0.08,
    "opened": "2026-12-02T04:32:29+00:00",
-   "mark": 0.55
+   "mark": 0.555
   }
  },
  "leader_shares": {
@@ -2090,6 +2077,17 @@
    "cost": 3.65,
    "pnl": -3.65,
    "kfee": 0.11,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-02T06:17:22+00:00",
+   "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
+   "outcome": "Under",
+   "event_slug": "cbb-wake-lsu-2026-12-01",
+   "cost": 1.76,
+   "pnl": -1.76,
+   "kfee": 0.06,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -9459,6 +9457,10 @@
   {
    "t": "2026-12-02T06:02:21+00:00",
    "equity": 58.68
+  },
+  {
+   "t": "2026-12-02T06:17:22+00:00",
+   "equity": 58.7
   }
  ],
  "kfees": 18.64,
