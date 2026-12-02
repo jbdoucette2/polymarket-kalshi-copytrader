@@ -3,10 +3,10 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.18,
+ "equity": 112.19,
  "cash": 90.09,
- "pnl": 12.18,
- "pnl_after_kalshi_fees": 8.69,
+ "pnl": 12.19,
+ "pnl_after_kalshi_fees": 8.7,
  "return_pct": 12.2,
  "realized": 13.24,
  "kalshi_fees": 3.49,
@@ -1135,6 +1135,10 @@
   {
    "t": "2026-12-01T23:47:13+00:00",
    "equity": 112.18
+  },
+  {
+   "t": "2026-12-02T00:02:17+00:00",
+   "equity": 112.19
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1196,7 +1200,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.615
+   "mark": 0.605
   },
   {
    "title": "Pacers vs. Cavaliers",
@@ -1220,7 +1224,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.515
+   "mark": 0.525
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1228,7 +1232,7 @@
    "leader": "ic4cream",
    "cost": 1.37,
    "avg": 0.55,
-   "mark": 0.55
+   "mark": 0.555
   },
   {
    "title": "Clippers vs. Suns: O/U 222.5",
@@ -2261,6 +2265,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-01T23:47:14+00:00",
+ "updated": "2026-12-02T00:02:17+00:00",
  "start": 100.0
 }
