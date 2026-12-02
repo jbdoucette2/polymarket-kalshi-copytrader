@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:17:13+00:00",
+ "updated": "2026-12-02T10:32:16+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -787,7 +787,7 @@
      "equity": 92.38
     },
     {
-     "t": "2026-12-02T10:17:12+00:00",
+     "t": "2026-12-02T10:32:15+00:00",
      "equity": 92.38
     }
    ],
@@ -3171,7 +3171,7 @@
      "equity": 78.25
     },
     {
-     "t": "2026-12-02T10:17:12+00:00",
+     "t": "2026-12-02T10:32:15+00:00",
      "equity": 78.23
     }
    ],
@@ -3203,7 +3203,7 @@
      "cost": 2.14,
      "shares": 2.17,
      "avg": 0.986,
-     "mark": 0.9945,
+     "mark": 0.995,
      "opened": "2026-11-29T16:21:01+00:00"
     },
     {
@@ -3213,7 +3213,7 @@
      "cost": 4.67,
      "shares": 4.73,
      "avg": 0.988,
-     "mark": 0.975,
+     "mark": 0.974,
      "opened": "2026-11-30T17:44:56+00:00"
     }
    ],
@@ -5479,7 +5479,7 @@
      "equity": 58.74
     },
     {
-     "t": "2026-12-02T10:17:12+00:00",
+     "t": "2026-12-02T10:32:15+00:00",
      "equity": 58.7
     }
    ],
@@ -7493,7 +7493,7 @@
      "equity": 189.67
     },
     {
-     "t": "2026-12-02T10:17:12+00:00",
+     "t": "2026-12-02T10:32:15+00:00",
      "equity": 189.67
     }
    ],
@@ -8264,7 +8264,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 24,
-   "skipped": 61,
+   "skipped": 63,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -8556,7 +8556,7 @@
      "equity": 115.52
     },
     {
-     "t": "2026-12-02T10:17:12+00:00",
+     "t": "2026-12-02T10:32:15+00:00",
      "equity": 115.52
     }
    ],
@@ -8828,6 +8828,28 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-02T10:32:15+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: FORZE Reload vs Lunacy Team (BO3) - CCT Europe Group Stage",
+     "outcome": "Lunacy Team",
+     "event_slug": "cs2-forzer-lt-2026-12-02",
+     "leader_usd": 3.0,
+     "reason": "below $1 minimum",
+     "price": 0.555,
+     "leader_price": 0.6
+    },
+    {
+     "ts": "2026-12-02T10:32:15+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: FORZE Reload vs Lunacy Team - Map 2 Winner",
+     "outcome": "Lunacy Team",
+     "event_slug": "cs2-forzer-lt-2026-12-02",
+     "leader_usd": 1.6,
+     "reason": "below $1 minimum",
+     "price": 0.36,
+     "leader_price": 0.32
+    },
     {
      "ts": "2026-12-02T00:32:16+00:00",
      "kind": "skip",
@@ -9480,29 +9502,6 @@
      "reason": "too late: outcome already decided",
      "price": 1.0,
      "leader_price": 0.6
-    },
-    {
-     "ts": "2026-11-22T23:20:48+00:00",
-     "kind": "skip",
-     "title": "Aaron Wiggins: Rebounds O/U 3.5",
-     "outcome": "Yes",
-     "event_slug": "nba-det-atl-2026-11-22",
-     "leader_usd": 4.85,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.96
-    },
-    {
-     "ts": "2026-11-22T22:20:44+00:00",
-     "kind": "buy",
-     "title": "Nickeil Alexander-Walker: Points O/U 14.5",
-     "outcome": "Yes",
-     "event_slug": "nba-det-atl-2026-11-22",
-     "leader_usd": 8.82,
-     "stake": 1.15,
-     "price": 0.955,
-     "leader_price": 0.97,
-     "mult": 0.37
     }
    ]
   }
