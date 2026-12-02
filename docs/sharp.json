@@ -3,19 +3,19 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 107.23,
- "cash": 82.41,
- "pnl": 7.23,
- "pnl_after_kalshi_fees": 3.44,
- "return_pct": 7.2,
- "realized": 13.24,
+ "equity": 106.17,
+ "cash": 89.49,
+ "pnl": 6.17,
+ "pnl_after_kalshi_fees": 2.38,
+ "return_pct": 6.2,
+ "realized": 11.84,
  "kalshi_fees": 3.79,
- "settled": 22,
- "won": 14,
- "lost": 8,
+ "settled": 24,
+ "won": 15,
+ "lost": 9,
  "sold_early": 0,
- "open": 10,
- "at_risk": 30.85,
+ "open": 8,
+ "at_risk": 22.37,
  "copied": 32,
  "skipped": 61,
  "max_drawdown_pct": 11.2,
@@ -1179,6 +1179,10 @@
   {
    "t": "2026-12-02T02:32:16+00:00",
    "equity": 107.23
+  },
+  {
+   "t": "2026-12-02T02:47:14+00:00",
+   "equity": 106.17
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1235,28 +1239,12 @@
  },
  "positions": [
   {
-   "title": "Grizzlies vs. 76ers",
-   "outcome": "76ers",
-   "leader": "ic4cream",
-   "cost": 4.64,
-   "avg": 0.655,
-   "mark": 0.9995
-  },
-  {
-   "title": "Pacers vs. Cavaliers",
-   "outcome": "Cavaliers",
-   "leader": "ic4cream",
-   "cost": 3.84,
-   "avg": 0.585,
-   "mark": 0.0005
-  },
-  {
    "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
    "outcome": "Under",
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.67
+   "mark": 0.64
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -1264,7 +1252,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.08
+   "mark": 0.07
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1272,7 +1260,7 @@
    "leader": "ic4cream",
    "cost": 1.37,
    "avg": 0.55,
-   "mark": 0.125
+   "mark": 0.0005
   },
   {
    "title": "Clippers vs. Suns: O/U 222.5",
@@ -1288,7 +1276,7 @@
    "leader": "ic4cream",
    "cost": 4.52,
    "avg": 0.615,
-   "mark": 0.685
+   "mark": 0.615
   },
   {
    "title": "Bengals vs. Browns",
@@ -1304,7 +1292,7 @@
    "leader": "ic4cream",
    "cost": 1.25,
    "avg": 0.505,
-   "mark": 0.275
+   "mark": 0.24
   },
   {
    "title": "Spread: Trail Blazers (-2.5)",
@@ -1316,6 +1304,28 @@
   }
  ],
  "closed": [
+  {
+   "ts": "2026-12-02T02:47:14+00:00",
+   "title": "Pacers vs. Cavaliers",
+   "outcome": "Cavaliers",
+   "event_slug": "nba-ind-cle-2026-12-01",
+   "cost": 3.84,
+   "pnl": -3.84,
+   "kfee": 0.12,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-02T02:47:14+00:00",
+   "title": "Grizzlies vs. 76ers",
+   "outcome": "76ers",
+   "event_slug": "nba-mem-phi-2026-12-01",
+   "cost": 4.64,
+   "pnl": 2.44,
+   "kfee": 0.12,
+   "how": "won",
+   "exit_price": 1.0
+  },
   {
    "ts": "2026-12-01T03:47:14+00:00",
    "title": "Panthers vs. Buccaneers: O/U 38.5",
@@ -2335,6 +2345,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-02T02:32:17+00:00",
+ "updated": "2026-12-02T02:47:15+00:00",
  "start": 100.0
 }
