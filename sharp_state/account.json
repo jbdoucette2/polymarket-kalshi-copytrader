@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 87.8385,
+ "cash": 86.5885,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -22,7 +22,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 931.0,
    "edge": 0.0588,
-   "mark": 0.485
+   "mark": 0.475
   },
   "21472324680996687106635949634123701910660870286849302024658715047879733772245": {
    "cond": "0xf01d6e0f5405a63c2d36c84fa7605e0e480dcd4fb6fd23a110c42ab7317bbc8c",
@@ -39,7 +39,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 476.0,
    "edge": 0.0588,
-   "mark": 0.755
+   "mark": 0.735
   },
   "61073955197310521247120093110193260306443723529657095160891814445670095006531": {
    "cond": "0x22ccdc35be91a0ee17442b556a3ee4cf837bf905bf18f66445843e52f2a41aac",
@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 658.343847,
    "edge": 0.021,
-   "mark": 0.64
+   "mark": 0.635
   },
   "40114470299133272587235963113015575019878608773181725819307370851548903839394": {
    "cond": "0x6aa562524e9428b70ba917fa81acb5dc61f1f0e4c5fae2140eae489595cdd07f",
@@ -73,7 +73,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1402.0,
    "edge": 0.0588,
-   "mark": 0.52
+   "mark": 0.405
   },
   "49996739288409367557849297804074604513053514586138828883813769327347334923268": {
    "cond": "0x9548c68f54cf6da15f01d5fc67a5567ef5fce6e3846906265ee67b600f3079e3",
@@ -90,7 +90,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1074.0,
    "edge": 0.021,
-   "mark": 0.565
+   "mark": 0.255
   },
   "110740132113693714967002077815264790112131799440124262617761940860664174267590": {
    "cond": "0x3a543d5a5c9a4058206a39b74867ae705e580fa400adbaf6a306b76e901949c7",
@@ -124,7 +124,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 525.0,
    "edge": 0.0588,
-   "mark": 0.615
+   "mark": 0.715
   },
   "98232299183185237184407605892264387940882973943729207270621048407924386520619": {
    "cond": "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333",
@@ -142,6 +142,23 @@
    "leader_shares": 6865.61,
    "edge": 0.0573,
    "mark": 0.255
+  },
+  "94692396010161007834391192440913114664379407487003118995098899481712061216861": {
+   "cond": "0xf1eb66e4eca506e0b1b6da236e0ef0511c8a725ec2fc863033a0097dcf202f9a",
+   "idx": 0,
+   "outcome": "Louisville Cardinals",
+   "title": "Spread: Louisville Cardinals (-5.5)",
+   "slug": "cbb-tx-lou-2026-12-01-spread-home-5pt5",
+   "event_slug": "cbb-tx-lou-2026-12-01",
+   "shares": 2.4752475247524752,
+   "cost": 1.25,
+   "kfee": 0.05,
+   "opened": "2026-12-02T01:17:28+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 674.0,
+   "edge": 0.021,
+   "mark": 0.495
   }
  },
  "leader_shares": {},
@@ -1529,6 +1546,20 @@
    "leader_price": 0.25,
    "leader": "CUTJALENHURTS",
    "edge": 0.057,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-02T01:17:28+00:00",
+   "kind": "buy",
+   "title": "Spread: Louisville Cardinals (-5.5)",
+   "outcome": "Louisville Cardinals",
+   "event_slug": "cbb-tx-lou-2026-12-01",
+   "leader_usd": 337.0,
+   "stake": 1.25,
+   "price": 0.505,
+   "leader_price": 0.5,
+   "leader": "ic4cream",
+   "edge": 0.021,
    "agree": false
   }
  ],
@@ -5012,10 +5043,14 @@
   {
    "t": "2026-12-02T01:02:14+00:00",
    "equity": 113.05
+  },
+  {
+   "t": "2026-12-02T01:17:28+00:00",
+   "equity": 111.96
   }
  ],
- "kfees": 3.61,
- "copied": 30,
+ "kfees": 3.66,
+ "copied": 31,
  "skipped": 60,
  "lead": {},
  "seen": {
@@ -5028,13 +5063,13 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796172145,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796172038
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796173663
  },
  "day": {
   "2026-11-29": 21.77,
   "2026-11-30": 20.79,
   "2026-12-01": 14.69,
-  "2026-12-02": 2.25
+  "2026-12-02": 3.5
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -5107,6 +5142,12 @@
    "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796174248,
+   "0xf1eb66e4eca506e0b1b6da236e0ef0511c8a725ec2fc863033a0097dcf202f9a",
+   0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
  "sides": {
@@ -6468,6 +6509,9 @@
    ],
    "0x7ba496e5a283564d4c549478542fc3eab2537aecac2dc8584efe82828375fa0e": [
     1
+   ],
+   "0xf1eb66e4eca506e0b1b6da236e0ef0511c8a725ec2fc863033a0097dcf202f9a": [
+    0
    ]
   }
  }

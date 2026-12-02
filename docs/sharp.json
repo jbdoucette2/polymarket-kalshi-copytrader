@@ -3,20 +3,20 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 113.05,
- "cash": 87.84,
- "pnl": 13.05,
- "pnl_after_kalshi_fees": 9.44,
- "return_pct": 13.0,
+ "equity": 111.96,
+ "cash": 86.59,
+ "pnl": 11.96,
+ "pnl_after_kalshi_fees": 8.3,
+ "return_pct": 12.0,
  "realized": 13.24,
- "kalshi_fees": 3.61,
+ "kalshi_fees": 3.66,
  "settled": 22,
  "won": 14,
  "lost": 8,
  "sold_early": 0,
- "open": 8,
- "at_risk": 25.42,
- "copied": 30,
+ "open": 9,
+ "at_risk": 26.67,
+ "copied": 31,
  "skipped": 60,
  "max_drawdown_pct": 11.2,
  "history": [
@@ -1155,6 +1155,10 @@
   {
    "t": "2026-12-02T01:02:14+00:00",
    "equity": 113.05
+  },
+  {
+   "t": "2026-12-02T01:17:28+00:00",
+   "equity": 111.96
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1216,7 +1220,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.485
+   "mark": 0.475
   },
   {
    "title": "Pacers vs. Cavaliers",
@@ -1224,7 +1228,7 @@
    "leader": "ic4cream",
    "cost": 3.84,
    "avg": 0.585,
-   "mark": 0.755
+   "mark": 0.735
   },
   {
    "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
@@ -1232,7 +1236,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.64
+   "mark": 0.635
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -1240,7 +1244,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.52
+   "mark": 0.405
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1248,7 +1252,7 @@
    "leader": "ic4cream",
    "cost": 1.37,
    "avg": 0.55,
-   "mark": 0.565
+   "mark": 0.255
   },
   {
    "title": "Clippers vs. Suns: O/U 222.5",
@@ -1264,7 +1268,7 @@
    "leader": "ic4cream",
    "cost": 4.52,
    "avg": 0.615,
-   "mark": 0.615
+   "mark": 0.715
   },
   {
    "title": "Bengals vs. Browns",
@@ -1273,6 +1277,14 @@
    "cost": 2.25,
    "avg": 0.265,
    "mark": 0.255
+  },
+  {
+   "title": "Spread: Louisville Cardinals (-5.5)",
+   "outcome": "Louisville Cardinals",
+   "leader": "ic4cream",
+   "cost": 1.25,
+   "avg": 0.505,
+   "mark": 0.495
   }
  ],
  "closed": [
@@ -1520,6 +1532,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-02T01:17:28+00:00",
+   "kind": "buy",
+   "title": "Spread: Louisville Cardinals (-5.5)",
+   "outcome": "Louisville Cardinals",
+   "event_slug": "cbb-tx-lou-2026-12-01",
+   "leader_usd": 337.0,
+   "stake": 1.25,
+   "price": 0.505,
+   "leader_price": 0.5,
+   "leader": "ic4cream",
+   "edge": 0.021,
+   "agree": false
+  },
   {
    "ts": "2026-12-02T00:32:18+00:00",
    "kind": "buy",
@@ -2277,20 +2303,8 @@
    "price": 0.265,
    "leader_price": 0.26,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-26T15:17:16+00:00",
-   "kind": "skip",
-   "title": "Commanders vs. Cardinals",
-   "outcome": "Cardinals",
-   "event_slug": "nfl-was-ari-2026-11-29",
-   "leader_usd": 29.0,
-   "reason": "small bet for this wallet",
-   "price": 0.255,
-   "leader_price": 0.25,
-   "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-02T01:02:15+00:00",
+ "updated": "2026-12-02T01:17:29+00:00",
  "start": 100.0
 }
