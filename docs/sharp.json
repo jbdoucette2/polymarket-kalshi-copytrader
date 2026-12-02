@@ -17,7 +17,7 @@
  "open": 3,
  "at_risk": 7.44,
  "copied": 34,
- "skipped": 65,
+ "skipped": 66,
  "max_drawdown_pct": 11.2,
  "history": [
   {
@@ -1217,7 +1217,7 @@
    "equity": 105.81
   },
   {
-   "t": "2026-12-02T17:17:17+00:00",
+   "t": "2026-12-02T17:32:18+00:00",
    "equity": 105.81
   }
  ],
@@ -1643,6 +1643,18 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-02T17:32:18+00:00",
+   "kind": "skip",
+   "title": "Fresno State Bulldogs vs. Santa Clara Broncos: O/U 161.5",
+   "outcome": "Under",
+   "event_slug": "cbb-frest-sanclr-2026-12-02",
+   "leader_usd": 137.27,
+   "reason": "small bet for this wallet",
+   "price": 0.53,
+   "leader_price": 0.53,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-12-02T15:47:16+00:00",
    "kind": "skip",
@@ -2404,20 +2416,8 @@
    "price": 0.545,
    "leader_price": 0.5,
    "leader": "ic4cream"
-  },
-  {
-   "ts": "2026-11-27T22:32:16+00:00",
-   "kind": "skip",
-   "title": "Spread: 49ers (-2.5)",
-   "outcome": "Seahawks",
-   "event_slug": "nfl-sea-sf-2026-11-29",
-   "leader_usd": 519.47,
-   "reason": "already have a bet on this game",
-   "price": 0.575,
-   "leader_price": 0.54,
-   "leader": "ic4cream"
   }
  ],
- "updated": "2026-12-02T17:17:17+00:00",
+ "updated": "2026-12-02T17:32:18+00:00",
  "start": 100.0
 }
