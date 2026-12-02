@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 109.14,
+ "equity": 107.99,
  "cash": 86.59,
- "pnl": 9.14,
- "pnl_after_kalshi_fees": 5.48,
- "return_pct": 9.1,
+ "pnl": 7.99,
+ "pnl_after_kalshi_fees": 4.33,
+ "return_pct": 8.0,
  "realized": 13.24,
  "kalshi_fees": 3.66,
  "settled": 22,
@@ -17,7 +17,7 @@
  "open": 9,
  "at_risk": 26.67,
  "copied": 31,
- "skipped": 60,
+ "skipped": 61,
  "max_drawdown_pct": 11.2,
  "history": [
   {
@@ -1163,6 +1163,10 @@
   {
    "t": "2026-12-02T01:32:23+00:00",
    "equity": 109.14
+  },
+  {
+   "t": "2026-12-02T01:47:15+00:00",
+   "equity": 107.99
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1224,7 +1228,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.365
+   "mark": 0.505
   },
   {
    "title": "Pacers vs. Cavaliers",
@@ -1232,7 +1236,7 @@
    "leader": "ic4cream",
    "cost": 3.84,
    "avg": 0.585,
-   "mark": 0.535
+   "mark": 0.585
   },
   {
    "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
@@ -1240,7 +1244,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.635
+   "mark": 0.64
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -1248,7 +1252,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.35
+   "mark": 0.2
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1256,7 +1260,7 @@
    "leader": "ic4cream",
    "cost": 1.37,
    "avg": 0.55,
-   "mark": 0.175
+   "mark": 0.015
   },
   {
    "title": "Clippers vs. Suns: O/U 222.5",
@@ -1272,7 +1276,7 @@
    "leader": "ic4cream",
    "cost": 4.52,
    "avg": 0.615,
-   "mark": 0.695
+   "mark": 0.555
   },
   {
    "title": "Bengals vs. Browns",
@@ -1536,6 +1540,18 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-02T01:47:15+00:00",
+   "kind": "skip",
+   "title": "Timberwolves vs. Trail Blazers: O/U 216.5",
+   "outcome": "Over",
+   "event_slug": "nba-min-por-2026-12-01",
+   "leader_usd": 180.44,
+   "reason": "small bet for this wallet",
+   "price": 0.535,
+   "leader_price": 0.52,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-12-02T01:17:28+00:00",
    "kind": "buy",
@@ -2295,20 +2311,8 @@
    "price": 0.335,
    "leader_price": 0.33,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-26T21:02:15+00:00",
-   "kind": "skip",
-   "title": "Spread: Cowboys (-2.5)",
-   "outcome": "Eagles",
-   "event_slug": "nfl-phi-dal-2026-11-26",
-   "leader_usd": 1576.63,
-   "reason": "small bet for this wallet",
-   "price": 0.265,
-   "leader_price": 0.26,
-   "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-02T01:32:23+00:00",
+ "updated": "2026-12-02T01:47:16+00:00",
  "start": 100.0
 }

@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T01:32:23+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T01:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$109.14** (+9.14; after Kalshi fees +5.48) · 14-8 · sold early 0 · 9 open ($26.67) · max drawdown 11.2%
+**$107.99** (+7.99; after Kalshi fees +4.33) · 14-8 · sold early 0 · 9 open ($26.67) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,13 +15,13 @@ Updated 2026-12-02T01:32:23+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 36c |
-| Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 54c |
+| Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 | 50c |
+| Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 | 58c |
 | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 64c |
-| Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 35c |
-| North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 | 18c |
+| Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 | 20c |
+| North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 | 2c |
 | Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 | 50c |
-| Hawks vs. Heat | Heat | ic4cream | $4.52 | 70c |
+| Hawks vs. Heat | Heat | ic4cream | $4.52 | 56c |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 26c |
 | Spread: Louisville Cardinals (-5.5) | Louisville Cardinals | ic4cream | $1.25 | 50c |
 
@@ -29,6 +29,7 @@ Updated 2026-12-02T01:32:23+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-02 01:47 | skip | Timberwolves vs. Trail Blazers: O/U 216.5 | Over | ic4cream | small bet for this wallet |
 | 12-02 01:17 | buy | Spread: Louisville Cardinals (-5.5) | Louisville Cardinals | ic4cream | $1.25 at 50c |
 | 12-02 00:32 | buy | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 at 26c |
 | 12-01 18:17 | buy | Hawks vs. Heat | Heat | ic4cream | $4.52 at 62c |
@@ -68,7 +69,6 @@ Updated 2026-12-02T01:32:23+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-29 13:17 | buy | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 at 56c |
 | 11-29 05:17 | buy | Giants vs. Colts | Colts | CUTJALENHURTS | $2.38 at 32c |
 | 11-29 04:32 | skip | Spread: East Tennessee State Buccaneers (-13.5) | Morehead State Eagles | ic4cream | market didn't react |
-| 11-29 01:47 | skip | Spread: Trail Blazers (-10.5) | Pelicans | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
