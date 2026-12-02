@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T21:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T21:32:24+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$105.57** (+5.57; after Kalshi fees +1.33) · 17-14 · sold early 0 · 5 open ($15.75) · max drawdown 11.2%
+**$105.50** (+5.50; after Kalshi fees +1.26) · 17-14 · sold early 0 · 5 open ($15.75) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -19,7 +19,7 @@ Updated 2026-12-02T21:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 | 55c |
 | Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 | 56c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 56c |
-| Timberwolves vs. Clippers: O/U 214.5 | Under | ic4cream | $3.01 | 46c |
+| Timberwolves vs. Clippers: O/U 214.5 | Under | ic4cream | $3.01 | 44c |
 
 ## Recent decisions
 
