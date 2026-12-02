@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 112.19,
+ "equity": 112.94,
  "cash": 90.09,
- "pnl": 12.19,
- "pnl_after_kalshi_fees": 8.7,
- "return_pct": 12.2,
+ "pnl": 12.94,
+ "pnl_after_kalshi_fees": 9.45,
+ "return_pct": 12.9,
  "realized": 13.24,
  "kalshi_fees": 3.49,
  "settled": 22,
@@ -1139,6 +1139,10 @@
   {
    "t": "2026-12-02T00:02:17+00:00",
    "equity": 112.19
+  },
+  {
+   "t": "2026-12-02T00:17:26+00:00",
+   "equity": 112.94
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1200,7 +1204,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.605
+   "mark": 0.675
   },
   {
    "title": "Pacers vs. Cavaliers",
@@ -1208,7 +1212,7 @@
    "leader": "ic4cream",
    "cost": 3.84,
    "avg": 0.585,
-   "mark": 0.525
+   "mark": 0.555
   },
   {
    "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
@@ -1216,7 +1220,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.64
+   "mark": 0.635
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -1248,7 +1252,7 @@
    "leader": "ic4cream",
    "cost": 4.52,
    "avg": 0.615,
-   "mark": 0.575
+   "mark": 0.585
   }
  ],
  "closed": [
@@ -2265,6 +2269,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-02T00:02:17+00:00",
+ "updated": "2026-12-02T00:17:26+00:00",
  "start": 100.0
 }
