@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T19:47:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T20:02:34+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$105.72** (+5.72; after Kalshi fees +1.60) · 17-14 · sold early 0 · 4 open ($12.74) · max drawdown 11.2%
+**$105.63** (+5.63; after Kalshi fees +1.51) · 17-14 · sold early 0 · 4 open ($12.74) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -18,12 +18,14 @@ Updated 2026-12-02T19:47:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 26c |
 | Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 | 55c |
 | Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 | 56c |
-| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 57c |
+| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 56c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-02 20:02 | skip | Spread: Heat (-11.5) | Wizards | ic4cream | small bet for this wallet |
+| 12-02 20:02 | skip | Chargers vs. Buccaneers | Chargers | ic4cream | market didn't react |
 | 12-02 19:47 | skip | Commanders vs. Titans | Titans | CUTJALENHURTS | small bet for this wallet |
 | 12-02 19:47 | buy | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 at 58c |
 | 12-02 17:32 | skip | Fresno State Bulldogs vs. Santa Clara Broncos: O/U 161.5 | Under | ic4cream | small bet for this wallet |
@@ -62,8 +64,6 @@ Updated 2026-12-02T19:47:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-30 18:47 | skip | Grizzlies vs. 76ers | 76ers | ic4cream | already have a bet on this game |
 | 11-30 18:32 | skip | Bengals vs. Browns | Browns | ic4cream | small bet for this wallet |
 | 11-30 18:32 | skip | Grizzlies vs. 76ers | 76ers | ic4cream | small bet for this wallet |
-| 11-30 18:02 | buy | Grizzlies vs. 76ers | 76ers | ic4cream | $4.64 at 66c |
-| 11-30 18:02 | skip | Nuggets vs. Pistons | Pistons | ic4cream | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 
