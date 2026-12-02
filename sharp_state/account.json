@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 98.5854,
+ "cash": 93.2854,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -57,6 +57,23 @@
    "leader_shares": 1612.940189,
    "edge": 0.021,
    "mark": 0.555
+  },
+  "32462147512728448560860157552941907847451912814053764569825631773905882923004": {
+   "cond": "0x91b8f92d4df5b1873de34c55b6440fde43f3d856261509d07677d3da6448bf0a",
+   "idx": 1,
+   "outcome": "Chargers",
+   "title": "Spread: Buccaneers (-7.5)",
+   "slug": "nfl-lac-tb-2026-12-06-spread-home-7pt5",
+   "event_slug": "nfl-lac-tb-2026-12-06",
+   "shares": 9.05982905982906,
+   "cost": 5.3,
+   "kfee": 0.16,
+   "opened": "2026-12-02T19:47:18+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 3891.99193,
+   "edge": 0.0917,
+   "mark": 0.575
   }
  },
  "leader_shares": {},
@@ -1672,6 +1689,32 @@
    "price": 0.53,
    "leader_price": 0.53,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-02T19:47:18+00:00",
+   "kind": "buy",
+   "title": "Spread: Buccaneers (-7.5)",
+   "outcome": "Chargers",
+   "event_slug": "nfl-lac-tb-2026-12-06",
+   "leader_usd": 2214.01,
+   "stake": 5.3,
+   "price": 0.585,
+   "leader_price": 0.569,
+   "leader": "ic4cream",
+   "edge": 0.092,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-02T19:47:18+00:00",
+   "kind": "skip",
+   "title": "Commanders vs. Titans",
+   "outcome": "Titans",
+   "event_slug": "nfl-was-ten-2026-12-06",
+   "leader_usd": 526.26,
+   "reason": "small bet for this wallet",
+   "price": 0.325,
+   "leader_price": 0.32,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -5450,11 +5493,15 @@
   {
    "t": "2026-12-02T19:32:21+00:00",
    "equity": 105.81
+  },
+  {
+   "t": "2026-12-02T19:47:18+00:00",
+   "equity": 105.72
   }
  ],
- "kfees": 3.96,
- "copied": 34,
- "skipped": 66,
+ "kfees": 4.12,
+ "copied": 35,
+ "skipped": 67,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -5465,14 +5512,14 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796239681,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796232059
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796240609,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796240584
  },
  "day": {
   "2026-11-29": 21.77,
   "2026-11-30": 20.79,
   "2026-12-01": 14.69,
-  "2026-12-02": 12.87
+  "2026-12-02": 18.17
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -5531,6 +5578,12 @@
   [
    1796221944,
    "0xc6e6f608d8e46424db18e84b66786160fd23b7c53d25e208cde98bb5b375c06f",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796240838,
+   "0x91b8f92d4df5b1873de34c55b6440fde43f3d856261509d07677d3da6448bf0a",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
@@ -5697,16 +5750,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xbec11310a30324181125d890a817d639716c0173c225e461c3292d7ed5044f6e": [
-    1,
-    0
-   ],
-   "0x18b5a551b5096ce13d3aca43b4b40b95f2ff7bccb2f552683159685908124c9a": [
-    1
-   ],
-   "0x7a773669dc1c49cf5e1118a77bee385c7b98dfa0f9de51d74c8c7fcf4bcb7aeb": [
-    1
-   ],
    "0xd61fba39637a44804a057a2bcf1e715c07ba7cfadfa39ea2ab22ca719eaf78aa": [
     0
    ],
@@ -6622,6 +6665,15 @@
    ],
    "0xa2a932d3144410d686b47ee99bf0da07685d547e017d22de83d75e232c000ca1": [
     1
+   ],
+   "0x87b60a7824e787b3b82604a720a90a77226917f6dddd40ec84138022a7fc195c": [
+    1
+   ],
+   "0xa9d0f4f8a5853c7d7b37fdc57df9ff0ec6c25ab519aeb4c011b6ef0507de4cdb": [
+    0
+   ],
+   "0x68fb983dcdd1b913ac40514df86c811f904adddbe751fe2a0599d08e638d4f3f": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -6979,6 +7031,9 @@
     1
    ],
    "0xfaa098f812c36db886f8e5430b048e4d7a2195f04f6c108fd5fb7605be2e088f": [
+    1
+   ],
+   "0x91b8f92d4df5b1873de34c55b6440fde43f3d856261509d07677d3da6448bf0a": [
     1
    ]
   }
