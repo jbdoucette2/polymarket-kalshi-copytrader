@@ -3,10 +3,24 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 115.5244,
+ "cash": 114.7963,
  "since": 1795198438,
- "last_ts": 1796214380,
- "positions": {},
+ "last_ts": 1796215585,
+ "positions": {
+  "69462577626790690773499265990939214298764315197676642728805505691827080511825": {
+   "cond": "0xf8abf2c4d4e3f096007c3c5bb049455a6d04c44b6089545f7ea469bb9f82066a",
+   "idx": 0,
+   "outcome": "LGD Gaming",
+   "title": "Dota 2: LGD Gaming vs Team Resilience - Game 2 Winner",
+   "slug": "dota2-lgd-tr7-2026-12-02-game2",
+   "event_slug": "dota2-lgd-tr7-2026-12-02",
+   "shares": 1.246035852030687,
+   "cost": 0.716470614917645,
+   "kfee": 0.02729411866352933,
+   "opened": "2026-12-02T12:40:56+00:00",
+   "mark": 0.495
+  }
+ },
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
   "57719040965472522531956495398689865168713413938727998823243271399081423543218": 5.051547,
@@ -106,7 +120,12 @@
   "11806242690577308487131261529615053601614577784757226696283714049505969026125": 10.222223,
   "77556852826545076192807013822059545143974305156374716938202645238441911024703": 5.0,
   "42934335788195320869991179625743760455847940450029866580690908540384810672843": 5.333334,
-  "23748915645950684161375416053084810933352665937193051064720587367725167580022": 5.061729
+  "23748915645950684161375416053084810933352665937193051064720587367725167580022": 5.061729,
+  "70232665864174672164751349478922540462618179977490515034851436796349389017830": 5.0,
+  "60331929446569841220472925964009839659581679793271093458309247109357843685015": 0.0,
+  "82498166383981987979653105195100093703105162752283164513460792790580122837306": 5.08772,
+  "69462577626790690773499265990939214298764315197676642728805505691827080511825": 10.740742,
+  "12462113220492699188156487583500575470877969060184911557088247376341167536317": 5.0
  },
  "median_usd": 25.47999699870806,
  "closed": [
@@ -373,6 +392,17 @@
    "kfee": 0.06,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-02T12:47:22+00:00",
+   "title": "Dota 2: LGD Gaming vs Team Resilience - Game 2 Winner",
+   "outcome": "LGD Gaming",
+   "event_slug": "dota2-lgd-tr7-2026-12-02",
+   "cost": 0.33,
+   "pnl": -0.01,
+   "kfee": 0.03,
+   "how": "sold with leader",
+   "exit_price": 0.555
   }
  ],
  "log": [
@@ -1528,6 +1558,74 @@
    "reason": "below $1 minimum",
    "price": 0.895,
    "leader_price": 0.81
+  },
+  {
+   "ts": "2026-12-02T12:47:22+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Fortress vs MASONIC - Map 2 Winner",
+   "outcome": "MASONIC",
+   "event_slug": "cs2-for10-msc-2026-12-02",
+   "leader_usd": 4.05,
+   "reason": "price ran away (0.81 -> 0.96)",
+   "price": 0.964,
+   "leader_price": 0.81
+  },
+  {
+   "ts": "2026-12-02T12:47:22+00:00",
+   "kind": "skip",
+   "title": "Dota 2: LGD Gaming vs Team Resilience - Game 2 Winner",
+   "outcome": "Team Resilience",
+   "event_slug": "dota2-lgd-tr7-2026-12-02",
+   "leader_usd": 1.75,
+   "reason": "below $1 minimum",
+   "price": 0.435,
+   "leader_price": 0.35
+  },
+  {
+   "ts": "2026-12-02T12:47:22+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Johnny Speeds vs BakS eSports - Map 1 Winner",
+   "outcome": "BakS eSports",
+   "event_slug": "cs2-js1-baks-2026-12-02",
+   "leader_usd": 2.9,
+   "reason": "below $1 minimum",
+   "price": 0.455,
+   "leader_price": 0.57
+  },
+  {
+   "ts": "2026-12-02T12:47:22+00:00",
+   "kind": "buy",
+   "title": "Dota 2: LGD Gaming vs Team Resilience - Game 2 Winner",
+   "outcome": "LGD Gaming",
+   "event_slug": "dota2-lgd-tr7-2026-12-02",
+   "leader_usd": 7.7,
+   "stake": 1.05,
+   "price": 0.575,
+   "leader_price": 0.489,
+   "mult": 0.3
+  },
+  {
+   "ts": "2026-12-02T12:47:22+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: STATE vs NAVI Junior - Map 2 Winner",
+   "outcome": "STATE",
+   "event_slug": "cs2-sta6-navij1-2026-12-02",
+   "leader_usd": 3.05,
+   "reason": "below $1 minimum",
+   "price": 0.665,
+   "leader_price": 0.61
+  },
+  {
+   "ts": "2026-12-02T12:47:22+00:00",
+   "kind": "sell",
+   "title": "Dota 2: LGD Gaming vs Team Resilience - Game 2 Winner",
+   "outcome": "LGD Gaming",
+   "event_slug": "dota2-lgd-tr7-2026-12-02",
+   "leader_usd": 2.3,
+   "fraction": 0.32,
+   "price": 0.555,
+   "leader_price": 0.46,
+   "pnl": -0.01
   }
  ],
  "history": [
@@ -5198,10 +5296,14 @@
   {
    "t": "2026-12-02T12:32:14+00:00",
    "equity": 115.52
+  },
+  {
+   "t": "2026-12-02T12:47:22+00:00",
+   "equity": 115.41
   }
  ],
- "kfees": 1.53,
- "copied": 24,
- "skipped": 79,
+ "kfees": 1.59,
+ "copied": 25,
+ "skipped": 83,
  "median_ts": 1796158947
 }
