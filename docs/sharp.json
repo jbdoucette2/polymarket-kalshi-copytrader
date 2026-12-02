@@ -3,19 +3,19 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 110.21,
+ "equity": 110.8,
  "cash": 96.84,
- "pnl": 10.21,
- "pnl_after_kalshi_fees": 6.42,
- "return_pct": 10.2,
- "realized": 14.67,
+ "pnl": 10.8,
+ "pnl_after_kalshi_fees": 7.01,
+ "return_pct": 10.8,
+ "realized": 10.78,
  "kalshi_fees": 3.79,
- "settled": 25,
+ "settled": 26,
  "won": 16,
- "lost": 9,
+ "lost": 10,
  "sold_early": 0,
- "open": 7,
- "at_risk": 17.85,
+ "open": 6,
+ "at_risk": 13.96,
  "copied": 32,
  "skipped": 61,
  "max_drawdown_pct": 11.2,
@@ -1195,6 +1195,10 @@
   {
    "t": "2026-12-02T03:32:13+00:00",
    "equity": 110.21
+  },
+  {
+   "t": "2026-12-02T03:47:14+00:00",
+   "equity": 110.8
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1256,15 +1260,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.595
-  },
-  {
-   "title": "Knicks vs. Bulls: O/U 221.5",
-   "outcome": "Under",
-   "leader": "ic4cream",
-   "cost": 3.89,
-   "avg": 0.555,
-   "mark": 0.0005
+   "mark": 0.455
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1280,7 +1276,7 @@
    "leader": "ic4cream",
    "cost": 3.64,
    "avg": 0.525,
-   "mark": 0.74
+   "mark": 0.89
   },
   {
    "title": "Bengals vs. Browns",
@@ -1296,7 +1292,7 @@
    "leader": "ic4cream",
    "cost": 1.25,
    "avg": 0.505,
-   "mark": 0.2
+   "mark": 0.185
   },
   {
    "title": "Spread: Trail Blazers (-2.5)",
@@ -1304,10 +1300,21 @@
    "leader": "ic4cream",
    "cost": 4.18,
    "avg": 0.585,
-   "mark": 0.575
+   "mark": 0.565
   }
  ],
  "closed": [
+  {
+   "ts": "2026-12-02T03:47:14+00:00",
+   "title": "Knicks vs. Bulls: O/U 221.5",
+   "outcome": "Under",
+   "event_slug": "nba-nyk-chi-2026-12-01",
+   "cost": 3.89,
+   "pnl": -3.89,
+   "kfee": 0.13,
+   "how": "lost",
+   "exit_price": 0.0
+  },
   {
    "ts": "2026-12-02T03:32:13+00:00",
    "title": "Hawks vs. Heat",
@@ -2360,6 +2367,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-02T03:32:14+00:00",
+ "updated": "2026-12-02T03:47:15+00:00",
  "start": 100.0
 }
