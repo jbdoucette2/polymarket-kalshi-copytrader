@@ -1770,6 +1770,18 @@
    "leader": "ic4cream",
    "edge": 0.059,
    "agree": false
+  },
+  {
+   "ts": "2026-12-02T23:02:26+00:00",
+   "kind": "skip",
+   "title": "Spread: Nebraska Cornhuskers (-7.5)",
+   "outcome": "Ohio State Buckeyes",
+   "event_slug": "cbb-ohiost-nebr-2026-12-02",
+   "leader_usd": 20.91,
+   "reason": "small bet for this wallet",
+   "price": 0.505,
+   "leader_price": 0.51,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -5600,11 +5612,15 @@
   {
    "t": "2026-12-02T22:47:13+00:00",
    "equity": 105.5
+  },
+  {
+   "t": "2026-12-02T23:02:26+00:00",
+   "equity": 105.5
   }
  ],
  "kfees": 4.24,
  "copied": 36,
- "skipped": 69,
+ "skipped": 70,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -5616,7 +5632,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796249996,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796245157
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796252060
  },
  "day": {
   "2026-11-29": 21.77,
@@ -7153,6 +7169,9 @@
     1
    ],
    "0x9187e5cd576cebdbb8e840ba8607db0f82c3b6e1e3f3d75dac021fd143fc0e60": [
+    1
+   ],
+   "0x17a95a1a1b0d9c62d56fe124f02979d2fdacb62cb5a1eb782e7f3fb1f478d930": [
     1
    ]
   }

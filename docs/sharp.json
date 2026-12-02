@@ -17,7 +17,7 @@
  "open": 5,
  "at_risk": 15.75,
  "copied": 36,
- "skipped": 69,
+ "skipped": 70,
  "max_drawdown_pct": 11.2,
  "history": [
   {
@@ -1217,7 +1217,7 @@
    "equity": 105.5
   },
   {
-   "t": "2026-12-02T22:47:13+00:00",
+   "t": "2026-12-02T23:02:26+00:00",
    "equity": 105.5
   }
  ],
@@ -1659,6 +1659,18 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-02T23:02:26+00:00",
+   "kind": "skip",
+   "title": "Spread: Nebraska Cornhuskers (-7.5)",
+   "outcome": "Ohio State Buckeyes",
+   "event_slug": "cbb-ohiost-nebr-2026-12-02",
+   "leader_usd": 20.91,
+   "reason": "small bet for this wallet",
+   "price": 0.505,
+   "leader_price": 0.51,
+   "leader": "ic4cream"
+  },
   {
    "ts": "2026-12-02T21:02:26+00:00",
    "kind": "buy",
@@ -2418,20 +2430,8 @@
    "price": 0.595,
    "leader_price": 0.64,
    "leader": "ic4cream"
-  },
-  {
-   "ts": "2026-11-28T18:32:13+00:00",
-   "kind": "skip",
-   "title": "Michael Penix Jr.: Passing Touchdowns O/U 0.5",
-   "outcome": "Over",
-   "event_slug": "nfl-atl-min-2026-11-29-player-props",
-   "leader_usd": 748.83,
-   "reason": "small bet for this wallet",
-   "price": 0.565,
-   "leader_price": 0.46,
-   "leader": "CUTJALENHURTS"
   }
  ],
- "updated": "2026-12-02T22:47:13+00:00",
+ "updated": "2026-12-02T23:02:27+00:00",
  "start": 100.0
 }

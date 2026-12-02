@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T22:47:13+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T23:02:27+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
 **$105.50** (+5.50; after Kalshi fees +1.26) · 17-14 · sold early 0 · 5 open ($15.75) · max drawdown 11.2%
 
@@ -25,6 +25,7 @@ Updated 2026-12-02T22:47:13+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-02 23:02 | skip | Spread: Nebraska Cornhuskers (-7.5) | Ohio State Buckeyes | ic4cream | small bet for this wallet |
 | 12-02 21:02 | buy | Timberwolves vs. Clippers: O/U 214.5 | Under | ic4cream | $3.01 at 46c |
 | 12-02 20:02 | skip | Spread: Heat (-11.5) | Wizards | ic4cream | small bet for this wallet |
 | 12-02 20:02 | skip | Chargers vs. Buccaneers | Chargers | ic4cream | market didn't react |
@@ -64,7 +65,6 @@ Updated 2026-12-02T22:47:13+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-30 19:17 | buy | Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 at 56c |
 | 11-30 19:17 | buy | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 at 58c |
 | 11-30 18:47 | skip | Grizzlies vs. 76ers | 76ers | ic4cream | already have a bet on this game |
-| 11-30 18:32 | skip | Bengals vs. Browns | Browns | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
