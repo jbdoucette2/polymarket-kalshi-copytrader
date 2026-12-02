@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:32:22+00:00",
+ "updated": "2026-12-02T11:47:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -787,7 +787,7 @@
      "equity": 92.38
     },
     {
-     "t": "2026-12-02T11:32:21+00:00",
+     "t": "2026-12-02T11:47:14+00:00",
      "equity": 92.38
     }
    ],
@@ -3171,7 +3171,7 @@
      "equity": 78.25
     },
     {
-     "t": "2026-12-02T11:32:21+00:00",
+     "t": "2026-12-02T11:47:14+00:00",
      "equity": 78.23
     }
    ],
@@ -5479,7 +5479,7 @@
      "equity": 58.74
     },
     {
-     "t": "2026-12-02T11:32:21+00:00",
+     "t": "2026-12-02T11:47:14+00:00",
      "equity": 58.7
     }
    ],
@@ -7493,7 +7493,7 @@
      "equity": 189.67
     },
     {
-     "t": "2026-12-02T11:32:21+00:00",
+     "t": "2026-12-02T11:47:14+00:00",
      "equity": 189.67
     }
    ],
@@ -8264,7 +8264,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 24,
-   "skipped": 68,
+   "skipped": 71,
    "max_drawdown_pct": 8.9,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -8556,7 +8556,7 @@
      "equity": 115.52
     },
     {
-     "t": "2026-12-02T11:32:21+00:00",
+     "t": "2026-12-02T11:47:14+00:00",
      "equity": 115.52
     }
    ],
@@ -8828,6 +8828,39 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-02T11:47:14+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: STATE vs NAVI Junior - Map 1 Winner",
+     "outcome": "NAVI Junior",
+     "event_slug": "cs2-sta6-navij1-2026-12-02",
+     "leader_usd": 1.4,
+     "reason": "below $1 minimum",
+     "price": 0.235,
+     "leader_price": 0.28
+    },
+    {
+     "ts": "2026-12-02T11:47:14+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Yandex vs HULIGANI - Game 1 Winner",
+     "outcome": "HULIGANI",
+     "event_slug": "dota2-ty-huliga-2026-12-02",
+     "leader_usd": 1.1,
+     "reason": "below $1 minimum",
+     "price": 0.04,
+     "leader_price": 0.201
+    },
+    {
+     "ts": "2026-12-02T11:47:14+00:00",
+     "kind": "skip",
+     "title": "Dota 2: LGD Gaming vs Team Resilience - Game 1 Winner",
+     "outcome": "LGD Gaming",
+     "event_slug": "dota2-lgd-tr7-2026-12-02",
+     "leader_usd": 4.4,
+     "reason": "too late: outcome already decided",
+     "price": 0.995,
+     "leader_price": 0.88
+    },
     {
      "ts": "2026-12-02T11:32:21+00:00",
      "kind": "skip",
@@ -9468,39 +9501,6 @@
      "reason": "too late: outcome already decided",
      "price": 1.0,
      "leader_price": 0.97
-    },
-    {
-     "ts": "2026-11-23T02:20:56+00:00",
-     "kind": "skip",
-     "title": "Mavericks vs. Jazz: O/U 225.5",
-     "outcome": "Over",
-     "event_slug": "nba-dal-uta-2026-11-22",
-     "leader_usd": 4.9,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.98
-    },
-    {
-     "ts": "2026-11-23T02:20:56+00:00",
-     "kind": "skip",
-     "title": "Mavericks vs. Jazz: O/U 220.5",
-     "outcome": "Over",
-     "event_slug": "nba-dal-uta-2026-11-22",
-     "leader_usd": 49.0,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.98
-    },
-    {
-     "ts": "2026-11-23T02:20:56+00:00",
-     "kind": "skip",
-     "title": "Mavericks vs. Jazz: O/U 222.5",
-     "outcome": "Over",
-     "event_slug": "nba-dal-uta-2026-11-22",
-     "leader_usd": 73.16,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.898
     }
    ]
   }
