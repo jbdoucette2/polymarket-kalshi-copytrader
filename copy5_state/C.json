@@ -3,7 +3,7 @@
  "name": "ic4cream",
  "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
  "start": 100.0,
- "cash": 45.2653,
+ "cash": 49.7177,
  "since": 1795198438,
  "last_ts": 1796187530,
  "positions": {
@@ -32,19 +32,6 @@
    "kfee": 0.13,
    "opened": "2026-12-01T18:45:44+00:00",
    "mark": 0.455
-  },
-  "70395348857488726807118808195136078061172106080939705698030968621663946155438": {
-   "cond": "0x72148b5a444b9796e7fea8c5f72fb80fd74d3917afd7a68405fbc1f3ce76ec15",
-   "idx": 1,
-   "outcome": "Hawaii Rainbow Warriors",
-   "title": "Spread: San Diego Toreros (-5.5)",
-   "slug": "cbb-hawaii-sd-2026-12-01-spread-home-5pt5",
-   "event_slug": "cbb-hawaii-sd-2026-12-01",
-   "shares": 4.4523809523809526,
-   "cost": 1.87,
-   "kfee": 0.08,
-   "opened": "2026-12-02T02:13:32+00:00",
-   "mark": 0.9995
   },
   "86642236756358621949431064932978505147701515972611976145968167443686722304059": {
    "cond": "0xf176402076e1ca1f9b424bce6dc7251391c67a8ad42c5737f84286eb73a6dd53",
@@ -2088,6 +2075,17 @@
    "kfee": 0.06,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-02T06:47:15+00:00",
+   "title": "Spread: San Diego Toreros (-5.5)",
+   "outcome": "Hawaii Rainbow Warriors",
+   "event_slug": "cbb-hawaii-sd-2026-12-01",
+   "cost": 1.87,
+   "pnl": 2.58,
+   "kfee": 0.08,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -9462,6 +9460,10 @@
   },
   {
    "t": "2026-12-02T06:32:13+00:00",
+   "equity": 58.74
+  },
+  {
+   "t": "2026-12-02T06:47:15+00:00",
    "equity": 58.74
   }
  ],
