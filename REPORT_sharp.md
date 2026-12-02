@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T03:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T04:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$110.80** (+10.80; after Kalshi fees +7.01) · 16-10 · sold early 0 · 6 open ($13.96) · max drawdown 11.2%
+**$110.05** (+10.05; after Kalshi fees +6.26) · 16-10 · sold early 0 · 6 open ($13.96) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -15,12 +15,12 @@ Updated 2026-12-02T03:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 46c |
+| Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 8c |
 | North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 | 0c |
-| Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 | 89c |
+| Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 | 90c |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 26c |
-| Spread: Louisville Cardinals (-5.5) | Louisville Cardinals | ic4cream | $1.25 | 18c |
-| Spread: Trail Blazers (-2.5) | Trail Blazers | ic4cream | $4.18 | 56c |
+| Spread: Louisville Cardinals (-5.5) | Louisville Cardinals | ic4cream | $1.25 | 17c |
+| Spread: Trail Blazers (-2.5) | Trail Blazers | ic4cream | $4.18 | 58c |
 
 ## Recent decisions
 
