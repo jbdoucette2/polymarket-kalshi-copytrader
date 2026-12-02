@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T23:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T23:47:21+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$105.76** (+5.76; after Kalshi fees +1.52) · 17-14 · sold early 0 · 5 open ($15.75) · max drawdown 11.2%
+**$105.60** (+5.60; after Kalshi fees +1.36) · 17-14 · sold early 0 · 5 open ($15.75) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,7 +17,7 @@ Updated 2026-12-02T23:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 26c |
 | Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 | 55c |
-| Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 | 66c |
+| Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 | 58c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 56c |
 | Timberwolves vs. Clippers: O/U 214.5 | Under | ic4cream | $3.01 | 44c |
 
@@ -25,6 +25,7 @@ Updated 2026-12-02T23:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-02 23:47 | skip | Timberwolves vs. Clippers: O/U 216.5 | Over | ic4cream | already have a bet on this game |
 | 12-02 23:02 | skip | Spread: Nebraska Cornhuskers (-7.5) | Ohio State Buckeyes | ic4cream | small bet for this wallet |
 | 12-02 21:02 | buy | Timberwolves vs. Clippers: O/U 214.5 | Under | ic4cream | $3.01 at 46c |
 | 12-02 20:02 | skip | Spread: Heat (-11.5) | Wizards | ic4cream | small bet for this wallet |
@@ -64,7 +65,6 @@ Updated 2026-12-02T23:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-30 19:17 | skip | Spurs vs. Bucks | Bucks | ic4cream | small bet for this wallet |
 | 11-30 19:17 | buy | Spread: Spurs (-13.5) | Bucks | ic4cream | $3.66 at 56c |
 | 11-30 19:17 | buy | Pacers vs. Cavaliers | Cavaliers | ic4cream | $3.84 at 58c |
-| 11-30 18:47 | skip | Grizzlies vs. 76ers | 76ers | ic4cream | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 
