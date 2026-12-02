@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:47:23+00:00",
+ "updated": "2026-12-02T06:02:23+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -787,7 +787,7 @@
      "equity": 92.38
     },
     {
-     "t": "2026-12-02T05:47:21+00:00",
+     "t": "2026-12-02T06:02:21+00:00",
      "equity": 92.38
     }
    ],
@@ -3171,7 +3171,7 @@
      "equity": 78.25
     },
     {
-     "t": "2026-12-02T05:47:21+00:00",
+     "t": "2026-12-02T06:02:21+00:00",
      "equity": 78.24
     }
    ],
@@ -3213,7 +3213,7 @@
      "cost": 4.67,
      "shares": 4.73,
      "avg": 0.988,
-     "mark": 0.9735,
+     "mark": 0.9725,
      "opened": "2026-11-30T17:44:56+00:00"
     }
    ],
@@ -4254,18 +4254,18 @@
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
    "equity": 58.68,
-   "cash": 38.62,
+   "cash": 45.27,
    "pnl": -41.32,
    "pnl_after_kalshi_fees": -59.96,
    "return_pct": -41.3,
-   "realized": -39.95,
+   "realized": -40.34,
    "kalshi_fees": 18.64,
-   "settled": 154,
-   "won": 83,
-   "lost": 71,
+   "settled": 156,
+   "won": 84,
+   "lost": 72,
    "sold_early": 0,
-   "open": 8,
-   "at_risk": 21.46,
+   "open": 6,
+   "at_risk": 14.42,
    "copied": 180,
    "skipped": 149,
    "max_drawdown_pct": 73.4,
@@ -5479,7 +5479,7 @@
      "equity": 58.75
     },
     {
-     "t": "2026-12-02T05:47:21+00:00",
+     "t": "2026-12-02T06:02:21+00:00",
      "equity": 58.68
     }
    ],
@@ -5525,16 +5525,6 @@
      "opened": "2026-12-02T01:07:43+00:00"
     },
     {
-     "title": "Spread: Wisconsin Badgers (-6.5)",
-     "outcome": "Wisconsin Badgers",
-     "event_slug": "cbb-wisc-nw-2026-12-01",
-     "cost": 3.39,
-     "shares": 6.65,
-     "avg": 0.51,
-     "mark": 0.9995,
-     "opened": "2026-12-02T01:48:25+00:00"
-    },
-    {
      "title": "Spread: San Diego Toreros (-5.5)",
      "outcome": "Hawaii Rainbow Warriors",
      "event_slug": "cbb-hawaii-sd-2026-12-01",
@@ -5543,16 +5533,6 @@
      "avg": 0.42,
      "mark": 0.9995,
      "opened": "2026-12-02T02:13:32+00:00"
-    },
-    {
-     "title": "Spread: Warriors (-4.5)",
-     "outcome": "Warriors",
-     "event_slug": "nba-uta-gsw-2026-12-01",
-     "cost": 3.65,
-     "shares": 6.03,
-     "avg": 0.605,
-     "mark": 0.0005,
-     "opened": "2026-12-02T03:07:07+00:00"
     },
     {
      "title": "Spread: Celtics (-13.5)",
@@ -5566,6 +5546,28 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-12-02T06:02:21+00:00",
+     "title": "Spread: Warriors (-4.5)",
+     "outcome": "Warriors",
+     "event_slug": "nba-uta-gsw-2026-12-01",
+     "cost": 3.65,
+     "pnl": -3.65,
+     "kfee": 0.11,
+     "how": "lost",
+     "exit_price": 0.0
+    },
+    {
+     "ts": "2026-12-02T06:02:21+00:00",
+     "title": "Spread: Wisconsin Badgers (-6.5)",
+     "outcome": "Wisconsin Badgers",
+     "event_slug": "cbb-wisc-nw-2026-12-01",
+     "cost": 3.39,
+     "pnl": 3.26,
+     "kfee": 0.12,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-12-02T05:17:14+00:00",
      "title": "Pepperdine Waves vs. Abilene Christian Wildcats: O/U 153.5",
@@ -6203,28 +6205,6 @@
      "kfee": 0.13,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-28T16:47:12+00:00",
-     "title": "Will SC Paderborn 07 win on 2026-11-28?",
-     "outcome": "No",
-     "event_slug": "bun-scp-s04-2026-11-28",
-     "cost": 1.4,
-     "pnl": -1.4,
-     "kfee": 0.04,
-     "how": "lost",
-     "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-28T07:32:19+00:00",
-     "title": "Spread: Jacksonville State Gamecocks (-5.5)",
-     "outcome": "Omaha Mavericks",
-     "event_slug": "cbb-jaxst-neom-2026-11-27",
-     "cost": 3.47,
-     "pnl": 3.2,
-     "kfee": 0.12,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
@@ -7543,7 +7523,7 @@
      "equity": 189.67
     },
     {
-     "t": "2026-12-02T05:47:21+00:00",
+     "t": "2026-12-02T06:02:21+00:00",
      "equity": 189.67
     }
    ],
@@ -8606,7 +8586,7 @@
      "equity": 115.52
     },
     {
-     "t": "2026-12-02T05:47:21+00:00",
+     "t": "2026-12-02T06:02:21+00:00",
      "equity": 115.52
     }
    ],
