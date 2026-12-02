@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T13:47:26+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T14:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$105.80** (+5.80; after Kalshi fees +1.89) · 17-14 · sold early 0 · 2 open ($6.15) · max drawdown 11.2%
+**$105.85** (+5.85; after Kalshi fees +1.89) · 17-14 · sold early 0 · 3 open ($7.44) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -16,12 +16,15 @@ Updated 2026-12-02T13:47:26+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 26c |
-| Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 | 55c |
+| Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 | 56c |
+| Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 | 54c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-02 14:02 | buy | Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 at 55c |
+| 12-02 14:02 | skip | Pacers vs. Hawks: O/U 227.5 | Under | ic4cream | small bet for this wallet |
 | 12-02 04:47 | buy | Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 at 56c |
 | 12-02 02:32 | buy | Spread: Trail Blazers (-2.5) | Trail Blazers | ic4cream | $4.18 at 58c |
 | 12-02 01:47 | skip | Timberwolves vs. Trail Blazers: O/U 216.5 | Over | ic4cream | small bet for this wallet |
@@ -60,8 +63,6 @@ Updated 2026-12-02T13:47:26+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-29 23:47 | buy | Nuggets vs. Pistons | Pistons | ic4cream | $3.17 at 57c |
 | 11-29 22:32 | buy | Spread: Pistons (-3.5) | Pistons | ic4cream | $3.35 at 50c |
 | 11-29 17:32 | skip | Celtics vs. Spurs: O/U 215.5 | Under | ic4cream | small bet for this wallet |
-| 11-29 14:32 | buy | Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 at 52c |
-| 11-29 13:17 | buy | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 at 56c |
 
 ## Walk-forward test (2026-11-24)
 
