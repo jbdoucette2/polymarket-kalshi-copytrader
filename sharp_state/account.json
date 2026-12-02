@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1612.940189,
    "edge": 0.021,
-   "mark": 0.54
+   "mark": 0.555
   }
  },
  "leader_shares": {},
@@ -1624,6 +1624,18 @@
    "leader": "ic4cream",
    "edge": 0.021,
    "agree": false
+  },
+  {
+   "ts": "2026-12-02T14:32:24+00:00",
+   "kind": "skip",
+   "title": "Hornets vs. Celtics: O/U 207.5",
+   "outcome": "Under",
+   "event_slug": "nba-cha-bos-2026-12-02",
+   "leader_usd": 901.0,
+   "reason": "already have a bet on this game",
+   "price": 0.525,
+   "leader_price": 0.5,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -5318,11 +5330,15 @@
   {
    "t": "2026-12-02T14:17:15+00:00",
    "equity": 105.85
+  },
+  {
+   "t": "2026-12-02T14:32:24+00:00",
+   "equity": 105.88
   }
  ],
  "kfees": 3.96,
  "copied": 34,
- "skipped": 62,
+ "skipped": 63,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -5334,7 +5350,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796203762,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796219389
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796221568
  },
  "day": {
   "2026-11-29": 21.77,
@@ -5366,18 +5382,6 @@
  },
  "bench": [],
  "recent": [
-  [
-   1796134636,
-   "0x9548c68f54cf6da15f01d5fc67a5567ef5fce6e3846906265ee67b600f3079e3",
-   1,
-   "0x27f738fe203827445690339104aae35b20bc44b0"
-  ],
-  [
-   1796134636,
-   "0xd42f0c4f48b9e2949fa359411dd98dc58fc93e294ee17ebd2c08bfeb778f1b80",
-   1,
-   "0x27f738fe203827445690339104aae35b20bc44b0"
-  ],
   [
    1796137337,
    "0x165720b2c5e83ec35adcd52ded6ce30912d3f648528ecfe03798b417fb02288c",
@@ -5423,6 +5427,12 @@
   [
    1796220136,
    "0x6bbd13f7feef17c4b0cf17c99e94fd11220ad4dc951cb032e1656e3f08f6823a",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796221944,
+   "0xc6e6f608d8e46424db18e84b66786160fd23b7c53d25e208cde98bb5b375c06f",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
@@ -6860,6 +6870,9 @@
     1
    ],
    "0x6bbd13f7feef17c4b0cf17c99e94fd11220ad4dc951cb032e1656e3f08f6823a": [
+    1
+   ],
+   "0xc6e6f608d8e46424db18e84b66786160fd23b7c53d25e208cde98bb5b375c06f": [
     1
    ]
   }
