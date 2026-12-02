@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1612.940189,
    "edge": 0.021,
-   "mark": 0.555
+   "mark": 0.56
   }
  },
  "leader_shares": {},
@@ -1647,6 +1647,18 @@
    "reason": "market didn't react",
    "price": 0.535,
    "leader_price": 0.54,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-02T15:47:16+00:00",
+   "kind": "skip",
+   "title": "Spread: Timberwolves (-6.5)",
+   "outcome": "Clippers",
+   "event_slug": "nba-min-lac-2026-12-02",
+   "leader_usd": 195.25,
+   "reason": "small bet for this wallet",
+   "price": 0.565,
+   "leader_price": 0.55,
    "leader": "ic4cream"
   }
  ],
@@ -5362,11 +5374,15 @@
   {
    "t": "2026-12-02T15:32:17+00:00",
    "equity": 105.81
+  },
+  {
+   "t": "2026-12-02T15:47:16+00:00",
+   "equity": 105.83
   }
  ],
  "kfees": 3.96,
  "copied": 34,
- "skipped": 64,
+ "skipped": 65,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -5378,7 +5394,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796203762,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796225018
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796225744
  },
  "day": {
   "2026-11-29": 21.77,
@@ -6898,6 +6914,9 @@
     1
    ],
    "0x41d763d97f41b59642b92d6b3c89b97b61ab8d5e3c15de191e20b0f90f4ec55d": [
+    1
+   ],
+   "0xb012f2676eaca8e41f4796eb63042d9036d04627bff7113dee5aa82895ff4e8f": [
     1
    ]
   }
