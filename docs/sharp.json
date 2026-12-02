@@ -3,20 +3,20 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 108.31,
- "cash": 86.59,
- "pnl": 8.31,
- "pnl_after_kalshi_fees": 4.65,
- "return_pct": 8.3,
+ "equity": 107.23,
+ "cash": 82.41,
+ "pnl": 7.23,
+ "pnl_after_kalshi_fees": 3.44,
+ "return_pct": 7.2,
  "realized": 13.24,
- "kalshi_fees": 3.66,
+ "kalshi_fees": 3.79,
  "settled": 22,
  "won": 14,
  "lost": 8,
  "sold_early": 0,
- "open": 9,
- "at_risk": 26.67,
- "copied": 31,
+ "open": 10,
+ "at_risk": 30.85,
+ "copied": 32,
  "skipped": 61,
  "max_drawdown_pct": 11.2,
  "history": [
@@ -1175,6 +1175,10 @@
   {
    "t": "2026-12-02T02:17:18+00:00",
    "equity": 108.31
+  },
+  {
+   "t": "2026-12-02T02:32:16+00:00",
+   "equity": 107.23
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1236,7 +1240,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.91
+   "mark": 0.9995
   },
   {
    "title": "Pacers vs. Cavaliers",
@@ -1244,7 +1248,7 @@
    "leader": "ic4cream",
    "cost": 3.84,
    "avg": 0.585,
-   "mark": 0.005
+   "mark": 0.0005
   },
   {
    "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
@@ -1252,7 +1256,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.68
+   "mark": 0.67
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -1260,7 +1264,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.085
+   "mark": 0.08
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1268,7 +1272,7 @@
    "leader": "ic4cream",
    "cost": 1.37,
    "avg": 0.55,
-   "mark": 0.205
+   "mark": 0.125
   },
   {
    "title": "Clippers vs. Suns: O/U 222.5",
@@ -1276,7 +1280,7 @@
    "leader": "ic4cream",
    "cost": 3.64,
    "avg": 0.525,
-   "mark": 0.49
+   "mark": 0.465
   },
   {
    "title": "Hawks vs. Heat",
@@ -1284,7 +1288,7 @@
    "leader": "ic4cream",
    "cost": 4.52,
    "avg": 0.615,
-   "mark": 0.805
+   "mark": 0.685
   },
   {
    "title": "Bengals vs. Browns",
@@ -1300,7 +1304,15 @@
    "leader": "ic4cream",
    "cost": 1.25,
    "avg": 0.505,
-   "mark": 0.395
+   "mark": 0.275
+  },
+  {
+   "title": "Spread: Trail Blazers (-2.5)",
+   "outcome": "Trail Blazers",
+   "leader": "ic4cream",
+   "cost": 4.18,
+   "avg": 0.585,
+   "mark": 0.575
   }
  ],
  "closed": [
@@ -1548,6 +1560,20 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-02T02:32:16+00:00",
+   "kind": "buy",
+   "title": "Spread: Trail Blazers (-2.5)",
+   "outcome": "Trail Blazers",
+   "event_slug": "nba-min-por-2026-12-01",
+   "leader_usd": 2154.39,
+   "stake": 4.18,
+   "price": 0.585,
+   "leader_price": 0.563,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
   {
    "ts": "2026-12-02T01:47:15+00:00",
    "kind": "skip",
@@ -2307,20 +2333,8 @@
    "price": 0.345,
    "leader_price": 0.34,
    "leader": "gmpm2"
-  },
-  {
-   "ts": "2026-11-26T21:02:15+00:00",
-   "kind": "skip",
-   "title": "Spread: Cowboys (-3.5)",
-   "outcome": "Eagles",
-   "event_slug": "nfl-phi-dal-2026-11-26",
-   "leader_usd": 1696.39,
-   "reason": "small bet for this wallet",
-   "price": 0.335,
-   "leader_price": 0.33,
-   "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-02T02:17:19+00:00",
+ "updated": "2026-12-02T02:32:17+00:00",
  "start": 100.0
 }
