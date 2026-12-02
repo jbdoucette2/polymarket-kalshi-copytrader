@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 106.17,
+ "equity": 109.81,
  "cash": 89.49,
- "pnl": 6.17,
- "pnl_after_kalshi_fees": 2.38,
- "return_pct": 6.2,
+ "pnl": 9.81,
+ "pnl_after_kalshi_fees": 6.02,
+ "return_pct": 9.8,
  "realized": 11.84,
  "kalshi_fees": 3.79,
  "settled": 24,
@@ -1183,6 +1183,10 @@
   {
    "t": "2026-12-02T02:47:14+00:00",
    "equity": 106.17
+  },
+  {
+   "t": "2026-12-02T03:02:15+00:00",
+   "equity": 109.81
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1244,7 +1248,7 @@
    "leader": "ic4cream",
    "cost": 1.27,
    "avg": 0.515,
-   "mark": 0.64
+   "mark": 0.795
   },
   {
    "title": "Knicks vs. Bulls: O/U 221.5",
@@ -1252,7 +1256,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.07
+   "mark": 0.235
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1268,7 +1272,7 @@
    "leader": "ic4cream",
    "cost": 3.64,
    "avg": 0.525,
-   "mark": 0.465
+   "mark": 0.545
   },
   {
    "title": "Hawks vs. Heat",
@@ -1276,7 +1280,7 @@
    "leader": "ic4cream",
    "cost": 4.52,
    "avg": 0.615,
-   "mark": 0.615
+   "mark": 0.855
   },
   {
    "title": "Bengals vs. Browns",
@@ -1292,7 +1296,7 @@
    "leader": "ic4cream",
    "cost": 1.25,
    "avg": 0.505,
-   "mark": 0.24
+   "mark": 0.15
   },
   {
    "title": "Spread: Trail Blazers (-2.5)",
@@ -2345,6 +2349,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-02T02:47:15+00:00",
+ "updated": "2026-12-02T03:02:16+00:00",
  "start": 100.0
 }
