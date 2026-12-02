@@ -3,11 +3,11 @@
  "name": "Sharp Filter",
  "addr": "-",
  "since": "2026-11-20T18:56:15+00:00",
- "equity": 113.84,
+ "equity": 113.05,
  "cash": 87.84,
- "pnl": 13.84,
- "pnl_after_kalshi_fees": 10.23,
- "return_pct": 13.8,
+ "pnl": 13.05,
+ "pnl_after_kalshi_fees": 9.44,
+ "return_pct": 13.0,
  "realized": 13.24,
  "kalshi_fees": 3.61,
  "settled": 22,
@@ -1151,6 +1151,10 @@
   {
    "t": "2026-12-02T00:47:17+00:00",
    "equity": 113.84
+  },
+  {
+   "t": "2026-12-02T01:02:14+00:00",
+   "equity": 113.05
   }
  ],
  "scored": "2026-11-27T19:17:21+00:00",
@@ -1212,7 +1216,7 @@
    "leader": "ic4cream",
    "cost": 4.64,
    "avg": 0.655,
-   "mark": 0.645
+   "mark": 0.485
   },
   {
    "title": "Pacers vs. Cavaliers",
@@ -1220,7 +1224,7 @@
    "leader": "ic4cream",
    "cost": 3.84,
    "avg": 0.585,
-   "mark": 0.605
+   "mark": 0.755
   },
   {
    "title": "Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5",
@@ -1236,7 +1240,7 @@
    "leader": "ic4cream",
    "cost": 3.89,
    "avg": 0.555,
-   "mark": 0.505
+   "mark": 0.52
   },
   {
    "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
@@ -1244,7 +1248,7 @@
    "leader": "ic4cream",
    "cost": 1.37,
    "avg": 0.55,
-   "mark": 0.57
+   "mark": 0.565
   },
   {
    "title": "Clippers vs. Suns: O/U 222.5",
@@ -1260,7 +1264,7 @@
    "leader": "ic4cream",
    "cost": 4.52,
    "avg": 0.615,
-   "mark": 0.715
+   "mark": 0.615
   },
   {
    "title": "Bengals vs. Browns",
@@ -2287,6 +2291,6 @@
    "leader": "gmpm2"
   }
  ],
- "updated": "2026-12-02T00:47:18+00:00",
+ "updated": "2026-12-02T01:02:15+00:00",
  "start": 100.0
 }
