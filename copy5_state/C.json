@@ -33,19 +33,6 @@
    "opened": "2026-12-01T18:45:44+00:00",
    "mark": 0.455
   },
-  "94692396010161007834391192440913114664379407487003118995098899481712061216861": {
-   "cond": "0xf1eb66e4eca506e0b1b6da236e0ef0511c8a725ec2fc863033a0097dcf202f9a",
-   "idx": 0,
-   "outcome": "Louisville Cardinals",
-   "title": "Spread: Louisville Cardinals (-5.5)",
-   "slug": "cbb-tx-lou-2026-12-01-spread-home-5pt5",
-   "event_slug": "cbb-tx-lou-2026-12-01",
-   "shares": 3.2277227722772275,
-   "cost": 1.63,
-   "kfee": 0.06,
-   "opened": "2026-12-02T01:07:43+00:00",
-   "mark": 0.0005
-  },
   "70395348857488726807118808195136078061172106080939705698030968621663946155438": {
    "cond": "0x72148b5a444b9796e7fea8c5f72fb80fd74d3917afd7a68405fbc1f3ce76ec15",
    "idx": 1,
@@ -70,7 +57,7 @@
    "cost": 2.33,
    "kfee": 0.08,
    "opened": "2026-12-02T04:32:29+00:00",
-   "mark": 0.555
+   "mark": 0.565
   }
  },
  "leader_shares": {
@@ -2087,6 +2074,17 @@
    "event_slug": "cbb-wake-lsu-2026-12-01",
    "cost": 1.76,
    "pnl": -1.76,
+   "kfee": 0.06,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-02T06:32:13+00:00",
+   "title": "Spread: Louisville Cardinals (-5.5)",
+   "outcome": "Louisville Cardinals",
+   "event_slug": "cbb-tx-lou-2026-12-01",
+   "cost": 1.63,
+   "pnl": -1.63,
    "kfee": 0.06,
    "how": "lost",
    "exit_price": 0.0
@@ -9461,6 +9459,10 @@
   {
    "t": "2026-12-02T06:17:22+00:00",
    "equity": 58.7
+  },
+  {
+   "t": "2026-12-02T06:32:13+00:00",
+   "equity": 58.74
   }
  ],
  "kfees": 18.64,
