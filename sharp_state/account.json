@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 96.8421,
+ "cash": 99.8754,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -23,40 +23,6 @@
    "leader_shares": 658.343847,
    "edge": 0.021,
    "mark": 0.0005
-  },
-  "49996739288409367557849297804074604513053514586138828883813769327347334923268": {
-   "cond": "0x9548c68f54cf6da15f01d5fc67a5567ef5fce6e3846906265ee67b600f3079e3",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
-   "slug": "cbb-nal-depaul-2026-12-01-total-137pt5",
-   "event_slug": "cbb-nal-depaul-2026-12-01",
-   "shares": 2.4909090909090907,
-   "cost": 1.37,
-   "kfee": 0.05,
-   "opened": "2026-12-01T14:17:16+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 1074.0,
-   "edge": 0.021,
-   "mark": 0.0005
-  },
-  "110740132113693714967002077815264790112131799440124262617761940860664174267590": {
-   "cond": "0x3a543d5a5c9a4058206a39b74867ae705e580fa400adbaf6a306b76e901949c7",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "Clippers vs. Suns: O/U 222.5",
-   "slug": "nba-lac-phx-2026-12-01-total-222pt5",
-   "event_slug": "nba-lac-phx-2026-12-01",
-   "shares": 6.933333333333334,
-   "cost": 3.64,
-   "kfee": 0.13,
-   "opened": "2026-12-01T16:47:16+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 19963.44,
-   "edge": 0.0588,
-   "mark": 0.9995
   },
   "98232299183185237184407605892264387940882973943729207270621048407924386520619": {
    "cond": "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333",
@@ -107,7 +73,24 @@
    "leader_name": "ic4cream",
    "leader_shares": 3826.0,
    "edge": 0.0588,
-   "mark": 0.64
+   "mark": 0.63
+  },
+  "86642236756358621949431064932978505147701515972611976145968167443686722304059": {
+   "cond": "0xf176402076e1ca1f9b424bce6dc7251391c67a8ad42c5737f84286eb73a6dd53",
+   "idx": 1,
+   "outcome": "Hornets",
+   "title": "Spread: Celtics (-13.5)",
+   "slug": "nba-cha-bos-2026-12-02-spread-home-13pt5",
+   "event_slug": "nba-cha-bos-2026-12-02",
+   "shares": 6.902654867256636,
+   "cost": 3.9,
+   "kfee": 0.12,
+   "opened": "2026-12-02T04:47:13+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 914.267736,
+   "edge": 0.0588,
+   "mark": 0.555
   }
  },
  "leader_shares": {},
@@ -398,6 +381,28 @@
    "kfee": 0.13,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-02T04:47:13+00:00",
+   "title": "North Alabama Lions vs. DePaul Blue Demons: O/U 137.5",
+   "outcome": "Under",
+   "event_slug": "cbb-nal-depaul-2026-12-01",
+   "cost": 1.37,
+   "pnl": -1.37,
+   "kfee": 0.05,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-02T04:47:13+00:00",
+   "title": "Clippers vs. Suns: O/U 222.5",
+   "outcome": "Under",
+   "event_slug": "nba-lac-phx-2026-12-01",
+   "cost": 3.64,
+   "pnl": 3.29,
+   "kfee": 0.13,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -1577,6 +1582,20 @@
    "stake": 4.18,
    "price": 0.585,
    "leader_price": 0.563,
+   "leader": "ic4cream",
+   "edge": 0.059,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-02T04:47:13+00:00",
+   "kind": "buy",
+   "title": "Spread: Celtics (-13.5)",
+   "outcome": "Hornets",
+   "event_slug": "nba-cha-bos-2026-12-02",
+   "leader_usd": 483.75,
+   "stake": 3.9,
+   "price": 0.565,
+   "leader_price": 0.529,
    "leader": "ic4cream",
    "edge": 0.059,
    "agree": false
@@ -5118,10 +5137,14 @@
   {
    "t": "2026-12-02T04:32:21+00:00",
    "equity": 110.51
+  },
+  {
+   "t": "2026-12-02T04:47:13+00:00",
+   "equity": 110.38
   }
  ],
- "kfees": 3.79,
- "copied": 32,
+ "kfees": 3.91,
+ "copied": 33,
  "skipped": 61,
  "lead": {},
  "seen": {
@@ -5134,13 +5157,13 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796183501,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796180827
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796185949
  },
  "day": {
   "2026-11-29": 21.77,
   "2026-11-30": 20.79,
   "2026-12-01": 14.69,
-  "2026-12-02": 7.68
+  "2026-12-02": 11.58
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -5154,9 +5177,9 @@
    "cost": 21.3
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
-   "n": 19,
-   "net": -0.25,
-   "cost": 66.83
+   "n": 21,
+   "net": 1.49,
+   "cost": 71.84
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
    "n": 2,
@@ -5218,6 +5241,12 @@
    1796178736,
    "0x9ab322530dcf3dc32791b1512d3f35cf6360042195cb0b75b716bff00c8f2d39",
    0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796186833,
+   "0xf176402076e1ca1f9b424bce6dc7251391c67a8ad42c5737f84286eb73a6dd53",
+   1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
@@ -6640,6 +6669,9 @@
    ],
    "0x240d18beb0fa42a9242d55b2f1bc4bf7bc45a25f46ea5c6d7f926ae305952b9c": [
     0
+   ],
+   "0xf176402076e1ca1f9b424bce6dc7251391c67a8ad42c5737f84286eb73a6dd53": [
+    1
    ]
   }
  }

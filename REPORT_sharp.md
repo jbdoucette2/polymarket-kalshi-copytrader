@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-02T04:32:21+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-02T04:47:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$110.51** (+10.51; after Kalshi fees +6.72) · 16-10 · sold early 0 · 6 open ($13.96) · max drawdown 11.2%
+**$110.38** (+10.38; after Kalshi fees +6.47) · 17-11 · sold early 0 · 5 open ($12.85) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -16,16 +16,16 @@ Updated 2026-12-02T04:32:21+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 | 0c |
-| North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 | 0c |
-| Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 | 100c |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 26c |
 | Spread: Louisville Cardinals (-5.5) | Louisville Cardinals | ic4cream | $1.25 | 0c |
-| Spread: Trail Blazers (-2.5) | Trail Blazers | ic4cream | $4.18 | 64c |
+| Spread: Trail Blazers (-2.5) | Trail Blazers | ic4cream | $4.18 | 63c |
+| Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 | 56c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-02 04:47 | buy | Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 at 56c |
 | 12-02 02:32 | buy | Spread: Trail Blazers (-2.5) | Trail Blazers | ic4cream | $4.18 at 58c |
 | 12-02 01:47 | skip | Timberwolves vs. Trail Blazers: O/U 216.5 | Over | ic4cream | small bet for this wallet |
 | 12-02 01:17 | buy | Spread: Louisville Cardinals (-5.5) | Louisville Cardinals | ic4cream | $1.25 at 50c |
@@ -65,7 +65,6 @@ Updated 2026-12-02T04:32:21+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-29 17:32 | skip | Celtics vs. Spurs: O/U 215.5 | Under | ic4cream | small bet for this wallet |
 | 11-29 14:32 | buy | Spread: Nuggets (-3.5) | Raptors | ic4cream | $3.57 at 52c |
 | 11-29 13:17 | buy | Spread: Timberwolves (-7.5) | Timberwolves | ic4cream | $3.91 at 56c |
-| 11-29 05:17 | buy | Giants vs. Colts | Colts | CUTJALENHURTS | $2.38 at 32c |
 
 ## Walk-forward test (2026-11-24)
 
