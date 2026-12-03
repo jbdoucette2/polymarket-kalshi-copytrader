@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:32:21+00:00",
+ "updated": "2026-12-03T18:47:19+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -14,14 +14,14 @@
    "pnl": -6.38,
    "pnl_after_kalshi_fees": -13.26,
    "return_pct": -6.4,
-   "realized": -3.88,
+   "realized": -6.37,
    "kalshi_fees": 6.88,
-   "settled": 42,
+   "settled": 43,
    "won": 21,
-   "lost": 21,
+   "lost": 22,
    "sold_early": 1,
-   "open": 1,
-   "at_risk": 2.49,
+   "open": 0,
+   "at_risk": 0,
    "copied": 50,
    "skipped": 40,
    "max_drawdown_pct": 36.3,
@@ -883,23 +883,23 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-03T18:32:18+00:00",
+     "t": "2026-12-03T18:47:17+00:00",
      "equity": 93.62
     }
    ],
-   "positions": [
+   "positions": [],
+   "closed": [
     {
+     "ts": "2026-12-03T18:47:17+00:00",
      "title": "Will Gukesh Dommaraju win on 2026-12-03 at FIDE World Chess Championship 2026?",
      "outcome": "Yes",
      "event_slug": "chess-gdomma-jsinda-2026-12-03-r8",
      "cost": 2.49,
-     "shares": 14.23,
-     "avg": 0.175,
-     "mark": 0.0005,
-     "opened": "2026-12-03T11:14:44+00:00"
-    }
-   ],
-   "closed": [
+     "pnl": -2.49,
+     "kfee": 0.15,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-12-03T17:02:14+00:00",
      "title": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
@@ -3299,7 +3299,7 @@
      "equity": 78.05
     },
     {
-     "t": "2026-12-03T18:32:18+00:00",
+     "t": "2026-12-03T18:47:17+00:00",
      "equity": 78.05
     }
    ],
@@ -5617,7 +5617,7 @@
      "equity": 66.72
     },
     {
-     "t": "2026-12-03T18:32:18+00:00",
+     "t": "2026-12-03T18:47:17+00:00",
      "equity": 66.91
     }
    ],
@@ -7749,7 +7749,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-03T18:32:18+00:00",
+     "t": "2026-12-03T18:47:17+00:00",
      "equity": 195.51
     }
    ],
@@ -8668,20 +8668,20 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 97.25,
-   "cash": 47.56,
-   "pnl": -2.75,
-   "pnl_after_kalshi_fees": -19.46,
-   "return_pct": -2.8,
-   "realized": 19.48,
-   "kalshi_fees": 16.71,
-   "settled": 49,
+   "equity": 91.3,
+   "cash": 40.39,
+   "pnl": -8.7,
+   "pnl_after_kalshi_fees": -25.57,
+   "return_pct": -8.7,
+   "realized": 17.49,
+   "kalshi_fees": 16.87,
+   "settled": 50,
    "won": 35,
-   "lost": 14,
+   "lost": 15,
    "sold_early": 26,
    "open": 21,
-   "at_risk": 71.91,
-   "copied": 95,
+   "at_risk": 77.09,
+   "copied": 96,
    "skipped": 206,
    "max_drawdown_pct": 39.7,
    "focus": "NBA (in-game)",
@@ -9240,6 +9240,10 @@
     {
      "t": "2026-12-03T18:32:18+00:00",
      "equity": 97.25
+    },
+    {
+     "t": "2026-12-03T18:47:17+00:00",
+     "equity": 91.3
     }
    ],
    "positions": [
@@ -9282,16 +9286,6 @@
      "avg": 0.255,
      "mark": 0.0005,
      "opened": "2026-12-03T13:51:12+00:00"
-    },
-    {
-     "title": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Europe Cup #13 Group B",
-     "outcome": "MOUZ NXT",
-     "event_slug": "cs2-priv-mouzn-2026-12-03",
-     "cost": 1.99,
-     "shares": 4.91,
-     "avg": 0.405,
-     "mark": 0.0005,
-     "opened": "2026-12-03T14:23:06+00:00"
     },
     {
      "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
@@ -9450,11 +9444,32 @@
      "cost": 7.96,
      "shares": 24.12,
      "avg": 0.33,
-     "mark": 0.35,
+     "mark": 0.095,
      "opened": "2026-12-03T18:25:37+00:00"
+    },
+    {
+     "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 1 Winner",
+     "outcome": "Bar\u00e7a eSports",
+     "event_slug": "val-ucam-bar-2026-12-03",
+     "cost": 7.17,
+     "shares": 10.24,
+     "avg": 0.7,
+     "mark": 0.72,
+     "opened": "2026-12-03T18:41:10+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-12-03T18:47:17+00:00",
+     "title": "Counter-Strike: PRIVATE vs MOUZ NXT (BO3) - ESL Challenger League Europe Cup #13 Group B",
+     "outcome": "MOUZ NXT",
+     "event_slug": "cs2-priv-mouzn-2026-12-03",
+     "cost": 1.99,
+     "pnl": -1.99,
+     "kfee": 0.09,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-12-03T18:32:18+00:00",
      "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 1 Winner",
@@ -10103,20 +10118,21 @@
      "kfee": 0.05,
      "how": "won",
      "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-26T03:17:13+00:00",
-     "title": "Suns vs. Rockets: 2Q O/U 56.5",
-     "outcome": "Over",
-     "event_slug": "nba-phx-hou-2026-11-25",
-     "cost": 6.38,
-     "pnl": 1.08,
-     "kfee": 0.07,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-03T18:47:17+00:00",
+     "kind": "buy",
+     "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 1 Winner",
+     "outcome": "Bar\u00e7a eSports",
+     "event_slug": "val-ucam-bar-2026-12-03",
+     "leader_usd": 44.0,
+     "stake": 7.17,
+     "price": 0.7,
+     "leader_price": 0.848,
+     "mult": 2.0
+    },
     {
      "ts": "2026-12-03T18:32:18+00:00",
      "kind": "skip",
@@ -10809,18 +10825,6 @@
      "price": 0.45,
      "leader_price": 0.525,
      "mult": 0.8
-    },
-    {
-     "ts": "2026-12-03T15:17:14+00:00",
-     "kind": "sell",
-     "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-     "outcome": "Mandatory",
-     "event_slug": "val-sge-mdr-2026-12-03",
-     "leader_usd": 48.98,
-     "fraction": 1.0,
-     "price": 0.475,
-     "leader_price": 0.48,
-     "pnl": -0.31
     }
    ]
   }
