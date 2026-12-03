@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 48.2596,
+ "cash": 26.7548,
  "since": 1795198438,
- "last_ts": 1796310020,
+ "last_ts": 1796310896,
  "positions": {
   "76163238173223242960690447555358172206064858770137646543785338083502014613430": {
    "cond": "0x9b03c542ca60d7c7fbc5af503fd1989f54c49fcc29b2972c581142080c2bc64c",
@@ -161,7 +161,7 @@
    "cost": 3.39,
    "kfee": 0.09,
    "opened": "2026-12-03T14:09:30+00:00",
-   "mark": 0.23
+   "mark": 0.0005
   },
   "78809277120484300161516126035420724467485626328750651265515318435484248737974": {
    "cond": "0x85af9e511cceff5bb621cfee377c377a9a907b77244a3850f6fdaf2787e8f6d2",
@@ -174,7 +174,7 @@
    "cost": 1.99,
    "kfee": 0.09,
    "opened": "2026-12-03T14:23:06+00:00",
-   "mark": 0.065
+   "mark": 0.0105
   },
   "48988496478747728739080681988123339617067138467443461744465257862233948453729": {
    "cond": "0x0b8a6ce5965b34f8627d45f9c277eaee70c763a0a3b3c7259c2bd49beb5039ef",
@@ -187,7 +187,7 @@
    "cost": 4.0,
    "kfee": 0.1,
    "opened": "2026-12-03T14:27:11+00:00",
-   "mark": 0.77
+   "mark": 0.9995
   },
   "47351985325027063105655161103769075811731557596011891414753761198826018514647": {
    "cond": "0xcb688d987a87fb3e7d8f189e962267c925ade8f36ea2e9c813bffca8e6aeba62",
@@ -252,7 +252,7 @@
    "cost": 4.5,
    "kfee": 0.25,
    "opened": "2026-12-03T14:37:33+00:00",
-   "mark": 0.265
+   "mark": 0.16
   },
   "9119165757188460687538916084345080919053234327257975537068146904832339773013": {
    "cond": "0x300fec664ccd6ba5199ca08971628aae5b0dc7ce00fc83a85e441226352d9808",
@@ -265,7 +265,7 @@
    "cost": 4.55,
    "kfee": 0.08,
    "opened": "2026-12-03T14:38:03+00:00",
-   "mark": 0.91
+   "mark": 0.905
   },
   "58096995711331878212680164400750330899265204505224803395121478357018489355809": {
    "cond": "0xc01dd479a7c542b924c11f1374d1ba2ab26b8ed987cb14a74564b7b1c53da1df",
@@ -287,11 +287,63 @@
    "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
    "slug": "cs2-innerc-lavked-2026-12-03",
    "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "shares": 5.971631205673759,
-   "cost": 4.21,
-   "kfee": 0.09,
+   "shares": 8.265748852732582,
+   "cost": 6.16,
+   "kfee": 0.12,
    "opened": "2026-12-03T14:39:38+00:00",
-   "mark": 0.735
+   "mark": 0.84
+  },
+  "31645679755188915241235236602163146188786263549847713270862835993570119486571": {
+   "cond": "0xa25081b3e838af7f797ed8ac906e0a0b9fcceabf9884c6d344fc206d82fb2bc0",
+   "idx": 0,
+   "outcome": "Eintracht Frankfurt",
+   "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 1 Winner",
+   "slug": "val-sge-mdr-2026-12-03-game1",
+   "event_slug": "val-sge-mdr-2026-12-03",
+   "shares": 12.351851851851851,
+   "cost": 6.67,
+   "kfee": 0.22,
+   "opened": "2026-12-03T15:13:20+00:00",
+   "mark": 0.525
+  },
+  "41383189426946603278599661853302832783676091426211309758161109905550635421287": {
+   "cond": "0x7291f4fbf97823ea7a5270ff13af62c76bc6ae19d08411c01bc339486bab5dd4",
+   "idx": 0,
+   "outcome": "Eintracht Frankfurt",
+   "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "slug": "val-sge-mdr-2026-12-03",
+   "event_slug": "val-sge-mdr-2026-12-03",
+   "shares": 14.838095238095237,
+   "cost": 7.79,
+   "kfee": 0.26,
+   "opened": "2026-12-03T15:14:02+00:00",
+   "mark": 0.515
+  },
+  "38551708073250530663474025110200306133020294012907428987535668104170932786467": {
+   "cond": "0x4d540dc993405637f750477b70d04f61ea58c35fb5abdd8bbc6cdeab912c957f",
+   "idx": 1,
+   "outcome": "WRAITH PCIFIC",
+   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 2 Winner",
+   "slug": "cs2-js1-wraith-2026-12-03-game2",
+   "event_slug": "cs2-js1-wraith-2026-12-03",
+   "shares": 6.866666666666666,
+   "cost": 3.09,
+   "kfee": 0.12,
+   "opened": "2026-12-03T15:14:38+00:00",
+   "mark": 0.455
+  },
+  "61605548013424040873759481630012283349600595494913353100878573944268940952968": {
+   "cond": "0xb1a7e59e772bc1384b05421eda38bafe42bfef0e091fb857199048154e2af4f2",
+   "idx": 1,
+   "outcome": "WRAITH PCIFIC",
+   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC (BO3) - ESL Challenger League Europe Cup #13 Group A",
+   "slug": "cs2-js1-wraith-2026-12-03",
+   "event_slug": "cs2-js1-wraith-2026-12-03",
+   "shares": 6.259259259259259,
+   "cost": 1.69,
+   "kfee": 0.09,
+   "opened": "2026-12-03T15:14:56+00:00",
+   "mark": 0.255
   }
  },
  "leader_shares": {
@@ -484,7 +536,7 @@
   "58096995711331878212680164400750330899265204505224803395121478357018489355809": 64.125001,
   "69306704825048824495885559269351979183047088404202024778129709470479860546766": 91.022545,
   "21771463475907570167579787501113797246157006020311189189536494896612025275838": 45.543479000000005,
-  "99585342743449580467270310484184367133033757894696117219333217311706926154209": 55.0,
+  "99585342743449580467270310484184367133033757894696117219333217311706926154209": 65.0,
   "78809277120484300161516126035420724467485626328750651265515318435484248737974": 20.0,
   "48988496478747728739080681988123339617067138467443461744465257862233948453729": 30.0,
   "47351985325027063105655161103769075811731557596011891414753761198826018514647": 91.22878800000001,
@@ -496,7 +548,13 @@
   "9119165757188460687538916084345080919053234327257975537068146904832339773013": 25.0,
   "53392076643769094848126540281547337689239114718120664478151666446341432811300": 25.0,
   "82701992606819796860743928245735355003704974693575650429636214866096355771542": 25.0,
-  "32331929045464324733118512304788875436231001090598920131541421450577135110642": 25.25
+  "32331929045464324733118512304788875436231001090598920131541421450577135110642": 25.25,
+  "31044601288633609279476820673327902502816303733778899526597320020420465184182": 0.0008169999999978472,
+  "31645679755188915241235236602163146188786263549847713270862835993570119486571": 53.545741,
+  "107036540298320575266540767617733387256227013950871336347461590910448322170877": 25.0,
+  "41383189426946603278599661853302832783676091426211309758161109905550635421287": 98.0,
+  "38551708073250530663474025110200306133020294012907428987535668104170932786467": 25.223397,
+  "61605548013424040873759481630012283349600595494913353100878573944268940952968": 25.0
  },
  "median_usd": 16.659998000486375,
  "closed": [
@@ -950,6 +1008,17 @@
    "kfee": 0.09,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T15:17:14+00:00",
+   "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "Mandatory",
+   "event_slug": "val-sge-mdr-2026-12-03",
+   "cost": 7.79,
+   "pnl": -0.31,
+   "kfee": 0.56,
+   "how": "sold with leader",
+   "exit_price": 0.475
   }
  ],
  "log": [
@@ -3902,6 +3971,101 @@
    "reason": "below $1 minimum",
    "price": 0.795,
    "leader_price": 0.79
+  },
+  {
+   "ts": "2026-12-03T15:17:14+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
+   "outcome": "Inner Circle Academy",
+   "event_slug": "cs2-innerc-lavked-2026-12-03",
+   "leader_usd": 8.35,
+   "stake": 1.95,
+   "price": 0.85,
+   "leader_price": 0.835,
+   "mult": 0.5
+  },
+  {
+   "ts": "2026-12-03T15:17:14+00:00",
+   "kind": "buy",
+   "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "Mandatory",
+   "event_slug": "val-sge-mdr-2026-12-03",
+   "leader_usd": 50.0,
+   "stake": 7.79,
+   "price": 0.495,
+   "leader_price": 0.49,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T15:17:14+00:00",
+   "kind": "buy",
+   "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 1 Winner",
+   "outcome": "Eintracht Frankfurt",
+   "event_slug": "val-sge-mdr-2026-12-03",
+   "leader_usd": 28.5,
+   "stake": 6.67,
+   "price": 0.54,
+   "leader_price": 0.532,
+   "mult": 1.71
+  },
+  {
+   "ts": "2026-12-03T15:17:14+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 2 Winner",
+   "outcome": "Johnny Speeds",
+   "event_slug": "cs2-js1-wraith-2026-12-03",
+   "leader_usd": 10.0,
+   "reason": "price ran away (0.40 -> 0.56)",
+   "price": 0.56,
+   "leader_price": 0.4
+  },
+  {
+   "ts": "2026-12-03T15:17:14+00:00",
+   "kind": "buy",
+   "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "Eintracht Frankfurt",
+   "event_slug": "val-sge-mdr-2026-12-03",
+   "leader_usd": 50.96,
+   "stake": 7.79,
+   "price": 0.525,
+   "leader_price": 0.52,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T15:17:14+00:00",
+   "kind": "sell",
+   "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "Mandatory",
+   "event_slug": "val-sge-mdr-2026-12-03",
+   "leader_usd": 48.98,
+   "fraction": 1.0,
+   "price": 0.475,
+   "leader_price": 0.48,
+   "pnl": -0.31
+  },
+  {
+   "ts": "2026-12-03T15:17:14+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 2 Winner",
+   "outcome": "WRAITH PCIFIC",
+   "event_slug": "cs2-js1-wraith-2026-12-03",
+   "leader_usd": 13.25,
+   "stake": 3.09,
+   "price": 0.45,
+   "leader_price": 0.525,
+   "mult": 0.8
+  },
+  {
+   "ts": "2026-12-03T15:17:14+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC (BO3) - ESL Challenger League Europe Cup #13 Group A",
+   "outcome": "WRAITH PCIFIC",
+   "event_slug": "cs2-js1-wraith-2026-12-03",
+   "leader_usd": 7.25,
+   "stake": 1.69,
+   "price": 0.27,
+   "leader_price": 0.29,
+   "mult": 0.44
   }
  ],
  "history": [
@@ -7996,10 +8160,14 @@
   {
    "t": "2026-12-03T15:02:14+00:00",
    "equity": 107.23
+  },
+  {
+   "t": "2026-12-03T15:17:14+00:00",
+   "equity": 105.06
   }
  ],
- "kfees": 6.54,
- "copied": 66,
- "skipped": 190,
+ "kfees": 7.82,
+ "copied": 72,
+ "skipped": 191,
  "median_ts": 1796246234
 }
