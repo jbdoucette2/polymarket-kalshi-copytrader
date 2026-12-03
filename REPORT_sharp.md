@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-03T23:17:20+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-03T23:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
 **$106.49** (+6.49; after Kalshi fees +2.08) · 19-15 · sold early 0 · 4 open ($12.80) · max drawdown 11.2%
 
