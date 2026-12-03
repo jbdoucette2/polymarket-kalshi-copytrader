@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:47:13+00:00",
+ "updated": "2026-12-03T18:02:19+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -883,7 +883,7 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-03T17:47:11+00:00",
+     "t": "2026-12-03T18:02:15+00:00",
      "equity": 93.62
     }
    ],
@@ -3299,7 +3299,7 @@
      "equity": 78.05
     },
     {
-     "t": "2026-12-03T17:47:11+00:00",
+     "t": "2026-12-03T18:02:15+00:00",
      "equity": 78.05
     }
    ],
@@ -5617,7 +5617,7 @@
      "equity": 66.72
     },
     {
-     "t": "2026-12-03T17:47:11+00:00",
+     "t": "2026-12-03T18:02:15+00:00",
      "equity": 66.91
     }
    ],
@@ -7749,7 +7749,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-03T17:47:11+00:00",
+     "t": "2026-12-03T18:02:15+00:00",
      "equity": 195.51
     }
    ],
@@ -8668,21 +8668,21 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 80.28,
-   "cash": 0.92,
-   "pnl": -19.72,
-   "pnl_after_kalshi_fees": -33.31,
-   "return_pct": -19.7,
-   "realized": 23.47,
-   "kalshi_fees": 13.59,
-   "settled": 40,
-   "won": 31,
+   "equity": 93.37,
+   "cash": 16.23,
+   "pnl": -6.63,
+   "pnl_after_kalshi_fees": -21.83,
+   "return_pct": -6.6,
+   "realized": 31.62,
+   "kalshi_fees": 15.2,
+   "settled": 41,
+   "won": 32,
    "lost": 9,
-   "sold_early": 18,
+   "sold_early": 21,
    "open": 31,
-   "at_risk": 122.56,
-   "copied": 90,
-   "skipped": 201,
+   "at_risk": 115.39,
+   "copied": 93,
+   "skipped": 203,
    "max_drawdown_pct": 39.7,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -9228,6 +9228,10 @@
     {
      "t": "2026-12-03T17:47:11+00:00",
      "equity": 80.28
+    },
+    {
+     "t": "2026-12-03T18:02:15+00:00",
+     "equity": 93.37
     }
    ],
    "positions": [
@@ -9280,16 +9284,6 @@
      "avg": 0.255,
      "mark": 0.0005,
      "opened": "2026-12-03T13:51:12+00:00"
-    },
-    {
-     "title": "Counter-Strike: PRIVATE vs MOUZ NXT - Map 1 Winner",
-     "outcome": "PRIVATE",
-     "event_slug": "cs2-priv-mouzn-2026-12-03",
-     "cost": 6.5,
-     "shares": 15.12,
-     "avg": 0.43,
-     "mark": 0.9995,
-     "opened": "2026-12-03T14:05:51+00:00"
     },
     {
      "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 1 Winner",
@@ -9492,23 +9486,13 @@
      "opened": "2026-12-03T15:32:42+00:00"
     },
     {
-     "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-     "outcome": "Eintracht Frankfurt",
-     "event_slug": "val-sge-mdr-2026-12-03",
-     "cost": 8.37,
-     "shares": 21.19,
-     "avg": 0.395,
-     "mark": 0.165,
-     "opened": "2026-12-03T17:13:32+00:00"
-    },
-    {
      "title": "Valorant: NAVI Junior vs F9 EICAR - Map 2 Winner",
      "outcome": "NAVI Junior",
      "event_slug": "val-navij-f9-2026-12-03",
      "cost": 5.29,
      "shares": 7.0,
      "avg": 0.755,
-     "mark": 0.54,
+     "mark": 0.915,
      "opened": "2026-12-03T17:18:11+00:00"
     },
     {
@@ -9518,17 +9502,17 @@
      "cost": 1.44,
      "shares": 3.89,
      "avg": 0.37,
-     "mark": 0.2,
+     "mark": 0.0265,
      "opened": "2026-12-03T17:18:56+00:00"
     },
     {
      "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
      "outcome": "NAVI Junior",
      "event_slug": "val-navij-f9-2026-12-03",
-     "cost": 7.41,
-     "shares": 15.6,
+     "cost": 1.75,
+     "shares": 3.68,
      "avg": 0.475,
-     "mark": 0.375,
+     "mark": 0.625,
      "opened": "2026-12-03T17:40:20+00:00"
     },
     {
@@ -9538,11 +9522,75 @@
      "cost": 7.41,
      "shares": 10.51,
      "avg": 0.705,
-     "mark": 0.69,
+     "mark": 0.95,
      "opened": "2026-12-03T17:42:35+00:00"
+    },
+    {
+     "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+     "outcome": "Mandatory",
+     "event_slug": "val-sge-mdr-2026-12-03",
+     "cost": 7.38,
+     "shares": 10.85,
+     "avg": 0.68,
+     "mark": 0.69,
+     "opened": "2026-12-03T18:01:37+00:00"
+    },
+    {
+     "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 2 Winner",
+     "outcome": "Mandatory",
+     "event_slug": "val-sge-mdr-2026-12-03",
+     "cost": 5.98,
+     "shares": 16.16,
+     "avg": 0.37,
+     "mark": 0.48,
+     "opened": "2026-12-03T18:01:40+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "title": "Counter-Strike: PRIVATE vs MOUZ NXT - Map 1 Winner",
+     "outcome": "PRIVATE",
+     "event_slug": "cs2-priv-mouzn-2026-12-03",
+     "cost": 6.5,
+     "pnl": 8.62,
+     "kfee": 0.26,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+     "outcome": "Eintracht Frankfurt",
+     "event_slug": "val-sge-mdr-2026-12-03",
+     "cost": 8.37,
+     "pnl": -1.59,
+     "kfee": 0.69,
+     "how": "sold with leader",
+     "exit_price": 0.32
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+     "outcome": "F9 EICAR",
+     "event_slug": "val-navij-f9-2026-12-03",
+     "cost": 7.5,
+     "pnl": -0.37,
+     "kfee": 0.63,
+     "how": "sold with leader",
+     "exit_price": 0.38
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+     "outcome": "NAVI Junior",
+     "event_slug": "val-navij-f9-2026-12-03",
+     "cost": 5.66,
+     "pnl": 1.49,
+     "kfee": 0.42,
+     "how": "sold with leader",
+     "exit_price": 0.6
+    },
     {
      "ts": "2026-12-03T17:47:11+00:00",
      "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
@@ -10158,31 +10206,103 @@
      "kfee": 0.39,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-11-21T06:20:50+00:00",
-     "title": "Collin Gillespie: Rebounds O/U 3.5",
-     "outcome": "Yes",
-     "event_slug": "nba-phx-uta-2026-11-20",
-     "cost": 2.96,
-     "pnl": 2.57,
-     "kfee": 0.1,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-11-21T04:20:30+00:00",
-     "title": "Javonte Green: Points O/U 9.5",
-     "outcome": "Yes",
-     "event_slug": "nba-tor-det-2026-11-20",
-     "cost": 4.27,
-     "pnl": 3.64,
-     "kfee": 0.14,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "kind": "buy",
+     "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 2 Winner",
+     "outcome": "Mandatory",
+     "event_slug": "val-sge-mdr-2026-12-03",
+     "leader_usd": 27.0,
+     "stake": 5.98,
+     "price": 0.37,
+     "leader_price": 0.49,
+     "mult": 1.62
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "kind": "buy",
+     "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+     "outcome": "Mandatory",
+     "event_slug": "val-sge-mdr-2026-12-03",
+     "leader_usd": 70.0,
+     "stake": 7.38,
+     "price": 0.68,
+     "leader_price": 0.699,
+     "mult": 2.0
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "kind": "sell",
+     "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+     "outcome": "Eintracht Frankfurt",
+     "event_slug": "val-sge-mdr-2026-12-03",
+     "leader_usd": 37.34,
+     "fraction": 1.0,
+     "price": 0.32,
+     "leader_price": 0.32,
+     "pnl": -1.59
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "kind": "skip",
+     "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+     "outcome": "NAVI Junior",
+     "event_slug": "val-navij-f9-2026-12-03",
+     "leader_usd": 50.49,
+     "reason": "price ran away (0.50 -> 0.61)",
+     "price": 0.61,
+     "leader_price": 0.497
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "kind": "sell",
+     "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+     "outcome": "F9 EICAR",
+     "event_slug": "val-navij-f9-2026-12-03",
+     "leader_usd": 50.96,
+     "fraction": 1.0,
+     "price": 0.38,
+     "leader_price": 0.5,
+     "pnl": -0.37
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "kind": "buy",
+     "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+     "outcome": "F9 EICAR",
+     "event_slug": "val-navij-f9-2026-12-03",
+     "leader_usd": 53.0,
+     "stake": 7.5,
+     "price": 0.4,
+     "leader_price": 0.52,
+     "mult": 2.0
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "kind": "sell",
+     "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+     "outcome": "NAVI Junior",
+     "event_slug": "val-navij-f9-2026-12-03",
+     "leader_usd": 51.24,
+     "fraction": 0.76,
+     "price": 0.6,
+     "leader_price": 0.48,
+     "pnl": 1.49
+    },
+    {
+     "ts": "2026-12-03T18:02:15+00:00",
+     "kind": "skip",
+     "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 2 Winner",
+     "outcome": "Eintracht Frankfurt",
+     "event_slug": "val-sge-mdr-2026-12-03",
+     "leader_usd": 12.0,
+     "reason": "price ran away (0.23 -> 0.64)",
+     "price": 0.64,
+     "leader_price": 0.227
+    },
     {
      "ts": "2026-12-03T17:47:11+00:00",
      "kind": "buy",
@@ -10791,99 +10911,6 @@
      "reason": "too late: outcome already decided",
      "price": 0.001,
      "leader_price": 0.19
-    },
-    {
-     "ts": "2026-12-03T15:02:14+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC (BO3) - ESL Challenger League Europe Cup #13 Group A",
-     "outcome": "Johnny Speeds",
-     "event_slug": "cs2-js1-wraith-2026-12-03",
-     "leader_usd": 14.0,
-     "reason": "price ran away (0.56 -> 0.67)",
-     "price": 0.665,
-     "leader_price": 0.56
-    },
-    {
-     "ts": "2026-12-03T14:47:15+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Infinite vs VELQOR (BO3) - ESL Challenger League Europe Cup #13 Group C",
-     "outcome": "VELQOR",
-     "event_slug": "cs2-inf6-vlq-2026-12-03",
-     "leader_usd": 2.75,
-     "reason": "below $1 minimum",
-     "price": 0.13,
-     "leader_price": 0.11
-    },
-    {
-     "ts": "2026-12-03T14:47:15+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
-     "outcome": "Inner Circle Academy",
-     "event_slug": "cs2-innerc-lavked-2026-12-03",
-     "leader_usd": 19.0,
-     "stake": 4.21,
-     "price": 0.705,
-     "leader_price": 0.76,
-     "mult": 1.14
-    },
-    {
-     "ts": "2026-12-03T14:47:15+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Infinite vs VELQOR - Map 1 Winner",
-     "outcome": "VELQOR",
-     "event_slug": "cs2-inf6-vlq-2026-12-03",
-     "leader_usd": 12.75,
-     "stake": 2.83,
-     "price": 0.105,
-     "leader_price": 0.236,
-     "mult": 0.77
-    },
-    {
-     "ts": "2026-12-03T14:47:15+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
-     "outcome": "33",
-     "event_slug": "cs2-331-g2a-2026-12-03",
-     "leader_usd": 20.5,
-     "stake": 4.55,
-     "price": 0.765,
-     "leader_price": 0.82,
-     "mult": 1.23
-    },
-    {
-     "ts": "2026-12-03T14:47:15+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
-     "outcome": "Lavked",
-     "event_slug": "cs2-innerc-lavked-2026-12-03",
-     "leader_usd": 8.0,
-     "stake": 1.77,
-     "price": 0.315,
-     "leader_price": 0.32,
-     "mult": 0.48
-    },
-    {
-     "ts": "2026-12-03T14:47:15+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Donstu Esports vs Ryvex (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
-     "outcome": "Donstu Esports",
-     "event_slug": "cs2-don-ryvex-2026-12-03",
-     "leader_usd": 20.5,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.81
-    },
-    {
-     "ts": "2026-12-03T14:47:15+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: 33 vs G2 Ares - Map 1 Winner",
-     "outcome": "G2 Ares",
-     "event_slug": "cs2-331-g2a-2026-12-03",
-     "leader_usd": 12.75,
-     "stake": 2.83,
-     "price": 0.305,
-     "leader_price": 0.278,
-     "mult": 0.77
     }
    ]
   }
