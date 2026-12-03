@@ -3,7 +3,7 @@
  "name": "ic4cream",
  "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
  "start": 100.0,
- "cash": 44.9046,
+ "cash": 50.5745,
  "since": 1795198438,
  "last_ts": 1796272218,
  "positions": {
@@ -46,32 +46,6 @@
    "opened": "2026-12-02T19:44:43+00:00",
    "mark": 0.255
   },
-  "31476716602952991746316868259185245470359462587317143587330928512834773873172": {
-   "cond": "0x9187e5cd576cebdbb8e840ba8607db0f82c3b6e1e3f3d75dac021fd143fc0e60",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "Timberwolves vs. Clippers: O/U 214.5",
-   "slug": "nba-min-lac-2026-12-02-total-214pt5",
-   "event_slug": "nba-min-lac-2026-12-02",
-   "shares": 6.301075268817204,
-   "cost": 2.93,
-   "kfee": 0.11,
-   "opened": "2026-12-02T20:59:17+00:00",
-   "mark": 0.0005
-  },
-  "1570741427765076353606669163103584173908736059364926515542623493400135018818": {
-   "cond": "0x6cb4733188263169ccf324c7c80ed8418a3ae1bafbf6f14c38c3a8f706dba21d",
-   "idx": 0,
-   "outcome": "Over",
-   "title": "Timberwolves vs. Clippers: O/U 216.5",
-   "slug": "nba-min-lac-2026-12-02-total-216pt5",
-   "event_slug": "nba-min-lac-2026-12-02",
-   "shares": 5.669902912621359,
-   "cost": 2.92,
-   "kfee": 0.1,
-   "opened": "2026-12-02T23:36:59+00:00",
-   "mark": 0.9995
-  },
   "35381089047515698860905025049277855376487760029167851765896731081511981045606": {
    "cond": "0xab9fb8ff43e9399e36e3f3b34b00a07db08c2f1954f49861079e0d27738e7d69",
    "idx": 0,
@@ -96,7 +70,7 @@
    "cost": 2.66,
    "kfee": 0.09,
    "opened": "2026-12-03T04:27:50+00:00",
-   "mark": 0.53
+   "mark": 0.545
   }
  },
  "leader_shares": {
@@ -2260,6 +2234,28 @@
    "kfee": 0.07,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T06:02:15+00:00",
+   "title": "Timberwolves vs. Clippers: O/U 214.5",
+   "outcome": "Under",
+   "event_slug": "nba-min-lac-2026-12-02",
+   "cost": 2.93,
+   "pnl": -2.93,
+   "kfee": 0.11,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T06:02:15+00:00",
+   "title": "Timberwolves vs. Clippers: O/U 216.5",
+   "outcome": "Over",
+   "event_slug": "nba-min-lac-2026-12-02",
+   "cost": 2.92,
+   "pnl": 2.75,
+   "kfee": 0.1,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -10284,6 +10280,10 @@
   {
    "t": "2026-12-03T05:47:13+00:00",
    "equity": 66.73
+  },
+  {
+   "t": "2026-12-03T06:02:15+00:00",
+   "equity": 66.8
   }
  ],
  "kfees": 19.98,
