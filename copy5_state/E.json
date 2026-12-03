@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 21.1479,
+ "cash": 20.7842,
  "since": 1795198438,
- "last_ts": 1796315231,
+ "last_ts": 1796316267,
  "positions": {
   "76163238173223242960690447555358172206064858770137646543785338083502014613430": {
    "cond": "0x9b03c542ca60d7c7fbc5af503fd1989f54c49fcc29b2972c581142080c2bc64c",
@@ -278,7 +278,7 @@
    "cost": 6.67,
    "kfee": 0.22,
    "opened": "2026-12-03T15:13:20+00:00",
-   "mark": 0.75
+   "mark": 0.325
   },
   "38551708073250530663474025110200306133020294012907428987535668104170932786467": {
    "cond": "0x4d540dc993405637f750477b70d04f61ea58c35fb5abdd8bbc6cdeab912c957f",
@@ -395,7 +395,7 @@
    "cost": 7.91,
    "kfee": 0.36,
    "opened": "2026-12-03T16:27:11+00:00",
-   "mark": 0.35
+   "mark": 0.56
   }
  },
  "leader_shares": {
@@ -614,7 +614,8 @@
   "15084267237989248292636421407696408962776851902139409811761355918392458218679": 1.3157899999999998,
   "87402474127675037281701987362732312880988787186664578081593093714198309417692": 25.0,
   "71223822217035512528875127348812277144382240015021184110248371416886701129186": 56.976745,
-  "17788933811995737516361250247813740525317262169177128424582086928500185838338": 0.0049999999999954525
+  "17788933811995737516361250247813740525317262169177128424582086928500185838338": 36.258913999999976,
+  "91581963567656034103175622386704729515521129535676165176161198487471494038741": 0.0
  },
  "median_usd": 16.659998000486375,
  "closed": [
@@ -1123,6 +1124,17 @@
    "kfee": 0.5,
    "how": "sold with leader",
    "exit_price": 0.64
+  },
+  {
+   "ts": "2026-12-03T16:47:12+00:00",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "cost": 7.91,
+   "pnl": -0.36,
+   "kfee": 0.63,
+   "how": "sold with leader",
+   "exit_price": 0.415
   }
  ],
  "log": [
@@ -4322,6 +4334,41 @@
    "price": 0.36,
    "leader_price": 0.52,
    "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T16:47:12+00:00",
+   "kind": "buy",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 103.02,
+   "stake": 7.91,
+   "price": 0.435,
+   "leader_price": 0.51,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T16:47:12+00:00",
+   "kind": "sell",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 114.57,
+   "fraction": 1.0,
+   "price": 0.415,
+   "leader_price": 0.567,
+   "pnl": -0.36
+  },
+  {
+   "ts": "2026-12-03T16:47:12+00:00",
+   "kind": "skip",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "F9 EICAR",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 91.08,
+   "reason": "price ran away (0.45 -> 0.57)",
+   "price": 0.575,
+   "leader_price": 0.447
   }
  ],
  "history": [
@@ -8440,10 +8487,14 @@
   {
    "t": "2026-12-03T16:32:13+00:00",
    "equity": 98.97
+  },
+  {
+   "t": "2026-12-03T16:47:12+00:00",
+   "equity": 97.97
   }
  ],
- "kfees": 8.9,
- "copied": 79,
- "skipped": 195,
+ "kfees": 9.53,
+ "copied": 80,
+ "skipped": 196,
  "median_ts": 1796246234
 }
