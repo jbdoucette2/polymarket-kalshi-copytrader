@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 49.3112,
+ "cash": 47.5572,
  "since": 1795198438,
- "last_ts": 1796321785,
+ "last_ts": 1796322449,
  "positions": {
   "76163238173223242960690447555358172206064858770137646543785338083502014613430": {
    "cond": "0x9b03c542ca60d7c7fbc5af503fd1989f54c49fcc29b2972c581142080c2bc64c",
@@ -33,19 +33,6 @@
    "opened": "2026-12-03T03:24:10+00:00",
    "mark": 0.999
   },
-  "33078633519421500382040143792766383558080443538693358164010638043782231645609": {
-   "cond": "0xc72d15046fc73d4c9660089bcbb28be745e3fd445db553faf6a77d686e455f59",
-   "idx": 0,
-   "outcome": "Inner Circle Academy",
-   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen (BO3) - United21 Playoffs",
-   "slug": "cs2-innerc-eac-2026-12-03",
-   "event_slug": "cs2-innerc-eac-2026-12-03",
-   "shares": 6.018018018018017,
-   "cost": 3.34,
-   "kfee": 0.11,
-   "opened": "2026-12-03T13:15:59+00:00",
-   "mark": 0.0005
-  },
   "16000155005640081815787727420808583470592113850244285165407080141614667552009": {
    "cond": "0xb4606d26d125e2a2196f16a0e72248684b53c1d06cb8dde55724eb95fc23cbfe",
    "idx": 1,
@@ -72,19 +59,6 @@
    "opened": "2026-12-03T13:51:12+00:00",
    "mark": 0.0005
   },
-  "22587547015601202573153213733586103252110413191937037037639760695853073105804": {
-   "cond": "0x0b8a6ce5965b34f8627d45f9c277eaee70c763a0a3b3c7259c2bd49beb5039ef",
-   "idx": 1,
-   "outcome": "Lavked",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 1 Winner",
-   "slug": "cs2-innerc-lavked-2026-12-03-game1",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "shares": 5.2558139534883725,
-   "cost": 3.39,
-   "kfee": 0.09,
-   "opened": "2026-12-03T14:09:30+00:00",
-   "mark": 0.0005
-  },
   "78809277120484300161516126035420724467485626328750651265515318435484248737974": {
    "cond": "0x85af9e511cceff5bb621cfee377c377a9a907b77244a3850f6fdaf2787e8f6d2",
    "idx": 1,
@@ -96,32 +70,6 @@
    "cost": 1.99,
    "kfee": 0.09,
    "opened": "2026-12-03T14:23:06+00:00",
-   "mark": 0.0005
-  },
-  "48988496478747728739080681988123339617067138467443461744465257862233948453729": {
-   "cond": "0x0b8a6ce5965b34f8627d45f9c277eaee70c763a0a3b3c7259c2bd49beb5039ef",
-   "idx": 0,
-   "outcome": "Inner Circle Academy",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 1 Winner",
-   "slug": "cs2-innerc-lavked-2026-12-03-game1",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "shares": 5.925925925925926,
-   "cost": 4.0,
-   "kfee": 0.1,
-   "opened": "2026-12-03T14:27:11+00:00",
-   "mark": 0.9995
-  },
-  "47351985325027063105655161103769075811731557596011891414753761198826018514647": {
-   "cond": "0xcb688d987a87fb3e7d8f189e962267c925ade8f36ea2e9c813bffca8e6aeba62",
-   "idx": 1,
-   "outcome": "WRAITH PCIFIC",
-   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 1 Winner",
-   "slug": "cs2-js1-wraith-2026-12-03-game1",
-   "event_slug": "cs2-js1-wraith-2026-12-03",
-   "shares": 21.582515611061552,
-   "cost": 8.47,
-   "kfee": 0.32999999999999996,
-   "opened": "2026-12-03T14:29:59+00:00",
    "mark": 0.0005
   },
   "17542599168665697157039500022622652279280881476812175845392846988549182796611": {
@@ -304,20 +252,7 @@
    "cost": 1.44,
    "kfee": 0.07,
    "opened": "2026-12-03T17:18:56+00:00",
-   "mark": 0.0715
-  },
-  "91581963567656034103175622386704729515521129535676165176161198487471494038741": {
-   "cond": "0x69b911cba69a4f0f926fdacd4406673e9c658029a6cc839089db31c708daaf91",
-   "idx": 0,
-   "outcome": "NAVI Junior",
-   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "slug": "val-navij-f9-2026-12-03",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "shares": 0.9035228622895904,
-   "cost": 0.42917335958755537,
-   "kfee": 0.016217077015454186,
-   "opened": "2026-12-03T17:40:20+00:00",
-   "mark": 0.675
+   "mark": 0.0005
   },
   "31044601288633609279476820673327902502816303733778899526597320020420465184182": {
    "cond": "0x7291f4fbf97823ea7a5270ff13af62c76bc6ae19d08411c01bc339486bab5dd4",
@@ -330,7 +265,20 @@
    "cost": 7.38,
    "kfee": 0.17,
    "opened": "2026-12-03T18:01:37+00:00",
-   "mark": 0.85
+   "mark": 0.9995
+  },
+  "91581963567656034103175622386704729515521129535676165176161198487471494038741": {
+   "cond": "0x69b911cba69a4f0f926fdacd4406673e9c658029a6cc839089db31c708daaf91",
+   "idx": 0,
+   "outcome": "NAVI Junior",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "slug": "val-navij-f9-2026-12-03",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "shares": 24.12121212121212,
+   "cost": 7.96,
+   "kfee": 0.38,
+   "opened": "2026-12-03T18:25:37+00:00",
+   "mark": 0.35
   }
  },
  "leader_shares": {
@@ -549,8 +497,8 @@
   "15084267237989248292636421407696408962776851902139409811761355918392458218679": 1.3157899999999998,
   "87402474127675037281701987362732312880988787186664578081593093714198309417692": 25.0,
   "71223822217035512528875127348812277144382240015021184110248371416886701129186": 0.0067450000000022214,
-  "17788933811995737516361250247813740525317262169177128424582086928500185838338": 8.699999997929808e-05,
-  "91581963567656034103175622386704729515521129535676165176161198487471494038741": 131.81795999999997,
+  "17788933811995737516361250247813740525317262169177128424582086928500185838338": 111.76162599999998,
+  "91581963567656034103175622386704729515521129535676165176161198487471494038741": 100.169492,
   "92981765419953048862206329196282612400238980332377547191616493013322379591554": 50.521628,
   "106560991554968921211740168852413779692946914383735603917006700816847197032957": 55.0,
   "1502981656355538375772016223859036514036726570896009641654058509921552854542": 0.005075000000005048,
@@ -559,7 +507,8 @@
   "30593553592584764065279218740917694060411643213252360055807438874603658931129": 12.0,
   "96848205670737819885892479394220089640532155116728591702903273317263655715044": 0.002040999999998405,
   "93768418025544603230683190495676381660816294916803634599942040084785618111774": 0.0033320000000003347,
-  "64461393273852075401557656964090705115037722761674442038178570525599854498566": 0.009166999999997927
+  "64461393273852075401557656964090705115037722761674442038178570525599854498566": 0.009166999999997927,
+  "47874883448343163417486375300481380561609826276008447895520990765433763032849": 53.666667000000004
  },
  "median_usd": 16.659998000486375,
  "closed": [
@@ -1330,6 +1279,61 @@
    "cost": 2.83,
    "pnl": -2.83,
    "kfee": 0.18,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T18:32:18+00:00",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "cost": 0.43,
+   "pnl": -0.15,
+   "kfee": 0.04,
+   "how": "sold with leader",
+   "exit_price": 0.31
+  },
+  {
+   "ts": "2026-12-03T18:32:18+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen (BO3) - United21 Playoffs",
+   "outcome": "Inner Circle Academy",
+   "event_slug": "cs2-innerc-eac-2026-12-03",
+   "cost": 3.34,
+   "pnl": -3.34,
+   "kfee": 0.11,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T18:32:18+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 1 Winner",
+   "outcome": "Lavked",
+   "event_slug": "cs2-innerc-lavked-2026-12-03",
+   "cost": 3.39,
+   "pnl": -3.39,
+   "kfee": 0.09,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T18:32:18+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 1 Winner",
+   "outcome": "Inner Circle Academy",
+   "event_slug": "cs2-innerc-lavked-2026-12-03",
+   "cost": 4.0,
+   "pnl": 1.93,
+   "kfee": 0.1,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T18:32:18+00:00",
+   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 1 Winner",
+   "outcome": "WRAITH PCIFIC",
+   "event_slug": "cs2-js1-wraith-2026-12-03",
+   "cost": 8.47,
+   "pnl": -8.47,
+   "kfee": 0.33,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -5002,6 +5006,52 @@
    "price": 0.47,
    "leader_price": 0.6,
    "pnl": 1.62
+  },
+  {
+   "ts": "2026-12-03T18:32:18+00:00",
+   "kind": "skip",
+   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 2 Winner",
+   "outcome": "Fire Flux Esports",
+   "event_slug": "val-pcfic-ff3-2026-12-03",
+   "leader_usd": 11.35,
+   "reason": "too late: outcome already decided",
+   "price": 0.001,
+   "leader_price": 0.211
+  },
+  {
+   "ts": "2026-12-03T18:32:18+00:00",
+   "kind": "sell",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 107.67,
+   "fraction": 1.0,
+   "price": 0.31,
+   "leader_price": 0.541,
+   "pnl": -0.15
+  },
+  {
+   "ts": "2026-12-03T18:32:18+00:00",
+   "kind": "buy",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 58.8,
+   "stake": 7.96,
+   "price": 0.33,
+   "leader_price": 0.587,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T18:32:18+00:00",
+   "kind": "skip",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "F9 EICAR",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 57.0,
+   "reason": "price ran away (0.51 -> 0.68)",
+   "price": 0.68,
+   "leader_price": 0.51
   }
  ],
  "history": [
@@ -9148,10 +9198,14 @@
   {
    "t": "2026-12-03T18:17:12+00:00",
    "equity": 95.77
+  },
+  {
+   "t": "2026-12-03T18:32:18+00:00",
+   "equity": 97.25
   }
  ],
- "kfees": 16.31,
- "copied": 94,
- "skipped": 204,
+ "kfees": 16.71,
+ "copied": 95,
+ "skipped": 206,
  "median_ts": 1796246234
 }
