@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 102.8811,
+ "cash": 101.1145,
  "since": 1795198438,
- "last_ts": 1796297342,
+ "last_ts": 1796300166,
  "positions": {
   "76163238173223242960690447555358172206064858770137646543785338083502014613430": {
    "cond": "0x9b03c542ca60d7c7fbc5af503fd1989f54c49fcc29b2972c581142080c2bc64c",
@@ -96,7 +96,7 @@
    "cost": 2.9140924092409244,
    "kfee": 0.07514851485148515,
    "opened": "2026-12-03T10:31:32+00:00",
-   "mark": 0.8405
+   "mark": 0.951
   },
   "58000141363640165076468078156828694569528523873292854535276168814041286570319": {
    "cond": "0xdde1fe4ffb3f69038b87003d37b3dec2fdd550a630151d1cc80109dc4aaeef78",
@@ -109,7 +109,7 @@
    "cost": 0.05714292879300106,
    "kfee": 0.0022449007740107563,
    "opened": "2026-12-03T10:35:54+00:00",
-   "mark": 0.1595
+   "mark": 0.049
   },
   "93498827685195211663967240143870804456053627287544821286367234951164004450260": {
    "cond": "0xa5d481441f3301f7329c7b14558b5b9b01907dd7c6fd18697d6d421f1a19507e",
@@ -123,6 +123,19 @@
    "kfee": 0.09,
    "opened": "2026-12-03T10:40:12+00:00",
    "mark": 0.0005
+  },
+  "15614311604219953768806354512526007084947125560353171748549698553950382179267": {
+   "cond": "0x10dd0edfb3536c4607f81e898762554d76c408b9e362aec4b2ee3ad92da6803d",
+   "idx": 0,
+   "outcome": "Inner Circle Academy",
+   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
+   "slug": "cs2-innerc-eac-2026-12-03-game1",
+   "event_slug": "cs2-innerc-eac-2026-12-03",
+   "shares": 4.547945205479452,
+   "cost": 1.66,
+   "kfee": 0.08,
+   "opened": "2026-12-03T12:11:54+00:00",
+   "mark": 0.26
   }
  },
  "leader_shares": {
@@ -299,7 +312,9 @@
   "5195913481539110592171134166919946788987807063573440445333592488835696806317": 56.5,
   "102594905994793965078465170187289434292291670444234697651602130431023819430264": 25.833334,
   "58000141363640165076468078156828694569528523873292854535276168814041286570319": 0.5208340000000007,
-  "93498827685195211663967240143870804456053627287544821286367234951164004450260": 25.0
+  "93498827685195211663967240143870804456053627287544821286367234951164004450260": 25.0,
+  "72997940913958054426423808653040332402639638342758684814808234780939100840183": 0.0,
+  "15614311604219953768806354512526007084947125560353171748549698553950382179267": 25.0
  },
  "median_usd": 16.659998000486375,
  "closed": [
@@ -665,6 +680,17 @@
    "kfee": 0.03,
    "how": "sold with leader",
    "exit_price": 0.585
+  },
+  {
+   "ts": "2026-12-03T12:17:13+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
+   "outcome": "Esport Academy Copenhagen",
+   "event_slug": "cs2-innerc-eac-2026-12-03",
+   "cost": 3.49,
+   "pnl": -0.11,
+   "kfee": 0.18,
+   "how": "sold with leader",
+   "exit_price": 0.635
   }
  ],
  "log": [
@@ -2985,6 +3011,42 @@
    "price": 0.585,
    "leader_price": 0.59,
    "pnl": -0.05
+  },
+  {
+   "ts": "2026-12-03T12:17:13+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
+   "outcome": "Esport Academy Copenhagen",
+   "event_slug": "cs2-innerc-eac-2026-12-03",
+   "leader_usd": 15.25,
+   "stake": 3.49,
+   "price": 0.655,
+   "leader_price": 0.61,
+   "mult": 0.92
+  },
+  {
+   "ts": "2026-12-03T12:17:13+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
+   "outcome": "Inner Circle Academy",
+   "event_slug": "cs2-innerc-eac-2026-12-03",
+   "leader_usd": 7.25,
+   "stake": 1.66,
+   "price": 0.365,
+   "leader_price": 0.29,
+   "mult": 0.44
+  },
+  {
+   "ts": "2026-12-03T12:17:13+00:00",
+   "kind": "sell",
+   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
+   "outcome": "Esport Academy Copenhagen",
+   "event_slug": "cs2-innerc-eac-2026-12-03",
+   "leader_usd": 17.3,
+   "fraction": 1.0,
+   "price": 0.635,
+   "leader_price": 0.692,
+   "pnl": -0.11
   }
  ],
  "history": [
@@ -7031,10 +7093,14 @@
   {
    "t": "2026-12-03T12:02:14+00:00",
    "equity": 128.3
+  },
+  {
+   "t": "2026-12-03T12:17:13+00:00",
+   "equity": 128.21
   }
  ],
- "kfees": 3.37,
- "copied": 42,
+ "kfees": 3.63,
+ "copied": 44,
  "skipped": 162,
  "median_ts": 1796246234
 }
