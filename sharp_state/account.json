@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1165.0,
    "edge": 0.0588,
-   "mark": 0.06
+   "mark": 0.0475
   },
   "17821747947908507335740510386587931078550608247797072388968912356136213976183": {
    "cond": "0xc981647c38b80d041f5a7c69368a7eb0008b790e9f316c8bc28b96c551d80904",
@@ -73,7 +73,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 849.0,
    "edge": 0.0588,
-   "mark": 0.555
+   "mark": 0.53
   }
  },
  "leader_shares": {},
@@ -1849,6 +1849,18 @@
    "leader": "ic4cream",
    "edge": 0.059,
    "agree": false
+  },
+  {
+   "ts": "2026-12-03T04:47:15+00:00",
+   "kind": "skip",
+   "title": "Jazz vs. Trail Blazers: O/U 226.5",
+   "outcome": "Under",
+   "event_slug": "nba-uta-por-2026-12-03",
+   "leader_usd": 18.72,
+   "reason": "small bet for this wallet",
+   "price": 0.535,
+   "leader_price": 0.52,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -5771,11 +5783,15 @@
   {
    "t": "2026-12-03T04:32:15+00:00",
    "equity": 107.13
+  },
+  {
+   "t": "2026-12-03T04:47:15+00:00",
+   "equity": 106.88
   }
  ],
  "kfees": 4.36,
  "copied": 37,
- "skipped": 74,
+ "skipped": 75,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -5787,7 +5803,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796270852,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796272089
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796272218
  },
  "day": {
   "2026-11-30": 20.79,
@@ -5819,12 +5835,6 @@
  },
  "bench": [],
  "recent": [
-  [
-   1796186833,
-   "0xf176402076e1ca1f9b424bce6dc7251391c67a8ad42c5737f84286eb73a6dd53",
-   1,
-   "0x27f738fe203827445690339104aae35b20bc44b0"
-  ],
   [
    1796220136,
    "0x6bbd13f7feef17c4b0cf17c99e94fd11220ad4dc951cb032e1656e3f08f6823a",

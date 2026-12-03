@@ -3,76 +3,10 @@
  "name": "GetsOnBase",
  "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
  "start": 100.0,
- "cash": 139.9532,
+ "cash": 195.507,
  "since": 1795198438,
  "last_ts": 1796257616,
- "positions": {
-  "51896509056388852748127524659557978850716864591847037167565579808697047023594": {
-   "cond": "0xb9866a022db314a1ec1b805db35d62fae827120b14f615e91871779bb5839575",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Will Gr\u00eamio FBPA win on 2026-12-02?",
-   "slug": "bra-gre-mir-2026-12-02-gre",
-   "event_slug": "bra-gre-mir-2026-12-02",
-   "shares": 22.989898989898993,
-   "cost": 11.38,
-   "kfee": 0.41,
-   "opened": "2026-12-02T18:23:32+00:00",
-   "mark": 0.0005
-  },
-  "7322574024217055655538921676659403778136929168526125391257091993851526377737": {
-   "cond": "0x8300c60f578a439a94d1dec2f0887b8928b0cf790225ea84057f32d469dd83ed",
-   "idx": 0,
-   "outcome": "Over",
-   "title": "CA Paranaense vs. S\u00e3o Paulo FC: O/U 2.5",
-   "slug": "bra-cap-sao-2026-12-02-total-2pt5",
-   "event_slug": "bra-cap-sao-2026-12-02-more-markets",
-   "shares": 19.71428571428571,
-   "cost": 10.35,
-   "kfee": 0.35,
-   "opened": "2026-12-02T23:34:44+00:00",
-   "mark": 0.0005
-  },
-  "80964387253528686054413296593222485485326223778314838498079009532910072134024": {
-   "cond": "0x79a45e05595dab829a9513390cdea9434c0c9e07ef00b7d89f74f64793f85eac",
-   "idx": 0,
-   "outcome": "Over",
-   "title": "CR Vasco da Gama vs. EC Vit\u00f3ria: O/U 3.5",
-   "slug": "bra-vas-vit-2026-12-02-total-3pt5",
-   "event_slug": "bra-vas-vit-2026-12-02-more-markets",
-   "shares": 18.996718237224567,
-   "cost": 7.56,
-   "kfee": 0.33,
-   "opened": "2026-12-02T23:51:43+00:00",
-   "mark": 0.0005
-  },
-  "94150017852375356450845642699117719784292332344322981178642976551590985344288": {
-   "cond": "0x9c4304e12b531f196791382a32b6cd53800d8b2ca2f7da60c994a5b812e7515d",
-   "idx": 0,
-   "outcome": "Yes",
-   "title": "Will SC Corinthians Paulista win on 2026-12-02?",
-   "slug": "bra-cre-cor1-2026-12-02-cor1",
-   "event_slug": "bra-cre-cor1-2026-12-02",
-   "shares": 37.34579439252336,
-   "cost": 19.98,
-   "kfee": 0.66,
-   "opened": "2026-12-02T23:55:58+00:00",
-   "mark": 0.9995
-  },
-  "106849138187839200796236275483009579760098966762613167126941315427390636009634": {
-   "cond": "0x5e0631b5ede1dd3a87b2b5241a4708e4be2d81771120b7cb9cf468a09fad9f64",
-   "idx": 0,
-   "outcome": "Over",
-   "title": "CR Vasco da Gama vs. EC Vit\u00f3ria: O/U 2.5",
-   "slug": "bra-vas-vit-2026-12-02-total-2pt5",
-   "event_slug": "bra-vas-vit-2026-12-02-more-markets",
-   "shares": 18.208000000000002,
-   "cost": 11.38,
-   "kfee": 0.3,
-   "opened": "2026-12-03T00:25:50+00:00",
-   "mark": 0.9995
-  }
- },
+ "positions": {},
  "leader_shares": {
   "109090588122297430394175736899765206609534016797445232777650409227773163736730": 50930.04,
   "76070716752577941172978098364335251332912022126907755947426841080091907348874": 14181.11,
@@ -380,6 +314,61 @@
    "cost": 11.38,
    "pnl": 10.93,
    "kfee": 0.4,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T04:47:13+00:00",
+   "title": "Will Gr\u00eamio FBPA win on 2026-12-02?",
+   "outcome": "No",
+   "event_slug": "bra-gre-mir-2026-12-02",
+   "cost": 11.38,
+   "pnl": -11.38,
+   "kfee": 0.41,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T04:47:13+00:00",
+   "title": "CA Paranaense vs. S\u00e3o Paulo FC: O/U 2.5",
+   "outcome": "Over",
+   "event_slug": "bra-cap-sao-2026-12-02-more-markets",
+   "cost": 10.35,
+   "pnl": -10.35,
+   "kfee": 0.35,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T04:47:13+00:00",
+   "title": "CR Vasco da Gama vs. EC Vit\u00f3ria: O/U 3.5",
+   "outcome": "Over",
+   "event_slug": "bra-vas-vit-2026-12-02-more-markets",
+   "cost": 7.56,
+   "pnl": -7.56,
+   "kfee": 0.33,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T04:47:13+00:00",
+   "title": "Will SC Corinthians Paulista win on 2026-12-02?",
+   "outcome": "Yes",
+   "event_slug": "bra-cre-cor1-2026-12-02",
+   "cost": 19.98,
+   "pnl": 17.37,
+   "kfee": 0.66,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T04:47:13+00:00",
+   "title": "CR Vasco da Gama vs. EC Vit\u00f3ria: O/U 2.5",
+   "outcome": "Over",
+   "event_slug": "bra-vas-vit-2026-12-02-more-markets",
+   "cost": 11.38,
+   "pnl": 6.83,
+   "kfee": 0.3,
    "how": "won",
    "exit_price": 1.0
   }
@@ -4883,6 +4872,10 @@
   },
   {
    "t": "2026-12-03T04:32:12+00:00",
+   "equity": 195.51
+  },
+  {
+   "t": "2026-12-03T04:47:13+00:00",
    "equity": 195.51
   }
  ],

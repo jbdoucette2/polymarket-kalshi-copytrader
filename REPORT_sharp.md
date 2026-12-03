@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-03T04:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-03T04:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$107.13** (+7.13; after Kalshi fees +2.77) · 19-14 · sold early 0 · 4 open ($14.43) · max drawdown 11.2%
+**$106.88** (+6.88; after Kalshi fees +2.52) · 19-14 · sold early 0 · 4 open ($14.43) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,13 +17,14 @@ Updated 2026-12-03T04:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 26c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 56c |
-| Timberwolves vs. Clippers: O/U 214.5 | Under | ic4cream | $3.01 | 6c |
-| Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 | 56c |
+| Timberwolves vs. Clippers: O/U 214.5 | Under | ic4cream | $3.01 | 5c |
+| Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 | 53c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-03 04:47 | skip | Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | small bet for this wallet |
 | 12-03 04:32 | buy | Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 at 56c |
 | 12-03 01:02 | skip | Spread: Timberwolves (-5.5) | Clippers | ic4cream | small bet for this wallet |
 | 12-03 00:02 | skip | Spread: Knicks (-7.5) | Knicks | ic4cream | small bet for this wallet |
@@ -63,7 +64,6 @@ Updated 2026-12-03T04:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-30 20:47 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | already have a bet on this game |
 | 11-30 20:32 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | small bet for this wallet |
 | 11-30 20:17 | skip | Spread: Spurs (-14.5) | Bucks | ic4cream | already have a bet on this game |
-| 11-30 20:02 | skip | Spread: Spurs (-14.5) | Bucks | ic4cream | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 
