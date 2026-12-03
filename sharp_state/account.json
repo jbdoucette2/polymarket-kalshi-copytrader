@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 97.1781,
+ "cash": 99.5236,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -23,23 +23,6 @@
    "leader_shares": 6865.61,
    "edge": 0.0573,
    "mark": 0.255
-  },
-  "29756682601575388561816531866056660499717819049634040496334814475401034163765": {
-   "cond": "0x6bbd13f7feef17c4b0cf17c99e94fd11220ad4dc951cb032e1656e3f08f6823a",
-   "idx": 1,
-   "outcome": "Robert Morris Colonials",
-   "title": "Spread: IU Indy Jaguars (-3.5)",
-   "slug": "cbb-robms-iupui-2026-12-02-spread-home-3pt5",
-   "event_slug": "cbb-robms-iupui-2026-12-02",
-   "shares": 2.3454545454545452,
-   "cost": 1.29,
-   "kfee": 0.05,
-   "opened": "2026-12-02T14:02:16+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 1612.940189,
-   "edge": 0.021,
-   "mark": 0.9995
   },
   "32462147512728448560860157552941907847451912814053764569825631773905882923004": {
    "cond": "0x91b8f92d4df5b1873de34c55b6440fde43f3d856261509d07677d3da6448bf0a",
@@ -73,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1165.0,
    "edge": 0.0588,
-   "mark": 0.355
+   "mark": 0.375
   }
  },
  "leader_shares": {},
@@ -428,6 +411,17 @@
    "cost": 3.9,
    "pnl": 3.0,
    "kfee": 0.12,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T03:47:15+00:00",
+   "title": "Spread: IU Indy Jaguars (-3.5)",
+   "outcome": "Robert Morris Colonials",
+   "event_slug": "cbb-robms-iupui-2026-12-02",
+   "cost": 1.29,
+   "pnl": 1.06,
+   "kfee": 0.05,
    "how": "won",
    "exit_price": 1.0
   }
@@ -5730,6 +5724,10 @@
   {
    "t": "2026-12-03T03:32:16+00:00",
    "equity": 109.1
+  },
+  {
+   "t": "2026-12-03T03:47:15+00:00",
+   "equity": 109.23
   }
  ],
  "kfees": 4.24,
@@ -5745,7 +5743,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796267662,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796269554,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796268373
  },
  "day": {
@@ -5765,9 +5763,9 @@
    "cost": 21.3
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
-   "n": 25,
-   "net": -2.56,
-   "cost": 82.44
+   "n": 26,
+   "net": -1.55,
+   "cost": 83.73
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
    "n": 2,
@@ -5976,18 +5974,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xd0bcbc0a614723a9aa9103b276f60491c3befd77232df07c02c72d910bd034e1": [
-    1
-   ],
-   "0xf82ab2d64ffab987d3213c41f2c8fcc42f2e146f7bc727de0619431f547a8490": [
-    1
-   ],
-   "0x8b9cbb95d8a32707d18f260fe1599624f190ec0f405871d483c828f59b66ff9d": [
-    0
-   ],
-   "0xc372791e2181c9e762cb119eb86dc82a25bb622ce6fc873fe10ec64ec2b0ecb4": [
-    0
-   ],
    "0x4660a036dad6f29422aa12b05b5d1c3382bd1a697735bb2ed44aaef2054a5f95": [
     0
    ],
@@ -6907,6 +6893,18 @@
    ],
    "0x4edc10a6545a8ed924e9b573bbe2ec5816e4ffbf5feea955229b093787860cb6": [
     0
+   ],
+   "0xde0711f06177c5eb897e2ee503afc8197ceb0eaaffdd712aa0876565270bd7f5": [
+    0
+   ],
+   "0xafa53180c509bbb91cad50213b261657d298c90b0ee763d1a0f516d84ed33afa": [
+    0
+   ],
+   "0x70903b69fc04b47c68f47254f32e820089e025350293e35244d51de2c354f9b0": [
+    0
+   ],
+   "0x26bacd55dd0d9f9f6cb64a831ade83f0868e4962451be64ed6361d332477d44d": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
