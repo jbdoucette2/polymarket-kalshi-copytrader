@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 16.226,
+ "cash": 49.3112,
  "since": 1795198438,
- "last_ts": 1796320900,
+ "last_ts": 1796321785,
  "positions": {
   "76163238173223242960690447555358172206064858770137646543785338083502014613430": {
    "cond": "0x9b03c542ca60d7c7fbc5af503fd1989f54c49fcc29b2972c581142080c2bc64c",
@@ -124,45 +124,6 @@
    "opened": "2026-12-03T14:29:59+00:00",
    "mark": 0.0005
   },
-  "7264621566209427245916415419811064928793809619705917055609262980983188810150": {
-   "cond": "0xc01dd479a7c542b924c11f1374d1ba2ab26b8ed987cb14a74564b7b1c53da1df",
-   "idx": 0,
-   "outcome": "Infinite",
-   "title": "Counter-Strike: Infinite vs VELQOR - Map 1 Winner",
-   "slug": "cs2-inf6-vlq-2026-12-03-game1",
-   "event_slug": "cs2-inf6-vlq-2026-12-03",
-   "shares": 8.076502732240437,
-   "cost": 7.39,
-   "kfee": 0.05,
-   "opened": "2026-12-03T14:36:06+00:00",
-   "mark": 0.9995
-  },
-  "50299138917187514510777783543567717453040488987564093143641334361036237676546": {
-   "cond": "0x0364a75dcbab4a94ae0c8bd16064896af6844558aa5b832d3b4018b211915fd3",
-   "idx": 0,
-   "outcome": "33",
-   "title": "Counter-Strike: 33 vs G2 Ares - Map 1 Winner",
-   "slug": "cs2-331-g2a-2026-12-03-game1",
-   "event_slug": "cs2-331-g2a-2026-12-03",
-   "shares": 5.664335664335664,
-   "cost": 4.05,
-   "kfee": 0.09,
-   "opened": "2026-12-03T14:36:41+00:00",
-   "mark": 0.9995
-  },
-  "4015012885953548718406733556782484024896847354429474654976321246799643862553": {
-   "cond": "0x0364a75dcbab4a94ae0c8bd16064896af6844558aa5b832d3b4018b211915fd3",
-   "idx": 1,
-   "outcome": "G2 Ares",
-   "title": "Counter-Strike: 33 vs G2 Ares - Map 1 Winner",
-   "slug": "cs2-331-g2a-2026-12-03-game1",
-   "event_slug": "cs2-331-g2a-2026-12-03",
-   "shares": 9.278688524590164,
-   "cost": 2.83,
-   "kfee": 0.14,
-   "opened": "2026-12-03T14:37:14+00:00",
-   "mark": 0.0005
-  },
   "17542599168665697157039500022622652279280881476812175845392846988549182796611": {
    "cond": "0x0cceeae71e523d947d22879a26a8c88ee98e94207be84848838727d51e5ddec2",
    "idx": 1,
@@ -188,19 +149,6 @@
    "kfee": 0.08,
    "opened": "2026-12-03T14:38:03+00:00",
    "mark": 0.9995
-  },
-  "58096995711331878212680164400750330899265204505224803395121478357018489355809": {
-   "cond": "0xc01dd479a7c542b924c11f1374d1ba2ab26b8ed987cb14a74564b7b1c53da1df",
-   "idx": 1,
-   "outcome": "VELQOR",
-   "title": "Counter-Strike: Infinite vs VELQOR - Map 1 Winner",
-   "slug": "cs2-inf6-vlq-2026-12-03-game1",
-   "event_slug": "cs2-inf6-vlq-2026-12-03",
-   "shares": 26.952380952380953,
-   "cost": 2.83,
-   "kfee": 0.18,
-   "opened": "2026-12-03T14:38:54+00:00",
-   "mark": 0.0005
   },
   "99585342743449580467270310484184367133033757894696117219333217311706926154209": {
    "cond": "0x0cceeae71e523d947d22879a26a8c88ee98e94207be84848838727d51e5ddec2",
@@ -343,7 +291,7 @@
    "cost": 5.28711946397805,
    "kfee": 0.0947512448741586,
    "opened": "2026-12-03T17:18:11+00:00",
-   "mark": 0.915
+   "mark": 0.9995
   },
   "30593553592584764065279218740917694060411643213252360055807438874603658931129": {
    "cond": "0x918e7dc64857b28d74266e25d99637444bf23e6ae4287740b62b6bf1da713395",
@@ -356,7 +304,7 @@
    "cost": 1.44,
    "kfee": 0.07,
    "opened": "2026-12-03T17:18:56+00:00",
-   "mark": 0.0265
+   "mark": 0.0715
   },
   "91581963567656034103175622386704729515521129535676165176161198487471494038741": {
    "cond": "0x69b911cba69a4f0f926fdacd4406673e9c658029a6cc839089db31c708daaf91",
@@ -365,24 +313,11 @@
    "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
    "slug": "val-navij-f9-2026-12-03",
    "event_slug": "val-navij-f9-2026-12-03",
-   "shares": 3.6843597310518352,
-   "cost": 1.7500708722496214,
-   "kfee": 0.0661295336342637,
+   "shares": 0.9035228622895904,
+   "cost": 0.42917335958755537,
+   "kfee": 0.016217077015454186,
    "opened": "2026-12-03T17:40:20+00:00",
-   "mark": 0.625
-  },
-  "93768418025544603230683190495676381660816294916803634599942040084785618111774": {
-   "cond": "0x5dfa91cb8ce3bf6cba122e20aab04178589b926e4f9346d03ed5b6147d5b31b4",
-   "idx": 0,
-   "outcome": "Pcific Esports",
-   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 2 Winner",
-   "slug": "val-pcfic-ff3-2026-12-03-game2",
-   "event_slug": "val-pcfic-ff3-2026-12-03",
-   "shares": 10.510638297872342,
-   "cost": 7.41,
-   "kfee": 0.16,
-   "opened": "2026-12-03T17:42:35+00:00",
-   "mark": 0.95
+   "mark": 0.675
   },
   "31044601288633609279476820673327902502816303733778899526597320020420465184182": {
    "cond": "0x7291f4fbf97823ea7a5270ff13af62c76bc6ae19d08411c01bc339486bab5dd4",
@@ -395,20 +330,7 @@
    "cost": 7.38,
    "kfee": 0.17,
    "opened": "2026-12-03T18:01:37+00:00",
-   "mark": 0.69
-  },
-  "96848205670737819885892479394220089640532155116728591702903273317263655715044": {
-   "cond": "0x65af6a1eef54741730dd67d10aa7b617930a8b479944ff57dde224689a3ee82f",
-   "idx": 1,
-   "outcome": "Mandatory",
-   "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 2 Winner",
-   "slug": "val-sge-mdr-2026-12-03-game2",
-   "event_slug": "val-sge-mdr-2026-12-03",
-   "shares": 16.162162162162165,
-   "cost": 5.98,
-   "kfee": 0.27,
-   "opened": "2026-12-03T18:01:40+00:00",
-   "mark": 0.48
+   "mark": 0.85
   }
  },
  "leader_shares": {
@@ -627,16 +549,16 @@
   "15084267237989248292636421407696408962776851902139409811761355918392458218679": 1.3157899999999998,
   "87402474127675037281701987362732312880988787186664578081593093714198309417692": 25.0,
   "71223822217035512528875127348812277144382240015021184110248371416886701129186": 0.0067450000000022214,
-  "17788933811995737516361250247813740525317262169177128424582086928500185838338": 0.009133999999974662,
-  "91581963567656034103175622386704729515521129535676165176161198487471494038741": 134.5844,
+  "17788933811995737516361250247813740525317262169177128424582086928500185838338": 8.699999997929808e-05,
+  "91581963567656034103175622386704729515521129535676165176161198487471494038741": 131.81795999999997,
   "92981765419953048862206329196282612400238980332377547191616493013322379591554": 50.521628,
   "106560991554968921211740168852413779692946914383735603917006700816847197032957": 55.0,
   "1502981656355538375772016223859036514036726570896009641654058509921552854542": 0.005075000000005048,
   "82567623769273355191094988790562412190618566011264428576834976133788167077413": 0.00705899999999815,
   "38389660380024742517062480280914080979013088833773042268667749295829877275806": 51.449799,
   "30593553592584764065279218740917694060411643213252360055807438874603658931129": 12.0,
-  "96848205670737819885892479394220089640532155116728591702903273317263655715044": 55.102041,
-  "93768418025544603230683190495676381660816294916803634599942040084785618111774": 52.083332,
+  "96848205670737819885892479394220089640532155116728591702903273317263655715044": 0.002040999999998405,
+  "93768418025544603230683190495676381660816294916803634599942040084785618111774": 0.0033320000000003347,
   "64461393273852075401557656964090705115037722761674442038178570525599854498566": 0.009166999999997927
  },
  "median_usd": 16.659998000486375,
@@ -1322,6 +1244,94 @@
    "kfee": 0.26,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "cost": 1.32,
+   "pnl": 0.56,
+   "kfee": 0.1,
+   "how": "sold with leader",
+   "exit_price": 0.675
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "F9 EICAR",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "cost": 7.9,
+   "pnl": -0.49,
+   "kfee": 0.75,
+   "how": "sold with leader",
+   "exit_price": 0.305
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 2 Winner",
+   "outcome": "Pcific Esports",
+   "event_slug": "val-pcfic-ff3-2026-12-03",
+   "cost": 7.41,
+   "pnl": 2.95,
+   "kfee": 0.18,
+   "how": "sold with leader",
+   "exit_price": 0.986
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 2 Winner",
+   "outcome": "Mandatory",
+   "event_slug": "val-sge-mdr-2026-12-03",
+   "cost": 5.98,
+   "pnl": 1.62,
+   "kfee": 0.56,
+   "how": "sold with leader",
+   "exit_price": 0.47
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "title": "Counter-Strike: Infinite vs VELQOR - Map 1 Winner",
+   "outcome": "Infinite",
+   "event_slug": "cs2-inf6-vlq-2026-12-03",
+   "cost": 7.39,
+   "pnl": 0.69,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "title": "Counter-Strike: 33 vs G2 Ares - Map 1 Winner",
+   "outcome": "33",
+   "event_slug": "cs2-331-g2a-2026-12-03",
+   "cost": 4.05,
+   "pnl": 1.61,
+   "kfee": 0.09,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "title": "Counter-Strike: 33 vs G2 Ares - Map 1 Winner",
+   "outcome": "G2 Ares",
+   "event_slug": "cs2-331-g2a-2026-12-03",
+   "cost": 2.83,
+   "pnl": -2.83,
+   "kfee": 0.14,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "title": "Counter-Strike: Infinite vs VELQOR - Map 1 Winner",
+   "outcome": "VELQOR",
+   "event_slug": "cs2-inf6-vlq-2026-12-03",
+   "cost": 2.83,
+   "pnl": -2.83,
+   "kfee": 0.18,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -4921,6 +4931,77 @@
    "price": 0.37,
    "leader_price": 0.49,
    "mult": 1.62
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "kind": "buy",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "F9 EICAR",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 43.0,
+   "stake": 7.9,
+   "price": 0.325,
+   "leader_price": 0.42,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "kind": "sell",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 58.92,
+   "fraction": 0.75,
+   "price": 0.675,
+   "leader_price": 0.58,
+   "pnl": 0.56
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "kind": "sell",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "F9 EICAR",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 42.48,
+   "fraction": 1.0,
+   "price": 0.305,
+   "leader_price": 0.415,
+   "pnl": -0.49
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "kind": "skip",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 58.0,
+   "reason": "price ran away (0.59 -> 0.69)",
+   "price": 0.685,
+   "leader_price": 0.587
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "kind": "sell",
+   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 2 Winner",
+   "outcome": "Pcific Esports",
+   "event_slug": "val-pcfic-ff3-2026-12-03",
+   "leader_usd": 43.7,
+   "fraction": 1.0,
+   "price": 0.986,
+   "leader_price": 0.839,
+   "pnl": 2.95
+  },
+  {
+   "ts": "2026-12-03T18:17:12+00:00",
+   "kind": "sell",
+   "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 2 Winner",
+   "outcome": "Mandatory",
+   "event_slug": "val-sge-mdr-2026-12-03",
+   "leader_usd": 33.06,
+   "fraction": 1.0,
+   "price": 0.47,
+   "leader_price": 0.6,
+   "pnl": 1.62
   }
  ],
  "history": [
@@ -9063,10 +9144,14 @@
   {
    "t": "2026-12-03T18:02:15+00:00",
    "equity": 93.37
+  },
+  {
+   "t": "2026-12-03T18:17:12+00:00",
+   "equity": 95.77
   }
  ],
- "kfees": 15.2,
- "copied": 93,
- "skipped": 203,
+ "kfees": 16.31,
+ "copied": 94,
+ "skipped": 204,
  "median_ts": 1796246234
 }
