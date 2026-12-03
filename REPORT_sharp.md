@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-03T17:17:20+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-03T17:32:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$106.38** (+6.38; after Kalshi fees +1.97) · 19-15 · sold early 0 · 4 open ($12.80) · max drawdown 11.2%
+**$106.47** (+6.47; after Kalshi fees +2.06) · 19-15 · sold early 0 · 4 open ($12.80) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -16,7 +16,7 @@ Updated 2026-12-03T17:17:20+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
-| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 56c |
+| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 57c |
 | Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 | 52c |
 | Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5 | Under | ic4cream | $1.38 | 55c |
 
