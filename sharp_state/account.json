@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 95.6536,
+ "cash": 94.2736,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -57,6 +57,23 @@
    "leader_shares": 849.0,
    "edge": 0.0588,
    "mark": 0.535
+  },
+  "58649289139205333495160079555392493727464695505285894909805235381694677652235": {
+   "cond": "0x45a44846a69e85f6fee95c6e5caa70c7cd149a2c1e224f447ca3808feeffbe1a",
+   "idx": 1,
+   "outcome": "Under",
+   "title": "Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5",
+   "slug": "cbb-mont-narz-2026-12-03-total-139pt5",
+   "event_slug": "cbb-mont-narz-2026-12-03",
+   "shares": 2.4,
+   "cost": 1.38,
+   "kfee": 0.05,
+   "opened": "2026-12-03T14:32:26+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 751.096154,
+   "edge": 0.021,
+   "mark": 0.565
   }
  },
  "leader_shares": {},
@@ -1855,6 +1872,20 @@
    "price": 0.535,
    "leader_price": 0.52,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-03T14:32:26+00:00",
+   "kind": "buy",
+   "title": "Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5",
+   "outcome": "Under",
+   "event_slug": "cbb-mont-narz-2026-12-03",
+   "leader_usd": 390.52,
+   "stake": 1.38,
+   "price": 0.575,
+   "leader_price": 0.52,
+   "leader": "ic4cream",
+   "edge": 0.021,
+   "agree": false
   }
  ],
  "history": [
@@ -5933,10 +5964,14 @@
   {
    "t": "2026-12-03T14:17:14+00:00",
    "equity": 106.6
+  },
+  {
+   "t": "2026-12-03T14:32:26+00:00",
+   "equity": 106.58
   }
  ],
- "kfees": 4.36,
- "copied": 37,
+ "kfees": 4.41,
+ "copied": 38,
  "skipped": 75,
  "lead": {},
  "seen": {
@@ -5949,13 +5984,13 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796277345,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796272218
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796307587
  },
  "day": {
   "2026-11-30": 20.79,
   "2026-12-01": 14.69,
   "2026-12-02": 21.18,
-  "2026-12-03": 3.87
+  "2026-12-03": 5.25
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -5982,12 +6017,6 @@
  "bench": [],
  "recent": [
   [
-   1796221944,
-   "0xc6e6f608d8e46424db18e84b66786160fd23b7c53d25e208cde98bb5b375c06f",
-   1,
-   "0x27f738fe203827445690339104aae35b20bc44b0"
-  ],
-  [
    1796240838,
    "0x91b8f92d4df5b1873de34c55b6440fde43f3d856261509d07677d3da6448bf0a",
    1,
@@ -6008,6 +6037,12 @@
   [
    1796272335,
    "0xc981647c38b80d041f5a7c69368a7eb0008b790e9f316c8bc28b96c551d80904",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796308346,
+   "0x45a44846a69e85f6fee95c6e5caa70c7cd149a2c1e224f447ca3808feeffbe1a",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
@@ -7512,6 +7547,9 @@
     1
    ],
    "0xc981647c38b80d041f5a7c69368a7eb0008b790e9f316c8bc28b96c551d80904": [
+    1
+   ],
+   "0x45a44846a69e85f6fee95c6e5caa70c7cd149a2c1e224f447ca3808feeffbe1a": [
     1
    ]
   }
