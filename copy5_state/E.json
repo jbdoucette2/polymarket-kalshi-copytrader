@@ -3,7 +3,7 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 40.3872,
+ "cash": 42.0539,
  "since": 1795198438,
  "last_ts": 1796323270,
  "positions": {
@@ -32,32 +32,6 @@
    "kfee": 0.04,
    "opened": "2026-12-03T03:24:10+00:00",
    "mark": 0.999
-  },
-  "16000155005640081815787727420808583470592113850244285165407080141614667552009": {
-   "cond": "0xb4606d26d125e2a2196f16a0e72248684b53c1d06cb8dde55724eb95fc23cbfe",
-   "idx": 1,
-   "outcome": "Ryvex",
-   "title": "Counter-Strike: Donstu Esports vs Ryvex (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
-   "slug": "cs2-don-ryvex-2026-12-03",
-   "event_slug": "cs2-don-ryvex-2026-12-03",
-   "shares": 5.897435897435897,
-   "cost": 1.15,
-   "kfee": 0.07,
-   "opened": "2026-12-03T13:36:33+00:00",
-   "mark": 0.0005
-  },
-  "112679542861120999156116264155858768644201962313324372899523775412971884659607": {
-   "cond": "0x5aa7a0283012f0817090638a6b8a924ecad8db4c3e8c9112121b3e144bd64e04",
-   "idx": 1,
-   "outcome": "Ryvex",
-   "title": "Counter-Strike: Donstu Esports vs Ryvex - Map 2 Winner",
-   "slug": "cs2-don-ryvex-2026-12-03-game2",
-   "event_slug": "cs2-don-ryvex-2026-12-03",
-   "shares": 21.686274509803923,
-   "cost": 5.53,
-   "kfee": 0.29,
-   "opened": "2026-12-03T13:51:12+00:00",
-   "mark": 0.0005
   },
   "17542599168665697157039500022622652279280881476812175845392846988549182796611": {
    "cond": "0x0cceeae71e523d947d22879a26a8c88ee98e94207be84848838727d51e5ddec2",
@@ -111,32 +85,6 @@
    "opened": "2026-12-03T15:13:20+00:00",
    "mark": 0.0005
   },
-  "38551708073250530663474025110200306133020294012907428987535668104170932786467": {
-   "cond": "0x4d540dc993405637f750477b70d04f61ea58c35fb5abdd8bbc6cdeab912c957f",
-   "idx": 1,
-   "outcome": "WRAITH PCIFIC",
-   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 2 Winner",
-   "slug": "cs2-js1-wraith-2026-12-03-game2",
-   "event_slug": "cs2-js1-wraith-2026-12-03",
-   "shares": 6.866666666666666,
-   "cost": 3.09,
-   "kfee": 0.12,
-   "opened": "2026-12-03T15:14:38+00:00",
-   "mark": 0.0005
-  },
-  "61605548013424040873759481630012283349600595494913353100878573944268940952968": {
-   "cond": "0xb1a7e59e772bc1384b05421eda38bafe42bfef0e091fb857199048154e2af4f2",
-   "idx": 1,
-   "outcome": "WRAITH PCIFIC",
-   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC (BO3) - ESL Challenger League Europe Cup #13 Group A",
-   "slug": "cs2-js1-wraith-2026-12-03",
-   "event_slug": "cs2-js1-wraith-2026-12-03",
-   "shares": 6.259259259259259,
-   "cost": 1.69,
-   "kfee": 0.09,
-   "opened": "2026-12-03T15:14:56+00:00",
-   "mark": 0.0005
-  },
   "85452669800450535905004030664606021274032934639866431134503386969092908546084": {
    "cond": "0xc9a43dac9ad73114c5f579d88ae94ce0a6de2ec7f3d2c65771fdd58adeda192f",
    "idx": 1,
@@ -176,19 +124,6 @@
    "opened": "2026-12-03T15:28:08+00:00",
    "mark": 0.9995
   },
-  "15084267237989248292636421407696408962776851902139409811761355918392458218679": {
-   "cond": "0xf1f340e5b5be6666bfc41b3babc3f4055ad668b8410cc7a1cbecddc54604a11b",
-   "idx": 1,
-   "outcome": "SAW Youngsters",
-   "title": "Counter-Strike: magic vs SAW Youngsters - Map 2 Winner",
-   "slug": "cs2-mgc-sawy-2026-12-03-game2",
-   "event_slug": "cs2-mgc-sawy-2026-12-03",
-   "shares": 0.28536596209755877,
-   "cost": 0.05850002222999955,
-   "kfee": 0.0035000013299999735,
-   "opened": "2026-12-03T15:29:27+00:00",
-   "mark": 0.0005
-  },
   "87402474127675037281701987362732312880988787186664578081593093714198309417692": {
    "cond": "0x67d73c58d16c2e8680a87b32da5ebdc776c9d35e9a7260bd79fd136c3f43e90d",
    "idx": 1,
@@ -201,19 +136,6 @@
    "kfee": 0.08,
    "opened": "2026-12-03T15:29:50+00:00",
    "mark": 0.0005
-  },
-  "107036540298320575266540767617733387256227013950871336347461590910448322170877": {
-   "cond": "0x4d540dc993405637f750477b70d04f61ea58c35fb5abdd8bbc6cdeab912c957f",
-   "idx": 0,
-   "outcome": "Johnny Speeds",
-   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 2 Winner",
-   "slug": "cs2-js1-wraith-2026-12-03-game2",
-   "event_slug": "cs2-js1-wraith-2026-12-03",
-   "shares": 1.6666666666666667,
-   "cost": 1.3,
-   "kfee": 0.03,
-   "opened": "2026-12-03T15:32:42+00:00",
-   "mark": 0.9995
   },
   "38389660380024742517062480280914080979013088833773042268667749295829877275806": {
    "cond": "0x795df1d37f06682111054830e6c60a123026d9c0d25c8da45ac2769d4cfb1921",
@@ -265,7 +187,7 @@
    "cost": 7.96,
    "kfee": 0.38,
    "opened": "2026-12-03T18:25:37+00:00",
-   "mark": 0.095
+   "mark": 0.0005
   },
   "88304344664146631605081585299596004706655303025835874667684444163008999805306": {
    "cond": "0x580418698da248932b95173e8d7b4054d8ae06bfe12b364d0a3e9e157859d9e4",
@@ -278,7 +200,7 @@
    "cost": 7.17,
    "kfee": 0.16,
    "opened": "2026-12-03T18:41:10+00:00",
-   "mark": 0.72
+   "mark": 0.695
   }
  },
  "leader_shares": {
@@ -1348,6 +1270,72 @@
    "kfee": 0.09,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T19:02:12+00:00",
+   "title": "Counter-Strike: Donstu Esports vs Ryvex (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
+   "outcome": "Ryvex",
+   "event_slug": "cs2-don-ryvex-2026-12-03",
+   "cost": 1.15,
+   "pnl": -1.15,
+   "kfee": 0.07,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T19:02:12+00:00",
+   "title": "Counter-Strike: Donstu Esports vs Ryvex - Map 2 Winner",
+   "outcome": "Ryvex",
+   "event_slug": "cs2-don-ryvex-2026-12-03",
+   "cost": 5.53,
+   "pnl": -5.53,
+   "kfee": 0.29,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T19:02:12+00:00",
+   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 2 Winner",
+   "outcome": "WRAITH PCIFIC",
+   "event_slug": "cs2-js1-wraith-2026-12-03",
+   "cost": 3.09,
+   "pnl": -3.09,
+   "kfee": 0.12,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T19:02:12+00:00",
+   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC (BO3) - ESL Challenger League Europe Cup #13 Group A",
+   "outcome": "WRAITH PCIFIC",
+   "event_slug": "cs2-js1-wraith-2026-12-03",
+   "cost": 1.69,
+   "pnl": -1.69,
+   "kfee": 0.09,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T19:02:12+00:00",
+   "title": "Counter-Strike: magic vs SAW Youngsters - Map 2 Winner",
+   "outcome": "SAW Youngsters",
+   "event_slug": "cs2-mgc-sawy-2026-12-03",
+   "cost": 0.06,
+   "pnl": -0.06,
+   "kfee": 0.0,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T19:02:12+00:00",
+   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 2 Winner",
+   "outcome": "Johnny Speeds",
+   "event_slug": "cs2-js1-wraith-2026-12-03",
+   "cost": 1.3,
+   "pnl": 0.37,
+   "kfee": 0.03,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -9230,6 +9218,10 @@
   {
    "t": "2026-12-03T18:47:17+00:00",
    "equity": 91.3
+  },
+  {
+   "t": "2026-12-03T19:02:12+00:00",
+   "equity": 88.75
   }
  ],
  "kfees": 16.87,
