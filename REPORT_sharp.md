@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-03T00:47:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-03T01:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$106.03** (+6.03; after Kalshi fees +1.79) · 17-14 · sold early 0 · 5 open ($15.75) · max drawdown 11.2%
+**$105.82** (+5.82; after Kalshi fees +1.58) · 17-14 · sold early 0 · 5 open ($15.75) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -16,8 +16,8 @@ Updated 2026-12-03T00:47:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 26c |
-| Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 | 61c |
-| Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 | 59c |
+| Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 | 67c |
+| Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 | 32c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 56c |
 | Timberwolves vs. Clippers: O/U 214.5 | Under | ic4cream | $3.01 | 44c |
 
@@ -25,6 +25,7 @@ Updated 2026-12-03T00:47:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-03 01:02 | skip | Spread: Timberwolves (-5.5) | Clippers | ic4cream | small bet for this wallet |
 | 12-03 00:02 | skip | Spread: Knicks (-7.5) | Knicks | ic4cream | small bet for this wallet |
 | 12-03 00:02 | skip | Raptors vs. Spurs: O/U 214.5 | Under | ic4cream | small bet for this wallet |
 | 12-02 23:47 | skip | Timberwolves vs. Clippers: O/U 216.5 | Over | ic4cream | already have a bet on this game |
@@ -64,7 +65,6 @@ Updated 2026-12-03T00:47:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-30 20:17 | skip | Spread: Spurs (-14.5) | Bucks | ic4cream | already have a bet on this game |
 | 11-30 20:02 | skip | Spread: Spurs (-14.5) | Bucks | ic4cream | already have a bet on this game |
 | 11-30 19:32 | buy | Spread: Celtics (-2.5) | Celtics | ic4cream | $3.07 at 48c |
-| 11-30 19:17 | skip | Spurs vs. Bucks | Bucks | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
