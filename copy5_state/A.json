@@ -3,7 +3,7 @@
  "name": "BreakTheBank",
  "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
  "start": 100.0,
- "cash": 81.1659,
+ "cash": 93.6153,
  "since": 1795198438,
  "last_ts": 1796304540,
  "positions": {
@@ -19,19 +19,6 @@
    "kfee": 0.15,
    "opened": "2026-12-03T11:14:44+00:00",
    "mark": 0.0005
-  },
-  "64369765498441953970963107797246022741141325675663112072159728203808528028431": {
-   "cond": "0x979b1bcdf7bb9cf58a64799aa42424293d7e3acecb4a2e6f55fe80713f3e1a85",
-   "idx": 1,
-   "outcome": "NIP",
-   "title": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
-   "slug": "cs2-aur1-nip-2026-12-03",
-   "event_slug": "cs2-aur1-nip-2026-12-03",
-   "shares": 12.44943820224719,
-   "cost": 5.54,
-   "kfee": 0.22,
-   "opened": "2026-12-03T13:29:00+00:00",
-   "mark": 0.9995
   }
  },
  "leader_shares": {
@@ -571,6 +558,17 @@
    "kfee": 0.14,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T17:02:14+00:00",
+   "title": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
+   "outcome": "NIP",
+   "event_slug": "cs2-aur1-nip-2026-12-03",
+   "cost": 5.54,
+   "pnl": 6.91,
+   "kfee": 0.22,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -5746,6 +5744,10 @@
   },
   {
    "t": "2026-12-03T16:47:12+00:00",
+   "equity": 93.62
+  },
+  {
+   "t": "2026-12-03T17:02:14+00:00",
    "equity": 93.62
   }
  ],

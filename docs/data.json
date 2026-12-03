@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:47:15+00:00",
+ "updated": "2026-12-03T17:02:19+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -10,18 +10,18 @@
    "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
    "since": "2026-11-20T18:13:58+00:00",
    "equity": 93.62,
-   "cash": 81.17,
+   "cash": 93.62,
    "pnl": -6.38,
    "pnl_after_kalshi_fees": -13.26,
    "return_pct": -6.4,
-   "realized": -10.79,
+   "realized": -3.88,
    "kalshi_fees": 6.88,
-   "settled": 41,
-   "won": 20,
+   "settled": 42,
+   "won": 21,
    "lost": 21,
    "sold_early": 1,
-   "open": 2,
-   "at_risk": 8.03,
+   "open": 1,
+   "at_risk": 2.49,
    "copied": 50,
    "skipped": 40,
    "max_drawdown_pct": 36.3,
@@ -881,6 +881,10 @@
     {
      "t": "2026-12-03T16:47:12+00:00",
      "equity": 93.62
+    },
+    {
+     "t": "2026-12-03T17:02:14+00:00",
+     "equity": 93.62
     }
    ],
    "positions": [
@@ -893,19 +897,20 @@
      "avg": 0.175,
      "mark": 0.0005,
      "opened": "2026-12-03T11:14:44+00:00"
-    },
+    }
+   ],
+   "closed": [
     {
+     "ts": "2026-12-03T17:02:14+00:00",
      "title": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
      "outcome": "NIP",
      "event_slug": "cs2-aur1-nip-2026-12-03",
      "cost": 5.54,
-     "shares": 12.45,
-     "avg": 0.445,
-     "mark": 0.9995,
-     "opened": "2026-12-03T13:29:00+00:00"
-    }
-   ],
-   "closed": [
+     "pnl": 6.91,
+     "kfee": 0.22,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-12-03T14:47:15+00:00",
      "title": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
@@ -3294,7 +3299,7 @@
      "equity": 78.05
     },
     {
-     "t": "2026-12-03T16:47:12+00:00",
+     "t": "2026-12-03T17:02:14+00:00",
      "equity": 78.05
     }
    ],
@@ -5612,7 +5617,7 @@
      "equity": 66.72
     },
     {
-     "t": "2026-12-03T16:47:12+00:00",
+     "t": "2026-12-03T17:02:14+00:00",
      "equity": 66.72
     }
    ],
@@ -7744,7 +7749,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-03T16:47:12+00:00",
+     "t": "2026-12-03T17:02:14+00:00",
      "equity": 195.51
     }
    ],
@@ -8663,21 +8668,21 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 97.97,
-   "cash": 20.78,
-   "pnl": -2.03,
-   "pnl_after_kalshi_fees": -11.56,
-   "return_pct": -2.0,
-   "realized": 31.54,
-   "kalshi_fees": 9.53,
-   "settled": 37,
-   "won": 30,
-   "lost": 7,
+   "equity": 98.07,
+   "cash": 7.64,
+   "pnl": -1.93,
+   "pnl_after_kalshi_fees": -12.08,
+   "return_pct": -1.9,
+   "realized": 32.39,
+   "kalshi_fees": 10.15,
+   "settled": 39,
+   "won": 31,
+   "lost": 8,
    "sold_early": 10,
    "open": 30,
-   "at_risk": 110.76,
-   "copied": 80,
-   "skipped": 196,
+   "at_risk": 124.76,
+   "copied": 82,
+   "skipped": 199,
    "max_drawdown_pct": 29.1,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -9207,6 +9212,10 @@
     {
      "t": "2026-12-03T16:47:12+00:00",
      "equity": 97.97
+    },
+    {
+     "t": "2026-12-03T17:02:14+00:00",
+     "equity": 98.07
     }
    ],
    "positions": [
@@ -9231,16 +9240,6 @@
      "opened": "2026-12-03T03:24:10+00:00"
     },
     {
-     "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
-     "outcome": "Esport Academy Copenhagen",
-     "event_slug": "cs2-innerc-eac-2026-12-03",
-     "cost": 1.04,
-     "shares": 2.63,
-     "avg": 0.395,
-     "mark": 0.9995,
-     "opened": "2026-12-03T12:23:29+00:00"
-    },
-    {
      "title": "Counter-Strike: Donstu Esports vs Ryvex - Map 1 Winner",
      "outcome": "Ryvex",
      "event_slug": "cs2-don-ryvex-2026-12-03",
@@ -9249,16 +9248,6 @@
      "avg": 0.468,
      "mark": 0.0005,
      "opened": "2026-12-03T12:23:36+00:00"
-    },
-    {
-     "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
-     "outcome": "Inner Circle Academy",
-     "event_slug": "cs2-innerc-eac-2026-12-03",
-     "cost": 0.74,
-     "shares": 1.37,
-     "avg": 0.54,
-     "mark": 0.0005,
-     "opened": "2026-12-03T12:36:26+00:00"
     },
     {
      "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen (BO3) - United21 Playoffs",
@@ -9277,7 +9266,7 @@
      "cost": 1.15,
      "shares": 5.9,
      "avg": 0.195,
-     "mark": 0.0045,
+     "mark": 0.0005,
      "opened": "2026-12-03T13:36:33+00:00"
     },
     {
@@ -9417,7 +9406,7 @@
      "cost": 6.67,
      "shares": 12.35,
      "avg": 0.54,
-     "mark": 0.325,
+     "mark": 0.395,
      "opened": "2026-12-03T15:13:20+00:00"
     },
     {
@@ -9507,11 +9496,53 @@
      "cost": 7.91,
      "shares": 21.97,
      "avg": 0.36,
-     "mark": 0.56,
+     "mark": 0.55,
      "opened": "2026-12-03T16:27:11+00:00"
+    },
+    {
+     "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 1 Winner",
+     "outcome": "Fire Flux Esports",
+     "event_slug": "val-pcfic-ff3-2026-12-03",
+     "cost": 7.89,
+     "shares": 15.94,
+     "avg": 0.495,
+     "mark": 0.475,
+     "opened": "2026-12-03T16:57:47+00:00"
+    },
+    {
+     "title": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff: T\u00fcrkiye - Qualifier Playoffs",
+     "outcome": "Pcific Esports",
+     "event_slug": "val-pcfic-ff3-2026-12-03",
+     "cost": 7.89,
+     "shares": 19.97,
+     "avg": 0.395,
+     "mark": 0.385,
+     "opened": "2026-12-03T16:58:27+00:00"
     }
    ],
    "closed": [
+    {
+     "ts": "2026-12-03T17:02:14+00:00",
+     "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
+     "outcome": "Inner Circle Academy",
+     "event_slug": "cs2-innerc-eac-2026-12-03",
+     "cost": 0.74,
+     "pnl": -0.74,
+     "kfee": 0.02,
+     "how": "lost",
+     "exit_price": 0.0
+    },
+    {
+     "ts": "2026-12-03T17:02:14+00:00",
+     "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
+     "outcome": "Esport Academy Copenhagen",
+     "event_slug": "cs2-innerc-eac-2026-12-03",
+     "cost": 1.04,
+     "pnl": 1.59,
+     "kfee": 0.05,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-12-03T16:47:12+00:00",
      "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
@@ -10031,6 +10062,63 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-03T17:02:14+00:00",
+     "kind": "buy",
+     "title": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff: T\u00fcrkiye - Qualifier Playoffs",
+     "outcome": "Pcific Esports",
+     "event_slug": "val-pcfic-ff3-2026-12-03",
+     "leader_usd": 34.0,
+     "stake": 7.89,
+     "price": 0.395,
+     "leader_price": 0.34,
+     "mult": 2.0
+    },
+    {
+     "ts": "2026-12-03T17:02:14+00:00",
+     "kind": "buy",
+     "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 1 Winner",
+     "outcome": "Fire Flux Esports",
+     "event_slug": "val-pcfic-ff3-2026-12-03",
+     "leader_usd": 35.5,
+     "stake": 7.89,
+     "price": 0.495,
+     "leader_price": 0.67,
+     "mult": 2.0
+    },
+    {
+     "ts": "2026-12-03T17:02:14+00:00",
+     "kind": "skip",
+     "title": "Valorant: NAVI Junior vs F9 EICAR - Map 1 Winner",
+     "outcome": "NAVI Junior",
+     "event_slug": "val-navij-f9-2026-12-03",
+     "leader_usd": 11.0,
+     "reason": "price ran away (0.20 -> 0.38)",
+     "price": 0.38,
+     "leader_price": 0.2
+    },
+    {
+     "ts": "2026-12-03T17:02:14+00:00",
+     "kind": "skip",
+     "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+     "outcome": "NAVI Junior",
+     "event_slug": "val-navij-f9-2026-12-03",
+     "leader_usd": 43.0,
+     "reason": "price ran away (0.42 -> 0.54)",
+     "price": 0.535,
+     "leader_price": 0.422
+    },
+    {
+     "ts": "2026-12-03T17:02:14+00:00",
+     "kind": "skip",
+     "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 1 Winner",
+     "outcome": "Pcific Esports",
+     "event_slug": "val-pcfic-ff3-2026-12-03",
+     "leader_usd": 13.89,
+     "reason": "price ran away (0.41 -> 0.52)",
+     "price": 0.515,
+     "leader_price": 0.41
+    },
     {
      "ts": "2026-12-03T16:47:12+00:00",
      "kind": "skip",
@@ -10666,63 +10754,6 @@
      "price": 0.645,
      "leader_price": 0.57,
      "mult": 0.9
-    },
-    {
-     "ts": "2026-12-03T14:17:11+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Donstu Esports vs Ryvex (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
-     "outcome": "Ryvex",
-     "event_slug": "cs2-don-ryvex-2026-12-03",
-     "leader_usd": 2.25,
-     "reason": "price ran away (0.09 -> 0.27)",
-     "price": 0.265,
-     "leader_price": 0.09
-    },
-    {
-     "ts": "2026-12-03T14:17:11+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: PRIVATE vs MOUZ NXT - Map 1 Winner",
-     "outcome": "PRIVATE",
-     "event_slug": "cs2-priv-mouzn-2026-12-03",
-     "leader_usd": 28.8,
-     "stake": 6.5,
-     "price": 0.43,
-     "leader_price": 0.634,
-     "mult": 1.73
-    },
-    {
-     "ts": "2026-12-03T14:02:13+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Donstu Esports vs Ryvex - Map 2 Winner",
-     "outcome": "Donstu Esports",
-     "event_slug": "cs2-don-ryvex-2026-12-03",
-     "leader_usd": 15.5,
-     "reason": "price ran away (0.60 -> 0.76)",
-     "price": 0.755,
-     "leader_price": 0.6
-    },
-    {
-     "ts": "2026-12-03T14:02:13+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Donstu Esports vs Ryvex - Map 2 Winner",
-     "outcome": "Ryvex",
-     "event_slug": "cs2-don-ryvex-2026-12-03",
-     "leader_usd": 24.5,
-     "stake": 5.53,
-     "price": 0.255,
-     "leader_price": 0.49,
-     "mult": 1.47
-    },
-    {
-     "ts": "2026-12-03T14:02:13+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Donstu Esports vs Ryvex (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
-     "outcome": "Donstu Esports",
-     "event_slug": "cs2-don-ryvex-2026-12-03",
-     "leader_usd": 19.75,
-     "reason": "price ran away (0.79 -> 0.90)",
-     "price": 0.895,
-     "leader_price": 0.79
     }
    ]
   }

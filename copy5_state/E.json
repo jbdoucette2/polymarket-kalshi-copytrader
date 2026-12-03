@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 20.7842,
+ "cash": 7.6371,
  "since": 1795198438,
- "last_ts": 1796316267,
+ "last_ts": 1796317107,
  "positions": {
   "76163238173223242960690447555358172206064858770137646543785338083502014613430": {
    "cond": "0x9b03c542ca60d7c7fbc5af503fd1989f54c49fcc29b2972c581142080c2bc64c",
@@ -33,19 +33,6 @@
    "opened": "2026-12-03T03:24:10+00:00",
    "mark": 0.9985
   },
-  "72997940913958054426423808653040332402639638342758684814808234780939100840183": {
-   "cond": "0x10dd0edfb3536c4607f81e898762554d76c408b9e362aec4b2ee3ad92da6803d",
-   "idx": 1,
-   "outcome": "Esport Academy Copenhagen",
-   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
-   "slug": "cs2-innerc-eac-2026-12-03-game1",
-   "event_slug": "cs2-innerc-eac-2026-12-03",
-   "shares": 2.632911392405063,
-   "cost": 1.04,
-   "kfee": 0.05,
-   "opened": "2026-12-03T12:23:29+00:00",
-   "mark": 0.9995
-  },
   "42216648757351778197368993840004307478732182125843457221371881466882967367764": {
    "cond": "0xa56ad14307c568d272150301ddeb765b27e5ec92a945e20ef22bce6413a162d3",
    "idx": 1,
@@ -57,19 +44,6 @@
    "cost": 8.43,
    "kfee": 0.28,
    "opened": "2026-12-03T12:23:36+00:00",
-   "mark": 0.0005
-  },
-  "15614311604219953768806354512526007084947125560353171748549698553950382179267": {
-   "cond": "0x10dd0edfb3536c4607f81e898762554d76c408b9e362aec4b2ee3ad92da6803d",
-   "idx": 0,
-   "outcome": "Inner Circle Academy",
-   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
-   "slug": "cs2-innerc-eac-2026-12-03-game1",
-   "event_slug": "cs2-innerc-eac-2026-12-03",
-   "shares": 1.3722066728864017,
-   "cost": 0.740991603358657,
-   "kfee": 0.02411035585765695,
-   "opened": "2026-12-03T12:36:26+00:00",
    "mark": 0.0005
   },
   "33078633519421500382040143792766383558080443538693358164010638043782231645609": {
@@ -96,7 +70,7 @@
    "cost": 1.15,
    "kfee": 0.07,
    "opened": "2026-12-03T13:36:33+00:00",
-   "mark": 0.0045
+   "mark": 0.0005
   },
   "112679542861120999156116264155858768644201962313324372899523775412971884659607": {
    "cond": "0x5aa7a0283012f0817090638a6b8a924ecad8db4c3e8c9112121b3e144bd64e04",
@@ -278,7 +252,7 @@
    "cost": 6.67,
    "kfee": 0.22,
    "opened": "2026-12-03T15:13:20+00:00",
-   "mark": 0.325
+   "mark": 0.395
   },
   "38551708073250530663474025110200306133020294012907428987535668104170932786467": {
    "cond": "0x4d540dc993405637f750477b70d04f61ea58c35fb5abdd8bbc6cdeab912c957f",
@@ -395,7 +369,33 @@
    "cost": 7.91,
    "kfee": 0.36,
    "opened": "2026-12-03T16:27:11+00:00",
-   "mark": 0.56
+   "mark": 0.55
+  },
+  "1502981656355538375772016223859036514036726570896009641654058509921552854542": {
+   "cond": "0x7f61e89f353f0f6817f481162c1291475364a9d4a723aa5fd4f93ee2d0995c59",
+   "idx": 1,
+   "outcome": "Fire Flux Esports",
+   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 1 Winner",
+   "slug": "val-pcfic-ff3-2026-12-03-game1",
+   "event_slug": "val-pcfic-ff3-2026-12-03",
+   "shares": 15.93939393939394,
+   "cost": 7.89,
+   "kfee": 0.28,
+   "opened": "2026-12-03T16:57:47+00:00",
+   "mark": 0.475
+  },
+  "82567623769273355191094988790562412190618566011264428576834976133788167077413": {
+   "cond": "0x918e7dc64857b28d74266e25d99637444bf23e6ae4287740b62b6bf1da713395",
+   "idx": 0,
+   "outcome": "Pcific Esports",
+   "title": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff: T\u00fcrkiye - Qualifier Playoffs",
+   "slug": "val-pcfic-ff3-2026-12-03",
+   "event_slug": "val-pcfic-ff3-2026-12-03",
+   "shares": 19.974683544303797,
+   "cost": 7.89,
+   "kfee": 0.34,
+   "opened": "2026-12-03T16:58:27+00:00",
+   "mark": 0.385
   }
  },
  "leader_shares": {
@@ -613,9 +613,13 @@
   "106048234787918555152862676918107068173509391917158176545258484270940406423383": 44.82,
   "15084267237989248292636421407696408962776851902139409811761355918392458218679": 1.3157899999999998,
   "87402474127675037281701987362732312880988787186664578081593093714198309417692": 25.0,
-  "71223822217035512528875127348812277144382240015021184110248371416886701129186": 56.976745,
-  "17788933811995737516361250247813740525317262169177128424582086928500185838338": 36.258913999999976,
-  "91581963567656034103175622386704729515521129535676165176161198487471494038741": 0.0
+  "71223822217035512528875127348812277144382240015021184110248371416886701129186": 0.0067450000000022214,
+  "17788933811995737516361250247813740525317262169177128424582086928500185838338": 0.008913999999975886,
+  "91581963567656034103175622386704729515521129535676165176161198487471494038741": 101.891396,
+  "92981765419953048862206329196282612400238980332377547191616493013322379591554": 0.00999999999999801,
+  "106560991554968921211740168852413779692946914383735603917006700816847197032957": 55.0,
+  "1502981656355538375772016223859036514036726570896009641654058509921552854542": 52.985075,
+  "82567623769273355191094988790562412190618566011264428576834976133788167077413": 100.147059
  },
  "median_usd": 16.659998000486375,
  "closed": [
@@ -1135,6 +1139,28 @@
    "kfee": 0.63,
    "how": "sold with leader",
    "exit_price": 0.415
+  },
+  {
+   "ts": "2026-12-03T17:02:14+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
+   "outcome": "Esport Academy Copenhagen",
+   "event_slug": "cs2-innerc-eac-2026-12-03",
+   "cost": 1.04,
+   "pnl": 1.59,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T17:02:14+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Esport Academy Copenhagen - Map 1 Winner",
+   "outcome": "Inner Circle Academy",
+   "event_slug": "cs2-innerc-eac-2026-12-03",
+   "cost": 0.74,
+   "pnl": -0.74,
+   "kfee": 0.02,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -4369,6 +4395,63 @@
    "reason": "price ran away (0.45 -> 0.57)",
    "price": 0.575,
    "leader_price": 0.447
+  },
+  {
+   "ts": "2026-12-03T17:02:14+00:00",
+   "kind": "skip",
+   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 1 Winner",
+   "outcome": "Pcific Esports",
+   "event_slug": "val-pcfic-ff3-2026-12-03",
+   "leader_usd": 13.89,
+   "reason": "price ran away (0.41 -> 0.52)",
+   "price": 0.515,
+   "leader_price": 0.41
+  },
+  {
+   "ts": "2026-12-03T17:02:14+00:00",
+   "kind": "skip",
+   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 43.0,
+   "reason": "price ran away (0.42 -> 0.54)",
+   "price": 0.535,
+   "leader_price": 0.422
+  },
+  {
+   "ts": "2026-12-03T17:02:14+00:00",
+   "kind": "skip",
+   "title": "Valorant: NAVI Junior vs F9 EICAR - Map 1 Winner",
+   "outcome": "NAVI Junior",
+   "event_slug": "val-navij-f9-2026-12-03",
+   "leader_usd": 11.0,
+   "reason": "price ran away (0.20 -> 0.38)",
+   "price": 0.38,
+   "leader_price": 0.2
+  },
+  {
+   "ts": "2026-12-03T17:02:14+00:00",
+   "kind": "buy",
+   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 1 Winner",
+   "outcome": "Fire Flux Esports",
+   "event_slug": "val-pcfic-ff3-2026-12-03",
+   "leader_usd": 35.5,
+   "stake": 7.89,
+   "price": 0.495,
+   "leader_price": 0.67,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T17:02:14+00:00",
+   "kind": "buy",
+   "title": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff: T\u00fcrkiye - Qualifier Playoffs",
+   "outcome": "Pcific Esports",
+   "event_slug": "val-pcfic-ff3-2026-12-03",
+   "leader_usd": 34.0,
+   "stake": 7.89,
+   "price": 0.395,
+   "leader_price": 0.34,
+   "mult": 2.0
   }
  ],
  "history": [
@@ -8491,10 +8574,14 @@
   {
    "t": "2026-12-03T16:47:12+00:00",
    "equity": 97.97
+  },
+  {
+   "t": "2026-12-03T17:02:14+00:00",
+   "equity": 98.07
   }
  ],
- "kfees": 9.53,
- "copied": 80,
- "skipped": 196,
+ "kfees": 10.15,
+ "copied": 82,
+ "skipped": 199,
  "median_ts": 1796246234
 }
