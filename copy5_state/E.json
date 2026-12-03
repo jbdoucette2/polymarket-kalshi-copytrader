@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 59.1233,
+ "cash": 45.6596,
  "since": 1795198438,
- "last_ts": 1796328976,
+ "last_ts": 1796329836,
  "positions": {
   "76163238173223242960690447555358172206064858770137646543785338083502014613430": {
    "cond": "0x9b03c542ca60d7c7fbc5af503fd1989f54c49fcc29b2972c581142080c2bc64c",
@@ -72,32 +72,6 @@
    "opened": "2026-12-03T19:18:03+00:00",
    "mark": 0.9995
   },
-  "32437915568137714167381532372519169834589024614003763087609130372852637054210": {
-   "cond": "0x11204fbde82130d67e73e7821695a473752af9ba1e09eda293955c98d94b3687",
-   "idx": 1,
-   "outcome": "Bar\u00e7a eSports",
-   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
-   "slug": "val-ucam-bar-2026-12-03-game2",
-   "event_slug": "val-ucam-bar-2026-12-03",
-   "shares": 8.453125,
-   "cost": 5.41,
-   "kfee": 0.14,
-   "opened": "2026-12-03T19:58:39+00:00",
-   "mark": 0.555
-  },
-  "23599433396907450062524302056977792072658782034279265281544652768916534459492": {
-   "cond": "0x69aed16d3d961080fc52e222804fccf987165c463107def3e719172bd3795c0b",
-   "idx": 0,
-   "outcome": "MIR",
-   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-   "slug": "val-mir-cgn-2026-12-03",
-   "event_slug": "val-mir-cgn-2026-12-03",
-   "shares": 15.428571428571429,
-   "cost": 4.86,
-   "kfee": 0.24,
-   "opened": "2026-12-03T19:58:46+00:00",
-   "mark": 0.16
-  },
   "89999177757300475450429956042480167555427706246032506065014011132452007851046": {
    "cond": "0x3b81b750679ef46a056b6c5366ebc39d51bf612593ba9fed608286085f546c9c",
    "idx": 1,
@@ -109,7 +83,7 @@
    "cost": 2.58,
    "kfee": 0.13,
    "opened": "2026-12-03T20:16:06+00:00",
-   "mark": 0.22
+   "mark": 0.21
   },
   "102070181001311512642563409977398869776440331546877593598648533352661267251039": {
    "cond": "0x18bc72c21e98f5ed771e95d2c978117d1c3eafe7270f5ae59c9eac655afe650a",
@@ -122,7 +96,72 @@
    "cost": 2.5,
    "kfee": 0.16,
    "opened": "2026-12-03T20:16:16+00:00",
-   "mark": 0.09
+   "mark": 0.08
+  },
+  "68302157182239338063397853673326495954351624397200104968278152627722079174141": {
+   "cond": "0x11204fbde82130d67e73e7821695a473752af9ba1e09eda293955c98d94b3687",
+   "idx": 0,
+   "outcome": "UCAM Esports Club",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "slug": "val-ucam-bar-2026-12-03-game2",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "shares": 6.116914738153857,
+   "cost": 1.9268281425184648,
+   "kfee": 0.09390678672923926,
+   "opened": "2026-12-03T20:18:19+00:00",
+   "mark": 0.36
+  },
+  "8127875960003444147052603932016760058362434315927789767925906986416092153213": {
+   "cond": "0x69aed16d3d961080fc52e222804fccf987165c463107def3e719172bd3795c0b",
+   "idx": 1,
+   "outcome": "CGN Esports",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "slug": "val-mir-cgn-2026-12-03",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "shares": 5.9233922715973275,
+   "cost": 5.064500392215715,
+   "kfee": 0.05637662774266102,
+   "opened": "2026-12-03T20:19:36+00:00",
+   "mark": 0.845
+  },
+  "114779950726535193460706009553871650814185902732139947023801376415123318979533": {
+   "cond": "0x9589e550b0011c8b75bfc3a277f1527c04fd09916aa4abfb0d6444caf5c587f7",
+   "idx": 1,
+   "outcome": "CGN Esports",
+   "title": "Valorant: MIR vs CGN Esports - Map 2 Winner",
+   "slug": "val-mir-cgn-2026-12-03-game2",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "shares": 8.35658914728682,
+   "cost": 5.39,
+   "kfee": 0.14,
+   "opened": "2026-12-03T20:20:36+00:00",
+   "mark": 0.635
+  },
+  "74440865080256582344274806521428207466073436244876122765778152041834124445009": {
+   "cond": "0x079f1707e74a50ae8a6b8371140522c7183e4c8536b161814d373c198dea035a",
+   "idx": 1,
+   "outcome": "Bar\u00e7a eSports",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "slug": "val-ucam-bar-2026-12-03",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "shares": 3.40887577342654,
+   "cost": 2.9827663017482227,
+   "kfee": 0.027669446212877764,
+   "opened": "2026-12-03T20:20:58+00:00",
+   "mark": 0.85
+  },
+  "32437915568137714167381532372519169834589024614003763087609130372852637054210": {
+   "cond": "0x11204fbde82130d67e73e7821695a473752af9ba1e09eda293955c98d94b3687",
+   "idx": 1,
+   "outcome": "Bar\u00e7a eSports",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "slug": "val-ucam-bar-2026-12-03-game2",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "shares": 8.26153846153846,
+   "cost": 5.37,
+   "kfee": 0.14,
+   "opened": "2026-12-03T20:25:49+00:00",
+   "mark": 0.64
   }
  },
  "leader_shares": {
@@ -356,12 +395,16 @@
   "88304344664146631605081585299596004706655303025835874667684444163008999805306": 0.006207000000003404,
   "12823756696777235598021886865884514823529091697073308466840856865428685326731": 50.202245,
   "43660107597692936176252538468655435585103125919760323030999423758490733939010": 0.008720999999994206,
-  "23599433396907450062524302056977792072658782034279265281544652768916534459492": 102.939293,
+  "23599433396907450062524302056977792072658782034279265281544652768916534459492": 0.009292999999999552,
   "35155608438176904859946458146389708284974270302772005969923173018379124441920": 56.766667,
   "26595601144200416643346224575903082281452347917176051958732634111031687719240": 70.755478,
-  "32437915568137714167381532372519169834589024614003763087609130372852637054210": 56.034483,
+  "32437915568137714167381532372519169834589024614003763087609130372852637054210": 51.408451,
   "89999177757300475450429956042480167555427706246032506065014011132452007851046": 60.384616,
-  "102070181001311512642563409977398869776440331546877593598648533352661267251039": 126.666667
+  "102070181001311512642563409977398869776440331546877593598648533352661267251039": 126.666667,
+  "68302157182239338063397853673326495954351624397200104968278152627722079174141": 50.66149100000001,
+  "8127875960003444147052603932016760058362434315927789767925906986416092153213": 100.125984,
+  "114779950726535193460706009553871650814185902732139947023801376415123318979533": 50.632909,
+  "74440865080256582344274806521428207466073436244876122765778152041834124445009": 102.212092
  },
  "median_usd": 16.659998000486375,
  "closed": [
@@ -1431,6 +1474,61 @@
    "kfee": 0.51,
    "how": "sold with leader",
    "exit_price": 0.295
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "cost": 5.41,
+   "pnl": -0.08,
+   "kfee": 0.28,
+   "how": "sold with leader",
+   "exit_price": 0.63
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "MIR",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "cost": 4.86,
+   "pnl": -2.62,
+   "kfee": 0.38,
+   "how": "sold with leader",
+   "exit_price": 0.145
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "outcome": "UCAM Esports Club",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "cost": 3.61,
+   "pnl": -0.23,
+   "kfee": 0.35,
+   "how": "sold with leader",
+   "exit_price": 0.295
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "cost": 2.41,
+   "pnl": -0.06,
+   "kfee": 0.05,
+   "how": "sold with leader",
+   "exit_price": 0.855
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "CGN Esports",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "cost": 0.33,
+   "pnl": -0.01,
+   "kfee": 0.01,
+   "how": "sold with leader",
+   "exit_price": 0.835
   }
  ],
  "log": [
@@ -5370,6 +5468,137 @@
    "price": 0.125,
    "leader_price": 0.118,
    "mult": 0.9
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "sell",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "leader_usd": 68.93,
+   "fraction": 1.0,
+   "price": 0.63,
+   "leader_price": 0.642,
+   "pnl": -0.08
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "buy",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "outcome": "UCAM Esports Club",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "leader_usd": 57.31,
+   "stake": 5.54,
+   "price": 0.315,
+   "leader_price": 0.393,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "sell",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "MIR",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "leader_usd": 15.44,
+   "fraction": 1.0,
+   "price": 0.145,
+   "leader_price": 0.15,
+   "pnl": -2.62
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "buy",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "CGN Esports",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "leader_usd": 86.0,
+   "stake": 5.39,
+   "price": 0.855,
+   "leader_price": 0.85,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "buy",
+   "title": "Valorant: MIR vs CGN Esports - Map 2 Winner",
+   "outcome": "CGN Esports",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "leader_usd": 40.0,
+   "stake": 5.39,
+   "price": 0.645,
+   "leader_price": 0.79,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "buy",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "leader_usd": 154.65,
+   "stake": 5.39,
+   "price": 0.875,
+   "leader_price": 0.837,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "sell",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "outcome": "UCAM Esports Club",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "leader_usd": 33.25,
+   "fraction": 0.65,
+   "price": 0.295,
+   "leader_price": 0.35,
+   "pnl": -0.23
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "sell",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "leader_usd": 68.07,
+   "fraction": 0.45,
+   "price": 0.855,
+   "leader_price": 0.825,
+   "pnl": -0.06
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "sell",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "CGN Esports",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "leader_usd": 5.32,
+   "fraction": 0.06,
+   "price": 0.835,
+   "leader_price": 0.87,
+   "pnl": -0.01
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "buy",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "leader_usd": 35.5,
+   "stake": 5.37,
+   "price": 0.65,
+   "leader_price": 0.691,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T20:32:21+00:00",
+   "kind": "skip",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "CGN Esports",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "leader_usd": 4.25,
+   "reason": "below $1 minimum",
+   "price": 0.845,
+   "leader_price": 0.84
   }
  ],
  "history": [
@@ -9548,10 +9777,14 @@
   {
    "t": "2026-12-03T20:17:15+00:00",
    "equity": 80.0
+  },
+  {
+   "t": "2026-12-03T20:32:21+00:00",
+   "equity": 79.8
   }
  ],
- "kfees": 18.68,
- "copied": 104,
- "skipped": 211,
+ "kfees": 19.83,
+ "copied": 109,
+ "skipped": 212,
  "median_ts": 1796246234
 }
