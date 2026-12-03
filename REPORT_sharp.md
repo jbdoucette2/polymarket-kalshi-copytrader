@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-03T23:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-03T23:47:20+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
 **$106.49** (+6.49; after Kalshi fees +2.08) · 19-15 · sold early 0 · 4 open ($12.80) · max drawdown 11.2%
 
@@ -24,6 +24,7 @@ Updated 2026-12-03T23:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-03 23:47 | skip | Spread: Chiefs (-7.5) | Rams | CUTJALENHURTS | small bet for this wallet |
 | 12-03 14:32 | buy | Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5 | Under | ic4cream | $1.38 at 57c |
 | 12-03 04:47 | skip | Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | small bet for this wallet |
 | 12-03 04:32 | buy | Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 at 56c |
@@ -63,7 +64,6 @@ Updated 2026-12-03T23:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 11-30 21:02 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | small bet for this wallet |
 | 11-30 21:02 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | small bet for this wallet |
 | 11-30 20:47 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | already have a bet on this game |
-| 11-30 20:32 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 

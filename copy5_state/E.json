@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 0.0048,
  "since": 1795198438,
- "last_ts": 1796340291,
+ "last_ts": 1796341320,
  "positions": {
   "89999177757300475450429956042480167555427706246032506065014011132452007851046": {
    "cond": "0x3b81b750679ef46a056b6c5366ebc39d51bf612593ba9fed608286085f546c9c",
@@ -213,7 +213,7 @@
    "cost": 2.11,
    "kfee": 0.13,
    "opened": "2026-12-03T22:42:22+00:00",
-   "mark": 0.355
+   "mark": 0.405
   },
   "71568479621594646097217206623369509016458611707377036714349204576827401453804": {
    "cond": "0xde6f775b985c38e577b13f500c7a6c2f4b2ba1758f3130253adf273f0d59997e",
@@ -226,7 +226,7 @@
    "cost": 4.79,
    "kfee": 0.08,
    "opened": "2026-12-03T22:44:13+00:00",
-   "mark": 0.835
+   "mark": 0.85
   },
   "105742962511932431581542446546830544937418945602807449861165736207435477854623": {
    "cond": "0x87695bd8d711c0a949e7cf8162ce77b8ab317ab27386f7f40f47d6447b32d224",
@@ -252,7 +252,7 @@
    "cost": 8.16,
    "kfee": 0.27,
    "opened": "2026-12-03T22:46:42+00:00",
-   "mark": 0.825
+   "mark": 0.665
   },
   "107173159174064449856778099786760968696585350422491811862332437136070487405734": {
    "cond": "0x87695bd8d711c0a949e7cf8162ce77b8ab317ab27386f7f40f47d6447b32d224",
@@ -278,7 +278,7 @@
    "cost": 2.92,
    "kfee": 0.12,
    "opened": "2026-12-03T22:55:43+00:00",
-   "mark": 0.175
+   "mark": 0.335
   },
   "12013530309679510201757850406100405215990835202931872349370246266555313341044": {
    "cond": "0x9cbdf611ef2d7e57c331b9639054e39ada0ee0a2762bb45716a17b4e41459545",
@@ -572,8 +572,12 @@
   "85299894623205218616012956134666032126111454520824752488960164827381649131383": 25.0,
   "18755365597639365155048440033553473399516127643059719823929005554293670560626": 25.0,
   "112406127836041599098947615224427826263026385299156884296112189980501725735972": 20.0,
-  "96205130963685768661357064052316235363724984471229007461829145948646555647924": 20.0,
-  "114172621825124504763881662646383097320144589443090002149532101532152231921139": 25.0
+  "96205130963685768661357064052316235363724984471229007461829145948646555647924": 46.31579,
+  "114172621825124504763881662646383097320144589443090002149532101532152231921139": 25.0,
+  "45565366010108251843781922462621621679221575611003373358281580205700605879781": 25.0,
+  "99035737088304842183878735761416370644678804256028788925592777732299723797149": 25.713334,
+  "48420101549902684018016531766581161512250164835901704753691113093896052863482": 25.5,
+  "61799111758531572145531400898760702453713819079485752608110262892480854136657": 20.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -1800,61 +1804,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-21T05:20:38+00:00",
-   "kind": "buy",
-   "title": "Collin Gillespie: Rebounds O/U 3.5",
-   "outcome": "Yes",
-   "event_slug": "nba-phx-uta-2026-11-20",
-   "leader_usd": 24.25,
-   "stake": 2.96,
-   "price": 0.535,
-   "leader_price": 0.82,
-   "mult": 0.95
-  },
-  {
-   "ts": "2026-11-21T05:20:38+00:00",
-   "kind": "buy",
-   "title": "Miles Bridges: Points O/U 19.5",
-   "outcome": "Yes",
-   "event_slug": "nba-phx-uta-2026-11-20",
-   "leader_usd": 122.5,
-   "stake": 6.22,
-   "price": 0.11,
-   "leader_price": 0.98,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-11-21T06:20:50+00:00",
-   "kind": "skip",
-   "title": "Rockets vs. Nuggets: O/U 250.5",
-   "outcome": "Over",
-   "event_slug": "nba-hou-den-2026-11-20",
-   "leader_usd": 45.34,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.907
-  },
-  {
-   "ts": "2026-11-21T06:20:50+00:00",
-   "kind": "skip",
-   "title": "Rockets vs. Nuggets: O/U 252.5",
-   "outcome": "Over",
-   "event_slug": "nba-hou-den-2026-11-20",
-   "leader_usd": 6.82,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.61
-  },
-  {
-   "ts": "2026-11-21T21:20:47+00:00",
-   "kind": "skip",
-   "title": "Bucks vs. 76ers: O/U 251.5",
-   "outcome": "Over",
-   "event_slug": "nba-mil-phi-2026-11-21",
-   "leader_usd": 11.76,
-   "reason": "no current price (market closed?)"
-  },
   {
    "ts": "2026-11-21T21:20:47+00:00",
    "kind": "skip",
@@ -6366,6 +6315,61 @@
    "reason": "price ran away (0.43 -> 0.53)",
    "price": 0.525,
    "leader_price": 0.43
+  },
+  {
+   "ts": "2026-12-03T23:47:14+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 2 Winner",
+   "outcome": "Low Cortisol",
+   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
+   "leader_usd": 10.0,
+   "reason": "too late: outcome already decided",
+   "price": 0.001,
+   "leader_price": 0.38
+  },
+  {
+   "ts": "2026-12-03T23:47:14+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcome": "Turma do Pagode",
+   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
+   "leader_usd": 8.75,
+   "reason": "price ran away (0.35 -> 0.47)",
+   "price": 0.475,
+   "leader_price": 0.35
+  },
+  {
+   "ts": "2026-12-03T23:47:14+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcome": "RED Canids Academy",
+   "event_slug": "cs2-pain-reda-2026-12-03",
+   "leader_usd": 5.25,
+   "reason": "out of cash",
+   "price": 0.15,
+   "leader_price": 0.204
+  },
+  {
+   "ts": "2026-12-03T23:47:14+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 2 Winner",
+   "outcome": "Axorfy Gaming",
+   "event_slug": "cs2-axorfy-pcy-2026-12-03",
+   "leader_usd": 10.0,
+   "reason": "price ran away (0.39 -> 0.55)",
+   "price": 0.55,
+   "leader_price": 0.392
+  },
+  {
+   "ts": "2026-12-03T23:47:14+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 2 Winner",
+   "outcome": "Procyon Gaming",
+   "event_slug": "cs2-axorfy-pcy-2026-12-03",
+   "leader_usd": 11.0,
+   "reason": "out of cash",
+   "price": 0.45,
+   "leader_price": 0.55
   }
  ],
  "history": [
@@ -10596,10 +10600,14 @@
   {
    "t": "2026-12-03T23:32:13+00:00",
    "equity": 86.52
+  },
+  {
+   "t": "2026-12-03T23:47:14+00:00",
+   "equity": 86.08
   }
  ],
  "kfees": 22.95,
  "copied": 132,
- "skipped": 235,
+ "skipped": 240,
  "median_ts": 1796333534
 }

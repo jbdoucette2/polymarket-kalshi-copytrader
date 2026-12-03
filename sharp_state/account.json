@@ -1886,6 +1886,18 @@
    "leader": "ic4cream",
    "edge": 0.021,
    "agree": false
+  },
+  {
+   "ts": "2026-12-03T23:47:18+00:00",
+   "kind": "skip",
+   "title": "Spread: Chiefs (-7.5)",
+   "outcome": "Rams",
+   "event_slug": "nfl-kc-la-2026-12-04",
+   "leader_usd": 1046.62,
+   "reason": "small bet for this wallet",
+   "price": 0.765,
+   "leader_price": 0.76,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -6112,11 +6124,15 @@
   {
    "t": "2026-12-03T23:32:16+00:00",
    "equity": 106.49
+  },
+  {
+   "t": "2026-12-03T23:47:18+00:00",
+   "equity": 106.49
   }
  ],
  "kfees": 4.41,
  "copied": 38,
- "skipped": 75,
+ "skipped": 76,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -6127,7 +6143,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796340658,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796340763,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796330836
  },
  "day": {
@@ -6341,9 +6357,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x11fd85dcd2d184307272b6f1a41998c9a79738958f205e3ea4cec969b6740448": [
-    0
-   ],
    "0xa7c766a4e39c93fbf9c6f32a9993b6c416a31392e2b4f6bd7b940529746b333a": [
     1
    ],
@@ -7270,6 +7283,9 @@
     1
    ],
    "0xab9fb8ff43e9399e36e3f3b34b00a07db08c2f1954f49861079e0d27738e7d69": [
+    1
+   ],
+   "0x97afef343b925cda27f4aa3a3f8409e43f82430ddbd1a36203e3c27033b7abfe": [
     1
    ]
   },

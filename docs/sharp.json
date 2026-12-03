@@ -17,7 +17,7 @@
  "open": 4,
  "at_risk": 12.8,
  "copied": 38,
- "skipped": 75,
+ "skipped": 76,
  "max_drawdown_pct": 11.2,
  "history": [
   {
@@ -1217,7 +1217,7 @@
    "equity": 106.49
   },
   {
-   "t": "2026-12-03T23:32:16+00:00",
+   "t": "2026-12-03T23:47:18+00:00",
    "equity": 106.49
   }
  ],
@@ -1684,6 +1684,18 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-03T23:47:18+00:00",
+   "kind": "skip",
+   "title": "Spread: Chiefs (-7.5)",
+   "outcome": "Rams",
+   "event_slug": "nfl-kc-la-2026-12-04",
+   "leader_usd": 1046.62,
+   "reason": "small bet for this wallet",
+   "price": 0.765,
+   "leader_price": 0.76,
+   "leader": "CUTJALENHURTS"
+  },
   {
    "ts": "2026-12-03T14:32:26+00:00",
    "kind": "buy",
@@ -2439,22 +2451,8 @@
    "leader": "ic4cream",
    "edge": 0.059,
    "agree": false
-  },
-  {
-   "ts": "2026-11-29T05:17:12+00:00",
-   "kind": "buy",
-   "title": "Giants vs. Colts",
-   "outcome": "Colts",
-   "event_slug": "nfl-nyg-ind-2026-11-29",
-   "leader_usd": 2848.52,
-   "stake": 2.38,
-   "price": 0.315,
-   "leader_price": 0.3,
-   "leader": "CUTJALENHURTS",
-   "edge": 0.057,
-   "agree": false
   }
  ],
- "updated": "2026-12-03T23:32:17+00:00",
+ "updated": "2026-12-03T23:47:20+00:00",
  "start": 100.0
 }
