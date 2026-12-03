@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 47.0457,
+ "cash": 36.2769,
  "since": 1795198438,
- "last_ts": 1796336062,
+ "last_ts": 1796337141,
  "positions": {
   "12823756696777235598021886865884514823529091697073308466840856865428685326731": {
    "cond": "0x445505d72682f76632de56fa761dcc80e85ac2f5c38e6736322690390f1e671c",
@@ -148,20 +148,7 @@
    "cost": 3.05,
    "kfee": 0.18,
    "opened": "2026-12-03T22:02:37+00:00",
-   "mark": 0.175
-  },
-  "95912854399253309842933308511043859528205436463058253944950891079835619485092": {
-   "cond": "0x3473d3ced9c6cd7f475c7be0213d8ff8733456da4d125652986212b7191b01ca",
-   "idx": 0,
-   "outcome": "EL LEGADO",
-   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
-   "slug": "val-ell-argmix-2026-12-03-game2",
-   "event_slug": "val-ell-argmix-2026-12-03",
-   "shares": 6.68,
-   "cost": 5.01,
-   "kfee": 0.09,
-   "opened": "2026-12-03T22:12:57+00:00",
-   "mark": 0.81
+   "mark": 0.075
   },
   "107282411018088372966044550695909024280393420464664725708563807876713778787823": {
    "cond": "0x388c0355f52284f265a9722ed8d92d40ae30d78b3789f2497dec5b8acbd09203",
@@ -170,11 +157,63 @@
    "title": "Counter-Strike: paiN vs RED Canids Academy - Map 1 Winner",
    "slug": "cs2-pain-reda-2026-12-03-game1",
    "event_slug": "cs2-pain-reda-2026-12-03",
-   "shares": 2.8452380952380953,
-   "cost": 2.39,
-   "kfee": 0.03,
+   "shares": 9.269079154840744,
+   "cost": 7.24,
+   "kfee": 0.12,
    "opened": "2026-12-03T22:14:22+00:00",
-   "mark": 0.84
+   "mark": 0.805
+  },
+  "35799902484038637594763206394112993801371750641706915787109213027591765933228": {
+   "cond": "0x388c0355f52284f265a9722ed8d92d40ae30d78b3789f2497dec5b8acbd09203",
+   "idx": 1,
+   "outcome": "RED Canids Academy",
+   "title": "Counter-Strike: paiN vs RED Canids Academy - Map 1 Winner",
+   "slug": "cs2-pain-reda-2026-12-03-game1",
+   "event_slug": "cs2-pain-reda-2026-12-03",
+   "shares": 5.245283018867924,
+   "cost": 1.39,
+   "kfee": 0.08,
+   "opened": "2026-12-03T22:21:16+00:00",
+   "mark": 0.195
+  },
+  "17262919436668305848257804930285914874202702507928486316104351444893683772447": {
+   "cond": "0x6a9fa502832405b5bfd89dad27629e6d15b475a8a20de1a08443d8ece6f9aa88",
+   "idx": 1,
+   "outcome": "Low Cortisol",
+   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 1 Winner",
+   "slug": "cs2-tdp-lowcor1-2026-12-03-game1",
+   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
+   "shares": 6.403225806451613,
+   "cost": 3.97,
+   "kfee": 0.11,
+   "opened": "2026-12-03T22:22:36+00:00",
+   "mark": 0.605
+  },
+  "75913323142823927730736609474803750199476274075094963747998680374481029085384": {
+   "cond": "0x6a9fa502832405b5bfd89dad27629e6d15b475a8a20de1a08443d8ece6f9aa88",
+   "idx": 0,
+   "outcome": "Turma do Pagode",
+   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 1 Winner",
+   "slug": "cs2-tdp-lowcor1-2026-12-03-game1",
+   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
+   "shares": 6.430379746835443,
+   "cost": 2.54,
+   "kfee": 0.11,
+   "opened": "2026-12-03T22:28:10+00:00",
+   "mark": 0.395
+  },
+  "38811199232923825020344874209842884490584086890755504696634649115476969599786": {
+   "cond": "0x3473d3ced9c6cd7f475c7be0213d8ff8733456da4d125652986212b7191b01ca",
+   "idx": 1,
+   "outcome": "ARG.MIX",
+   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
+   "slug": "val-ell-argmix-2026-12-03-game2",
+   "event_slug": "val-ell-argmix-2026-12-03",
+   "shares": 4.838904444395831,
+   "cost": 1.9113672555363534,
+   "kfee": 0.08276023168301737,
+   "opened": "2026-12-03T22:28:40+00:00",
+   "mark": 0.485
   }
  },
  "leader_shares": {
@@ -423,11 +462,15 @@
   "459995767611210203789917966204991509668725416441174221419672491525589172224": 15.0,
   "88561806047886396452173528677052875839105339033900033350861852568384065857198": 39.820896000000005,
   "89445048596082231568609837650820572116372222960362774546379999975098638027049": 25.0,
-  "35799902484038637594763206394112993801371750641706915787109213027591765933228": 5.0,
+  "35799902484038637594763206394112993801371750641706915787109213027591765933228": 30.0,
   "105742962511932431581542446546830544937418945602807449861165736207435477854623": 25.285713,
   "106706685480485052749751978899891045380636033948571906033823092561724730584690": 25.0,
-  "95912854399253309842933308511043859528205436463058253944950891079835619485092": 50.0,
-  "107282411018088372966044550695909024280393420464664725708563807876713778787823": 10.52
+  "95912854399253309842933308511043859528205436463058253944950891079835619485092": 0.0,
+  "107282411018088372966044550695909024280393420464664725708563807876713778787823": 35.853331999999995,
+  "17262919436668305848257804930285914874202702507928486316104351444893683772447": 25.0,
+  "107173159174064449856778099786760968696585350422491811862332437136070487405734": 25.0,
+  "75913323142823927730736609474803750199476274075094963747998680374481029085384": 30.166667,
+  "38811199232923825020344874209842884490584086890755504696634649115476969599786": 19.512822
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -1607,6 +1650,28 @@
    "kfee": 0.04,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
+   "outcome": "EL LEGADO",
+   "event_slug": "val-ell-argmix-2026-12-03",
+   "cost": 5.01,
+   "pnl": -0.97,
+   "kfee": 0.21,
+   "how": "sold with leader",
+   "exit_price": 0.605
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
+   "outcome": "ARG.MIX",
+   "event_slug": "val-ell-argmix-2026-12-03",
+   "cost": 2.94,
+   "pnl": -0.15,
+   "kfee": 0.26,
+   "how": "sold with leader",
+   "exit_price": 0.375
   }
  ],
  "log": [
@@ -5815,6 +5880,101 @@
    "price": 0.84,
    "leader_price": 0.8,
    "mult": 0.95
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: paiN vs RED Canids Academy - Map 1 Winner",
+   "outcome": "RED Canids Academy",
+   "event_slug": "cs2-pain-reda-2026-12-03",
+   "leader_usd": 5.0,
+   "stake": 1.39,
+   "price": 0.265,
+   "leader_price": 0.2,
+   "mult": 0.57
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 1 Winner",
+   "outcome": "Low Cortisol",
+   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
+   "leader_usd": 14.25,
+   "stake": 3.97,
+   "price": 0.62,
+   "leader_price": 0.57,
+   "mult": 1.62
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "kind": "sell",
+   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
+   "outcome": "EL LEGADO",
+   "event_slug": "val-ell-argmix-2026-12-03",
+   "leader_usd": 37.5,
+   "fraction": 1.0,
+   "price": 0.605,
+   "leader_price": 0.75,
+   "pnl": -0.97
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: paiN vs RED Canids Academy - Map 1 Winner",
+   "outcome": "paiN",
+   "event_slug": "cs2-pain-reda-2026-12-03",
+   "leader_usd": 19.0,
+   "stake": 4.85,
+   "price": 0.755,
+   "leader_price": 0.75,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 1 Winner",
+   "outcome": "Axorfy Gaming",
+   "event_slug": "cs2-axorfy-pcy-2026-12-03",
+   "leader_usd": 2.5,
+   "reason": "price ran away (0.10 -> 0.28)",
+   "price": 0.275,
+   "leader_price": 0.1
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 1 Winner",
+   "outcome": "Turma do Pagode",
+   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
+   "leader_usd": 9.25,
+   "stake": 2.54,
+   "price": 0.395,
+   "leader_price": 0.307,
+   "mult": 1.05
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "kind": "buy",
+   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
+   "outcome": "ARG.MIX",
+   "event_slug": "val-ell-argmix-2026-12-03",
+   "leader_usd": 19.11,
+   "stake": 4.85,
+   "price": 0.395,
+   "leader_price": 0.386,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T22:32:24+00:00",
+   "kind": "sell",
+   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
+   "outcome": "ARG.MIX",
+   "event_slug": "val-ell-argmix-2026-12-03",
+   "leader_usd": 11.1,
+   "fraction": 0.61,
+   "price": 0.375,
+   "leader_price": 0.37,
+   "pnl": -0.15
   }
  ],
  "history": [
@@ -10025,10 +10185,14 @@
   {
    "t": "2026-12-03T22:17:12+00:00",
    "equity": 84.07
+  },
+  {
+   "t": "2026-12-03T22:32:24+00:00",
+   "equity": 81.1
   }
  ],
- "kfees": 20.32,
- "copied": 114,
- "skipped": 218,
+ "kfees": 21.17,
+ "copied": 119,
+ "skipped": 219,
  "median_ts": 1796333534
 }
