@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 42.0539,
+ "cash": 57.2687,
  "since": 1795198438,
- "last_ts": 1796323270,
+ "last_ts": 1796325403,
  "positions": {
   "76163238173223242960690447555358172206064858770137646543785338083502014613430": {
    "cond": "0x9b03c542ca60d7c7fbc5af503fd1989f54c49fcc29b2972c581142080c2bc64c",
@@ -33,45 +33,6 @@
    "opened": "2026-12-03T03:24:10+00:00",
    "mark": 0.999
   },
-  "17542599168665697157039500022622652279280881476812175845392846988549182796611": {
-   "cond": "0x0cceeae71e523d947d22879a26a8c88ee98e94207be84848838727d51e5ddec2",
-   "idx": 1,
-   "outcome": "Lavked",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
-   "slug": "cs2-innerc-lavked-2026-12-03",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "shares": 18.31672203765227,
-   "cost": 4.5,
-   "kfee": 0.25,
-   "opened": "2026-12-03T14:37:33+00:00",
-   "mark": 0.0005
-  },
-  "9119165757188460687538916084345080919053234327257975537068146904832339773013": {
-   "cond": "0x300fec664ccd6ba5199ca08971628aae5b0dc7ce00fc83a85e441226352d9808",
-   "idx": 0,
-   "outcome": "33",
-   "title": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
-   "slug": "cs2-331-g2a-2026-12-03",
-   "event_slug": "cs2-331-g2a-2026-12-03",
-   "shares": 5.947712418300653,
-   "cost": 4.55,
-   "kfee": 0.08,
-   "opened": "2026-12-03T14:38:03+00:00",
-   "mark": 0.9995
-  },
-  "99585342743449580467270310484184367133033757894696117219333217311706926154209": {
-   "cond": "0x0cceeae71e523d947d22879a26a8c88ee98e94207be84848838727d51e5ddec2",
-   "idx": 0,
-   "outcome": "Inner Circle Academy",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
-   "slug": "cs2-innerc-lavked-2026-12-03",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "shares": 8.265748852732582,
-   "cost": 6.16,
-   "kfee": 0.12,
-   "opened": "2026-12-03T14:39:38+00:00",
-   "mark": 0.9995
-  },
   "31645679755188915241235236602163146188786263549847713270862835993570119486571": {
    "cond": "0xa25081b3e838af7f797ed8ac906e0a0b9fcceabf9884c6d344fc206d82fb2bc0",
    "idx": 0,
@@ -83,58 +44,6 @@
    "cost": 6.67,
    "kfee": 0.22,
    "opened": "2026-12-03T15:13:20+00:00",
-   "mark": 0.0005
-  },
-  "85452669800450535905004030664606021274032934639866431134503386969092908546084": {
-   "cond": "0xc9a43dac9ad73114c5f579d88ae94ce0a6de2ec7f3d2c65771fdd58adeda192f",
-   "idx": 1,
-   "outcome": "G2 Ares",
-   "title": "Counter-Strike: 33 vs G2 Ares - Map 2 Winner",
-   "slug": "cs2-331-g2a-2026-12-03-game2",
-   "event_slug": "cs2-331-g2a-2026-12-03",
-   "shares": 12.256410256410257,
-   "cost": 2.39,
-   "kfee": 0.14,
-   "opened": "2026-12-03T15:17:35+00:00",
-   "mark": 0.0005
-  },
-  "16345108203763913836897139214224732724971280427170896870938909100361911620469": {
-   "cond": "0xbc32d1bbc3aed6240824fffdcf2e41d11bfb4b9d8e10ae12259c362b182ce96c",
-   "idx": 1,
-   "outcome": "Balkan Outlaws",
-   "title": "Counter-Strike: Acend vs Balkan Outlaws - Map 2 Winner",
-   "slug": "cs2-ace1-bal2-2026-12-03-game2",
-   "event_slug": "cs2-ace1-bal2-2026-12-03",
-   "shares": 9.925925925925926,
-   "cost": 1.34,
-   "kfee": 0.09,
-   "opened": "2026-12-03T15:24:18+00:00",
-   "mark": 0.0005
-  },
-  "106048234787918555152862676918107068173509391917158176545258484270940406423383": {
-   "cond": "0x67d73c58d16c2e8680a87b32da5ebdc776c9d35e9a7260bd79fd136c3f43e90d",
-   "idx": 0,
-   "outcome": "Inner Circle Academy",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 2 Winner",
-   "slug": "cs2-innerc-lavked-2026-12-03-game2",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "shares": 5.391304347826086,
-   "cost": 4.34,
-   "kfee": 0.06,
-   "opened": "2026-12-03T15:28:08+00:00",
-   "mark": 0.9995
-  },
-  "87402474127675037281701987362732312880988787186664578081593093714198309417692": {
-   "cond": "0x67d73c58d16c2e8680a87b32da5ebdc776c9d35e9a7260bd79fd136c3f43e90d",
-   "idx": 1,
-   "outcome": "Lavked",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 2 Winner",
-   "slug": "cs2-innerc-lavked-2026-12-03-game2",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "shares": 6.232558139534884,
-   "cost": 1.34,
-   "kfee": 0.08,
-   "opened": "2026-12-03T15:29:50+00:00",
    "mark": 0.0005
   },
   "38389660380024742517062480280914080979013088833773042268667749295829877275806": {
@@ -189,6 +98,19 @@
    "opened": "2026-12-03T18:25:37+00:00",
    "mark": 0.0005
   },
+  "23599433396907450062524302056977792072658782034279265281544652768916534459492": {
+   "cond": "0x69aed16d3d961080fc52e222804fccf987165c463107def3e719172bd3795c0b",
+   "idx": 0,
+   "outcome": "MIR",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "slug": "val-mir-cgn-2026-12-03",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "shares": 15.914141415270763,
+   "cost": 6.126944444879244,
+   "kfee": 0.2663888889077932,
+   "opened": "2026-12-03T19:12:50+00:00",
+   "mark": 0.375
+  },
   "88304344664146631605081585299596004706655303025835874667684444163008999805306": {
    "cond": "0x580418698da248932b95173e8d7b4054d8ae06bfe12b364d0a3e9e157859d9e4",
    "idx": 1,
@@ -196,11 +118,11 @@
    "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 1 Winner",
    "slug": "val-ucam-bar-2026-12-03-game1",
    "event_slug": "val-ucam-bar-2026-12-03",
-   "shares": 10.242857142857144,
-   "cost": 7.17,
-   "kfee": 0.16,
-   "opened": "2026-12-03T18:41:10+00:00",
-   "mark": 0.695
+   "shares": 7.853658536585367,
+   "cost": 6.44,
+   "kfee": 0.09,
+   "opened": "2026-12-03T19:14:05+00:00",
+   "mark": 0.755
   }
  },
  "leader_shares": {
@@ -431,7 +353,10 @@
   "93768418025544603230683190495676381660816294916803634599942040084785618111774": 0.0033320000000003347,
   "64461393273852075401557656964090705115037722761674442038178570525599854498566": 0.009166999999997927,
   "47874883448343163417486375300481380561609826276008447895520990765433763032849": 53.666667000000004,
-  "88304344664146631605081585299596004706655303025835874667684444163008999805306": 51.906207
+  "88304344664146631605081585299596004706655303025835874667684444163008999805306": 49.006207,
+  "12823756696777235598021886865884514823529091697073308466840856865428685326731": 44.0,
+  "43660107597692936176252538468655435585103125919760323030999423758490733939010": 51.351352,
+  "23599433396907450062524302056977792072658782034279265281544652768916534459492": 97.857143
  },
  "median_usd": 16.659998000486375,
  "closed": [
@@ -1336,6 +1261,105 @@
    "kfee": 0.03,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 1 Winner",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "cost": 7.17,
+   "pnl": 1.02,
+   "kfee": 0.28,
+   "how": "sold with leader",
+   "exit_price": 0.8
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "MIR",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "cost": 0.31,
+   "pnl": -0.02,
+   "kfee": 0.03,
+   "how": "sold with leader",
+   "exit_price": 0.365
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
+   "outcome": "Lavked",
+   "event_slug": "cs2-innerc-lavked-2026-12-03",
+   "cost": 4.5,
+   "pnl": -4.5,
+   "kfee": 0.25,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "title": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
+   "outcome": "33",
+   "event_slug": "cs2-331-g2a-2026-12-03",
+   "cost": 4.55,
+   "pnl": 1.4,
+   "kfee": 0.08,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
+   "outcome": "Inner Circle Academy",
+   "event_slug": "cs2-innerc-lavked-2026-12-03",
+   "cost": 6.16,
+   "pnl": 2.11,
+   "kfee": 0.12,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "title": "Counter-Strike: 33 vs G2 Ares - Map 2 Winner",
+   "outcome": "G2 Ares",
+   "event_slug": "cs2-331-g2a-2026-12-03",
+   "cost": 2.39,
+   "pnl": -2.39,
+   "kfee": 0.14,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "title": "Counter-Strike: Acend vs Balkan Outlaws - Map 2 Winner",
+   "outcome": "Balkan Outlaws",
+   "event_slug": "cs2-ace1-bal2-2026-12-03",
+   "cost": 1.34,
+   "pnl": -1.34,
+   "kfee": 0.09,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 2 Winner",
+   "outcome": "Inner Circle Academy",
+   "event_slug": "cs2-innerc-lavked-2026-12-03",
+   "cost": 4.34,
+   "pnl": 1.05,
+   "kfee": 0.06,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 2 Winner",
+   "outcome": "Lavked",
+   "event_slug": "cs2-innerc-lavked-2026-12-03",
+   "cost": 1.34,
+   "pnl": -1.34,
+   "kfee": 0.08,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -5064,6 +5088,76 @@
    "price": 0.7,
    "leader_price": 0.848,
    "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "kind": "skip",
+   "title": "Valorant: 9z Team vs University War - Map 1 Winner",
+   "outcome": "9z Team",
+   "event_slug": "val-9z-uw1-2026-12-03",
+   "leader_usd": 33.44,
+   "reason": "price ran away (0.76 -> 0.91)",
+   "price": 0.905,
+   "leader_price": 0.76
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "kind": "sell",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 1 Winner",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "leader_usd": 30.47,
+   "fraction": 1.0,
+   "price": 0.8,
+   "leader_price": 0.587,
+   "pnl": 1.02
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "kind": "skip",
+   "title": "Valorant: MIR vs CGN Esports - Map 1 Winner",
+   "outcome": "MIR",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "leader_usd": 19.0,
+   "reason": "price ran away (0.37 -> 0.58)",
+   "price": 0.58,
+   "leader_price": 0.37
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "kind": "buy",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "MIR",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "leader_usd": 36.0,
+   "stake": 6.44,
+   "price": 0.385,
+   "leader_price": 0.35,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "kind": "buy",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 1 Winner",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "leader_usd": 36.26,
+   "stake": 6.44,
+   "price": 0.82,
+   "leader_price": 0.74,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-03T19:17:13+00:00",
+   "kind": "sell",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "MIR",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "leader_usd": 1.7,
+   "fraction": 0.05,
+   "price": 0.365,
+   "leader_price": 0.34,
+   "pnl": -0.02
   }
  ],
  "history": [
@@ -9222,10 +9316,14 @@
   {
    "t": "2026-12-03T19:02:12+00:00",
    "equity": 88.75
+  },
+  {
+   "t": "2026-12-03T19:17:13+00:00",
+   "equity": 89.12
   }
  ],
- "kfees": 16.87,
- "copied": 96,
- "skipped": 206,
+ "kfees": 17.38,
+ "copied": 98,
+ "skipped": 208,
  "median_ts": 1796246234
 }
