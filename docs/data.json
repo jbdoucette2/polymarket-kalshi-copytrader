@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:32:28+00:00",
+ "updated": "2026-12-04T07:47:13+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -883,7 +883,7 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-04T07:32:26+00:00",
+     "t": "2026-12-04T07:47:11+00:00",
      "equity": 93.62
     }
    ],
@@ -3299,7 +3299,7 @@
      "equity": 78.14
     },
     {
-     "t": "2026-12-04T07:32:26+00:00",
+     "t": "2026-12-04T07:47:11+00:00",
      "equity": 78.09
     }
    ],
@@ -3341,7 +3341,7 @@
      "cost": 4.67,
      "shares": 4.73,
      "avg": 0.988,
-     "mark": 0.9775,
+     "mark": 0.977,
      "opened": "2026-11-30T17:44:56+00:00"
     },
     {
@@ -5617,7 +5617,7 @@
      "equity": 64.6
     },
     {
-     "t": "2026-12-04T07:32:26+00:00",
+     "t": "2026-12-04T07:47:11+00:00",
      "equity": 64.82
     }
    ],
@@ -7772,7 +7772,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-04T07:32:26+00:00",
+     "t": "2026-12-04T07:47:11+00:00",
      "equity": 195.51
     }
    ],
@@ -8691,19 +8691,19 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 78.51,
+   "equity": 78.49,
    "cash": 59.99,
-   "pnl": -21.49,
-   "pnl_after_kalshi_fees": -47.99,
+   "pnl": -21.51,
+   "pnl_after_kalshi_fees": -48.01,
    "return_pct": -21.5,
-   "realized": -8.1,
+   "realized": -16.94,
    "kalshi_fees": 26.5,
-   "settled": 110,
+   "settled": 111,
    "won": 60,
-   "lost": 50,
+   "lost": 51,
    "sold_early": 40,
-   "open": 4,
-   "at_risk": 31.92,
+   "open": 3,
+   "at_risk": 23.08,
    "copied": 160,
    "skipped": 277,
    "max_drawdown_pct": 47.7,
@@ -9467,6 +9467,10 @@
     {
      "t": "2026-12-04T07:32:26+00:00",
      "equity": 78.51
+    },
+    {
+     "t": "2026-12-04T07:47:11+00:00",
+     "equity": 78.49
     }
    ],
    "positions": [
@@ -9479,16 +9483,6 @@
      "avg": 0.583,
      "mark": 0.0005,
      "opened": "2026-12-04T02:15:49+00:00"
-    },
-    {
-     "title": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-     "outcome": "Villainous",
-     "event_slug": "cs2-ot2-vil1-2026-12-03",
-     "cost": 8.84,
-     "shares": 33.43,
-     "avg": 0.264,
-     "mark": 0.0005,
-     "opened": "2026-12-04T03:11:07+00:00"
     },
     {
      "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
@@ -9512,6 +9506,17 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-12-04T07:47:11+00:00",
+     "title": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+     "outcome": "Villainous",
+     "event_slug": "cs2-ot2-vil1-2026-12-03",
+     "cost": 8.84,
+     "pnl": -8.84,
+     "kfee": 0.42,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-12-04T07:17:12+00:00",
      "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 2 Winner",
@@ -10160,17 +10165,6 @@
      "kfee": 0.23,
      "how": "sold with leader",
      "exit_price": 0.52
-    },
-    {
-     "ts": "2026-12-03T19:17:13+00:00",
-     "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 2 Winner",
-     "outcome": "Lavked",
-     "event_slug": "cs2-innerc-lavked-2026-12-03",
-     "cost": 1.34,
-     "pnl": -1.34,
-     "kfee": 0.08,
-     "how": "lost",
-     "exit_price": 0.0
     }
    ],
    "log": [
