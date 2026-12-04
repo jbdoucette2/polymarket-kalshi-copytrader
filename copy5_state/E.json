@@ -46,19 +46,6 @@
    "opened": "2026-12-04T02:38:34+00:00",
    "mark": 0.9995
   },
-  "113444663092467707468563976934686866737222384350499410927619415313588236210968": {
-   "cond": "0x4014358072f380fecc41767e7894e87839bc7870846597eecf8199c3dae9bb65",
-   "idx": 1,
-   "outcome": "Villainous",
-   "title": "Counter-Strike: Overtake vs Villainous - Map 2 Winner",
-   "slug": "cs2-ot2-vil1-2026-12-03-game2",
-   "event_slug": "cs2-ot2-vil1-2026-12-03",
-   "shares": 30.375,
-   "cost": 2.43,
-   "kfee": 0.16,
-   "opened": "2026-12-04T03:06:31+00:00",
-   "mark": 0.0005
-  },
   "64114290333955552850356262804812007594555698610201585889454690534012889306196": {
    "cond": "0x9b5f253ba06432a758f6c24aa798f032af4b0678c27fb6a242b7df13ea41b7cc",
    "idx": 1,
@@ -2031,6 +2018,17 @@
    "kfee": 0.12,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T06:47:13+00:00",
+   "title": "Counter-Strike: Overtake vs Villainous - Map 2 Winner",
+   "outcome": "Villainous",
+   "event_slug": "cs2-ot2-vil1-2026-12-03",
+   "cost": 2.43,
+   "pnl": -2.43,
+   "kfee": 0.16,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -10954,6 +10952,10 @@
   {
    "t": "2026-12-04T06:32:12+00:00",
    "equity": 78.52
+  },
+  {
+   "t": "2026-12-04T06:47:13+00:00",
+   "equity": 78.51
   }
  ],
  "kfees": 26.5,
