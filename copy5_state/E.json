@@ -3,36 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 4.8451,
+ "cash": 23.554,
  "since": 1795198438,
- "last_ts": 1796401565,
+ "last_ts": 1796402817,
  "positions": {
-  "1188548547445269520707219060348990378779441344231931183199848184706112898196": {
-   "cond": "0xd4632ab759341c6417e6d24e1f19720e1767098b89c9cf18d8d1702b857e0f8e",
-   "idx": 1,
-   "outcome": "5dads",
-   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
-   "slug": "cs2-mandl-5dad-2026-12-04",
-   "event_slug": "cs2-mandl-5dad-2026-12-04",
-   "shares": 14.67873303167421,
-   "cost": 5.74,
-   "kfee": 0.22999999999999998,
-   "opened": "2026-12-04T10:12:19+00:00",
-   "mark": 0.0005
-  },
-  "90587743342772861597059022076355625439500188807564637851052906719399752712530": {
-   "cond": "0xd4632ab759341c6417e6d24e1f19720e1767098b89c9cf18d8d1702b857e0f8e",
-   "idx": 0,
-   "outcome": "MARKandLARRY",
-   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
-   "slug": "cs2-mandl-5dad-2026-12-04",
-   "event_slug": "cs2-mandl-5dad-2026-12-04",
-   "shares": 18.47047071702244,
-   "cost": 10.56,
-   "kfee": 0.31,
-   "opened": "2026-12-04T10:14:13+00:00",
-   "mark": 0.9995
-  },
   "624410531488491734272888576577074355988817456410936429707117622964034469888": {
    "cond": "0x01616761d6ea33f4d0d17b6267813af158000000000000000000000000000000",
    "idx": 0,
@@ -45,32 +19,6 @@
    "kfee": 0.11,
    "opened": "2026-12-04T11:35:42+00:00",
    "mark": 0.0005
-  },
-  "77420325146973728214770214425251951020763267025079387924886449083239524488944": {
-   "cond": "0xba459edb4f098493e9aa06cb3b06ba264e25a307d443cc2e1efebd7cc06f2249",
-   "idx": 1,
-   "outcome": "ex-Copenhagen Wolves",
-   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
-   "slug": "cs2-wraith-copenh1-2026-12-04-game1",
-   "event_slug": "cs2-wraith-copenh1-2026-12-04",
-   "shares": 6.769230769230769,
-   "cost": 2.2,
-   "kfee": 0.11,
-   "opened": "2026-12-04T11:39:09+00:00",
-   "mark": 0.0005
-  },
-  "25818945518992866810946445751905835655020119102119956876579510970195074224781": {
-   "cond": "0xba459edb4f098493e9aa06cb3b06ba264e25a307d443cc2e1efebd7cc06f2249",
-   "idx": 0,
-   "outcome": "WRAITH PCIFIC",
-   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
-   "slug": "cs2-wraith-copenh1-2026-12-04-game1",
-   "event_slug": "cs2-wraith-copenh1-2026-12-04",
-   "shares": 2.9784172661870505,
-   "cost": 2.07,
-   "kfee": 0.05,
-   "opened": "2026-12-04T11:42:15+00:00",
-   "mark": 0.9995
   },
   "655848205764360720352144228330821410085269643247623250802038969658995900417": {
    "cond": "0x01733269fcc53f72644c8a9dd4cf0c8b4e000000000000000000000000000000",
@@ -135,7 +83,7 @@
    "cost": 4.2,
    "kfee": 0.09,
    "opened": "2026-12-04T15:44:11+00:00",
-   "mark": 0.445
+   "mark": 0.395
   },
   "748508763967818154055736358910134304314693290266168098804356087551644139520": {
    "cond": "0x01a7a4151c8d25299224e6cef3784f3638000000000000000000000000000000",
@@ -174,7 +122,7 @@
    "cost": 1.25,
    "kfee": 0.07,
    "opened": "2026-12-04T15:57:42+00:00",
-   "mark": 0.0095
+   "mark": 0.0005
   },
   "568970041663668042012245782595116362334304710840734659972784370609985421313": {
    "cond": "0x0142068fc7ecd5a7ca3385beb84fda15a8000000000000000000000000000000",
@@ -187,7 +135,7 @@
    "cost": 3.09,
    "kfee": 0.16999999999999998,
    "opened": "2026-12-04T16:13:42+00:00",
-   "mark": 0.235
+   "mark": 0.0265
   },
   "874402096953853186496076533822258356735156175384049251327656694874617413632": {
    "cond": "0x01eee4e05ca8e4c40c00966bddccf9acb1000000000000000000000000000000",
@@ -200,7 +148,7 @@
    "cost": 2.21,
    "kfee": 0.09,
    "opened": "2026-12-04T16:15:29+00:00",
-   "mark": 0.555
+   "mark": 0.605
   },
   "669316764146114552628953809812069766310429239115507990646590371390493294592": {
    "cond": "0x017ad1e29552795488a2b18cd2f16cde16000000000000000000000000000000",
@@ -213,7 +161,7 @@
    "cost": 3.78,
    "kfee": 0.1,
    "opened": "2026-12-04T16:16:02+00:00",
-   "mark": 0.615
+   "mark": 0.245
   },
   "742471780769664057042644613381196305162100185552292903653735735566931066880": {
    "cond": "0x01a43960f59cfec4253d9567581771f796000000000000000000000000000000",
@@ -226,7 +174,7 @@
    "cost": 2.15,
    "kfee": 0.09,
    "opened": "2026-12-04T16:16:29+00:00",
-   "mark": 0.565
+   "mark": 0.9995
   },
   "461118045186374891969950116110626453628754075637863242505231094368524304385": {
    "cond": "0x0104fbcae4dc0b864998bbf9b22516ba13000000000000000000000000000000",
@@ -235,9 +183,9 @@
    "title": "Counter-Strike: Infinite vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
    "slug": "cs2-inf6-g2a-2026-12-04",
    "event_slug": "cs2-inf6-g2a-2026-12-04",
-   "shares": 8.631578947368421,
-   "cost": 4.1,
-   "kfee": 0.16,
+   "shares": 14.653556969346443,
+   "cost": 6.84,
+   "kfee": 0.27,
    "opened": "2026-12-04T16:21:36+00:00",
    "mark": 0.465
   }
@@ -624,7 +572,7 @@
   "874402096953853186496076533822258356735156175384049251327656694874617413632": 50.0,
   "669316764146114552628953809812069766310429239115507990646590371390493294592": 25.0,
   "742471780769664057042644613381196305162100185552292903653735735566931066880": 25.0,
-  "461118045186374891969950116110626453628754075637863242505231094368524304385": 75.43103500000001
+  "461118045186374891969950116110626453628754075637863242505231094368524304385": 100.43103500000001
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2497,21 +2445,53 @@
    "kfee": 0.08,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T16:47:13+00:00",
+   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
+   "outcome": "5dads",
+   "event_slug": "cs2-mandl-5dad-2026-12-04",
+   "cost": 5.74,
+   "pnl": -5.74,
+   "kfee": 0.23,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T16:47:13+00:00",
+   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
+   "outcome": "MARKandLARRY",
+   "event_slug": "cs2-mandl-5dad-2026-12-04",
+   "cost": 10.56,
+   "pnl": 7.91,
+   "kfee": 0.31,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T16:47:13+00:00",
+   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
+   "outcome": "ex-Copenhagen Wolves",
+   "event_slug": "cs2-wraith-copenh1-2026-12-04",
+   "cost": 2.2,
+   "pnl": -2.2,
+   "kfee": 0.11,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T16:47:13+00:00",
+   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
+   "outcome": "WRAITH PCIFIC",
+   "event_slug": "cs2-wraith-copenh1-2026-12-04",
+   "cost": 2.07,
+   "pnl": 0.91,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T11:17:17+00:00",
-   "kind": "sell",
-   "title": "Counter-Strike: Bebop vs Tulpar (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
-   "outcome": "Bebop",
-   "event_slug": "cs2-bbp-tlpr-2026-12-03",
-   "leader_usd": 10.0,
-   "fraction": 0.98,
-   "price": 0.48,
-   "leader_price": 0.4,
-   "pnl": 0.03
-  },
   {
    "ts": "2026-12-03T11:32:14+00:00",
    "kind": "sell",
@@ -7099,6 +7079,18 @@
    "reason": "out of cash",
    "price": 0.52,
    "leader_price": 0.52
+  },
+  {
+   "ts": "2026-12-04T16:47:13+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Infinite vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
+   "outcome": "G2 Ares",
+   "event_slug": "cs2-inf6-g2a-2026-12-04",
+   "leader_usd": 11.25,
+   "stake": 2.74,
+   "price": 0.455,
+   "leader_price": 0.45,
+   "mult": 1.28
   }
  ],
  "history": [
@@ -11601,10 +11593,14 @@
   {
    "t": "2026-12-04T16:32:13+00:00",
    "equity": 56.21
+  },
+  {
+   "t": "2026-12-04T16:47:13+00:00",
+   "equity": 53.83
   }
  ],
- "kfees": 31.11,
- "copied": 203,
+ "kfees": 31.22,
+ "copied": 204,
  "skipped": 362,
  "median_ts": 1796333534
 }
