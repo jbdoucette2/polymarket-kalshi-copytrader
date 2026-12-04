@@ -56,24 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 849.0,
    "edge": 0.0588,
-   "mark": 0.8
-  },
-  "58649289139205333495160079555392493727464695505285894909805235381694677652235": {
-   "cond": "0x45a44846a69e85f6fee95c6e5caa70c7cd149a2c1e224f447ca3808feeffbe1a",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5",
-   "slug": "cbb-mont-narz-2026-12-03-total-139pt5",
-   "event_slug": "cbb-mont-narz-2026-12-03",
-   "shares": 2.4,
-   "cost": 1.38,
-   "kfee": 0.05,
-   "opened": "2026-12-03T14:32:26+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 751.096154,
-   "edge": 0.021,
-   "mark": 0.0005
+   "mark": 0.675
   }
  },
  "leader_shares": {},
@@ -450,6 +433,17 @@
    "cost": 3.01,
    "pnl": -3.01,
    "kfee": 0.12,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T05:02:14+00:00",
+   "title": "Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5",
+   "outcome": "Under",
+   "event_slug": "cbb-mont-narz-2026-12-03",
+   "cost": 1.38,
+   "pnl": -1.38,
+   "kfee": 0.05,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -6256,6 +6250,10 @@
   {
    "t": "2026-12-04T04:47:14+00:00",
    "equity": 107.18
+  },
+  {
+   "t": "2026-12-04T05:02:14+00:00",
+   "equity": 106.32
   }
  ],
  "kfees": 4.41,
@@ -6271,7 +6269,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796357029,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796360109,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796354649
  },
  "day": {
@@ -6291,9 +6289,9 @@
    "cost": 21.3
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
-   "n": 27,
-   "net": -4.68,
-   "cost": 86.74
+   "n": 28,
+   "net": -6.11,
+   "cost": 88.12
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
    "n": 2,
