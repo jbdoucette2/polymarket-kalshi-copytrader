@@ -3,7 +3,7 @@
  "name": "Flipadelphia",
  "addr": "0x448861155279dbf833d041b963e3ac854599e319",
  "start": 100.0,
- "cash": 57.0269,
+ "cash": 59.1973,
  "since": 1795198438,
  "last_ts": 1796305212,
  "positions": {
@@ -32,19 +32,6 @@
    "kfee": 0.01,
    "opened": "2026-11-29T16:18:59+00:00",
    "mark": 0.963
-  },
-  "84751586908731327569135554750443044868891549335871979206121706213727043073940": {
-   "cond": "0xf7c47c4e5a0344e9a17b616de5b5694ca8b8f739e1a9f8d7b4f42119f142b3f5",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Will the Swedish Social Democratic Party (S) be in the next Swedish government?",
-   "slug": "will-the-swedish-social-democratic-party-s-be-in-the-next-swedish-government",
-   "event_slug": "which-parties-will-be-in-next-swedish-government",
-   "shares": 2.1703853955375254,
-   "cost": 2.14,
-   "kfee": 0.01,
-   "opened": "2026-11-29T16:21:01+00:00",
-   "mark": 0.9995
   },
   "30446115040994756735976163960167805883187697808359254957130669387440187908610": {
    "cond": "0x97c0b1316b8d9ba677414e8a682948e7560c1af60fc239b085a68cc467c21f23",
@@ -517,6 +504,17 @@
    "kfee": 0.05,
    "how": "sold with leader",
    "exit_price": 0.889
+  },
+  {
+   "ts": "2026-12-04T12:47:14+00:00",
+   "title": "Will the Swedish Social Democratic Party (S) be in the next Swedish government?",
+   "outcome": "No",
+   "event_slug": "which-parties-will-be-in-next-swedish-government",
+   "cost": 2.14,
+   "pnl": 0.03,
+   "kfee": 0.01,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -6352,6 +6350,10 @@
   {
    "t": "2026-12-04T12:32:12+00:00",
    "equity": 78.04
+  },
+  {
+   "t": "2026-12-04T12:47:14+00:00",
+   "equity": 78.05
   }
  ],
  "kfees": 4.41,
