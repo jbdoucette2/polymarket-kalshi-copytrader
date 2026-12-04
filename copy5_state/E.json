@@ -3,36 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 13.6414,
+ "cash": 22.2334,
  "since": 1795198438,
  "last_ts": 1796359627,
  "positions": {
-  "40024906832173273706261037382406737886136453742935944160809897844812601715053": {
-   "cond": "0x85e77207735ffbcfa9065d29e44c43c491baf0486815c88cc273326a68e6e6c1",
-   "idx": 0,
-   "outcome": "Kodex Esports",
-   "title": "Counter-Strike: Kodex Esports vs regain - Map 1 Winner",
-   "slug": "cs2-kodexe-regain-2026-12-03-game1",
-   "event_slug": "cs2-kodexe-regain-2026-12-03",
-   "shares": 9.240506329113924,
-   "cost": 3.65,
-   "kfee": 0.16,
-   "opened": "2026-12-04T02:06:49+00:00",
-   "mark": 0.0005
-  },
-  "73065424875743831276774429954211124478535578522558404884935592213818749341521": {
-   "cond": "0x85e77207735ffbcfa9065d29e44c43c491baf0486815c88cc273326a68e6e6c1",
-   "idx": 1,
-   "outcome": "regain",
-   "title": "Counter-Strike: Kodex Esports vs regain - Map 1 Winner",
-   "slug": "cs2-kodexe-regain-2026-12-03-game1",
-   "event_slug": "cs2-kodexe-regain-2026-12-03",
-   "shares": 8.592,
-   "cost": 5.37,
-   "kfee": 0.15,
-   "opened": "2026-12-04T02:07:51+00:00",
-   "mark": 0.9995
-  },
   "56487037773248994178595489402622066250589928524737064003600055325844031324728": {
    "cond": "0x034055ac63a98f8a4920ba4085acf21e92bde817e5f3b85d76f3c7555d343adb",
    "idx": 0,
@@ -2043,6 +2017,28 @@
    "kfee": 0.12,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T05:47:11+00:00",
+   "title": "Counter-Strike: Kodex Esports vs regain - Map 1 Winner",
+   "outcome": "Kodex Esports",
+   "event_slug": "cs2-kodexe-regain-2026-12-03",
+   "cost": 3.65,
+   "pnl": -3.65,
+   "kfee": 0.16,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T05:47:11+00:00",
+   "title": "Counter-Strike: Kodex Esports vs regain - Map 1 Winner",
+   "outcome": "regain",
+   "event_slug": "cs2-kodexe-regain-2026-12-03",
+   "cost": 5.37,
+   "pnl": 3.22,
+   "kfee": 0.15,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -10950,6 +10946,10 @@
   {
    "t": "2026-12-04T05:32:12+00:00",
    "equity": 78.55
+  },
+  {
+   "t": "2026-12-04T05:47:11+00:00",
+   "equity": 78.54
   }
  ],
  "kfees": 26.5,
