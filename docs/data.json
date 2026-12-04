@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:02:13+00:00",
+ "updated": "2026-12-04T18:17:18+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -883,7 +883,7 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-04T18:02:11+00:00",
+     "t": "2026-12-04T18:17:16+00:00",
      "equity": 93.62
     }
    ],
@@ -3296,7 +3296,7 @@
      "equity": 78.04
     },
     {
-     "t": "2026-12-04T18:02:11+00:00",
+     "t": "2026-12-04T18:17:16+00:00",
      "equity": 77.99
     }
    ],
@@ -5626,7 +5626,7 @@
      "equity": 64.68
     },
     {
-     "t": "2026-12-04T18:02:11+00:00",
+     "t": "2026-12-04T18:17:16+00:00",
      "equity": 64.55
     }
    ],
@@ -5638,7 +5638,7 @@
      "cost": 3.44,
      "shares": 5.98,
      "avg": 0.575,
-     "mark": 0.545,
+     "mark": 0.535,
      "opened": "2026-11-29T18:15:19+00:00"
     },
     {
@@ -5648,7 +5648,7 @@
      "cost": 3.53,
      "shares": 6.03,
      "avg": 0.585,
-     "mark": 0.585,
+     "mark": 0.595,
      "opened": "2026-12-02T19:43:04+00:00"
     },
     {
@@ -7811,7 +7811,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-04T18:02:11+00:00",
+     "t": "2026-12-04T18:17:16+00:00",
      "equity": 195.51
     }
    ],
@@ -8730,11 +8730,11 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 42.8,
+   "equity": 41.95,
    "cash": 0.0,
-   "pnl": -57.2,
-   "pnl_after_kalshi_fees": -89.25,
-   "return_pct": -57.2,
+   "pnl": -58.05,
+   "pnl_after_kalshi_fees": -90.1,
+   "return_pct": -58.0,
    "realized": -27.57,
    "kalshi_fees": 32.05,
    "settled": 134,
@@ -8744,8 +8744,8 @@
    "open": 15,
    "at_risk": 72.44,
    "copied": 211,
-   "skipped": 364,
-   "max_drawdown_pct": 67.9,
+   "skipped": 367,
+   "max_drawdown_pct": 68.5,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
    "rivo": {
@@ -9666,6 +9666,10 @@
     {
      "t": "2026-12-04T18:02:11+00:00",
      "equity": 42.8
+    },
+    {
+     "t": "2026-12-04T18:17:16+00:00",
+     "equity": 41.95
     }
    ],
    "positions": [
@@ -9726,7 +9730,7 @@
      "cost": 10.3,
      "shares": 20.54,
      "avg": 0.501,
-     "mark": 0.185,
+     "mark": 0.0005,
      "opened": "2026-12-04T15:44:11+00:00"
     },
     {
@@ -9776,7 +9780,7 @@
      "cost": 8.45,
      "shares": 15.92,
      "avg": 0.531,
-     "mark": 0.815,
+     "mark": 0.9995,
      "opened": "2026-12-04T16:15:29+00:00"
     },
     {
@@ -10484,6 +10488,39 @@
    ],
    "log": [
     {
+     "ts": "2026-12-04T18:17:16+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Tidebound vs Froglings - Game 1 Winner",
+     "outcome": "Team Tidebound",
+     "event_slug": "dota2-tt2-frogli-2026-12-04",
+     "leader_usd": 16.75,
+     "reason": "price ran away (0.67 -> 0.83)",
+     "price": 0.835,
+     "leader_price": 0.67
+    },
+    {
+     "ts": "2026-12-04T18:17:16+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: PRIVATE vs Acend - Map 1 Winner",
+     "outcome": "Acend",
+     "event_slug": "cs2-priv-ace1-2026-12-04",
+     "leader_usd": 3.5,
+     "reason": "out of cash",
+     "price": 0.195,
+     "leader_price": 0.35
+    },
+    {
+     "ts": "2026-12-04T18:17:16+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: magic vs Infinite - Map 1 Winner",
+     "outcome": "Infinite",
+     "event_slug": "cs2-mgc-inf6-2026-12-04",
+     "leader_usd": 1.87,
+     "reason": "price ran away (0.31 -> 0.58)",
+     "price": 0.58,
+     "leader_price": 0.31
+    },
+    {
      "ts": "2026-12-04T17:47:14+00:00",
      "kind": "skip",
      "title": "Dota 2: Team Liquid vs OG (BO3) - DreamLeague Group Stage",
@@ -11132,39 +11169,6 @@
      "reason": "too late: outcome already decided",
      "price": 0.995,
      "leader_price": 0.822
-    },
-    {
-     "ts": "2026-12-04T13:47:21+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 2 Winner",
-     "outcome": "ex-Copenhagen Wolves",
-     "event_slug": "cs2-wraith-copenh1-2026-12-04",
-     "leader_usd": 32.65,
-     "reason": "out of cash",
-     "price": 0.675,
-     "leader_price": 0.715
-    },
-    {
-     "ts": "2026-12-04T13:47:21+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 2 Winner",
-     "outcome": "WRAITH PCIFIC",
-     "event_slug": "cs2-wraith-copenh1-2026-12-04",
-     "leader_usd": 9.5,
-     "reason": "price ran away (0.19 -> 0.33)",
-     "price": 0.325,
-     "leader_price": 0.186
-    },
-    {
-     "ts": "2026-12-04T13:47:21+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: 33 vs Hype Tech - Map 2 Winner",
-     "outcome": "33",
-     "event_slug": "cs2-331-ht1-2026-12-04",
-     "leader_usd": 31.25,
-     "reason": "price ran away (0.60 -> 0.69)",
-     "price": 0.695,
-     "leader_price": 0.603
     }
    ]
   }
