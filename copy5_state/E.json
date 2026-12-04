@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 7.0593,
+ "cash": 27.9282,
  "since": 1795198438,
- "last_ts": 1796347939,
+ "last_ts": 1796349463,
  "positions": {
-  "892649713335857242644715680086540697609725406501826865434402280011401789440": {
-   "cond": "0x01f938ca1236b4d0a9b10325f5f6e1005f000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "LEGION",
-   "title": "Dota 2: LEGION vs Team Tidebound (BO3) - DreamLeague Group Stage",
-   "slug": "dota2-legion1-tt2-2026-12-03",
-   "event_slug": "dota2-legion1-tt2-2026-12-03",
-   "shares": 5.199999999999999,
-   "cost": 1.17,
-   "kfee": 0.07,
-   "opened": "2026-12-03T21:14:49+00:00",
-   "mark": 0.9995
-  },
   "459995767611210203789917966204991509668725416441174221419672491525589172224": {
    "cond": "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000",
    "idx": 0,
@@ -57,7 +44,7 @@
    "cost": 11.93,
    "kfee": 0.24,
    "opened": "2026-12-03T22:14:22+00:00",
-   "mark": 0.002
+   "mark": 0.0005
   },
   "35799902484038637594763206394112993801371750641706915787109213027591765933228": {
    "cond": "0x388c0355f52284f265a9722ed8d92d40ae30d78b3789f2497dec5b8acbd09203",
@@ -70,7 +57,7 @@
    "cost": 6.15,
    "kfee": 0.3,
    "opened": "2026-12-03T22:21:16+00:00",
-   "mark": 0.998
+   "mark": 0.9995
   },
   "17262919436668305848257804930285914874202702507928486316104351444893683772447": {
    "cond": "0x6a9fa502832405b5bfd89dad27629e6d15b475a8a20de1a08443d8ece6f9aa88",
@@ -97,19 +84,6 @@
    "kfee": 0.11,
    "opened": "2026-12-03T22:28:10+00:00",
    "mark": 0.0005
-  },
-  "33116810760197932977606467867827735731436993886813552609032717309007579872528": {
-   "cond": "0x01543bde811d70365754090fec2456300e7a48c77edbd602e4cb5599bb016959",
-   "idx": 0,
-   "outcome": "EL LEGADO",
-   "title": "Valorant: EL LEGADO vs ARG.MIX (BO3) - VCT Americas Kickoff: LATAM South - Qualifier Playoffs",
-   "slug": "val-ell-argmix-2026-12-03",
-   "event_slug": "val-ell-argmix-2026-12-03",
-   "shares": 4.994652406417112,
-   "cost": 4.67,
-   "kfee": 0.03,
-   "opened": "2026-12-03T22:42:15+00:00",
-   "mark": 0.9995
   },
   "53825270935510419474548278024994118460842359328348341662754297430045380839152": {
    "cond": "0x10f2146e65cb5800caab4b23349309e797a01da67bddeafa5ae0343f976ca55a",
@@ -240,19 +214,6 @@
    "kfee": 0.08,
    "opened": "2026-12-04T00:20:04+00:00",
    "mark": 0.0005
-  },
-  "86712329482922454144075187984625611879599834682067759940359910272929689717934": {
-   "cond": "0x36b78ae8b5f2a6bd7ef16137ca7d34ef5555343a24e88cded10827ebeef599df",
-   "idx": 0,
-   "outcome": "Yes",
-   "title": "Tre Johnson: 3-Pointers Made O/U 1.5",
-   "slug": "nba-was-mia-2026-12-03-threes-tre-johnson-1pt5",
-   "event_slug": "nba-was-mia-2026-12-03",
-   "shares": 10.674157303370785,
-   "cost": 4.75,
-   "kfee": 0.19,
-   "opened": "2026-12-04T01:31:55+00:00",
-   "mark": 0.9995
   }
  },
  "leader_shares": {
@@ -528,7 +489,8 @@
   "61799111758531572145531400898760702453713819079485752608110262892480854136657": 70.0,
   "79769065136684189436009763453962708740276531364734662108504206368787271303562": 35.087069,
   "86712329482922454144075187984625611879599834682067759940359910272929689717934": 75.0,
-  "11201560034170756141496124002167563719649162550141264415052391435350383967205": 75.0
+  "11201560034170756141496124002167563719649162550141264415052391435350383967205": 75.0,
+  "57482347414389614786463444707190833798929774830258075827659782983373058243776": 23.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -1829,20 +1791,42 @@
    "kfee": 0.14,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T02:02:13+00:00",
+   "title": "Dota 2: LEGION vs Team Tidebound (BO3) - DreamLeague Group Stage",
+   "outcome": "LEGION",
+   "event_slug": "dota2-legion1-tt2-2026-12-03",
+   "cost": 1.17,
+   "pnl": 4.03,
+   "kfee": 0.07,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T02:02:13+00:00",
+   "title": "Valorant: EL LEGADO vs ARG.MIX (BO3) - VCT Americas Kickoff: LATAM South - Qualifier Playoffs",
+   "outcome": "EL LEGADO",
+   "event_slug": "val-ell-argmix-2026-12-03",
+   "cost": 4.67,
+   "pnl": 0.32,
+   "kfee": 0.03,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T02:02:13+00:00",
+   "title": "Tre Johnson: 3-Pointers Made O/U 1.5",
+   "outcome": "Yes",
+   "event_slug": "nba-was-mia-2026-12-03",
+   "cost": 4.75,
+   "pnl": 5.92,
+   "kfee": 0.19,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-22T23:20:48+00:00",
-   "kind": "skip",
-   "title": "Cade Cunningham: 3-Pointers Made O/U 0.5",
-   "outcome": "Yes",
-   "event_slug": "nba-det-atl-2026-11-22",
-   "leader_usd": 6.0,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.6
-  },
   {
    "ts": "2026-11-23T00:13:47+00:00",
    "kind": "skip",
@@ -6398,6 +6382,17 @@
    "reason": "too late: outcome already decided",
    "price": 1.0,
    "leader_price": 0.98
+  },
+  {
+   "ts": "2026-12-04T02:02:13+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Voca vs Wanted Goons - Map 1 Winner",
+   "outcome": "Wanted Goons",
+   "event_slug": "cs2-voc-wg-2026-12-03",
+   "leader_usd": 3.22,
+   "reason": "below $1 minimum",
+   "price": 0.095,
+   "leader_price": 0.14
   }
  ],
  "history": [
@@ -10664,10 +10659,14 @@
   {
    "t": "2026-12-04T01:47:11+00:00",
    "equity": 87.86
+  },
+  {
+   "t": "2026-12-04T02:02:13+00:00",
+   "equity": 87.87
   }
  ],
  "kfees": 23.52,
  "copied": 136,
- "skipped": 251,
+ "skipped": 252,
  "median_ts": 1796333534
 }
