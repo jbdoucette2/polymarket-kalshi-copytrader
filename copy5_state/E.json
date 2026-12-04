@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 15.9196,
+ "cash": 10.6996,
  "since": 1795198438,
- "last_ts": 1796423497,
+ "last_ts": 1796424371,
  "positions": {
   "589436928236733862289062977801181529527399082615949073288964627052531548160": {
    "cond": "0x014d9c06cbeca99f3cfd060c84cc5286a5000000000000000000000000000000",
@@ -31,7 +31,7 @@
    "cost": 7.25,
    "kfee": 0.21000000000000002,
    "opened": "2026-12-04T20:58:23+00:00",
-   "mark": 0.002
+   "mark": 0.0015
   },
   "528686613654609669732856957090863792336264640360594247569142288698813972481": {
    "cond": "0x012b39dc643bd2afda4aca1c55b215403c000000000000000000000000000000",
@@ -70,7 +70,7 @@
    "cost": 2.65,
    "kfee": 0.12,
    "opened": "2026-12-04T22:07:38+00:00",
-   "mark": 0.535
+   "mark": 0.0005
   },
   "714094486024597596589626860276748925190487619100563473148321382131103170561": {
    "cond": "0x019429c498eb8b09e26ca3167a2ba4a759000000000000000000000000000000",
@@ -83,7 +83,7 @@
    "cost": 1.95,
    "kfee": 0.07,
    "opened": "2026-12-04T22:08:41+00:00",
-   "mark": 0.405
+   "mark": 0.295
   },
   "804889316007440457155904135833320625430927228416396955426934158414441349121": {
    "cond": "0x01c78d1c03fca6a313ba4ff502ac248d8e000000000000000000000000000000",
@@ -96,7 +96,7 @@
    "cost": 2.68,
    "kfee": 0.07,
    "opened": "2026-12-04T22:13:13+00:00",
-   "mark": 0.465
+   "mark": 0.9995
   },
   "757605911917091265446045533959545151918014055456617525362143742684311846912": {
    "cond": "0x01acca2d153266229352b77f8c2ff670fb000000000000000000000000000000",
@@ -109,7 +109,7 @@
    "cost": 1.17,
    "kfee": 0.05,
    "opened": "2026-12-04T22:17:58+00:00",
-   "mark": 0.445
+   "mark": 0.475
   },
   "521552239087260145928915820805908045940208248738384282791954328376859164673": {
    "cond": "0x01273027bb34aeae543085e20fa0982a03000000000000000000000000000000",
@@ -122,7 +122,46 @@
    "cost": 2.34,
    "kfee": 0.14,
    "opened": "2026-12-04T22:18:38+00:00",
-   "mark": 0.085
+   "mark": 0.005
+  },
+  "852338883127459982416511659264736521723677148024687962117404045638620938241": {
+   "cond": "0x01e2681e4715008e955c8840c83575cf1b000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "BARCA",
+   "title": "Counter-Strike: ShindeN vs BARCA - Map 1 Winner",
+   "slug": "cs2-shin-bar2-2026-12-04-game1",
+   "event_slug": "cs2-shin-bar2-2026-12-04",
+   "shares": 2.1097560975609757,
+   "cost": 1.73,
+   "kfee": 0.03,
+   "opened": "2026-12-04T22:43:59+00:00",
+   "mark": 0.81
+  },
+  "647827640204259792216303674674175182428915599339003240193935767976317812737": {
+   "cond": "0x016ea84ead229ff2e103bfdc1451cf6210000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "BESTIA",
+   "title": "Counter-Strike: Turma do Pagode vs BESTIA - Map 1 Winner",
+   "slug": "cs2-tdp-bst-2026-12-04-game1",
+   "event_slug": "cs2-tdp-bst-2026-12-04",
+   "shares": 2.881987577639751,
+   "cost": 2.32,
+   "kfee": 0.04,
+   "opened": "2026-12-04T22:45:59+00:00",
+   "mark": 0.795
+  },
+  "597674355555074767228520608645791087941113835820830582316829888378753253376": {
+   "cond": "0x0152458df513983d99446b3ccb380540f5000000000000000000000000000000",
+   "idx": 0,
+   "outcome": "DENDELE CS",
+   "title": "Counter-Strike: DENDELE CS vs Procyon Gaming - Map 1 Winner",
+   "slug": "cs2-dendel-pcy-2026-12-04-game1",
+   "event_slug": "cs2-dendel-pcy-2026-12-04",
+   "shares": 2.8888888888888884,
+   "cost": 1.17,
+   "kfee": 0.05,
+   "opened": "2026-12-04T22:46:11+00:00",
+   "mark": 0.425
   }
  },
  "leader_shares": {
@@ -551,16 +590,20 @@
   "521552239087260145928915820805908045940208248738384282791954328376859164672": 75.510205,
   "804889316007440457155904135833320625430927228416396955426934158414441349120": 50.0,
   "714094486024597596589626860276748925190487619100563473148321382131103170561": 50.641026,
-  "714094486024597596589626860276748925190487619100563473148321382131103170560": 36.0,
+  "714094486024597596589626860276748925190487619100563473148321382131103170560": 61.201404,
   "521552239087260145928915820805908045940208248738384282791954328376859164673": 85.86956599999999,
   "804889316007440457155904135833320625430927228416396955426934158414441349121": 75.0,
   "852338883127459982416511659264736521723677148024687962117404045638620938240": 32.0,
   "757605911917091265446045533959545151918014055456617525362143742684311846912": 25.0,
-  "647827640204259792216303674674175182428915599339003240193935767976317812737": 20.0,
+  "647827640204259792216303674674175182428915599339003240193935767976317812737": 45.602405000000005,
   "647827640204259792216303674674175182428915599339003240193935767976317812736": 26.59091,
   "488446434926936519570001859475353247866151712686168318587484949590487072769": 25.0,
-  "852338883127459982416511659264736521723677148024687962117404045638620938241": 25.0,
-  "757605911917091265446045533959545151918014055456617525362143742684311846913": 20.0
+  "852338883127459982416511659264736521723677148024687962117404045638620938241": 45.0,
+  "757605911917091265446045533959545151918014055456617525362143742684311846913": 20.0,
+  "784585607669819799225723272465618546126670988353606168116265421162181296129": 15.78,
+  "597674355555074767228520608645791087941113835820830582316829888378753253377": 9.0,
+  "841746510890473222733357057518480035516584137256785952611593462383168716800": 26.0,
+  "597674355555074767228520608645791087941113835820830582316829888378753253376": 29.683784
  },
  "median_usd": 11.5,
  "closed": [
@@ -2645,88 +2688,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T17:47:11+00:00",
-   "kind": "buy",
-   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "outcome": "NAVI Junior",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 68.31,
-   "stake": 7.41,
-   "price": 0.475,
-   "leader_price": 0.489,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T17:47:11+00:00",
-   "kind": "buy",
-   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 2 Winner",
-   "outcome": "Pcific Esports",
-   "event_slug": "val-pcfic-ff3-2026-12-03",
-   "leader_usd": 37.5,
-   "stake": 7.41,
-   "price": 0.705,
-   "leader_price": 0.72,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T18:02:15+00:00",
-   "kind": "skip",
-   "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 2 Winner",
-   "outcome": "Eintracht Frankfurt",
-   "event_slug": "val-sge-mdr-2026-12-03",
-   "leader_usd": 12.0,
-   "reason": "price ran away (0.23 -> 0.64)",
-   "price": 0.64,
-   "leader_price": 0.227
-  },
-  {
-   "ts": "2026-12-03T18:02:15+00:00",
-   "kind": "sell",
-   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "outcome": "NAVI Junior",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 51.24,
-   "fraction": 0.76,
-   "price": 0.6,
-   "leader_price": 0.48,
-   "pnl": 1.49
-  },
-  {
-   "ts": "2026-12-03T18:02:15+00:00",
-   "kind": "buy",
-   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "outcome": "F9 EICAR",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 53.0,
-   "stake": 7.5,
-   "price": 0.4,
-   "leader_price": 0.52,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T18:02:15+00:00",
-   "kind": "sell",
-   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "outcome": "F9 EICAR",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 50.96,
-   "fraction": 1.0,
-   "price": 0.38,
-   "leader_price": 0.5,
-   "pnl": -0.37
-  },
-  {
-   "ts": "2026-12-03T18:02:15+00:00",
-   "kind": "skip",
-   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "outcome": "NAVI Junior",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 50.49,
-   "reason": "price ran away (0.50 -> 0.61)",
-   "price": 0.61,
-   "leader_price": 0.497
-  },
   {
    "ts": "2026-12-03T18:02:15+00:00",
    "kind": "sell",
@@ -7199,6 +7160,86 @@
    "reason": "out of cash",
    "price": 0.565,
    "leader_price": 0.61
+  },
+  {
+   "ts": "2026-12-04T22:47:10+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: BORRACHEIROS vs ALKA (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcome": "ALKA",
+   "event_slug": "cs2-chama-alkaa-2026-12-04",
+   "leader_usd": 10.1,
+   "reason": "price ran away (0.64 -> 0.81)",
+   "price": 0.815,
+   "leader_price": 0.64
+  },
+  {
+   "ts": "2026-12-04T22:47:10+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: DENDELE CS vs Procyon Gaming - Map 1 Winner",
+   "outcome": "Procyon Gaming",
+   "event_slug": "cs2-dendel-pcy-2026-12-04",
+   "leader_usd": 2.79,
+   "reason": "price ran away (0.31 -> 0.60)",
+   "price": 0.605,
+   "leader_price": 0.31
+  },
+  {
+   "ts": "2026-12-04T22:47:10+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Turma do Pagode vs BESTIA (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcome": "Turma do Pagode",
+   "event_slug": "cs2-tdp-bst-2026-12-04",
+   "leader_usd": 6.5,
+   "reason": "below $1 minimum",
+   "price": 0.19,
+   "leader_price": 0.25
+  },
+  {
+   "ts": "2026-12-04T22:47:10+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: ShindeN vs BARCA - Map 1 Winner",
+   "outcome": "BARCA",
+   "event_slug": "cs2-shin-bar2-2026-12-04",
+   "leader_usd": 15.8,
+   "stake": 1.73,
+   "price": 0.82,
+   "leader_price": 0.79,
+   "mult": 1.37
+  },
+  {
+   "ts": "2026-12-04T22:47:10+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Galorys vs paiN - Map 1 Winner",
+   "outcome": "Galorys",
+   "event_slug": "cs2-gls1-pain-2026-12-04",
+   "leader_usd": 14.25,
+   "reason": "price ran away (0.57 -> 0.71)",
+   "price": 0.71,
+   "leader_price": 0.565
+  },
+  {
+   "ts": "2026-12-04T22:47:10+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Turma do Pagode vs BESTIA - Map 1 Winner",
+   "outcome": "BESTIA",
+   "event_slug": "cs2-tdp-bst-2026-12-04",
+   "leader_usd": 21.25,
+   "stake": 2.32,
+   "price": 0.805,
+   "leader_price": 0.83,
+   "mult": 1.85
+  },
+  {
+   "ts": "2026-12-04T22:47:10+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: DENDELE CS vs Procyon Gaming - Map 1 Winner",
+   "outcome": "DENDELE CS",
+   "event_slug": "cs2-dendel-pcy-2026-12-04",
+   "leader_usd": 10.75,
+   "stake": 1.17,
+   "price": 0.405,
+   "leader_price": 0.362,
+   "mult": 0.93
   }
  ],
  "history": [
@@ -11797,10 +11838,14 @@
   {
    "t": "2026-12-04T22:32:12+00:00",
    "equity": 34.94
+  },
+  {
+   "t": "2026-12-04T22:47:10+00:00",
+   "equity": 31.62
   }
  ],
- "kfees": 32.89,
- "copied": 221,
- "skipped": 446,
+ "kfees": 33.01,
+ "copied": 224,
+ "skipped": 450,
  "median_ts": 1796420830
 }
