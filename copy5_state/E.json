@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 40.1868,
+ "cash": 30.6168,
  "since": 1795198438,
- "last_ts": 1796380254,
+ "last_ts": 1796381089,
  "positions": {
   "597964636476511516120219784242653939309805760585406387421429280893244014592": {
    "cond": "0x01526f9d133b397d8d2576898d73f89122000000000000000000000000000000",
@@ -66,11 +66,11 @@
    "title": "Counter-Strike: Lilmix vs Minkens finest (BO3) - Svenska Elitserien Playoffs",
    "slug": "cs2-lilmix-minken-2026-12-04",
    "event_slug": "cs2-lilmix-minken-2026-12-04",
-   "shares": 7.024390243902439,
-   "cost": 1.44,
-   "kfee": 0.09,
+   "shares": 15.024390243902438,
+   "cost": 3.52,
+   "kfee": 0.2,
    "opened": "2026-12-04T09:50:24+00:00",
-   "mark": 0.195
+   "mark": 0.275
   },
   "92126989547869663709229011038246308641329514937242530246961171940400993390007": {
    "cond": "0x1f1eab4daa2f24e2fd3ec81ae8ae02a7ce504ebf672c82485d2c2dbe2be82ebf",
@@ -83,7 +83,7 @@
    "cost": 9.42,
    "kfee": 0.16,
    "opened": "2026-12-04T09:54:33+00:00",
-   "mark": 0.81
+   "mark": 0.665
   },
   "78278983729635361562626193493659661326651888623146073912389416397834994255567": {
    "cond": "0x1f1eab4daa2f24e2fd3ec81ae8ae02a7ce504ebf672c82485d2c2dbe2be82ebf",
@@ -92,11 +92,11 @@
    "title": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
    "slug": "cs2-lilmix-minken-2026-12-04-game1",
    "event_slug": "cs2-lilmix-minken-2026-12-04",
-   "shares": 11.574468085106384,
-   "cost": 2.72,
-   "kfee": 0.15,
+   "shares": 17.770546516478934,
+   "cost": 4.3,
+   "kfee": 0.24,
    "opened": "2026-12-04T09:57:15+00:00",
-   "mark": 0.19
+   "mark": 0.335
   },
   "93425630753916504437107560540015750814418070280104095340295997075665514684833": {
    "cond": "0xcaac3db2869e0a1e2db84a8cd83f707b999dc302de07d70a69b7d41b6142da51",
@@ -122,7 +122,7 @@
    "cost": 3.54,
    "kfee": 0.11,
    "opened": "2026-12-04T10:12:19+00:00",
-   "mark": 0.585
+   "mark": 0.4
   },
   "90587743342772861597059022076355625439500188807564637851052906719399752712530": {
    "cond": "0xd4632ab759341c6417e6d24e1f19720e1767098b89c9cf18d8d1702b857e0f8e",
@@ -135,7 +135,7 @@
    "cost": 1.51,
    "kfee": 0.06,
    "opened": "2026-12-04T10:14:13+00:00",
-   "mark": 0.415
+   "mark": 0.6
   },
   "71674832776167791313675556951380648174783486156128790932555943767566563740149": {
    "cond": "0x2223f867f73c5bd9c8648ed60ca88cebb85657cb9330609c2f8cebd2e6223fe5",
@@ -148,7 +148,33 @@
    "cost": 4.71,
    "kfee": 0.07,
    "opened": "2026-12-04T10:29:15+00:00",
-   "mark": 0.805
+   "mark": 0.725
+  },
+  "92266336200129586341172904244963903803086053732360141675971169390146423759798": {
+   "cond": "0x9245e8981fc83cb6ae4bb7aa11cc69ece6ef3941c54274a3f34b84978397bed5",
+   "idx": 0,
+   "outcome": "GLITCH",
+   "title": "Counter-Strike: GLITCH vs MASONIC - Map 2 Winner",
+   "slug": "cs2-glt-msc-2026-12-04-game2",
+   "event_slug": "cs2-glt-msc-2026-12-04",
+   "shares": 5.064516129032258,
+   "cost": 4.71,
+   "kfee": 0.03,
+   "opened": "2026-12-04T10:33:43+00:00",
+   "mark": 0.925
+  },
+  "61869737983077831117051621489028160428051647083074307609195403976156459897195": {
+   "cond": "0x9245e8981fc83cb6ae4bb7aa11cc69ece6ef3941c54274a3f34b84978397bed5",
+   "idx": 1,
+   "outcome": "MASONIC",
+   "title": "Counter-Strike: GLITCH vs MASONIC - Map 2 Winner",
+   "slug": "cs2-glt-msc-2026-12-04-game2",
+   "event_slug": "cs2-glt-msc-2026-12-04",
+   "shares": 13.333333333333334,
+   "cost": 1.2,
+   "kfee": 0.08,
+   "opened": "2026-12-04T10:34:01+00:00",
+   "mark": 0.075
   }
  },
  "leader_shares": {
@@ -463,16 +489,19 @@
   "538022769051102060896829049632252994661412532951299309067005281107200442369": 25.769231,
   "1207385381106239071595105954187995830268902530320187696709781088132052350425": 25.0,
   "850627602332006828095764351622557250727632399958290554763325889757516398592": 25.0,
-  "44198165198255194249516265203511047352088159727865012296323539069338465355377": 20.0,
+  "44198165198255194249516265203511047352088159727865012296323539069338465355377": 40.0,
   "92126989547869663709229011038246308641329514937242530246961171940400993390007": 50.0,
-  "78278983729635361562626193493659661326651888623146073912389416397834994255567": 45.0,
+  "78278983729635361562626193493659661326651888623146073912389416397834994255567": 55.0,
   "38092493048281515379232249647334861241818191484852365180391127093728086805007": 25.0,
   "93425630753916504437107560540015750814418070280104095340295997075665514684833": 25.0,
   "112975123516583941252853227053720752329990429339513544523927431523177583455295": 20.0,
   "1188548547445269520707219060348990378779441344231931183199848184706112898196": 25.48077,
   "90587743342772861597059022076355625439500188807564637851052906719399752712530": 12.55,
   "71674832776167791313675556951380648174783486156128790932555943767566563740149": 25.0,
-  "46197910697463248918395023544651426027001097622035167380986179515324038851071": 25.918368
+  "46197910697463248918395023544651426027001097622035167380986179515324038851071": 25.918368,
+  "92266336200129586341172904244963903803086053732360141675971169390146423759798": 50.59223,
+  "61869737983077831117051621489028160428051647083074307609195403976156459897195": 26.470589,
+  "817264299712704692868071625816640361114229567126745612366324170340354228225": 25.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2172,61 +2201,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-02T12:17:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: STATE vs NAVI Junior - Map 1 Winner",
-   "outcome": "STATE",
-   "event_slug": "cs2-sta6-navij1-2026-12-02",
-   "leader_usd": 1.45,
-   "reason": "price ran away (0.29 -> 0.40)",
-   "price": 0.4,
-   "leader_price": 0.29
-  },
-  {
-   "ts": "2026-12-02T12:17:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Butterfly vs XMETA - Map 1 Winner",
-   "outcome": "Butterfly",
-   "event_slug": "cs2-btf-xmeta-2026-12-02",
-   "leader_usd": 3.65,
-   "reason": "price ran away (0.73 -> 0.86)",
-   "price": 0.865,
-   "leader_price": 0.73
-  },
-  {
-   "ts": "2026-12-02T12:17:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Butterfly vs XMETA - Map 1 Winner",
-   "outcome": "XMETA",
-   "event_slug": "cs2-btf-xmeta-2026-12-02",
-   "leader_usd": 1.55,
-   "reason": "below $1 minimum",
-   "price": 0.135,
-   "leader_price": 0.291
-  },
-  {
-   "ts": "2026-12-02T12:32:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: STATE vs NAVI Junior - Map 1 Winner",
-   "outcome": "STATE",
-   "event_slug": "cs2-sta6-navij1-2026-12-02",
-   "leader_usd": 2.35,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.45
-  },
-  {
-   "ts": "2026-12-02T12:32:14+00:00",
-   "kind": "skip",
-   "title": "Dota 2: DO KONCA vs LEGION - Game 2 Winner",
-   "outcome": "DO KONCA",
-   "event_slug": "dota2-konca-legion1-2026-12-02",
-   "leader_usd": 4.1,
-   "reason": "below $1 minimum",
-   "price": 0.895,
-   "leader_price": 0.81
-  },
   {
    "ts": "2026-12-02T12:47:22+00:00",
    "kind": "skip",
@@ -6760,6 +6734,65 @@
    "reason": "below $1 minimum",
    "price": 0.049,
    "leader_price": 0.048
+  },
+  {
+   "ts": "2026-12-04T10:47:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: GLITCH vs MASONIC - Map 2 Winner",
+   "outcome": "GLITCH",
+   "event_slug": "cs2-glt-msc-2026-12-04",
+   "leader_usd": 42.75,
+   "stake": 4.71,
+   "price": 0.93,
+   "leader_price": 0.845,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-04T10:47:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: GLITCH vs MASONIC - Map 2 Winner",
+   "outcome": "MASONIC",
+   "event_slug": "cs2-glt-msc-2026-12-04",
+   "leader_usd": 4.5,
+   "stake": 1.2,
+   "price": 0.09,
+   "leader_price": 0.17,
+   "mult": 0.51
+  },
+  {
+   "ts": "2026-12-04T10:47:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Acend vs XMETA - Map 2 Winner",
+   "outcome": "XMETA",
+   "event_slug": "cs2-ace1-xmeta-2026-12-04",
+   "leader_usd": 8.75,
+   "reason": "price ran away (0.35 -> 0.50)",
+   "price": 0.5,
+   "leader_price": 0.35
+  },
+  {
+   "ts": "2026-12-04T10:47:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Lilmix vs Minkens finest (BO3) - Svenska Elitserien Playoffs",
+   "outcome": "Minkens finest",
+   "event_slug": "cs2-lilmix-minken-2026-12-04",
+   "leader_usd": 7.8,
+   "stake": 2.08,
+   "price": 0.26,
+   "leader_price": 0.39,
+   "mult": 0.88
+  },
+  {
+   "ts": "2026-12-04T10:47:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
+   "outcome": "Minkens finest",
+   "event_slug": "cs2-lilmix-minken-2026-12-04",
+   "leader_usd": 5.9,
+   "stake": 1.58,
+   "price": 0.255,
+   "leader_price": 0.59,
+   "mult": 0.67
   }
  ],
  "history": [
@@ -11166,10 +11199,14 @@
   {
    "t": "2026-12-04T10:32:12+00:00",
    "equity": 63.28
+  },
+  {
+   "t": "2026-12-04T10:47:11+00:00",
+   "equity": 63.22
   }
  ],
- "kfees": 28.0,
- "copied": 173,
- "skipped": 285,
+ "kfees": 28.31,
+ "copied": 177,
+ "skipped": 286,
  "median_ts": 1796333534
 }
