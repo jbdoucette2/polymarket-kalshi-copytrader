@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": -0.0032,
  "since": 1795198438,
- "last_ts": 1796385724,
+ "last_ts": 1796386624,
  "positions": {
   "597964636476511516120219784242653939309805760585406387421429280893244014592": {
    "cond": "0x01526f9d133b397d8d2576898d73f89122000000000000000000000000000000",
@@ -70,7 +70,7 @@
    "cost": 3.52,
    "kfee": 0.2,
    "opened": "2026-12-04T09:50:24+00:00",
-   "mark": 0.235
+   "mark": 0.245
   },
   "92126989547869663709229011038246308641329514937242530246961171940400993390007": {
    "cond": "0x1f1eab4daa2f24e2fd3ec81ae8ae02a7ce504ebf672c82485d2c2dbe2be82ebf",
@@ -122,7 +122,7 @@
    "cost": 5.74,
    "kfee": 0.22999999999999998,
    "opened": "2026-12-04T10:12:19+00:00",
-   "mark": 0.585
+   "mark": 0.035
   },
   "90587743342772861597059022076355625439500188807564637851052906719399752712530": {
    "cond": "0xd4632ab759341c6417e6d24e1f19720e1767098b89c9cf18d8d1702b857e0f8e",
@@ -135,7 +135,7 @@
    "cost": 10.56,
    "kfee": 0.31,
    "opened": "2026-12-04T10:14:13+00:00",
-   "mark": 0.415
+   "mark": 0.965
   },
   "71674832776167791313675556951380648174783486156128790932555943767566563740149": {
    "cond": "0x2223f867f73c5bd9c8648ed60ca88cebb85657cb9330609c2f8cebd2e6223fe5",
@@ -148,7 +148,7 @@
    "cost": 4.71,
    "kfee": 0.07,
    "opened": "2026-12-04T10:29:15+00:00",
-   "mark": 0.765
+   "mark": 0.755
   },
   "92266336200129586341172904244963903803086053732360141675971169390146423759798": {
    "cond": "0x9245e8981fc83cb6ae4bb7aa11cc69ece6ef3941c54274a3f34b84978397bed5",
@@ -239,7 +239,7 @@
    "cost": 1.52,
    "kfee": 0.08,
    "opened": "2026-12-04T11:14:42+00:00",
-   "mark": 0.9395
+   "mark": 0.9995
   },
   "624410531488491734272888576577074355988817456410936429707117622964034469888": {
    "cond": "0x01616761d6ea33f4d0d17b6267813af158000000000000000000000000000000",
@@ -252,7 +252,7 @@
    "cost": 3.14,
    "kfee": 0.11,
    "opened": "2026-12-04T11:35:42+00:00",
-   "mark": 0.565
+   "mark": 0.585
   },
   "77420325146973728214770214425251951020763267025079387924886449083239524488944": {
    "cond": "0xba459edb4f098493e9aa06cb3b06ba264e25a307d443cc2e1efebd7cc06f2249",
@@ -265,7 +265,7 @@
    "cost": 2.2,
    "kfee": 0.11,
    "opened": "2026-12-04T11:39:09+00:00",
-   "mark": 0.325
+   "mark": 0.021
   },
   "25818945518992866810946445751905835655020119102119956876579510970195074224781": {
    "cond": "0xba459edb4f098493e9aa06cb3b06ba264e25a307d443cc2e1efebd7cc06f2249",
@@ -278,7 +278,7 @@
    "cost": 2.07,
    "kfee": 0.05,
    "opened": "2026-12-04T11:42:15+00:00",
-   "mark": 0.675
+   "mark": 0.979
   }
  },
  "leader_shares": {
@@ -612,7 +612,13 @@
   "752274565433741677730139104711865881136967081711729853254613015893515436032": 15.0,
   "624410531488491734272888576577074355988817456410936429707117622964034469888": 25.0,
   "77420325146973728214770214425251951020763267025079387924886449083239524488944": 52.1943,
-  "25818945518992866810946445751905835655020119102119956876579510970195074224781": 76.288816
+  "25818945518992866810946445751905835655020119102119956876579510970195074224781": 76.288816,
+  "16950300941345411763956992608428801338397503748425222791547410952982752382062": 50.438597,
+  "844757963893639128584380507373583123430712872247264448870318134084509892608": 51.094848999999996,
+  "16519996188142409049941802959646166172583363331043971797204143071628805090316": 51.198069000000004,
+  "844757963893639128584380507373583123430712872247264448870318134084509892609": 25.833334,
+  "34784161874788773260985429925504772008203115371096577553565941027273379529033": 17.85,
+  "475445624541057666357154040080102865223365124982370493244758968107989467137": 20.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2312,72 +2318,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-02T15:02:15+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Spirit Academy Green vs Revise (BO3) - European Pro League Series 11 Closed Qualifier Group A",
-   "outcome": "Revise",
-   "event_slug": "cs2-spi-revise-2026-12-02",
-   "leader_usd": 1.65,
-   "reason": "below $1 minimum",
-   "price": 0.205,
-   "leader_price": 0.33
-  },
-  {
-   "ts": "2026-12-02T15:02:15+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Spirit Academy Green vs Revise - Map 1 Winner",
-   "outcome": "Revise",
-   "event_slug": "cs2-spi-revise-2026-12-02",
-   "leader_usd": 1.9,
-   "reason": "too late: outcome already decided",
-   "price": 0.005,
-   "leader_price": 0.38
-  },
-  {
-   "ts": "2026-12-02T15:02:15+00:00",
-   "kind": "skip",
-   "title": "Dota 2: GamerLegion vs RISE - Game 1 Winner",
-   "outcome": "RISE",
-   "event_slug": "dota2-gl-rise1-2026-12-02",
-   "leader_usd": 1.25,
-   "reason": "price ran away (0.23 -> 0.34)",
-   "price": 0.335,
-   "leader_price": 0.23
-  },
-  {
-   "ts": "2026-12-02T15:17:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Butterfly vs XMETA (BO3) - CCT Europe Series #15 Group Stage",
-   "outcome": "XMETA",
-   "event_slug": "cs2-btf-xmeta-2026-12-02",
-   "leader_usd": 3.35,
-   "reason": "price ran away (0.67 -> 0.92)",
-   "price": 0.919,
-   "leader_price": 0.67
-  },
-  {
-   "ts": "2026-12-02T15:17:13+00:00",
-   "kind": "skip",
-   "title": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
-   "outcome": "GamerLegion",
-   "event_slug": "dota2-gl-rise1-2026-12-02",
-   "leader_usd": 3.95,
-   "reason": "below $1 minimum",
-   "price": 0.83,
-   "leader_price": 0.79
-  },
-  {
-   "ts": "2026-12-02T15:17:13+00:00",
-   "kind": "skip",
-   "title": "Dota 2: Team Spirit vs Inner Circle - Game 1 Winner",
-   "outcome": "Team Spirit",
-   "event_slug": "dota2-ts8-ic-2026-12-02",
-   "leader_usd": 3.8,
-   "reason": "price ran away (0.76 -> 0.86)",
-   "price": 0.865,
-   "leader_price": 0.76
-  },
   {
    "ts": "2026-12-02T16:17:13+00:00",
    "kind": "skip",
@@ -6913,6 +6853,72 @@
    "reason": "out of cash",
    "price": 0.565,
    "leader_price": 0.68
+  },
+  {
+   "ts": "2026-12-04T12:17:25+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: ABT Esports vs Spirit Academy Green - Map 1 Winner",
+   "outcome": "Spirit Academy Green",
+   "event_slug": "cs2-abt-spi-2026-12-04",
+   "leader_usd": 29.0,
+   "reason": "price ran away (0.57 -> 0.67)",
+   "price": 0.67,
+   "leader_price": 0.575
+  },
+  {
+   "ts": "2026-12-04T12:17:25+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: 33 vs Hype Tech - Map 1 Winner",
+   "outcome": "33",
+   "event_slug": "cs2-331-ht1-2026-12-04",
+   "leader_usd": 34.5,
+   "reason": "out of cash",
+   "price": 0.755,
+   "leader_price": 0.675
+  },
+  {
+   "ts": "2026-12-04T12:17:25+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: ABT Esports vs Spirit Academy Green - Map 1 Winner",
+   "outcome": "ABT Esports",
+   "event_slug": "cs2-abt-spi-2026-12-04",
+   "leader_usd": 17.25,
+   "reason": "out of cash",
+   "price": 0.33,
+   "leader_price": 0.337
+  },
+  {
+   "ts": "2026-12-04T12:17:25+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: 33 vs Hype Tech - Map 1 Winner",
+   "outcome": "Hype Tech",
+   "event_slug": "cs2-331-ht1-2026-12-04",
+   "leader_usd": 7.75,
+   "reason": "out of cash",
+   "price": 0.24,
+   "leader_price": 0.3
+  },
+  {
+   "ts": "2026-12-04T12:17:25+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: ABT Esports vs Spirit Academy Green (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
+   "outcome": "Spirit Academy Green",
+   "event_slug": "cs2-abt-spi-2026-12-04",
+   "leader_usd": 8.21,
+   "reason": "out of cash",
+   "price": 0.425,
+   "leader_price": 0.46
+  },
+  {
+   "ts": "2026-12-04T12:17:25+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: maybe vs Nice Try - Map 1 Winner",
+   "outcome": "Nice Try",
+   "event_slug": "cs2-maybe-nicetr-2026-12-04",
+   "leader_usd": 14.2,
+   "reason": "out of cash",
+   "price": 0.705,
+   "leader_price": 0.71
   }
  ],
  "history": [
@@ -11343,10 +11349,14 @@
   {
    "t": "2026-12-04T12:02:12+00:00",
    "equity": 64.34
+  },
+  {
+   "t": "2026-12-04T12:17:25+00:00",
+   "equity": 65.76
   }
  ],
  "kfees": 29.4,
  "copied": 188,
- "skipped": 289,
+ "skipped": 295,
  "median_ts": 1796333534
 }

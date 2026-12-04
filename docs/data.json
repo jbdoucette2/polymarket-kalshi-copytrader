@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:02:14+00:00",
+ "updated": "2026-12-04T12:17:28+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -883,7 +883,7 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-04T12:02:12+00:00",
+     "t": "2026-12-04T12:17:25+00:00",
      "equity": 93.62
     }
    ],
@@ -3299,7 +3299,7 @@
      "equity": 78.1
     },
     {
-     "t": "2026-12-04T12:02:12+00:00",
+     "t": "2026-12-04T12:17:25+00:00",
      "equity": 78.1
     }
    ],
@@ -3321,7 +3321,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.9635,
+     "mark": 0.963,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -5617,7 +5617,7 @@
      "equity": 64.6
     },
     {
-     "t": "2026-12-04T12:02:12+00:00",
+     "t": "2026-12-04T12:17:25+00:00",
      "equity": 64.82
     }
    ],
@@ -7772,7 +7772,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-04T12:02:12+00:00",
+     "t": "2026-12-04T12:17:25+00:00",
      "equity": 195.51
     }
    ],
@@ -8691,11 +8691,11 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 64.34,
+   "equity": 65.76,
    "cash": -0.0,
-   "pnl": -35.66,
-   "pnl_after_kalshi_fees": -65.06,
-   "return_pct": -35.7,
+   "pnl": -34.24,
+   "pnl_after_kalshi_fees": -63.64,
+   "return_pct": -34.2,
    "realized": -21.52,
    "kalshi_fees": 29.4,
    "settled": 114,
@@ -8705,7 +8705,7 @@
    "open": 21,
    "at_risk": 78.49,
    "copied": 188,
-   "skipped": 289,
+   "skipped": 295,
    "max_drawdown_pct": 52.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -9535,6 +9535,10 @@
     {
      "t": "2026-12-04T12:02:12+00:00",
      "equity": 64.34
+    },
+    {
+     "t": "2026-12-04T12:17:25+00:00",
+     "equity": 65.76
     }
    ],
    "positions": [
@@ -9585,7 +9589,7 @@
      "cost": 3.52,
      "shares": 15.02,
      "avg": 0.234,
-     "mark": 0.235,
+     "mark": 0.245,
      "opened": "2026-12-04T09:50:24+00:00"
     },
     {
@@ -9625,7 +9629,7 @@
      "cost": 5.74,
      "shares": 14.68,
      "avg": 0.391,
-     "mark": 0.585,
+     "mark": 0.035,
      "opened": "2026-12-04T10:12:19+00:00"
     },
     {
@@ -9635,7 +9639,7 @@
      "cost": 10.56,
      "shares": 18.47,
      "avg": 0.572,
-     "mark": 0.415,
+     "mark": 0.965,
      "opened": "2026-12-04T10:14:13+00:00"
     },
     {
@@ -9645,7 +9649,7 @@
      "cost": 4.71,
      "shares": 5.85,
      "avg": 0.805,
-     "mark": 0.765,
+     "mark": 0.755,
      "opened": "2026-12-04T10:29:15+00:00"
     },
     {
@@ -9715,7 +9719,7 @@
      "cost": 1.52,
      "shares": 4.68,
      "avg": 0.325,
-     "mark": 0.9395,
+     "mark": 0.9995,
      "opened": "2026-12-04T11:14:42+00:00"
     },
     {
@@ -9725,7 +9729,7 @@
      "cost": 3.14,
      "shares": 5.76,
      "avg": 0.545,
-     "mark": 0.565,
+     "mark": 0.585,
      "opened": "2026-12-04T11:35:42+00:00"
     },
     {
@@ -9735,7 +9739,7 @@
      "cost": 2.2,
      "shares": 6.77,
      "avg": 0.325,
-     "mark": 0.325,
+     "mark": 0.021,
      "opened": "2026-12-04T11:39:09+00:00"
     },
     {
@@ -9745,7 +9749,7 @@
      "cost": 2.07,
      "shares": 2.98,
      "avg": 0.695,
-     "mark": 0.675,
+     "mark": 0.979,
      "opened": "2026-12-04T11:42:15+00:00"
     }
    ],
@@ -10413,6 +10417,72 @@
    ],
    "log": [
     {
+     "ts": "2026-12-04T12:17:25+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: maybe vs Nice Try - Map 1 Winner",
+     "outcome": "Nice Try",
+     "event_slug": "cs2-maybe-nicetr-2026-12-04",
+     "leader_usd": 14.2,
+     "reason": "out of cash",
+     "price": 0.705,
+     "leader_price": 0.71
+    },
+    {
+     "ts": "2026-12-04T12:17:25+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: ABT Esports vs Spirit Academy Green (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
+     "outcome": "Spirit Academy Green",
+     "event_slug": "cs2-abt-spi-2026-12-04",
+     "leader_usd": 8.21,
+     "reason": "out of cash",
+     "price": 0.425,
+     "leader_price": 0.46
+    },
+    {
+     "ts": "2026-12-04T12:17:25+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: 33 vs Hype Tech - Map 1 Winner",
+     "outcome": "Hype Tech",
+     "event_slug": "cs2-331-ht1-2026-12-04",
+     "leader_usd": 7.75,
+     "reason": "out of cash",
+     "price": 0.24,
+     "leader_price": 0.3
+    },
+    {
+     "ts": "2026-12-04T12:17:25+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: ABT Esports vs Spirit Academy Green - Map 1 Winner",
+     "outcome": "ABT Esports",
+     "event_slug": "cs2-abt-spi-2026-12-04",
+     "leader_usd": 17.25,
+     "reason": "out of cash",
+     "price": 0.33,
+     "leader_price": 0.337
+    },
+    {
+     "ts": "2026-12-04T12:17:25+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: 33 vs Hype Tech - Map 1 Winner",
+     "outcome": "33",
+     "event_slug": "cs2-331-ht1-2026-12-04",
+     "leader_usd": 34.5,
+     "reason": "out of cash",
+     "price": 0.755,
+     "leader_price": 0.675
+    },
+    {
+     "ts": "2026-12-04T12:17:25+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: ABT Esports vs Spirit Academy Green - Map 1 Winner",
+     "outcome": "Spirit Academy Green",
+     "event_slug": "cs2-abt-spi-2026-12-04",
+     "leader_usd": 29.0,
+     "reason": "price ran away (0.57 -> 0.67)",
+     "price": 0.67,
+     "leader_price": 0.575
+    },
+    {
      "ts": "2026-12-04T12:02:12+00:00",
      "kind": "skip",
      "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
@@ -11041,77 +11111,6 @@
      "price": 0.415,
      "leader_price": 0.373,
      "mult": 1.13
-    },
-    {
-     "ts": "2026-12-04T03:32:13+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-     "outcome": "NuTorious",
-     "event_slug": "cs2-lag-nt-2026-12-03",
-     "leader_usd": 5.72,
-     "stake": 1.63,
-     "price": 0.57,
-     "leader_price": 0.54,
-     "mult": 0.65
-    },
-    {
-     "ts": "2026-12-04T03:32:13+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 2 Winner",
-     "outcome": "Detonate",
-     "event_slug": "cs2-dtn1-iowast-2026-12-03",
-     "leader_usd": 6.8,
-     "reason": "price ran away (0.68 -> 0.96)",
-     "price": 0.965,
-     "leader_price": 0.68
-    },
-    {
-     "ts": "2026-12-04T03:32:13+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 2 Winner",
-     "outcome": "LAG Gaming",
-     "event_slug": "cs2-lag-nt-2026-12-03",
-     "leader_usd": 35.5,
-     "stake": 5.04,
-     "price": 0.605,
-     "leader_price": 0.701,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-04T03:17:10+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Kodex Esports vs regain - Map 2 Winner",
-     "outcome": "regain",
-     "event_slug": "cs2-kodexe-regain-2026-12-03",
-     "leader_usd": 11.25,
-     "stake": 3.22,
-     "price": 0.474,
-     "leader_price": 0.437,
-     "mult": 1.28
-    },
-    {
-     "ts": "2026-12-04T03:17:10+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 2 Winner",
-     "outcome": "Iowa Stormboar",
-     "event_slug": "cs2-dtn1-iowast-2026-12-03",
-     "leader_usd": 7.5,
-     "stake": 2.15,
-     "price": 0.31,
-     "leader_price": 0.3,
-     "mult": 0.85
-    },
-    {
-     "ts": "2026-12-04T03:17:10+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-     "outcome": "Villainous",
-     "event_slug": "cs2-ot2-vil1-2026-12-03",
-     "leader_usd": 14.75,
-     "stake": 4.22,
-     "price": 0.495,
-     "leader_price": 0.59,
-     "mult": 1.67
     }
    ]
   }
