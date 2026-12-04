@@ -3,101 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 0.0048,
+ "cash": 20.0393,
  "since": 1795198438,
- "last_ts": 1796341320,
+ "last_ts": 1796342373,
  "positions": {
-  "89999177757300475450429956042480167555427706246032506065014011132452007851046": {
-   "cond": "0x3b81b750679ef46a056b6c5366ebc39d51bf612593ba9fed608286085f546c9c",
-   "idx": 1,
-   "outcome": "University War",
-   "title": "Valorant: 9z Team vs University War - Map 2 Winner",
-   "slug": "val-9z-uw1-2026-12-03-game2",
-   "event_slug": "val-9z-uw1-2026-12-03",
-   "shares": 7.818181818181818,
-   "cost": 2.58,
-   "kfee": 0.13,
-   "opened": "2026-12-03T20:16:06+00:00",
-   "mark": 0.0005
-  },
-  "102070181001311512642563409977398869776440331546877593598648533352661267251039": {
-   "cond": "0x18bc72c21e98f5ed771e95d2c978117d1c3eafe7270f5ae59c9eac655afe650a",
-   "idx": 1,
-   "outcome": "University War",
-   "title": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATAM South - Qualifier Playoffs",
-   "slug": "val-9z-uw1-2026-12-03",
-   "event_slug": "val-9z-uw1-2026-12-03",
-   "shares": 20.0,
-   "cost": 2.5,
-   "kfee": 0.16,
-   "opened": "2026-12-03T20:16:16+00:00",
-   "mark": 0.0005
-  },
-  "68302157182239338063397853673326495954351624397200104968278152627722079174141": {
-   "cond": "0x11204fbde82130d67e73e7821695a473752af9ba1e09eda293955c98d94b3687",
-   "idx": 0,
-   "outcome": "UCAM Esports Club",
-   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
-   "slug": "val-ucam-bar-2026-12-03-game2",
-   "event_slug": "val-ucam-bar-2026-12-03",
-   "shares": 6.116914738153857,
-   "cost": 1.9268281425184648,
-   "kfee": 0.09390678672923926,
-   "opened": "2026-12-03T20:18:19+00:00",
-   "mark": 0.0005
-  },
-  "8127875960003444147052603932016760058362434315927789767925906986416092153213": {
-   "cond": "0x69aed16d3d961080fc52e222804fccf987165c463107def3e719172bd3795c0b",
-   "idx": 1,
-   "outcome": "CGN Esports",
-   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-   "slug": "val-mir-cgn-2026-12-03",
-   "event_slug": "val-mir-cgn-2026-12-03",
-   "shares": 0.00745313675963388,
-   "cost": 0.006372431929486967,
-   "kfee": 7.093616248037441e-05,
-   "opened": "2026-12-03T20:19:36+00:00",
-   "mark": 0.9995
-  },
-  "114779950726535193460706009553871650814185902732139947023801376415123318979533": {
-   "cond": "0x9589e550b0011c8b75bfc3a277f1527c04fd09916aa4abfb0d6444caf5c587f7",
-   "idx": 1,
-   "outcome": "CGN Esports",
-   "title": "Valorant: MIR vs CGN Esports - Map 2 Winner",
-   "slug": "val-mir-cgn-2026-12-03-game2",
-   "event_slug": "val-mir-cgn-2026-12-03",
-   "shares": 8.35658914728682,
-   "cost": 5.39,
-   "kfee": 0.14,
-   "opened": "2026-12-03T20:20:36+00:00",
-   "mark": 0.9995
-  },
-  "74440865080256582344274806521428207466073436244876122765778152041834124445009": {
-   "cond": "0x079f1707e74a50ae8a6b8371140522c7183e4c8536b161814d373c198dea035a",
-   "idx": 1,
-   "outcome": "Bar\u00e7a eSports",
-   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "slug": "val-ucam-bar-2026-12-03",
-   "event_slug": "val-ucam-bar-2026-12-03",
-   "shares": 3.40887577342654,
-   "cost": 2.9827663017482227,
-   "kfee": 0.027669446212877764,
-   "opened": "2026-12-03T20:20:58+00:00",
-   "mark": 0.9995
-  },
-  "32437915568137714167381532372519169834589024614003763087609130372852637054210": {
-   "cond": "0x11204fbde82130d67e73e7821695a473752af9ba1e09eda293955c98d94b3687",
-   "idx": 1,
-   "outcome": "Bar\u00e7a eSports",
-   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
-   "slug": "val-ucam-bar-2026-12-03-game2",
-   "event_slug": "val-ucam-bar-2026-12-03",
-   "shares": 8.26153846153846,
-   "cost": 5.37,
-   "kfee": 0.14,
-   "opened": "2026-12-03T20:25:49+00:00",
-   "mark": 0.9995
-  },
   "892649713335857242644715680086540697609725406501826865434402280011401789440": {
    "cond": "0x01f938ca1236b4d0a9b10325f5f6e1005f000000000000000000000000000000",
    "idx": 0,
@@ -148,7 +57,7 @@
    "cost": 11.93,
    "kfee": 0.24,
    "opened": "2026-12-03T22:14:22+00:00",
-   "mark": 0.0005
+   "mark": 0.001
   },
   "35799902484038637594763206394112993801371750641706915787109213027591765933228": {
    "cond": "0x388c0355f52284f265a9722ed8d92d40ae30d78b3789f2497dec5b8acbd09203",
@@ -161,7 +70,7 @@
    "cost": 6.15,
    "kfee": 0.3,
    "opened": "2026-12-03T22:21:16+00:00",
-   "mark": 0.9995
+   "mark": 0.999
   },
   "17262919436668305848257804930285914874202702507928486316104351444893683772447": {
    "cond": "0x6a9fa502832405b5bfd89dad27629e6d15b475a8a20de1a08443d8ece6f9aa88",
@@ -213,7 +122,7 @@
    "cost": 2.11,
    "kfee": 0.13,
    "opened": "2026-12-03T22:42:22+00:00",
-   "mark": 0.405
+   "mark": 0.295
   },
   "71568479621594646097217206623369509016458611707377036714349204576827401453804": {
    "cond": "0xde6f775b985c38e577b13f500c7a6c2f4b2ba1758f3130253adf273f0d59997e",
@@ -226,7 +135,7 @@
    "cost": 4.79,
    "kfee": 0.08,
    "opened": "2026-12-03T22:44:13+00:00",
-   "mark": 0.85
+   "mark": 0.925
   },
   "105742962511932431581542446546830544937418945602807449861165736207435477854623": {
    "cond": "0x87695bd8d711c0a949e7cf8162ce77b8ab317ab27386f7f40f47d6447b32d224",
@@ -252,7 +161,7 @@
    "cost": 8.16,
    "kfee": 0.27,
    "opened": "2026-12-03T22:46:42+00:00",
-   "mark": 0.665
+   "mark": 0.465
   },
   "107173159174064449856778099786760968696585350422491811862332437136070487405734": {
    "cond": "0x87695bd8d711c0a949e7cf8162ce77b8ab317ab27386f7f40f47d6447b32d224",
@@ -278,7 +187,7 @@
    "cost": 2.92,
    "kfee": 0.12,
    "opened": "2026-12-03T22:55:43+00:00",
-   "mark": 0.335
+   "mark": 0.535
   },
   "12013530309679510201757850406100405215990835202931872349370246266555313341044": {
    "cond": "0x9cbdf611ef2d7e57c331b9639054e39ada0ee0a2762bb45716a17b4e41459545",
@@ -562,22 +471,23 @@
   "107173159174064449856778099786760968696585350422491811862332437136070487405734": 87.195455,
   "75913323142823927730736609474803750199476274075094963747998680374481029085384": 30.166667,
   "38811199232923825020344874209842884490584086890755504696634649115476969599786": 10.007660999999999,
-  "77843508747439055060760984755062698300061460905000727391519916633871847476499": 76.02,
+  "77843508747439055060760984755062698300061460905000727391519916633871847476499": 101.02,
   "33116810760197932977606467867827735731436993886813552609032717309007579872528": 20.0,
-  "53825270935510419474548278024994118460842359328348341662754297430045380839152": 25.703226,
+  "53825270935510419474548278024994118460842359328348341662754297430045380839152": 50.703226,
   "71568479621594646097217206623369509016458611707377036714349204576827401453804": 25.115775,
   "103004139335153623238765038193291663792342986223910480781087312397659223770187": 80.801731,
   "94772877561155003768737200132151482348578541325908856833912161047598525953184": 25.0,
   "12013530309679510201757850406100405215990835202931872349370246266555313341044": 26.31579,
   "85299894623205218616012956134666032126111454520824752488960164827381649131383": 25.0,
   "18755365597639365155048440033553473399516127643059719823929005554293670560626": 25.0,
-  "112406127836041599098947615224427826263026385299156884296112189980501725735972": 20.0,
+  "112406127836041599098947615224427826263026385299156884296112189980501725735972": 45.347221000000005,
   "96205130963685768661357064052316235363724984471229007461829145948646555647924": 46.31579,
   "114172621825124504763881662646383097320144589443090002149532101532152231921139": 25.0,
   "45565366010108251843781922462621621679221575611003373358281580205700605879781": 25.0,
   "99035737088304842183878735761416370644678804256028788925592777732299723797149": 25.713334,
-  "48420101549902684018016531766581161512250164835901704753691113093896052863482": 25.5,
-  "61799111758531572145531400898760702453713819079485752608110262892480854136657": 20.0
+  "48420101549902684018016531766581161512250164835901704753691113093896052863482": 50.5,
+  "61799111758531572145531400898760702453713819079485752608110262892480854136657": 45.0,
+  "79769065136684189436009763453962708740276531364734662108504206368787271303562": 10.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -1801,76 +1711,86 @@
    "kfee": 0.01,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "title": "Valorant: 9z Team vs University War - Map 2 Winner",
+   "outcome": "University War",
+   "event_slug": "val-9z-uw1-2026-12-03",
+   "cost": 2.58,
+   "pnl": -2.58,
+   "kfee": 0.13,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "title": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATAM South - Qualifier Playoffs",
+   "outcome": "University War",
+   "event_slug": "val-9z-uw1-2026-12-03",
+   "cost": 2.5,
+   "pnl": -2.5,
+   "kfee": 0.16,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "outcome": "UCAM Esports Club",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "cost": 1.93,
+   "pnl": -1.93,
+   "kfee": 0.09,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
+   "outcome": "CGN Esports",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "cost": 0.01,
+   "pnl": 0.0,
+   "kfee": 0.0,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "title": "Valorant: MIR vs CGN Esports - Map 2 Winner",
+   "outcome": "CGN Esports",
+   "event_slug": "val-mir-cgn-2026-12-03",
+   "cost": 5.39,
+   "pnl": 2.97,
+   "kfee": 0.14,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "cost": 2.98,
+   "pnl": 0.43,
+   "kfee": 0.03,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
+   "outcome": "Bar\u00e7a eSports",
+   "event_slug": "val-ucam-bar-2026-12-03",
+   "cost": 5.37,
+   "pnl": 2.89,
+   "kfee": 0.14,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-21T21:20:47+00:00",
-   "kind": "skip",
-   "title": "Bucks vs. 76ers: O/U 257.5",
-   "outcome": "Over",
-   "event_slug": "nba-mil-phi-2026-11-21",
-   "leader_usd": 26.24,
-   "reason": "no current price (market closed?)"
-  },
-  {
-   "ts": "2026-11-22T02:38:04+00:00",
-   "kind": "skip",
-   "title": "Stephon Castle: 3-Pointers Made O/U 1.5",
-   "outcome": "Yes",
-   "event_slug": "nba-nop-sas-2026-11-21",
-   "leader_usd": 3.9,
-   "reason": "too late: outcome already decided",
-   "price": 0.995,
-   "leader_price": 0.78
-  },
-  {
-   "ts": "2026-11-22T02:38:04+00:00",
-   "kind": "buy",
-   "title": "Stephon Castle: Points O/U 9.5",
-   "outcome": "Yes",
-   "event_slug": "nba-nop-sas-2026-11-21",
-   "leader_usd": 19.0,
-   "stake": 2.33,
-   "price": 0.985,
-   "leader_price": 0.95,
-   "mult": 0.78
-  },
-  {
-   "ts": "2026-11-22T03:21:00+00:00",
-   "kind": "buy",
-   "title": "Kris Dunn: Rebounds O/U 3.5",
-   "outcome": "Yes",
-   "event_slug": "nba-lac-dal-2026-11-21",
-   "leader_usd": 13.44,
-   "stake": 1.65,
-   "price": 0.905,
-   "leader_price": 0.96,
-   "mult": 0.55
-  },
-  {
-   "ts": "2026-11-22T03:21:00+00:00",
-   "kind": "skip",
-   "title": "Ty Jerome: Points O/U 14.5",
-   "outcome": "Yes",
-   "event_slug": "nba-mem-min-2026-11-21",
-   "leader_usd": 17.64,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.84
-  },
-  {
-   "ts": "2026-11-22T03:21:00+00:00",
-   "kind": "buy",
-   "title": "Zach LaVine: Rebounds O/U 1.5",
-   "outcome": "Yes",
-   "event_slug": "nba-bos-sac-2026-11-21",
-   "leader_usd": 158.1,
-   "stake": 6.0,
-   "price": 0.94,
-   "leader_price": 0.93,
-   "mult": 2.0
-  },
   {
    "ts": "2026-11-22T03:21:00+00:00",
    "kind": "buy",
@@ -6370,6 +6290,72 @@
    "reason": "out of cash",
    "price": 0.45,
    "leader_price": 0.55
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Isurus vs Galorys (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcome": "Galorys",
+   "event_slug": "cs2-isg-gls1-2026-12-03",
+   "leader_usd": 18.25,
+   "reason": "out of cash",
+   "price": 0.705,
+   "leader_price": 0.72
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Isurus vs Galorys (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcome": "Isurus",
+   "event_slug": "cs2-isg-gls1-2026-12-03",
+   "leader_usd": 7.25,
+   "reason": "out of cash",
+   "price": 0.295,
+   "leader_price": 0.29
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 2 Winner",
+   "outcome": "Procyon Gaming",
+   "event_slug": "cs2-axorfy-pcy-2026-12-03",
+   "leader_usd": 6.75,
+   "reason": "out of cash",
+   "price": 0.075,
+   "leader_price": 0.27
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 2 Winner",
+   "outcome": "Axorfy Gaming",
+   "event_slug": "cs2-axorfy-pcy-2026-12-03",
+   "leader_usd": 19.75,
+   "reason": "price ran away (0.79 -> 0.93)",
+   "price": 0.925,
+   "leader_price": 0.79
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcome": "Low Cortisol",
+   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
+   "leader_usd": 3.45,
+   "reason": "out of cash",
+   "price": 0.36,
+   "leader_price": 0.345
+  },
+  {
+   "ts": "2026-12-04T00:02:13+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcome": "Axorfy Gaming",
+   "event_slug": "cs2-axorfy-pcy-2026-12-03",
+   "leader_usd": 12.5,
+   "reason": "out of cash",
+   "price": 0.535,
+   "leader_price": 0.5
   }
  ],
  "history": [
@@ -10604,10 +10590,14 @@
   {
    "t": "2026-12-03T23:47:14+00:00",
    "equity": 86.08
+  },
+  {
+   "t": "2026-12-04T00:02:13+00:00",
+   "equity": 82.94
   }
  ],
  "kfees": 22.95,
  "copied": 132,
- "skipped": 240,
+ "skipped": 246,
  "median_ts": 1796333534
 }
