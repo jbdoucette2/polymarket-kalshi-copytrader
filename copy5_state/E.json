@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 12.1168,
+ "cash": -0.0032,
  "since": 1795198438,
- "last_ts": 1796383359,
+ "last_ts": 1796384724,
  "positions": {
   "597964636476511516120219784242653939309805760585406387421429280893244014592": {
    "cond": "0x01526f9d133b397d8d2576898d73f89122000000000000000000000000000000",
@@ -70,7 +70,7 @@
    "cost": 3.52,
    "kfee": 0.2,
    "opened": "2026-12-04T09:50:24+00:00",
-   "mark": 0.39
+   "mark": 0.245
   },
   "92126989547869663709229011038246308641329514937242530246961171940400993390007": {
    "cond": "0x1f1eab4daa2f24e2fd3ec81ae8ae02a7ce504ebf672c82485d2c2dbe2be82ebf",
@@ -122,7 +122,7 @@
    "cost": 5.74,
    "kfee": 0.22999999999999998,
    "opened": "2026-12-04T10:12:19+00:00",
-   "mark": 0.29
+   "mark": 0.43
   },
   "90587743342772861597059022076355625439500188807564637851052906719399752712530": {
    "cond": "0xd4632ab759341c6417e6d24e1f19720e1767098b89c9cf18d8d1702b857e0f8e",
@@ -131,11 +131,11 @@
    "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
    "slug": "cs2-mandl-5dad-2026-12-04",
    "event_slug": "cs2-mandl-5dad-2026-12-04",
-   "shares": 9.499042145593869,
-   "cost": 5.85,
-   "kfee": 0.15,
+   "shares": 18.47047071702244,
+   "cost": 10.56,
+   "kfee": 0.31,
    "opened": "2026-12-04T10:14:13+00:00",
-   "mark": 0.71
+   "mark": 0.57
   },
   "71674832776167791313675556951380648174783486156128790932555943767566563740149": {
    "cond": "0x2223f867f73c5bd9c8648ed60ca88cebb85657cb9330609c2f8cebd2e6223fe5",
@@ -148,7 +148,7 @@
    "cost": 4.71,
    "kfee": 0.07,
    "opened": "2026-12-04T10:29:15+00:00",
-   "mark": 0.61
+   "mark": 0.755
   },
   "92266336200129586341172904244963903803086053732360141675971169390146423759798": {
    "cond": "0x9245e8981fc83cb6ae4bb7aa11cc69ece6ef3941c54274a3f34b84978397bed5",
@@ -213,7 +213,7 @@
    "cost": 1.8,
    "kfee": 0.09,
    "opened": "2026-12-04T11:01:33+00:00",
-   "mark": 0.09
+   "mark": 0.0005
   },
   "86141015278979684327101265897038780833614060091243661869139570820710040523996": {
    "cond": "0xc4fb1d899785ae4bbcf0a6cbfb4418a6418968216645f2449b2f17bd69191de9",
@@ -226,7 +226,7 @@
    "cost": 1.33,
    "kfee": 0.08,
    "opened": "2026-12-04T11:07:13+00:00",
-   "mark": 0.0405
+   "mark": 0.0005
   },
   "752274565433741677730139104711865881136967081711729853254613015893515436032": {
    "cond": "0x01a9c5b6737cf48f3d63f3cbe07f29635f000000000000000000000000000000",
@@ -239,7 +239,46 @@
    "cost": 1.52,
    "kfee": 0.08,
    "opened": "2026-12-04T11:14:42+00:00",
-   "mark": 0.715
+   "mark": 0.865
+  },
+  "624410531488491734272888576577074355988817456410936429707117622964034469888": {
+   "cond": "0x01616761d6ea33f4d0d17b6267813af158000000000000000000000000000000",
+   "idx": 0,
+   "outcome": "RISE",
+   "title": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+   "slug": "dota2-rise1-aur1-2026-12-04",
+   "event_slug": "dota2-rise1-aur1-2026-12-04",
+   "shares": 5.761467889908257,
+   "cost": 3.14,
+   "kfee": 0.11,
+   "opened": "2026-12-04T11:35:42+00:00",
+   "mark": 0.52
+  },
+  "77420325146973728214770214425251951020763267025079387924886449083239524488944": {
+   "cond": "0xba459edb4f098493e9aa06cb3b06ba264e25a307d443cc2e1efebd7cc06f2249",
+   "idx": 1,
+   "outcome": "ex-Copenhagen Wolves",
+   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
+   "slug": "cs2-wraith-copenh1-2026-12-04-game1",
+   "event_slug": "cs2-wraith-copenh1-2026-12-04",
+   "shares": 6.769230769230769,
+   "cost": 2.2,
+   "kfee": 0.11,
+   "opened": "2026-12-04T11:39:09+00:00",
+   "mark": 0.305
+  },
+  "25818945518992866810946445751905835655020119102119956876579510970195074224781": {
+   "cond": "0xba459edb4f098493e9aa06cb3b06ba264e25a307d443cc2e1efebd7cc06f2249",
+   "idx": 0,
+   "outcome": "WRAITH PCIFIC",
+   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
+   "slug": "cs2-wraith-copenh1-2026-12-04-game1",
+   "event_slug": "cs2-wraith-copenh1-2026-12-04",
+   "shares": 2.9784172661870505,
+   "cost": 2.07,
+   "kfee": 0.05,
+   "opened": "2026-12-04T11:42:15+00:00",
+   "mark": 0.695
   }
  },
  "leader_shares": {
@@ -561,7 +600,7 @@
   "93425630753916504437107560540015750814418070280104095340295997075665514684833": 25.0,
   "112975123516583941252853227053720752329990429339513544523927431523177583455295": 20.0,
   "1188548547445269520707219060348990378779441344231931183199848184706112898196": 50.48077,
-  "90587743342772861597059022076355625439500188807564637851052906719399752712530": 37.55,
+  "90587743342772861597059022076355625439500188807564637851052906719399752712530": 59.269999999999996,
   "71674832776167791313675556951380648174783486156128790932555943767566563740149": 25.0,
   "46197910697463248918395023544651426027001097622035167380986179515324038851071": 25.918368,
   "92266336200129586341172904244963903803086053732360141675971169390146423759798": 50.59223,
@@ -570,7 +609,10 @@
   "817264299712704692868071625816640361114229567126745612366324170340354228224": 50.0,
   "102357806997476103902466920855384821288312812443920830050851607170922986785070": 25.185186,
   "86141015278979684327101265897038780833614060091243661869139570820710040523996": 25.0,
-  "752274565433741677730139104711865881136967081711729853254613015893515436032": 15.0
+  "752274565433741677730139104711865881136967081711729853254613015893515436032": 15.0,
+  "624410531488491734272888576577074355988817456410936429707117622964034469888": 25.0,
+  "77420325146973728214770214425251951020763267025079387924886449083239524488944": 26.612904,
+  "25818945518992866810946445751905835655020119102119956876579510970195074224781": 50.921170000000004
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2270,50 +2312,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-02T13:02:22+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Butterfly vs XMETA - Map 2 Winner",
-   "outcome": "Butterfly",
-   "event_slug": "cs2-btf-xmeta-2026-12-02",
-   "leader_usd": 3.35,
-   "reason": "price ran away (0.66 -> 0.80)",
-   "price": 0.795,
-   "leader_price": 0.66
-  },
-  {
-   "ts": "2026-12-02T13:47:24+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Johnny Speeds vs BakS eSports - Map 2 Winner",
-   "outcome": "Johnny Speeds",
-   "event_slug": "cs2-js1-baks-2026-12-02",
-   "leader_usd": 1.25,
-   "reason": "price ran away (0.25 -> 0.34)",
-   "price": 0.345,
-   "leader_price": 0.25
-  },
-  {
-   "ts": "2026-12-02T14:02:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Johnny Speeds vs BakS eSports - Map 2 Winner",
-   "outcome": "BakS eSports",
-   "event_slug": "cs2-js1-baks-2026-12-02",
-   "leader_usd": 3.65,
-   "reason": "below $1 minimum",
-   "price": 0.715,
-   "leader_price": 0.72
-  },
-  {
-   "ts": "2026-12-02T14:17:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Johnny Speeds vs BakS eSports - Map 2 Winner",
-   "outcome": "Johnny Speeds",
-   "event_slug": "cs2-js1-baks-2026-12-02",
-   "leader_usd": 1.1,
-   "reason": "too late: outcome already decided",
-   "price": 0.001,
-   "leader_price": 0.21
-  },
   {
    "ts": "2026-12-02T14:32:22+00:00",
    "kind": "skip",
@@ -6867,6 +6865,54 @@
    "price": 0.255,
    "leader_price": 0.33,
    "mult": 0.94
+  },
+  {
+   "ts": "2026-12-04T11:47:14+00:00",
+   "kind": "buy",
+   "title": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
+   "outcome": "RISE",
+   "event_slug": "dota2-rise1-aur1-2026-12-04",
+   "leader_usd": 11.75,
+   "stake": 3.14,
+   "price": 0.545,
+   "leader_price": 0.47,
+   "mult": 1.33
+  },
+  {
+   "ts": "2026-12-04T11:47:14+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
+   "outcome": "ex-Copenhagen Wolves",
+   "event_slug": "cs2-wraith-copenh1-2026-12-04",
+   "leader_usd": 8.25,
+   "stake": 2.2,
+   "price": 0.325,
+   "leader_price": 0.31,
+   "mult": 0.94
+  },
+  {
+   "ts": "2026-12-04T11:47:14+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
+   "outcome": "MARKandLARRY",
+   "event_slug": "cs2-mandl-5dad-2026-12-04",
+   "leader_usd": 19.11,
+   "stake": 4.71,
+   "price": 0.525,
+   "leader_price": 0.88,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-04T11:47:14+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
+   "outcome": "WRAITH PCIFIC",
+   "event_slug": "cs2-wraith-copenh1-2026-12-04",
+   "leader_usd": 37.0,
+   "stake": 2.07,
+   "price": 0.695,
+   "leader_price": 0.727,
+   "mult": 2.0
   }
  ],
  "history": [
@@ -11289,10 +11335,14 @@
   {
    "t": "2026-12-04T11:32:25+00:00",
    "equity": 65.02
+  },
+  {
+   "t": "2026-12-04T11:47:14+00:00",
+   "equity": 64.34
   }
  ],
- "kfees": 28.97,
- "copied": 184,
+ "kfees": 29.4,
+ "copied": 188,
  "skipped": 287,
  "median_ts": 1796333534
 }
