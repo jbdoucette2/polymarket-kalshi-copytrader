@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 0.004,
  "since": 1795198438,
- "last_ts": 1796408992,
+ "last_ts": 1796409829,
  "positions": {
   "655848205764360720352144228330821410085269643247623250802038969658995900417": {
    "cond": "0x01733269fcc53f72644c8a9dd4cf0c8b4e000000000000000000000000000000",
@@ -578,12 +578,16 @@
   "805696345353118152815460246172731314163872690894352743308869743940202397696": 25.0,
   "850762488125667926178711367788040425081151743126880760097820516424657928193": 50.298506,
   "809029985483135827015207450571944166228565894796721184853079455288319279104": 25.0,
-  "850762488125667926178711367788040425081151743126880760097820516424657928192": 25.392157,
+  "850762488125667926178711367788040425081151743126880760097820516424657928192": 50.392157,
   "632433589508501865889849964213334062819515422109480714418025452429792772096": 14.0,
   "653399567000859414033190199989376293164192055573929736496671718932243021825": 25.322581,
   "630105505695764582820489655612973976428093848394156681604767996651417632768": 25.0,
   "653399567000859414033190199989376293164192055573929736496671718932243021824": 45.39125,
-  "847038643245028445345576130871735403362892457045662627014991613481791258624": 10.0
+  "847038643245028445345576130871735403362892457045662627014991613481791258624": 10.0,
+  "500201451489557246442887079955246652724777496204129102762006216278160703488": 25.108107,
+  "794229066331216225370287719128516942477524018730742242911165116359085391873": 25.568182,
+  "528686613654609669732856957090863792336264640360594247569142288698813972481": 25.0,
+  "809029985483135827015207450571944166228565894796721184853079455288319279105": 30.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2514,64 +2518,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T14:02:13+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Donstu Esports vs Ryvex - Map 2 Winner",
-   "outcome": "Ryvex",
-   "event_slug": "cs2-don-ryvex-2026-12-03",
-   "leader_usd": 24.5,
-   "stake": 5.53,
-   "price": 0.255,
-   "leader_price": 0.49,
-   "mult": 1.47
-  },
-  {
-   "ts": "2026-12-03T14:02:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Donstu Esports vs Ryvex - Map 2 Winner",
-   "outcome": "Donstu Esports",
-   "event_slug": "cs2-don-ryvex-2026-12-03",
-   "leader_usd": 15.5,
-   "reason": "price ran away (0.60 -> 0.76)",
-   "price": 0.755,
-   "leader_price": 0.6
-  },
-  {
-   "ts": "2026-12-03T14:17:11+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: PRIVATE vs MOUZ NXT - Map 1 Winner",
-   "outcome": "PRIVATE",
-   "event_slug": "cs2-priv-mouzn-2026-12-03",
-   "leader_usd": 28.8,
-   "stake": 6.5,
-   "price": 0.43,
-   "leader_price": 0.634,
-   "mult": 1.73
-  },
-  {
-   "ts": "2026-12-03T14:17:11+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Donstu Esports vs Ryvex (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
-   "outcome": "Ryvex",
-   "event_slug": "cs2-don-ryvex-2026-12-03",
-   "leader_usd": 2.25,
-   "reason": "price ran away (0.09 -> 0.27)",
-   "price": 0.265,
-   "leader_price": 0.09
-  },
-  {
-   "ts": "2026-12-03T14:17:11+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 1 Winner",
-   "outcome": "Lavked",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "leader_usd": 15.0,
-   "stake": 3.39,
-   "price": 0.645,
-   "leader_price": 0.57,
-   "mult": 0.9
-  },
   {
    "ts": "2026-12-03T14:17:11+00:00",
    "kind": "skip",
@@ -7107,6 +7053,61 @@
    "reason": "out of cash",
    "price": 0.405,
    "leader_price": 0.34
+  },
+  {
+   "ts": "2026-12-04T18:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: PRIVATE vs Acend - Map 1 Winner",
+   "outcome": "PRIVATE",
+   "event_slug": "cs2-priv-ace1-2026-12-04",
+   "leader_usd": 18.5,
+   "reason": "out of cash",
+   "price": 0.69,
+   "leader_price": 0.737
+  },
+  {
+   "ts": "2026-12-04T18:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: 33 vs Johnny Speeds - Map 1 Winner",
+   "outcome": "33",
+   "event_slug": "cs2-331-js1-2026-12-04",
+   "leader_usd": 19.0,
+   "reason": "out of cash",
+   "price": 0.565,
+   "leader_price": 0.76
+  },
+  {
+   "ts": "2026-12-04T18:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: magic vs Infinite (BO3) - ESL Challenger League Europe Cup #13 Playoffs",
+   "outcome": "Infinite",
+   "event_slug": "cs2-mgc-inf6-2026-12-04",
+   "leader_usd": 11.25,
+   "reason": "out of cash",
+   "price": 0.425,
+   "leader_price": 0.44
+  },
+  {
+   "ts": "2026-12-04T18:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Kappa Bar vs Minkens finest (BO3) - Svenska Elitserien Playoffs",
+   "outcome": "Minkens finest",
+   "event_slug": "cs2-kappa1-minken-2026-12-04",
+   "leader_usd": 6.0,
+   "reason": "out of cash",
+   "price": 0.275,
+   "leader_price": 0.24
+  },
+  {
+   "ts": "2026-12-04T18:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: 33 vs Johnny Speeds (BO3) - ESL Challenger League Europe Cup #13 Playoffs",
+   "outcome": "Johnny Speeds",
+   "event_slug": "cs2-331-js1-2026-12-04",
+   "leader_usd": 10.15,
+   "reason": "out of cash",
+   "price": 0.385,
+   "leader_price": 0.338
   }
  ],
  "history": [
@@ -11641,10 +11642,14 @@
   {
    "t": "2026-12-04T18:32:16+00:00",
    "equity": 41.95
+  },
+  {
+   "t": "2026-12-04T18:47:12+00:00",
+   "equity": 41.95
   }
  ],
  "kfees": 32.05,
  "copied": 211,
- "skipped": 376,
+ "skipped": 381,
  "median_ts": 1796333534
 }

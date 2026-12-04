@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 2812.0,
    "edge": 0.0917,
-   "mark": 0.535
+   "mark": 0.555
   }
  },
  "leader_shares": {},
@@ -1965,6 +1965,18 @@
    "leader": "ic4cream",
    "edge": 0.092,
    "agree": false
+  },
+  {
+   "ts": "2026-12-04T18:47:17+00:00",
+   "kind": "skip",
+   "title": "Lions vs. Falcons",
+   "outcome": "Lions",
+   "event_slug": "nfl-det-atl-2026-12-06",
+   "leader_usd": 542.5,
+   "reason": "already have a bet on this game",
+   "price": 0.735,
+   "leader_price": 0.7,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -6495,11 +6507,15 @@
   {
    "t": "2026-12-04T18:32:20+00:00",
    "equity": 101.84
+  },
+  {
+   "t": "2026-12-04T18:47:17+00:00",
+   "equity": 102.04
   }
  ],
  "kfees": 4.58,
  "copied": 39,
- "skipped": 80,
+ "skipped": 81,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -6511,7 +6527,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796372043,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796406046
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796409197
  },
  "day": {
   "2026-12-01": 14.69,
@@ -6546,6 +6562,12 @@
   [
    1796406437,
    "0xf4b039431a1bff6bbca92cc090e04b08f2b932650c2138efe9fc0e044be8a158",
+   0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796410037,
+   "0xde3f1b205ec1e97150a18136d877595040b9917349d4411537c43ac1c3269ef0",
    0,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
@@ -8082,6 +8104,9 @@
    ],
    "0x43fe7db65d6f36a48db6ff591a3f12bf1d2152ef1976463c54ec21081f908f00": [
     1
+   ],
+   "0xde3f1b205ec1e97150a18136d877595040b9917349d4411537c43ac1c3269ef0": [
+    0
    ]
   }
  }
