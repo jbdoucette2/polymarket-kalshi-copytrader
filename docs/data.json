@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:17:19+00:00",
+ "updated": "2026-12-04T14:32:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -883,7 +883,7 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-04T14:17:17+00:00",
+     "t": "2026-12-04T14:32:12+00:00",
      "equity": 93.62
     }
    ],
@@ -3299,7 +3299,7 @@
      "equity": 78.04
     },
     {
-     "t": "2026-12-04T14:17:17+00:00",
+     "t": "2026-12-04T14:32:12+00:00",
      "equity": 78.04
     }
    ],
@@ -3331,7 +3331,7 @@
      "cost": 4.67,
      "shares": 4.73,
      "avg": 0.988,
-     "mark": 0.9735,
+     "mark": 0.974,
      "opened": "2026-11-30T17:44:56+00:00"
     },
     {
@@ -5618,7 +5618,7 @@
      "equity": 64.82
     },
     {
-     "t": "2026-12-04T14:17:17+00:00",
+     "t": "2026-12-04T14:32:12+00:00",
      "equity": 64.78
     }
    ],
@@ -7772,7 +7772,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-04T14:17:17+00:00",
+     "t": "2026-12-04T14:32:12+00:00",
      "equity": 195.51
     }
    ],
@@ -8705,7 +8705,7 @@
    "open": 17,
    "at_risk": 65.33,
    "copied": 188,
-   "skipped": 338,
+   "skipped": 342,
    "max_drawdown_pct": 52.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -9571,6 +9571,10 @@
     {
      "t": "2026-12-04T14:17:17+00:00",
      "equity": 69.33
+    },
+    {
+     "t": "2026-12-04T14:32:12+00:00",
+     "equity": 69.33
     }
    ],
    "positions": [
@@ -10409,6 +10413,50 @@
    ],
    "log": [
     {
+     "ts": "2026-12-04T14:32:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Infinite vs G2 Ares - Map 1 Winner",
+     "outcome": "Infinite",
+     "event_slug": "cs2-inf6-g2a-2026-12-04",
+     "leader_usd": 13.0,
+     "reason": "price ran away (0.52 -> 0.72)",
+     "price": 0.725,
+     "leader_price": 0.52
+    },
+    {
+     "ts": "2026-12-04T14:32:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 1 Winner",
+     "outcome": "Johnny Speeds",
+     "event_slug": "cs2-js1-sawy-2026-12-04",
+     "leader_usd": 28.5,
+     "reason": "out of cash",
+     "price": 0.635,
+     "leader_price": 0.555
+    },
+    {
+     "ts": "2026-12-04T14:32:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Infinite vs G2 Ares - Map 1 Winner",
+     "outcome": "G2 Ares",
+     "event_slug": "cs2-inf6-g2a-2026-12-04",
+     "leader_usd": 12.5,
+     "reason": "out of cash",
+     "price": 0.275,
+     "leader_price": 0.498
+    },
+    {
+     "ts": "2026-12-04T14:32:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 1 Winner",
+     "outcome": "SAW Youngsters",
+     "event_slug": "cs2-js1-sawy-2026-12-04",
+     "leader_usd": 21.0,
+     "reason": "out of cash",
+     "price": 0.365,
+     "leader_price": 0.42
+    },
+    {
      "ts": "2026-12-04T14:17:17+00:00",
      "kind": "skip",
      "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters (BO3) - ESL Challenger League Europe Cup #13 Group A",
@@ -11028,54 +11076,6 @@
      "price": 0.255,
      "leader_price": 0.33,
      "mult": 0.94
-    },
-    {
-     "ts": "2026-12-04T11:32:25+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
-     "outcome": "MARKandLARRY",
-     "event_slug": "cs2-mandl-5dad-2026-12-04",
-     "leader_usd": 16.25,
-     "stake": 4.34,
-     "price": 0.72,
-     "leader_price": 0.65,
-     "mult": 1.84
-    },
-    {
-     "ts": "2026-12-04T11:17:11+00:00",
-     "kind": "buy",
-     "title": "Dota 2: Natus Vincere vs Team Spirit - Game 1 Winner",
-     "outcome": "Natus Vincere",
-     "event_slug": "dota2-navi-ts8-2026-12-04",
-     "leader_usd": 5.7,
-     "stake": 1.52,
-     "price": 0.325,
-     "leader_price": 0.38,
-     "mult": 0.65
-    },
-    {
-     "ts": "2026-12-04T11:17:11+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Rooster vs Staqued - Map 2 Winner",
-     "outcome": "Staqued",
-     "event_slug": "cs2-rstr-staque-2026-12-04",
-     "leader_usd": 5.0,
-     "stake": 1.33,
-     "price": 0.155,
-     "leader_price": 0.2,
-     "mult": 0.57
-    },
-    {
-     "ts": "2026-12-04T11:02:12+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: MARKandLARRY vs 5dads - Map 2 Winner",
-     "outcome": "5dads",
-     "event_slug": "cs2-mandl-5dad-2026-12-04",
-     "leader_usd": 6.75,
-     "stake": 1.8,
-     "price": 0.29,
-     "leader_price": 0.268,
-     "mult": 0.77
     }
    ]
   }

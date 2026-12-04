@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": -0.0032,
  "since": 1795198438,
- "last_ts": 1796393735,
+ "last_ts": 1796394681,
  "positions": {
   "44198165198255194249516265203511047352088159727865012296323539069338465355377": {
    "cond": "0x2223f867f73c5bd9c8648ed60ca88cebb85657cb9330609c2f8cebd2e6223fe5",
@@ -584,9 +584,11 @@
   "898838180585037661142229793106234998698740893058475425574464976116737114112": 113.066822,
   "579120940368582337806711186999574604097723089695436132753617009347626270721": 51.0,
   "579120940368582337806711186999574604097723089695436132753617009347626270720": 25.0,
-  "769829061759743782526384191764504106679990718973993654333166826123612389376": 25.0,
-  "769829061759743782526384191764504106679990718973993654333166826123612389377": 2.91,
-  "895629680772640691253528302734153963608943736489190026219315384690740822017": 5.0
+  "769829061759743782526384191764504106679990718973993654333166826123612389376": 76.340156,
+  "769829061759743782526384191764504106679990718973993654333166826123612389377": 52.91,
+  "895629680772640691253528302734153963608943736489190026219315384690740822017": 5.0,
+  "618575715027850386043017744539140999057973291014901576908844068208608542721": 25.1,
+  "618575715027850386043017744539140999057973291014901576908844068208608542720": 25.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2330,53 +2332,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T01:17:15+00:00",
-   "kind": "buy",
-   "title": "Danny Wolf: Points O/U 4.5",
-   "outcome": "Yes",
-   "event_slug": "nba-bkn-okc-2026-12-02",
-   "leader_usd": 18.0,
-   "stake": 3.72,
-   "price": 0.535,
-   "leader_price": 0.93,
-   "mult": 1.08
-  },
-  {
-   "ts": "2026-12-03T01:47:11+00:00",
-   "kind": "buy",
-   "title": "Jamal Murray: Points O/U 29.5",
-   "outcome": "Yes",
-   "event_slug": "nba-den-phi-2026-12-02",
-   "leader_usd": 56.84,
-   "stake": 6.89,
-   "price": 0.74,
-   "leader_price": 0.963,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T02:02:12+00:00",
-   "kind": "skip",
-   "title": "Jamal Murray: Points O/U 34.5",
-   "outcome": "Yes",
-   "event_slug": "nba-den-phi-2026-12-02",
-   "leader_usd": 359.66,
-   "reason": "price ran away (0.72 -> 0.92)",
-   "price": 0.915,
-   "leader_price": 0.72
-  },
-  {
-   "ts": "2026-12-03T02:32:15+00:00",
-   "kind": "buy",
-   "title": "Kel'el Ware: Assists O/U 1.5",
-   "outcome": "Yes",
-   "event_slug": "nba-nyk-mil-2026-12-02",
-   "leader_usd": 52.92,
-   "stake": 7.03,
-   "price": 0.535,
-   "leader_price": 0.98,
-   "mult": 2.0
-  },
   {
    "ts": "2026-12-03T02:32:15+00:00",
    "kind": "skip",
@@ -6931,6 +6886,50 @@
    "reason": "out of cash",
    "price": 0.305,
    "leader_price": 0.25
+  },
+  {
+   "ts": "2026-12-04T14:32:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 1 Winner",
+   "outcome": "SAW Youngsters",
+   "event_slug": "cs2-js1-sawy-2026-12-04",
+   "leader_usd": 21.0,
+   "reason": "out of cash",
+   "price": 0.365,
+   "leader_price": 0.42
+  },
+  {
+   "ts": "2026-12-04T14:32:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Infinite vs G2 Ares - Map 1 Winner",
+   "outcome": "G2 Ares",
+   "event_slug": "cs2-inf6-g2a-2026-12-04",
+   "leader_usd": 12.5,
+   "reason": "out of cash",
+   "price": 0.275,
+   "leader_price": 0.498
+  },
+  {
+   "ts": "2026-12-04T14:32:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 1 Winner",
+   "outcome": "Johnny Speeds",
+   "event_slug": "cs2-js1-sawy-2026-12-04",
+   "leader_usd": 28.5,
+   "reason": "out of cash",
+   "price": 0.635,
+   "leader_price": 0.555
+  },
+  {
+   "ts": "2026-12-04T14:32:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Infinite vs G2 Ares - Map 1 Winner",
+   "outcome": "Infinite",
+   "event_slug": "cs2-inf6-g2a-2026-12-04",
+   "leader_usd": 13.0,
+   "reason": "price ran away (0.52 -> 0.72)",
+   "price": 0.725,
+   "leader_price": 0.52
   }
  ],
  "history": [
@@ -11397,10 +11396,14 @@
   {
    "t": "2026-12-04T14:17:17+00:00",
    "equity": 69.33
+  },
+  {
+   "t": "2026-12-04T14:32:12+00:00",
+   "equity": 69.33
   }
  ],
  "kfees": 29.4,
  "copied": 188,
- "skipped": 338,
+ "skipped": 342,
  "median_ts": 1796333534
 }
