@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:32:24+00:00",
+ "updated": "2026-12-04T13:47:25+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -883,7 +883,7 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-04T13:32:22+00:00",
+     "t": "2026-12-04T13:47:21+00:00",
      "equity": 93.62
     }
    ],
@@ -3299,7 +3299,7 @@
      "equity": 78.04
     },
     {
-     "t": "2026-12-04T13:32:22+00:00",
+     "t": "2026-12-04T13:47:21+00:00",
      "equity": 78.04
     }
    ],
@@ -5618,7 +5618,7 @@
      "equity": 64.82
     },
     {
-     "t": "2026-12-04T13:32:22+00:00",
+     "t": "2026-12-04T13:47:21+00:00",
      "equity": 64.78
     }
    ],
@@ -7773,7 +7773,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-04T13:32:22+00:00",
+     "t": "2026-12-04T13:47:21+00:00",
      "equity": 195.51
     }
    ],
@@ -8692,21 +8692,21 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 72.0,
+   "equity": 71.35,
    "cash": -0.0,
-   "pnl": -28.0,
-   "pnl_after_kalshi_fees": -57.4,
-   "return_pct": -28.0,
-   "realized": -21.52,
+   "pnl": -28.65,
+   "pnl_after_kalshi_fees": -58.05,
+   "return_pct": -28.7,
+   "realized": -26.06,
    "kalshi_fees": 29.4,
-   "settled": 114,
+   "settled": 116,
    "won": 61,
-   "lost": 53,
+   "lost": 55,
    "sold_early": 40,
-   "open": 21,
-   "at_risk": 78.49,
+   "open": 19,
+   "at_risk": 73.95,
    "copied": 188,
-   "skipped": 322,
+   "skipped": 330,
    "max_drawdown_pct": 52.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -9560,6 +9560,10 @@
     {
      "t": "2026-12-04T13:32:22+00:00",
      "equity": 72.0
+    },
+    {
+     "t": "2026-12-04T13:47:21+00:00",
+     "equity": 71.35
     }
    ],
    "positions": [
@@ -9574,16 +9578,6 @@
      "opened": "2026-12-04T09:05:31+00:00"
     },
     {
-     "title": "Counter-Strike: GLITCH vs MASONIC - Map 1 Winner",
-     "outcome": "MASONIC",
-     "event_slug": "cs2-glt-msc-2026-12-04",
-     "cost": 3.34,
-     "shares": 20.24,
-     "avg": 0.165,
-     "mark": 0.0005,
-     "opened": "2026-12-04T09:07:48+00:00"
-    },
-    {
      "title": "Counter-Strike: Phantom vs Donstu Esports - Map 1 Winner",
      "outcome": "Donstu Esports",
      "event_slug": "cs2-pha-don-2026-12-04",
@@ -9592,16 +9586,6 @@
      "avg": 0.095,
      "mark": 0.0005,
      "opened": "2026-12-04T09:21:51+00:00"
-    },
-    {
-     "title": "Counter-Strike: Fire Flux Esports vs Passion Academy - Map 1 Winner",
-     "outcome": "Passion Academy",
-     "event_slug": "cs2-ff-psna-2026-12-04",
-     "cost": 1.2,
-     "shares": 14.12,
-     "avg": 0.085,
-     "mark": 0.0005,
-     "opened": "2026-12-04T09:25:39+00:00"
     },
     {
      "title": "Counter-Strike: Lilmix vs Minkens finest (BO3) - Svenska Elitserien Playoffs",
@@ -9750,7 +9734,7 @@
      "cost": 3.14,
      "shares": 5.76,
      "avg": 0.545,
-     "mark": 0.455,
+     "mark": 0.345,
      "opened": "2026-12-04T11:35:42+00:00"
     },
     {
@@ -9775,6 +9759,28 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "title": "Counter-Strike: Fire Flux Esports vs Passion Academy - Map 1 Winner",
+     "outcome": "Passion Academy",
+     "event_slug": "cs2-ff-psna-2026-12-04",
+     "cost": 1.2,
+     "pnl": -1.2,
+     "kfee": 0.08,
+     "how": "lost",
+     "exit_price": 0.0
+    },
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "title": "Counter-Strike: GLITCH vs MASONIC - Map 1 Winner",
+     "outcome": "MASONIC",
+     "event_slug": "cs2-glt-msc-2026-12-04",
+     "cost": 3.34,
+     "pnl": -3.34,
+     "kfee": 0.2,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-12-04T08:32:14+00:00",
      "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
@@ -10412,31 +10418,97 @@
      "kfee": 0.51,
      "how": "sold with leader",
      "exit_price": 0.295
-    },
-    {
-     "ts": "2026-12-03T20:02:13+00:00",
-     "title": "Valorant: MIR vs CGN Esports - Map 1 Winner",
-     "outcome": "MIR",
-     "event_slug": "val-mir-cgn-2026-12-03",
-     "cost": 3.28,
-     "pnl": -1.41,
-     "kfee": 0.24,
-     "how": "sold with leader",
-     "exit_price": 0.24
-    },
-    {
-     "ts": "2026-12-03T19:47:12+00:00",
-     "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-     "outcome": "Mandatory",
-     "event_slug": "val-sge-mdr-2026-12-03",
-     "cost": 7.38,
-     "pnl": 3.47,
-     "kfee": 0.17,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 2 Winner",
+     "outcome": "ex-Copenhagen Wolves",
+     "event_slug": "cs2-wraith-copenh1-2026-12-04",
+     "leader_usd": 32.65,
+     "reason": "out of cash",
+     "price": 0.675,
+     "leader_price": 0.715
+    },
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 2 Winner",
+     "outcome": "WRAITH PCIFIC",
+     "event_slug": "cs2-wraith-copenh1-2026-12-04",
+     "leader_usd": 9.5,
+     "reason": "price ran away (0.19 -> 0.33)",
+     "price": 0.325,
+     "leader_price": 0.186
+    },
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: 33 vs Hype Tech - Map 2 Winner",
+     "outcome": "33",
+     "event_slug": "cs2-331-ht1-2026-12-04",
+     "leader_usd": 31.25,
+     "reason": "price ran away (0.60 -> 0.69)",
+     "price": 0.695,
+     "leader_price": 0.603
+    },
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: 33 vs Hype Tech - Map 2 Winner",
+     "outcome": "Hype Tech",
+     "event_slug": "cs2-331-ht1-2026-12-04",
+     "leader_usd": 21.0,
+     "reason": "out of cash",
+     "price": 0.305,
+     "leader_price": 0.416
+    },
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: 33 vs Hype Tech (BO3) - CCT Europe Series #15 Playoffs",
+     "outcome": "33",
+     "event_slug": "cs2-331-ht1-2026-12-04",
+     "leader_usd": 16.0,
+     "reason": "price ran away (0.64 -> 0.84)",
+     "price": 0.845,
+     "leader_price": 0.64
+    },
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves (BO3) - United21 Playoffs",
+     "outcome": "ex-Copenhagen Wolves",
+     "event_slug": "cs2-wraith-copenh1-2026-12-04",
+     "leader_usd": 8.0,
+     "reason": "out of cash",
+     "price": 0.235,
+     "leader_price": 0.32
+    },
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: 33 vs Hype Tech (BO3) - CCT Europe Series #15 Playoffs",
+     "outcome": "Hype Tech",
+     "event_slug": "cs2-331-ht1-2026-12-04",
+     "leader_usd": 16.25,
+     "reason": "out of cash",
+     "price": 0.155,
+     "leader_price": 0.319
+    },
+    {
+     "ts": "2026-12-04T13:47:21+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: maybe vs Nice Try - Map 2 Winner",
+     "outcome": "maybe",
+     "event_slug": "cs2-maybe-nicetr-2026-12-04",
+     "leader_usd": 28.1,
+     "reason": "too late: outcome already decided",
+     "price": 0.001,
+     "leader_price": 0.826
+    },
     {
      "ts": "2026-12-04T13:32:22+00:00",
      "kind": "skip",
@@ -11023,99 +11095,6 @@
      "price": 0.93,
      "leader_price": 0.845,
      "mult": 2.0
-    },
-    {
-     "ts": "2026-12-04T10:32:12+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: MARKandLARRY vs 5dads - Map 1 Winner",
-     "outcome": "MARKandLARRY",
-     "event_slug": "cs2-mandl-5dad-2026-12-04",
-     "leader_usd": 1.25,
-     "reason": "below $1 minimum",
-     "price": 0.049,
-     "leader_price": 0.048
-    },
-    {
-     "ts": "2026-12-04T10:32:12+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Lilmix vs Minkens finest (BO3) - Svenska Elitserien Playoffs",
-     "outcome": "Lilmix",
-     "event_slug": "cs2-lilmix-minken-2026-12-04",
-     "leader_usd": 20.5,
-     "stake": 4.71,
-     "price": 0.805,
-     "leader_price": 0.82,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-04T10:17:11+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
-     "outcome": "MARKandLARRY",
-     "event_slug": "cs2-mandl-5dad-2026-12-04",
-     "leader_usd": 5.65,
-     "stake": 1.51,
-     "price": 0.435,
-     "leader_price": 0.45,
-     "mult": 0.64
-    },
-    {
-     "ts": "2026-12-04T10:17:11+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
-     "outcome": "5dads",
-     "event_slug": "cs2-mandl-5dad-2026-12-04",
-     "leader_usd": 13.25,
-     "stake": 3.54,
-     "price": 0.585,
-     "leader_price": 0.52,
-     "mult": 1.5
-    },
-    {
-     "ts": "2026-12-04T10:17:11+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: MARKandLARRY vs 5dads - Map 1 Winner",
-     "outcome": "5dads",
-     "event_slug": "cs2-mandl-5dad-2026-12-04",
-     "leader_usd": 14.6,
-     "reason": "price ran away (0.73 -> 0.91)",
-     "price": 0.905,
-     "leader_price": 0.73
-    },
-    {
-     "ts": "2026-12-04T10:17:11+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Rooster vs Staqued - Map 1 Winner",
-     "outcome": "Staqued",
-     "event_slug": "cs2-rstr-staque-2026-12-04",
-     "leader_usd": 6.75,
-     "stake": 1.8,
-     "price": 0.065,
-     "leader_price": 0.27,
-     "mult": 0.77
-    },
-    {
-     "ts": "2026-12-04T10:17:11+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
-     "outcome": "Lilmix",
-     "event_slug": "cs2-lilmix-minken-2026-12-04",
-     "leader_usd": 19.75,
-     "stake": 4.71,
-     "price": 0.775,
-     "leader_price": 0.79,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-04T10:02:22+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Fire Flux Esports vs Passion Academy - Map 2 Winner",
-     "outcome": "Passion Academy",
-     "event_slug": "cs2-ff-psna-2026-12-04",
-     "leader_usd": 2.25,
-     "reason": "below $1 minimum",
-     "price": 0.085,
-     "leader_price": 0.09
     }
    ]
   }
