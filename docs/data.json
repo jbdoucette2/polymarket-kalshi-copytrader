@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:17:14+00:00",
+ "updated": "2026-12-04T17:32:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -23,7 +23,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 50,
-   "skipped": 42,
+   "skipped": 43,
    "max_drawdown_pct": 36.3,
    "focus": "NFL, NBA",
    "risk": "High",
@@ -883,7 +883,7 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-04T17:17:12+00:00",
+     "t": "2026-12-04T17:32:12+00:00",
      "equity": 93.62
     }
    ],
@@ -1375,6 +1375,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-04T17:32:12+00:00",
+     "kind": "skip",
+     "title": "Will Javokhir Sindarov win on 2026-12-04 at FIDE World Chess Championship 2026?",
+     "outcome": "No",
+     "event_slug": "chess-jsinda-gdomma-2026-12-04-r9",
+     "leader_usd": 5.53,
+     "reason": "below $1 minimum",
+     "price": 0.4,
+     "leader_price": 0.415
+    },
     {
      "ts": "2026-12-04T00:17:15+00:00",
      "kind": "skip",
@@ -2054,17 +2065,6 @@
      "reason": "price ran away (0.61 -> 0.84)",
      "price": 0.84,
      "leader_price": 0.61
-    },
-    {
-     "ts": "2026-11-22T23:20:48+00:00",
-     "kind": "skip",
-     "title": "Spread: Jets (-3.5)",
-     "outcome": "Jets",
-     "event_slug": "nfl-nyj-lac-2026-11-22",
-     "leader_usd": 7190.74,
-     "reason": "price ran away (0.49 -> 0.65)",
-     "price": 0.65,
-     "leader_price": 0.49
     }
    ]
   },
@@ -3299,7 +3299,7 @@
      "equity": 78.04
     },
     {
-     "t": "2026-12-04T17:17:12+00:00",
+     "t": "2026-12-04T17:32:12+00:00",
      "equity": 77.99
     }
    ],
@@ -5629,7 +5629,7 @@
      "equity": 64.69
     },
     {
-     "t": "2026-12-04T17:17:12+00:00",
+     "t": "2026-12-04T17:32:12+00:00",
      "equity": 64.68
     }
    ],
@@ -7794,7 +7794,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-04T17:17:12+00:00",
+     "t": "2026-12-04T17:32:12+00:00",
      "equity": 195.51
     }
    ],
@@ -8713,22 +8713,22 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 51.17,
-   "cash": 9.08,
-   "pnl": -48.83,
-   "pnl_after_kalshi_fees": -80.59,
-   "return_pct": -48.8,
+   "equity": 43.54,
+   "cash": 5.01,
+   "pnl": -56.46,
+   "pnl_after_kalshi_fees": -88.34,
+   "return_pct": -56.5,
    "realized": -27.57,
-   "kalshi_fees": 31.76,
+   "kalshi_fees": 31.88,
    "settled": 134,
    "won": 68,
    "lost": 66,
    "sold_early": 40,
    "open": 15,
-   "at_risk": 63.36,
-   "copied": 208,
+   "at_risk": 67.43,
+   "copied": 209,
    "skipped": 363,
-   "max_drawdown_pct": 61.6,
+   "max_drawdown_pct": 67.3,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
    "rivo": {
@@ -9637,6 +9637,10 @@
     {
      "t": "2026-12-04T17:17:12+00:00",
      "equity": 51.17
+    },
+    {
+     "t": "2026-12-04T17:32:12+00:00",
+     "equity": 43.54
     }
    ],
    "positions": [
@@ -9694,10 +9698,10 @@
      "title": "Counter-Strike: UNiTY esports vs Spirit Academy (BO3) - CCT Europe Series #15 Playoffs",
      "outcome": "Spirit Academy",
      "event_slug": "cs2-unity-tsa-2026-12-04",
-     "cost": 4.2,
-     "shares": 6.04,
-     "avg": 0.695,
-     "mark": 0.555,
+     "cost": 8.27,
+     "shares": 12.88,
+     "avg": 0.642,
+     "mark": 0.585,
      "opened": "2026-12-04T15:44:11+00:00"
     },
     {
@@ -9747,7 +9751,7 @@
      "cost": 5.47,
      "shares": 11.98,
      "avg": 0.457,
-     "mark": 0.445,
+     "mark": 0.415,
      "opened": "2026-12-04T16:15:29+00:00"
     },
     {
@@ -9777,7 +9781,7 @@
      "cost": 13.74,
      "shares": 27.94,
      "avg": 0.492,
-     "mark": 0.405,
+     "mark": 0.0005,
      "opened": "2026-12-04T16:21:36+00:00"
     },
     {
@@ -9787,7 +9791,7 @@
      "cost": 4.31,
      "shares": 9.69,
      "avg": 0.445,
-     "mark": 0.595,
+     "mark": 0.9995,
      "opened": "2026-12-04T16:54:38+00:00"
     }
    ],
@@ -10454,6 +10458,18 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-04T17:32:12+00:00",
+     "kind": "buy",
+     "title": "Counter-Strike: UNiTY esports vs Spirit Academy (BO3) - CCT Europe Series #15 Playoffs",
+     "outcome": "Spirit Academy",
+     "event_slug": "cs2-unity-tsa-2026-12-04",
+     "leader_usd": 16.5,
+     "stake": 4.07,
+     "price": 0.595,
+     "leader_price": 0.66,
+     "mult": 1.87
+    },
     {
      "ts": "2026-12-04T17:17:12+00:00",
      "kind": "buy",
@@ -11122,17 +11138,6 @@
      "reason": "out of cash",
      "price": 0.235,
      "leader_price": 0.32
-    },
-    {
-     "ts": "2026-12-04T13:47:21+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: 33 vs Hype Tech (BO3) - CCT Europe Series #15 Playoffs",
-     "outcome": "Hype Tech",
-     "event_slug": "cs2-331-ht1-2026-12-04",
-     "leader_usd": 16.25,
-     "reason": "out of cash",
-     "price": 0.155,
-     "leader_price": 0.319
     }
    ]
   }
