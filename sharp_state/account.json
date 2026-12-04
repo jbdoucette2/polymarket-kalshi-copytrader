@@ -73,7 +73,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 751.096154,
    "edge": 0.021,
-   "mark": 0.475
+   "mark": 0.465
   }
  },
  "leader_shares": {},
@@ -1896,6 +1896,30 @@
    "leader_usd": 1046.62,
    "reason": "small bet for this wallet",
    "price": 0.765,
+   "leader_price": 0.76,
+   "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-04T01:02:51+00:00",
+   "kind": "skip",
+   "title": "Spread: Chiefs (-7.5)",
+   "outcome": "Rams",
+   "event_slug": "nfl-kc-la-2026-12-04",
+   "leader_usd": 935.48,
+   "reason": "small bet for this wallet",
+   "price": 0.77,
+   "leader_price": 0.76,
+   "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-04T01:02:51+00:00",
+   "kind": "skip",
+   "title": "Emmett Johnson: Anytime Touchdown",
+   "outcome": "No",
+   "event_slug": "nfl-kc-la-2026-12-04-player-props",
+   "leader_usd": 1261.96,
+   "reason": "small bet for this wallet",
+   "price": 0.78,
    "leader_price": 0.76,
    "leader": "CUTJALENHURTS"
   }
@@ -6144,11 +6168,15 @@
   {
    "t": "2026-12-04T00:47:26+00:00",
    "equity": 106.34
+  },
+  {
+   "t": "2026-12-04T01:02:51+00:00",
+   "equity": 106.32
   }
  ],
  "kfees": 4.41,
  "copied": 38,
- "skipped": 76,
+ "skipped": 78,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -6159,8 +6187,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796345082,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796345005
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796345412,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796345556
  },
  "day": {
   "2026-12-01": 14.69,
@@ -6366,9 +6394,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xc0314ef22bcc412b2445a83109b3274429e4f6c68d0117e61819463ad9c5d286": [
-    1
-   ],
    "0xf7ae31f06b327f6a031f353e85b7059e76a01c77c2baaac3f2cd19e33b7453f6": [
     1
    ],
@@ -7295,6 +7320,9 @@
    ],
    "0xcea45cf9e99a4f9072c5945c3c269d5eb06633c5df31c126bc7d8a6095f15960": [
     1
+   ],
+   "0x635abbc297d64d7a26e94b5971a1067482be7104b94932da8b6bace1e99c97d5": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -7713,6 +7741,9 @@
     1
    ],
    "0xcdf1b0161ae03a932c339aac22d966e70dbbb00d04aaaed7d8ea433b18414a6a": [
+    0
+   ],
+   "0x6dea23487f211f5002a4e362c0d29b1af05ec56852a091516fe7e26635ce1777": [
     0
    ]
   }
