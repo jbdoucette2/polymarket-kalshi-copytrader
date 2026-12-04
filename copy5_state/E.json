@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 27.9282,
+ "cash": 12.3382,
  "since": 1795198438,
- "last_ts": 1796349463,
+ "last_ts": 1796350549,
  "positions": {
   "459995767611210203789917966204991509668725416441174221419672491525589172224": {
    "cond": "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000",
@@ -214,6 +214,58 @@
    "kfee": 0.08,
    "opened": "2026-12-04T00:20:04+00:00",
    "mark": 0.0005
+  },
+  "40024906832173273706261037382406737886136453742935944160809897844812601715053": {
+   "cond": "0x85e77207735ffbcfa9065d29e44c43c491baf0486815c88cc273326a68e6e6c1",
+   "idx": 0,
+   "outcome": "Kodex Esports",
+   "title": "Counter-Strike: Kodex Esports vs regain - Map 1 Winner",
+   "slug": "cs2-kodexe-regain-2026-12-03-game1",
+   "event_slug": "cs2-kodexe-regain-2026-12-03",
+   "shares": 9.240506329113924,
+   "cost": 3.65,
+   "kfee": 0.16,
+   "opened": "2026-12-04T02:06:49+00:00",
+   "mark": 0.305
+  },
+  "73065424875743831276774429954211124478535578522558404884935592213818749341521": {
+   "cond": "0x85e77207735ffbcfa9065d29e44c43c491baf0486815c88cc273326a68e6e6c1",
+   "idx": 1,
+   "outcome": "regain",
+   "title": "Counter-Strike: Kodex Esports vs regain - Map 1 Winner",
+   "slug": "cs2-kodexe-regain-2026-12-03-game1",
+   "event_slug": "cs2-kodexe-regain-2026-12-03",
+   "shares": 8.592,
+   "cost": 5.37,
+   "kfee": 0.15,
+   "opened": "2026-12-04T02:07:51+00:00",
+   "mark": 0.695
+  },
+  "56487037773248994178595489402622066250589928524737064003600055325844031324728": {
+   "cond": "0x034055ac63a98f8a4920ba4085acf21e92bde817e5f3b85d76f3c7555d343adb",
+   "idx": 0,
+   "outcome": "Kodex Esports",
+   "title": "Counter-Strike: Kodex Esports vs regain (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "slug": "cs2-kodexe-regain-2026-12-03",
+   "event_slug": "cs2-kodexe-regain-2026-12-03",
+   "shares": 6.226415094339622,
+   "cost": 1.65,
+   "kfee": 0.09,
+   "opened": "2026-12-04T02:08:00+00:00",
+   "mark": 0.235
+  },
+  "11182923346977775859935668247305627694387010595269162008922911567433688924011": {
+   "cond": "0x5e9e18f51d2716661186dbdc9af18c9bcb8d323ee88fb33bd27d41304d7e96c1",
+   "idx": 0,
+   "outcome": "LAG Gaming",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 1 Winner",
+   "slug": "cs2-lag-nt-2026-12-03-game1",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "shares": 7.079136690647482,
+   "cost": 4.92,
+   "kfee": 0.11,
+   "opened": "2026-12-04T02:15:49+00:00",
+   "mark": 0.665
   }
  },
  "leader_shares": {
@@ -490,7 +542,15 @@
   "79769065136684189436009763453962708740276531364734662108504206368787271303562": 35.087069,
   "86712329482922454144075187984625611879599834682067759940359910272929689717934": 75.0,
   "11201560034170756141496124002167563719649162550141264415052391435350383967205": 75.0,
-  "57482347414389614786463444707190833798929774830258075827659782983373058243776": 23.0
+  "57482347414389614786463444707190833798929774830258075827659782983373058243776": 23.0,
+  "45400615376546058890597271669041993129337987411597207441351249430214173914736": 20.0,
+  "40024906832173273706261037382406737886136453742935944160809897844812601715053": 25.0,
+  "73065424875743831276774429954211124478535578522558404884935592213818749341521": 25.342466,
+  "56487037773248994178595489402622066250589928524737064003600055325844031324728": 23.55,
+  "14875669077548172357169079105800570835698349586160928304736315647415841487954": 7.0,
+  "78402223326755658747700804398460465490889623717325799509105972676651518897596": 8.0,
+  "1369359564300257509121117629672463129259698428553431865456365116369830637795": 26.111112,
+  "11182923346977775859935668247305627694387010595269162008922911567433688924011": 24.09
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -1827,95 +1887,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-23T00:13:47+00:00",
-   "kind": "skip",
-   "title": "Thunder vs. Heat: Race to 20 Points",
-   "outcome": "Heat",
-   "event_slug": "nba-okc-mia-2026-11-22",
-   "leader_usd": 57.82,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.973
-  },
-  {
-   "ts": "2026-11-23T00:13:47+00:00",
-   "kind": "buy",
-   "title": "Nuggets vs. Bulls: Race to 10 Points",
-   "outcome": "Nuggets",
-   "event_slug": "nba-den-chi-2026-11-22",
-   "leader_usd": 34.3,
-   "stake": 4.47,
-   "price": 0.575,
-   "leader_price": 0.885,
-   "mult": 1.46
-  },
-  {
-   "ts": "2026-11-23T00:20:42+00:00",
-   "kind": "skip",
-   "title": "Nuggets vs. Bulls: Race to 20 Points",
-   "outcome": "Bulls",
-   "event_slug": "nba-den-chi-2026-11-22",
-   "leader_usd": 14.7,
-   "reason": "too late: outcome already decided",
-   "price": 0.995,
-   "leader_price": 0.809
-  },
-  {
-   "ts": "2026-11-23T01:21:13+00:00",
-   "kind": "skip",
-   "title": "Pelle Larsson: Points O/U 14.5",
-   "outcome": "Yes",
-   "event_slug": "nba-okc-mia-2026-11-22",
-   "leader_usd": 42.14,
-   "reason": "too late: outcome already decided",
-   "price": 0.995,
-   "leader_price": 0.928
-  },
-  {
-   "ts": "2026-11-23T02:20:56+00:00",
-   "kind": "skip",
-   "title": "Mavericks vs. Jazz: O/U 222.5",
-   "outcome": "Over",
-   "event_slug": "nba-dal-uta-2026-11-22",
-   "leader_usd": 73.16,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.898
-  },
-  {
-   "ts": "2026-11-23T02:20:56+00:00",
-   "kind": "skip",
-   "title": "Mavericks vs. Jazz: O/U 220.5",
-   "outcome": "Over",
-   "event_slug": "nba-dal-uta-2026-11-22",
-   "leader_usd": 49.0,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.98
-  },
-  {
-   "ts": "2026-11-23T02:20:56+00:00",
-   "kind": "skip",
-   "title": "Mavericks vs. Jazz: O/U 225.5",
-   "outcome": "Over",
-   "event_slug": "nba-dal-uta-2026-11-22",
-   "leader_usd": 4.9,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.98
-  },
-  {
-   "ts": "2026-11-24T01:02:13+00:00",
-   "kind": "skip",
-   "title": "Tyler Herro: Assists O/U 1.5",
-   "outcome": "Yes",
-   "event_slug": "nba-mil-tor-2026-11-23",
-   "leader_usd": 484.12,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.97
-  },
   {
    "ts": "2026-11-24T01:17:15+00:00",
    "kind": "skip",
@@ -6393,6 +6364,98 @@
    "reason": "below $1 minimum",
    "price": 0.095,
    "leader_price": 0.14
+  },
+  {
+   "ts": "2026-12-04T02:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Overtake vs Villainous - Map 1 Winner",
+   "outcome": "Villainous",
+   "event_slug": "cs2-ot2-vil1-2026-12-03",
+   "leader_usd": 11.8,
+   "reason": "price ran away (0.59 -> 0.69)",
+   "price": 0.695,
+   "leader_price": 0.59
+  },
+  {
+   "ts": "2026-12-04T02:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Kodex Esports vs regain - Map 1 Winner",
+   "outcome": "Kodex Esports",
+   "event_slug": "cs2-kodexe-regain-2026-12-03",
+   "leader_usd": 12.0,
+   "stake": 3.65,
+   "price": 0.395,
+   "leader_price": 0.48,
+   "mult": 1.36
+  },
+  {
+   "ts": "2026-12-04T02:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Kodex Esports vs regain - Map 1 Winner",
+   "outcome": "regain",
+   "event_slug": "cs2-kodexe-regain-2026-12-03",
+   "leader_usd": 18.25,
+   "stake": 5.37,
+   "price": 0.625,
+   "leader_price": 0.72,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-04T02:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Kodex Esports vs regain (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "outcome": "Kodex Esports",
+   "event_slug": "cs2-kodexe-regain-2026-12-03",
+   "leader_usd": 5.42,
+   "stake": 1.65,
+   "price": 0.265,
+   "leader_price": 0.23,
+   "mult": 0.61
+  },
+  {
+   "ts": "2026-12-04T02:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Overtake vs Villainous - Map 1 Winner",
+   "outcome": "Overtake",
+   "event_slug": "cs2-ot2-vil1-2026-12-03",
+   "leader_usd": 2.17,
+   "reason": "below $1 minimum",
+   "price": 0.305,
+   "leader_price": 0.31
+  },
+  {
+   "ts": "2026-12-04T02:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Desi Boyz vs EMPIRE - Map 1 Winner",
+   "outcome": "Desi Boyz",
+   "event_slug": "cs2-db-emp2-2026-12-03",
+   "leader_usd": 3.12,
+   "reason": "below $1 minimum",
+   "price": 0.435,
+   "leader_price": 0.39
+  },
+  {
+   "ts": "2026-12-04T02:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 1 Winner",
+   "outcome": "NuTorious",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "leader_usd": 4.5,
+   "reason": "price ran away (0.17 -> 0.32)",
+   "price": 0.315,
+   "leader_price": 0.172
+  },
+  {
+   "ts": "2026-12-04T02:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 1 Winner",
+   "outcome": "LAG Gaming",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "leader_usd": 16.14,
+   "stake": 4.92,
+   "price": 0.695,
+   "leader_price": 0.67,
+   "mult": 1.83
   }
  ],
  "history": [
@@ -10663,10 +10726,14 @@
   {
    "t": "2026-12-04T02:02:13+00:00",
    "equity": 87.87
+  },
+  {
+   "t": "2026-12-04T02:17:11+00:00",
+   "equity": 87.25
   }
  ],
- "kfees": 23.52,
- "copied": 136,
- "skipped": 252,
+ "kfees": 24.03,
+ "copied": 140,
+ "skipped": 256,
  "median_ts": 1796333534
 }

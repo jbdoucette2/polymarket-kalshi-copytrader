@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 849.0,
    "edge": 0.0588,
-   "mark": 0.495
+   "mark": 0.485
   },
   "58649289139205333495160079555392493727464695505285894909805235381694677652235": {
    "cond": "0x45a44846a69e85f6fee95c6e5caa70c7cd149a2c1e224f447ca3808feeffbe1a",
@@ -73,7 +73,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 751.096154,
    "edge": 0.021,
-   "mark": 0.505
+   "mark": 0.68
   }
  },
  "leader_shares": {},
@@ -1921,6 +1921,18 @@
    "reason": "small bet for this wallet",
    "price": 0.78,
    "leader_price": 0.76,
+   "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-04T02:17:15+00:00",
+   "kind": "skip",
+   "title": "Commanders vs. Titans",
+   "outcome": "Titans",
+   "event_slug": "nfl-was-ten-2026-12-06",
+   "leader_usd": 212.36,
+   "reason": "small bet for this wallet",
+   "price": 0.345,
+   "leader_price": 0.34,
    "leader": "CUTJALENHURTS"
   }
  ],
@@ -6188,11 +6200,15 @@
   {
    "t": "2026-12-04T02:02:15+00:00",
    "equity": 106.35
+  },
+  {
+   "t": "2026-12-04T02:17:15+00:00",
+   "equity": 106.7
   }
  ],
  "kfees": 4.41,
  "copied": 38,
- "skipped": 78,
+ "skipped": 79,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -6203,7 +6219,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796348926,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796350173,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796345556
  },
  "day": {
@@ -6410,15 +6426,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x20f001eb970f595362c22d95c99da6c50ac10c3dcbd7b95e76978972e73c2654": [
-    0
-   ],
-   "0x91aedf5f5579cb310942dd46d82885912bbbd1ed891554c385ca4837fa40b31d": [
-    0
-   ],
-   "0x946819f9d5697deaed69af82c4ea871b51dc08265a02160b2eab7e93bcbb76ec": [
-    0
-   ],
    "0x4cfa3ecf5244c4f62a6dbf0c92b381add51d027714d10024a01b71848948244b": [
     1
    ],
@@ -7337,6 +7344,15 @@
     0
    ],
    "0x3be0c35bac7b5711b346ee83d8040f632a5e8f02e96188888f3ba72cadd75d3a": [
+    1
+   ],
+   "0xbe8713362579345ca1efd3bb664c2999bd2504002cd5d596ddf815ceaceb37a5": [
+    1
+   ],
+   "0x5eca0c72c6eee2aef605d6d2acc1ad34f835b7c8a1dda72099ddb29e6ca611ec": [
+    0
+   ],
+   "0xe441a400569b9689b969b5ddace66b3e25dadef909ad9a9fd75e528a2aa606a8": [
     1
    ]
   },

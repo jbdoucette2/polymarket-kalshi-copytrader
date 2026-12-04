@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-04T02:02:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-04T02:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$106.35** (+6.35; after Kalshi fees +1.94) · 19-15 · sold early 0 · 4 open ($12.80) · max drawdown 11.2%
+**$106.70** (+6.70; after Kalshi fees +2.29) · 19-15 · sold early 0 · 4 open ($12.80) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,13 +17,14 @@ Updated 2026-12-04T02:02:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 60c |
-| Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 | 50c |
-| Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5 | Under | ic4cream | $1.38 | 50c |
+| Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 | 48c |
+| Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5 | Under | ic4cream | $1.38 | 68c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-04 02:17 | skip | Commanders vs. Titans | Titans | CUTJALENHURTS | small bet for this wallet |
 | 12-04 01:02 | skip | Emmett Johnson: Anytime Touchdown | No | CUTJALENHURTS | small bet for this wallet |
 | 12-04 01:02 | skip | Spread: Chiefs (-7.5) | Rams | CUTJALENHURTS | small bet for this wallet |
 | 12-03 23:47 | skip | Spread: Chiefs (-7.5) | Rams | CUTJALENHURTS | small bet for this wallet |
@@ -63,7 +64,6 @@ Updated 2026-12-04T02:02:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-01 04:32 | buy | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 at 52c |
 | 11-30 22:32 | skip | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | already have a bet on this game |
 | 11-30 22:17 | buy | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | $1.92 at 35c |
-| 11-30 21:02 | skip | Spread: Spurs (-15.5) | Bucks | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
