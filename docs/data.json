@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:02:14+00:00",
+ "updated": "2026-12-04T11:17:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -883,7 +883,7 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-04T11:02:12+00:00",
+     "t": "2026-12-04T11:17:11+00:00",
      "equity": 93.62
     }
    ],
@@ -3299,7 +3299,7 @@
      "equity": 78.09
     },
     {
-     "t": "2026-12-04T11:02:12+00:00",
+     "t": "2026-12-04T11:17:11+00:00",
      "equity": 78.1
     }
    ],
@@ -5617,7 +5617,7 @@
      "equity": 64.6
     },
     {
-     "t": "2026-12-04T11:02:12+00:00",
+     "t": "2026-12-04T11:17:11+00:00",
      "equity": 64.82
     }
    ],
@@ -7772,7 +7772,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-04T11:02:12+00:00",
+     "t": "2026-12-04T11:17:11+00:00",
      "equity": 195.51
     }
    ],
@@ -8691,20 +8691,20 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 67.33,
-   "cash": 21.51,
-   "pnl": -32.67,
-   "pnl_after_kalshi_fees": -61.27,
-   "return_pct": -32.7,
+   "equity": 64.19,
+   "cash": 18.66,
+   "pnl": -35.81,
+   "pnl_after_kalshi_fees": -64.57,
+   "return_pct": -35.8,
    "realized": -21.52,
-   "kalshi_fees": 28.6,
+   "kalshi_fees": 28.76,
    "settled": 114,
    "won": 61,
    "lost": 53,
    "sold_early": 40,
-   "open": 16,
-   "at_risk": 56.98,
-   "copied": 180,
+   "open": 18,
+   "at_risk": 59.83,
+   "copied": 182,
    "skipped": 287,
    "max_drawdown_pct": 52.6,
    "focus": "NBA (in-game)",
@@ -9519,6 +9519,10 @@
     {
      "t": "2026-12-04T11:02:12+00:00",
      "equity": 67.33
+    },
+    {
+     "t": "2026-12-04T11:17:11+00:00",
+     "equity": 64.19
     }
    ],
    "positions": [
@@ -9579,7 +9583,7 @@
      "cost": 9.42,
      "shares": 12.08,
      "avg": 0.78,
-     "mark": 0.005,
+     "mark": 0.0005,
      "opened": "2026-12-04T09:54:33+00:00"
     },
     {
@@ -9589,7 +9593,7 @@
      "cost": 4.3,
      "shares": 17.77,
      "avg": 0.242,
-     "mark": 0.995,
+     "mark": 0.9995,
      "opened": "2026-12-04T09:57:15+00:00"
     },
     {
@@ -9609,7 +9613,7 @@
      "cost": 3.54,
      "shares": 6.05,
      "avg": 0.585,
-     "mark": 0.29,
+     "mark": 0.25,
      "opened": "2026-12-04T10:12:19+00:00"
     },
     {
@@ -9619,7 +9623,7 @@
      "cost": 1.51,
      "shares": 3.47,
      "avg": 0.435,
-     "mark": 0.71,
+     "mark": 0.75,
      "opened": "2026-12-04T10:14:13+00:00"
     },
     {
@@ -9659,7 +9663,7 @@
      "cost": 2.6,
      "shares": 19.26,
      "avg": 0.135,
-     "mark": 0.125,
+     "mark": 0.0005,
      "opened": "2026-12-04T10:54:31+00:00"
     },
     {
@@ -9669,7 +9673,7 @@
      "cost": 4.71,
      "shares": 5.32,
      "avg": 0.885,
-     "mark": 0.875,
+     "mark": 0.9995,
      "opened": "2026-12-04T10:58:10+00:00"
     },
     {
@@ -9679,8 +9683,28 @@
      "cost": 1.8,
      "shares": 6.21,
      "avg": 0.29,
-     "mark": 0.28,
+     "mark": 0.06,
      "opened": "2026-12-04T11:01:33+00:00"
+    },
+    {
+     "title": "Counter-Strike: Rooster vs Staqued - Map 2 Winner",
+     "outcome": "Staqued",
+     "event_slug": "cs2-rstr-staque-2026-12-04",
+     "cost": 1.33,
+     "shares": 8.58,
+     "avg": 0.155,
+     "mark": 0.155,
+     "opened": "2026-12-04T11:07:13+00:00"
+    },
+    {
+     "title": "Dota 2: Natus Vincere vs Team Spirit - Game 1 Winner",
+     "outcome": "Natus Vincere",
+     "event_slug": "dota2-navi-ts8-2026-12-04",
+     "cost": 1.52,
+     "shares": 4.68,
+     "avg": 0.325,
+     "mark": 0.335,
+     "opened": "2026-12-04T11:14:42+00:00"
     }
    ],
    "closed": [
@@ -10346,6 +10370,30 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-04T11:17:11+00:00",
+     "kind": "buy",
+     "title": "Dota 2: Natus Vincere vs Team Spirit - Game 1 Winner",
+     "outcome": "Natus Vincere",
+     "event_slug": "dota2-navi-ts8-2026-12-04",
+     "leader_usd": 5.7,
+     "stake": 1.52,
+     "price": 0.325,
+     "leader_price": 0.38,
+     "mult": 0.65
+    },
+    {
+     "ts": "2026-12-04T11:17:11+00:00",
+     "kind": "buy",
+     "title": "Counter-Strike: Rooster vs Staqued - Map 2 Winner",
+     "outcome": "Staqued",
+     "event_slug": "cs2-rstr-staque-2026-12-04",
+     "leader_usd": 5.0,
+     "stake": 1.33,
+     "price": 0.155,
+     "leader_price": 0.2,
+     "mult": 0.57
+    },
     {
      "ts": "2026-12-04T11:02:12+00:00",
      "kind": "buy",
@@ -11018,28 +11066,6 @@
      "reason": "out of cash",
      "price": 0.115,
      "leader_price": 0.18
-    },
-    {
-     "ts": "2026-12-04T03:02:14+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Overtake vs Villainous - Map 2 Winner",
-     "outcome": "Overtake",
-     "event_slug": "cs2-ot2-vil1-2026-12-03",
-     "leader_usd": 9.8,
-     "reason": "price ran away (0.49 -> 0.61)",
-     "price": 0.615,
-     "leader_price": 0.49
-    },
-    {
-     "ts": "2026-12-04T03:02:14+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 1 Winner",
-     "outcome": "LAG Gaming",
-     "event_slug": "cs2-lag-nt-2026-12-03",
-     "leader_usd": 3.5,
-     "reason": "too late: outcome already decided",
-     "price": 0.001,
-     "leader_price": 0.14
     }
    ]
   }
