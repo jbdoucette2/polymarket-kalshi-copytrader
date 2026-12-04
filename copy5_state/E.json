@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 0.004,
  "since": 1795198438,
- "last_ts": 1796410900,
+ "last_ts": 1796411693,
  "positions": {
   "655848205764360720352144228330821410085269643247623250802038969658995900417": {
    "cond": "0x01733269fcc53f72644c8a9dd4cf0c8b4e000000000000000000000000000000",
@@ -591,7 +591,12 @@
   "489103926509328071708613427277756551195202700825286910972939345384785838080": 15.0,
   "837886873441788910987205336042863631597612145319846193832991013322484613120": 10.0,
   "837886873441788910987205336042863631597612145319846193832991013322484613121": 9.0,
-  "477468260661548421033068727341460726466026352174143788442246848474062520320": 26.041667
+  "477468260661548421033068727341460726466026352174143788442246848474062520320": 26.041667,
+  "615079820031319597154496042487539060747340409245846691553715926136459886593": 26.027396,
+  "794229066331216225370287719128516942477524018730742242911165116359085391872": 26.339286,
+  "499716910034061442546339041734707084239422086773771565234797072686927314945": 20.0,
+  "787870760421154498797365092101736083778051319259367481067104844926075011073": 25.337838,
+  "508701662124753907755907381726593825829006688929692521516530441498073759745": 25.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2522,61 +2527,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T14:32:23+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: PRIVATE vs MOUZ NXT - Map 1 Winner",
-   "outcome": "PRIVATE",
-   "event_slug": "cs2-priv-mouzn-2026-12-03",
-   "leader_usd": 5.5,
-   "reason": "price ran away (0.20 -> 0.30)",
-   "price": 0.305,
-   "leader_price": 0.2
-  },
-  {
-   "ts": "2026-12-03T14:32:23+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: 33 vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
-   "outcome": "G2 Ares",
-   "event_slug": "cs2-331-g2a-2026-12-03",
-   "leader_usd": 1.7,
-   "reason": "below $1 minimum",
-   "price": 0.345,
-   "leader_price": 0.34
-  },
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 1 Winner",
-   "outcome": "Johnny Speeds",
-   "event_slug": "cs2-js1-wraith-2026-12-03",
-   "leader_usd": 34.0,
-   "reason": "price ran away (0.51 -> 0.71)",
-   "price": 0.715,
-   "leader_price": 0.515
-  },
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 1 Winner",
-   "outcome": "Lavked",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "leader_usd": 3.04,
-   "reason": "below $1 minimum",
-   "price": 0.395,
-   "leader_price": 0.38
-  },
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Donstu Esports vs Ryvex - Map 2 Winner",
-   "outcome": "Ryvex",
-   "event_slug": "cs2-don-ryvex-2026-12-03",
-   "leader_usd": 2.7,
-   "reason": "too late: outcome already decided",
-   "price": 0.001,
-   "leader_price": 0.27
-  },
   {
    "ts": "2026-12-03T14:47:15+00:00",
    "kind": "buy",
@@ -7109,6 +7059,61 @@
    "reason": "out of cash",
    "price": 0.715,
    "leader_price": 0.75
+  },
+  {
+   "ts": "2026-12-04T19:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Kappa Bar vs Minkens finest - Map 1 Winner",
+   "outcome": "Minkens finest",
+   "event_slug": "cs2-kappa1-minken-2026-12-04",
+   "leader_usd": 19.0,
+   "reason": "out of cash",
+   "price": 0.69,
+   "leader_price": 0.73
+  },
+  {
+   "ts": "2026-12-04T19:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: magic vs Infinite (BO3) - ESL Challenger League Europe Cup #13 Playoffs",
+   "outcome": "magic",
+   "event_slug": "cs2-mgc-inf6-2026-12-04",
+   "leader_usd": 14.75,
+   "reason": "out of cash",
+   "price": 0.64,
+   "leader_price": 0.56
+  },
+  {
+   "ts": "2026-12-04T19:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Coinstep United vs S\u00f6kerorg - Map 1 Winner",
+   "outcome": "S\u00f6kerorg",
+   "event_slug": "cs2-coinst-skr2-2026-12-04",
+   "leader_usd": 13.8,
+   "reason": "price ran away (0.69 -> 0.86)",
+   "price": 0.86,
+   "leader_price": 0.69
+  },
+  {
+   "ts": "2026-12-04T19:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Coinstep United vs S\u00f6kerorg (BO3) - Svenska Elitserien Playoffs",
+   "outcome": "S\u00f6kerorg",
+   "event_slug": "cs2-coinst-skr2-2026-12-04",
+   "leader_usd": 18.75,
+   "reason": "out of cash",
+   "price": 0.775,
+   "leader_price": 0.74
+  },
+  {
+   "ts": "2026-12-04T19:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: WBT vs Lunacy Team - Map 2 Winner",
+   "outcome": "Lunacy Team",
+   "event_slug": "cs2-wbt-lt-2026-12-04",
+   "leader_usd": 11.0,
+   "reason": "out of cash",
+   "price": 0.445,
+   "leader_price": 0.44
   }
  ],
  "history": [
@@ -11651,10 +11656,14 @@
   {
    "t": "2026-12-04T19:02:16+00:00",
    "equity": 41.95
+  },
+  {
+   "t": "2026-12-04T19:17:11+00:00",
+   "equity": 41.95
   }
  ],
  "kfees": 32.05,
  "copied": 211,
- "skipped": 389,
+ "skipped": 394,
  "median_ts": 1796333534
 }
