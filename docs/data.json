@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:02:16+00:00",
+ "updated": "2026-12-04T14:17:19+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -883,7 +883,7 @@
      "equity": 93.62
     },
     {
-     "t": "2026-12-04T14:02:14+00:00",
+     "t": "2026-12-04T14:17:17+00:00",
      "equity": 93.62
     }
    ],
@@ -3299,7 +3299,7 @@
      "equity": 78.04
     },
     {
-     "t": "2026-12-04T14:02:14+00:00",
+     "t": "2026-12-04T14:17:17+00:00",
      "equity": 78.04
     }
    ],
@@ -4406,7 +4406,7 @@
    "open": 8,
    "at_risk": 34.4,
    "copied": 201,
-   "skipped": 161,
+   "skipped": 162,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -5618,7 +5618,7 @@
      "equity": 64.82
     },
     {
-     "t": "2026-12-04T14:02:14+00:00",
+     "t": "2026-12-04T14:17:17+00:00",
      "equity": 64.78
     }
    ],
@@ -6368,6 +6368,17 @@
    ],
    "log": [
     {
+     "ts": "2026-12-04T14:17:17+00:00",
+     "kind": "skip",
+     "title": "Spread: Indiana (-6.5)",
+     "outcome": "UCLA",
+     "event_slug": "cfb-ind-ucla-2026-12-05",
+     "leader_usd": 114.8,
+     "reason": "below $1 minimum",
+     "price": 0.28,
+     "leader_price": 0.27
+    },
+    {
      "ts": "2026-12-04T03:32:13+00:00",
      "kind": "buy",
      "title": "Kansas State Wildcats vs. Seton Hall Pirates",
@@ -7055,18 +7066,6 @@
      "reason": "below $1 minimum",
      "price": 0.71,
      "leader_price": 0.71
-    },
-    {
-     "ts": "2026-12-01T00:02:13+00:00",
-     "kind": "buy",
-     "title": "Hurricanes vs. Rangers: O/U 7.5",
-     "outcome": "Under",
-     "event_slug": "nhl-car-nyr-2026-11-30",
-     "leader_usd": 240.5,
-     "stake": 1.0,
-     "price": 0.74,
-     "leader_price": 0.74,
-     "mult": 0.7
     }
    ]
   },
@@ -7773,7 +7772,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-04T14:02:14+00:00",
+     "t": "2026-12-04T14:17:17+00:00",
      "equity": 195.51
     }
    ],
@@ -8692,21 +8691,21 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 72.14,
+   "equity": 69.33,
    "cash": -0.0,
-   "pnl": -27.86,
-   "pnl_after_kalshi_fees": -57.26,
-   "return_pct": -27.9,
-   "realized": -26.06,
+   "pnl": -30.67,
+   "pnl_after_kalshi_fees": -60.07,
+   "return_pct": -30.7,
+   "realized": -34.68,
    "kalshi_fees": 29.4,
-   "settled": 116,
+   "settled": 118,
    "won": 61,
-   "lost": 55,
+   "lost": 57,
    "sold_early": 40,
-   "open": 19,
-   "at_risk": 73.95,
+   "open": 17,
+   "at_risk": 65.33,
    "copied": 188,
-   "skipped": 334,
+   "skipped": 338,
    "max_drawdown_pct": 52.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -9568,29 +9567,13 @@
     {
      "t": "2026-12-04T14:02:14+00:00",
      "equity": 72.14
+    },
+    {
+     "t": "2026-12-04T14:17:17+00:00",
+     "equity": 69.33
     }
    ],
    "positions": [
-    {
-     "title": "Counter-Strike: Acend vs XMETA - Map 1 Winner",
-     "outcome": "Acend",
-     "event_slug": "cs2-ace1-xmeta-2026-12-04",
-     "cost": 6.88,
-     "shares": 27.82,
-     "avg": 0.247,
-     "mark": 0.0005,
-     "opened": "2026-12-04T09:05:31+00:00"
-    },
-    {
-     "title": "Counter-Strike: Phantom vs Donstu Esports - Map 1 Winner",
-     "outcome": "Donstu Esports",
-     "event_slug": "cs2-pha-don-2026-12-04",
-     "cost": 1.74,
-     "shares": 18.32,
-     "avg": 0.095,
-     "mark": 0.0005,
-     "opened": "2026-12-04T09:21:51+00:00"
-    },
     {
      "title": "Counter-Strike: Lilmix vs Minkens finest (BO3) - Svenska Elitserien Playoffs",
      "outcome": "Minkens finest",
@@ -9738,7 +9721,7 @@
      "cost": 3.14,
      "shares": 5.76,
      "avg": 0.545,
-     "mark": 0.485,
+     "mark": 0.0005,
      "opened": "2026-12-04T11:35:42+00:00"
     },
     {
@@ -9763,6 +9746,28 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-12-04T14:17:17+00:00",
+     "title": "Counter-Strike: Phantom vs Donstu Esports - Map 1 Winner",
+     "outcome": "Donstu Esports",
+     "event_slug": "cs2-pha-don-2026-12-04",
+     "cost": 1.74,
+     "pnl": -1.74,
+     "kfee": 0.12,
+     "how": "lost",
+     "exit_price": 0.0
+    },
+    {
+     "ts": "2026-12-04T14:17:17+00:00",
+     "title": "Counter-Strike: Acend vs XMETA - Map 1 Winner",
+     "outcome": "Acend",
+     "event_slug": "cs2-ace1-xmeta-2026-12-04",
+     "cost": 6.88,
+     "pnl": -6.88,
+     "kfee": 0.34,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-12-04T13:47:21+00:00",
      "title": "Counter-Strike: Fire Flux Esports vs Passion Academy - Map 1 Winner",
@@ -10400,31 +10405,53 @@
      "kfee": 0.38,
      "how": "sold with leader",
      "exit_price": 0.145
-    },
-    {
-     "ts": "2026-12-03T20:32:21+00:00",
-     "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
-     "outcome": "Bar\u00e7a eSports",
-     "event_slug": "val-ucam-bar-2026-12-03",
-     "cost": 5.41,
-     "pnl": -0.08,
-     "kfee": 0.28,
-     "how": "sold with leader",
-     "exit_price": 0.63
-    },
-    {
-     "ts": "2026-12-03T20:02:13+00:00",
-     "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-     "outcome": "MIR",
-     "event_slug": "val-mir-cgn-2026-12-03",
-     "cost": 6.13,
-     "pnl": -1.43,
-     "kfee": 0.51,
-     "how": "sold with leader",
-     "exit_price": 0.295
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-04T14:17:17+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters (BO3) - ESL Challenger League Europe Cup #13 Group A",
+     "outcome": "SAW Youngsters",
+     "event_slug": "cs2-js1-sawy-2026-12-04",
+     "leader_usd": 1.25,
+     "reason": "out of cash",
+     "price": 0.305,
+     "leader_price": 0.25
+    },
+    {
+     "ts": "2026-12-04T14:17:17+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 1 Winner",
+     "outcome": "SAW Youngsters",
+     "event_slug": "cs2-js1-sawy-2026-12-04",
+     "leader_usd": 1.22,
+     "reason": "price ran away (0.42 -> 0.53)",
+     "price": 0.525,
+     "leader_price": 0.42
+    },
+    {
+     "ts": "2026-12-04T14:17:17+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 1 Winner",
+     "outcome": "Johnny Speeds",
+     "event_slug": "cs2-js1-sawy-2026-12-04",
+     "leader_usd": 15.75,
+     "reason": "out of cash",
+     "price": 0.475,
+     "leader_price": 0.63
+    },
+    {
+     "ts": "2026-12-04T14:17:17+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: 33 vs Hype Tech - Map 2 Winner",
+     "outcome": "33",
+     "event_slug": "cs2-331-ht1-2026-12-04",
+     "leader_usd": 19.75,
+     "reason": "too late: outcome already decided",
+     "price": 1.0,
+     "leader_price": 0.78
+    },
     {
      "ts": "2026-12-04T14:02:14+00:00",
      "kind": "skip",
@@ -11049,53 +11076,6 @@
      "price": 0.29,
      "leader_price": 0.268,
      "mult": 0.77
-    },
-    {
-     "ts": "2026-12-04T11:02:12+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Acend vs XMETA - Map 2 Winner",
-     "outcome": "XMETA",
-     "event_slug": "cs2-ace1-xmeta-2026-12-04",
-     "leader_usd": 21.5,
-     "stake": 4.71,
-     "price": 0.885,
-     "leader_price": 0.86,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-04T11:02:12+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Acend vs XMETA - Map 2 Winner",
-     "outcome": "Acend",
-     "event_slug": "cs2-ace1-xmeta-2026-12-04",
-     "leader_usd": 9.75,
-     "stake": 2.6,
-     "price": 0.135,
-     "leader_price": 0.195,
-     "mult": 1.11
-    },
-    {
-     "ts": "2026-12-04T11:02:12+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
-     "outcome": "Lilmix",
-     "event_slug": "cs2-lilmix-minken-2026-12-04",
-     "leader_usd": 20.75,
-     "reason": "too late: outcome already decided",
-     "price": 0.005,
-     "leader_price": 0.826
-    },
-    {
-     "ts": "2026-12-04T10:47:11+00:00",
-     "kind": "buy",
-     "title": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
-     "outcome": "Minkens finest",
-     "event_slug": "cs2-lilmix-minken-2026-12-04",
-     "leader_usd": 5.9,
-     "stake": 1.58,
-     "price": 0.255,
-     "leader_price": 0.59,
-     "mult": 0.67
     }
    ]
   }
