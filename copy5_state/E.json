@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 56.4568,
+ "cash": 44.8968,
  "since": 1795198438,
- "last_ts": 1796378464,
+ "last_ts": 1796379253,
  "positions": {
   "597964636476511516120219784242653939309805760585406387421429280893244014592": {
    "cond": "0x01526f9d133b397d8d2576898d73f89122000000000000000000000000000000",
@@ -70,7 +70,7 @@
    "cost": 1.44,
    "kfee": 0.09,
    "opened": "2026-12-04T09:50:24+00:00",
-   "mark": 0.19
+   "mark": 0.265
   },
   "92126989547869663709229011038246308641329514937242530246961171940400993390007": {
    "cond": "0x1f1eab4daa2f24e2fd3ec81ae8ae02a7ce504ebf672c82485d2c2dbe2be82ebf",
@@ -79,11 +79,11 @@
    "title": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
    "slug": "cs2-lilmix-minken-2026-12-04-game1",
    "event_slug": "cs2-lilmix-minken-2026-12-04",
-   "shares": 6.0,
-   "cost": 4.71,
-   "kfee": 0.08,
+   "shares": 12.07741935483871,
+   "cost": 9.42,
+   "kfee": 0.16,
    "opened": "2026-12-04T09:54:33+00:00",
-   "mark": 0.77
+   "mark": 0.65
   },
   "78278983729635361562626193493659661326651888623146073912389416397834994255567": {
    "cond": "0x1f1eab4daa2f24e2fd3ec81ae8ae02a7ce504ebf672c82485d2c2dbe2be82ebf",
@@ -96,7 +96,46 @@
    "cost": 2.72,
    "kfee": 0.15,
    "opened": "2026-12-04T09:57:15+00:00",
-   "mark": 0.23
+   "mark": 0.35
+  },
+  "93425630753916504437107560540015750814418070280104095340295997075665514684833": {
+   "cond": "0xcaac3db2869e0a1e2db84a8cd83f707b999dc302de07d70a69b7d41b6142da51",
+   "idx": 1,
+   "outcome": "Staqued",
+   "title": "Counter-Strike: Rooster vs Staqued - Map 1 Winner",
+   "slug": "cs2-rstr-staque-2026-12-04-game1",
+   "event_slug": "cs2-rstr-staque-2026-12-04",
+   "shares": 27.692307692307693,
+   "cost": 1.8,
+   "kfee": 0.12,
+   "opened": "2026-12-04T10:03:24+00:00",
+   "mark": 0.055
+  },
+  "1188548547445269520707219060348990378779441344231931183199848184706112898196": {
+   "cond": "0xd4632ab759341c6417e6d24e1f19720e1767098b89c9cf18d8d1702b857e0f8e",
+   "idx": 1,
+   "outcome": "5dads",
+   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
+   "slug": "cs2-mandl-5dad-2026-12-04",
+   "event_slug": "cs2-mandl-5dad-2026-12-04",
+   "shares": 6.051282051282052,
+   "cost": 3.54,
+   "kfee": 0.11,
+   "opened": "2026-12-04T10:12:19+00:00",
+   "mark": 0.585
+  },
+  "90587743342772861597059022076355625439500188807564637851052906719399752712530": {
+   "cond": "0xd4632ab759341c6417e6d24e1f19720e1767098b89c9cf18d8d1702b857e0f8e",
+   "idx": 0,
+   "outcome": "MARKandLARRY",
+   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
+   "slug": "cs2-mandl-5dad-2026-12-04",
+   "event_slug": "cs2-mandl-5dad-2026-12-04",
+   "shares": 3.471264367816092,
+   "cost": 1.51,
+   "kfee": 0.06,
+   "opened": "2026-12-04T10:14:13+00:00",
+   "mark": 0.415
   }
  },
  "leader_shares": {
@@ -412,9 +451,13 @@
   "1207385381106239071595105954187995830268902530320187696709781088132052350425": 25.0,
   "850627602332006828095764351622557250727632399958290554763325889757516398592": 25.0,
   "44198165198255194249516265203511047352088159727865012296323539069338465355377": 20.0,
-  "92126989547869663709229011038246308641329514937242530246961171940400993390007": 25.0,
+  "92126989547869663709229011038246308641329514937242530246961171940400993390007": 50.0,
   "78278983729635361562626193493659661326651888623146073912389416397834994255567": 45.0,
-  "38092493048281515379232249647334861241818191484852365180391127093728086805007": 25.0
+  "38092493048281515379232249647334861241818191484852365180391127093728086805007": 25.0,
+  "93425630753916504437107560540015750814418070280104095340295997075665514684833": 25.0,
+  "112975123516583941252853227053720752329990429339513544523927431523177583455295": 20.0,
+  "1188548547445269520707219060348990378779441344231931183199848184706112898196": 25.48077,
+  "90587743342772861597059022076355625439500188807564637851052906719399752712530": 12.55
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2114,61 +2157,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-02T11:32:21+00:00",
-   "kind": "skip",
-   "title": "Dota 2: Xtreme Gaming vs Team Nemesis - Game 1 Winner",
-   "outcome": "Xtreme Gaming",
-   "event_slug": "dota2-xtreme-nem-2026-12-02",
-   "leader_usd": 3.0,
-   "reason": "below $1 minimum",
-   "price": 0.575,
-   "leader_price": 0.59
-  },
-  {
-   "ts": "2026-12-02T11:47:14+00:00",
-   "kind": "skip",
-   "title": "Dota 2: LGD Gaming vs Team Resilience - Game 1 Winner",
-   "outcome": "LGD Gaming",
-   "event_slug": "dota2-lgd-tr7-2026-12-02",
-   "leader_usd": 4.4,
-   "reason": "too late: outcome already decided",
-   "price": 0.995,
-   "leader_price": 0.88
-  },
-  {
-   "ts": "2026-12-02T11:47:14+00:00",
-   "kind": "skip",
-   "title": "Dota 2: Team Yandex vs HULIGANI - Game 1 Winner",
-   "outcome": "HULIGANI",
-   "event_slug": "dota2-ty-huliga-2026-12-02",
-   "leader_usd": 1.1,
-   "reason": "below $1 minimum",
-   "price": 0.04,
-   "leader_price": 0.201
-  },
-  {
-   "ts": "2026-12-02T11:47:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: STATE vs NAVI Junior - Map 1 Winner",
-   "outcome": "NAVI Junior",
-   "event_slug": "cs2-sta6-navij1-2026-12-02",
-   "leader_usd": 1.4,
-   "reason": "below $1 minimum",
-   "price": 0.235,
-   "leader_price": 0.28
-  },
-  {
-   "ts": "2026-12-02T12:02:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Fortress vs MASONIC - Map 1 Winner",
-   "outcome": "MASONIC",
-   "event_slug": "cs2-for10-msc-2026-12-02",
-   "leader_usd": 3.65,
-   "reason": "below $1 minimum",
-   "price": 0.815,
-   "leader_price": 0.73
-  },
   {
    "ts": "2026-12-02T12:02:14+00:00",
    "kind": "skip",
@@ -6697,6 +6685,65 @@
    "reason": "below $1 minimum",
    "price": 0.085,
    "leader_price": 0.09
+  },
+  {
+   "ts": "2026-12-04T10:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
+   "outcome": "Lilmix",
+   "event_slug": "cs2-lilmix-minken-2026-12-04",
+   "leader_usd": 19.75,
+   "stake": 4.71,
+   "price": 0.775,
+   "leader_price": 0.79,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-04T10:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Rooster vs Staqued - Map 1 Winner",
+   "outcome": "Staqued",
+   "event_slug": "cs2-rstr-staque-2026-12-04",
+   "leader_usd": 6.75,
+   "stake": 1.8,
+   "price": 0.065,
+   "leader_price": 0.27,
+   "mult": 0.77
+  },
+  {
+   "ts": "2026-12-04T10:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: MARKandLARRY vs 5dads - Map 1 Winner",
+   "outcome": "5dads",
+   "event_slug": "cs2-mandl-5dad-2026-12-04",
+   "leader_usd": 14.6,
+   "reason": "price ran away (0.73 -> 0.91)",
+   "price": 0.905,
+   "leader_price": 0.73
+  },
+  {
+   "ts": "2026-12-04T10:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
+   "outcome": "5dads",
+   "event_slug": "cs2-mandl-5dad-2026-12-04",
+   "leader_usd": 13.25,
+   "stake": 3.54,
+   "price": 0.585,
+   "leader_price": 0.52,
+   "mult": 1.5
+  },
+  {
+   "ts": "2026-12-04T10:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
+   "outcome": "MARKandLARRY",
+   "event_slug": "cs2-mandl-5dad-2026-12-04",
+   "leader_usd": 5.65,
+   "stake": 1.51,
+   "price": 0.435,
+   "leader_price": 0.45,
+   "mult": 0.64
   }
  ],
  "history": [
@@ -11095,10 +11142,14 @@
   {
    "t": "2026-12-04T10:02:22+00:00",
    "equity": 65.11
+  },
+  {
+   "t": "2026-12-04T10:17:11+00:00",
+   "equity": 65.2
   }
  ],
- "kfees": 27.56,
- "copied": 168,
- "skipped": 283,
+ "kfees": 27.93,
+ "copied": 172,
+ "skipped": 284,
  "median_ts": 1796333534
 }
