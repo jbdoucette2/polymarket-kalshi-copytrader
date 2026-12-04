@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 0.004,
  "since": 1795198438,
- "last_ts": 1796411693,
+ "last_ts": 1796412632,
  "positions": {
   "655848205764360720352144228330821410085269643247623250802038969658995900417": {
    "cond": "0x01733269fcc53f72644c8a9dd4cf0c8b4e000000000000000000000000000000",
@@ -596,7 +596,14 @@
   "794229066331216225370287719128516942477524018730742242911165116359085391872": 26.339286,
   "499716910034061442546339041734707084239422086773771565234797072686927314945": 20.0,
   "787870760421154498797365092101736083778051319259367481067104844926075011073": 25.337838,
-  "508701662124753907755907381726593825829006688929692521516530441498073759745": 25.0
+  "508701662124753907755907381726593825829006688929692521516530441498073759745": 25.0,
+  "508701662124753907755907381726593825829006688929692521516530441498073759744": 25.396824,
+  "473122963238519349272739420985539803611882198559063312330003643198208999424": 25.0,
+  "554244114100311198054366906746377161491392564538282579016603274435463479296": 25.0,
+  "665381051133430076048584560517140065358032117044679952245359730860373311489": 25.0,
+  "615079820031319597154496042487539060747340409245846691553715926136459886592": 45.0,
+  "665381051133430076048584560517140065358032117044679952245359730860373311488": 25.909091,
+  "554244114100311198054366906746377161491392564538282579016603274435463479297": 6.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2527,88 +2534,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 1 Winner",
-   "outcome": "WRAITH PCIFIC",
-   "event_slug": "cs2-js1-wraith-2026-12-03",
-   "leader_usd": 21.15,
-   "stake": 4.69,
-   "price": 0.295,
-   "leader_price": 0.518,
-   "mult": 1.27
-  },
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Donstu Esports vs Ryvex - Map 2 Winner",
-   "outcome": "Donstu Esports",
-   "event_slug": "cs2-don-ryvex-2026-12-03",
-   "leader_usd": 17.5,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.692
-  },
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Infinite vs VELQOR - Map 1 Winner",
-   "outcome": "Infinite",
-   "event_slug": "cs2-inf6-vlq-2026-12-03",
-   "leader_usd": 41.0,
-   "stake": 7.39,
-   "price": 0.915,
-   "leader_price": 0.82,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: 33 vs G2 Ares - Map 1 Winner",
-   "outcome": "33",
-   "event_slug": "cs2-331-g2a-2026-12-03",
-   "leader_usd": 18.25,
-   "stake": 4.05,
-   "price": 0.715,
-   "leader_price": 0.73,
-   "mult": 1.1
-  },
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: 33 vs G2 Ares - Map 1 Winner",
-   "outcome": "G2 Ares",
-   "event_slug": "cs2-331-g2a-2026-12-03",
-   "leader_usd": 12.75,
-   "stake": 2.83,
-   "price": 0.305,
-   "leader_price": 0.278,
-   "mult": 0.77
-  },
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Donstu Esports vs Ryvex (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
-   "outcome": "Donstu Esports",
-   "event_slug": "cs2-don-ryvex-2026-12-03",
-   "leader_usd": 20.5,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.81
-  },
-  {
-   "ts": "2026-12-03T14:47:15+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked (BO3) - ESL Challenger League Europe Cup #13 Group B",
-   "outcome": "Lavked",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "leader_usd": 8.0,
-   "stake": 1.77,
-   "price": 0.315,
-   "leader_price": 0.32,
-   "mult": 0.48
-  },
   {
    "ts": "2026-12-03T14:47:15+00:00",
    "kind": "buy",
@@ -7114,6 +7039,83 @@
    "reason": "out of cash",
    "price": 0.445,
    "leader_price": 0.44
+  },
+  {
+   "ts": "2026-12-04T19:32:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: WBT vs Lunacy Team - Map 2 Winner",
+   "outcome": "WBT",
+   "event_slug": "cs2-wbt-lt-2026-12-04",
+   "leader_usd": 16.0,
+   "reason": "price ran away (0.63 -> 0.91)",
+   "price": 0.905,
+   "leader_price": 0.63
+  },
+  {
+   "ts": "2026-12-04T19:32:11+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Team Tidebound vs Froglings - Game 2 Winner",
+   "outcome": "Team Tidebound",
+   "event_slug": "dota2-tt2-frogli-2026-12-04",
+   "leader_usd": 15.25,
+   "reason": "out of cash",
+   "price": 0.405,
+   "leader_price": 0.61
+  },
+  {
+   "ts": "2026-12-04T19:32:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: PRIVATE vs Acend - Map 2 Winner",
+   "outcome": "PRIVATE",
+   "event_slug": "cs2-priv-ace1-2026-12-04",
+   "leader_usd": 18.25,
+   "reason": "out of cash",
+   "price": 0.74,
+   "leader_price": 0.73
+  },
+  {
+   "ts": "2026-12-04T19:32:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: 33 vs Johnny Speeds - Map 2 Winner",
+   "outcome": "Johnny Speeds",
+   "event_slug": "cs2-331-js1-2026-12-04",
+   "leader_usd": 10.75,
+   "reason": "price ran away (0.43 -> 0.55)",
+   "price": 0.545,
+   "leader_price": 0.43
+  },
+  {
+   "ts": "2026-12-04T19:32:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Kappa Bar vs Minkens finest - Map 1 Winner",
+   "outcome": "Kappa Bar",
+   "event_slug": "cs2-kappa1-minken-2026-12-04",
+   "leader_usd": 14.7,
+   "reason": "out of cash",
+   "price": 0.37,
+   "leader_price": 0.327
+  },
+  {
+   "ts": "2026-12-04T19:32:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: 33 vs Johnny Speeds - Map 2 Winner",
+   "outcome": "33",
+   "event_slug": "cs2-331-js1-2026-12-04",
+   "leader_usd": 14.25,
+   "reason": "out of cash",
+   "price": 0.455,
+   "leader_price": 0.55
+  },
+  {
+   "ts": "2026-12-04T19:32:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: PRIVATE vs Acend - Map 2 Winner",
+   "outcome": "Acend",
+   "event_slug": "cs2-priv-ace1-2026-12-04",
+   "leader_usd": 1.14,
+   "reason": "out of cash",
+   "price": 0.26,
+   "leader_price": 0.19
   }
  ],
  "history": [
@@ -11660,10 +11662,14 @@
   {
    "t": "2026-12-04T19:17:11+00:00",
    "equity": 41.95
+  },
+  {
+   "t": "2026-12-04T19:32:11+00:00",
+   "equity": 41.95
   }
  ],
  "kfees": 32.05,
  "copied": 211,
- "skipped": 394,
+ "skipped": 401,
  "median_ts": 1796333534
 }

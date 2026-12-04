@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-04T19:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-04T19:33:35+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
 **$102.13** (+2.13; after Kalshi fees -2.45) · 19-17 · sold early 0 · 3 open ($12.64) · max drawdown 12.9%
 
@@ -8,8 +8,10 @@ Updated 2026-12-04T19:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Wallet | Scored bets | Edge | Sports copied |
 | --- | --- | --- | --- |
-| [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | 108 | +0.036 | nfl +0.09, nba +0.06, cbb +0.02 |
-| [CUTJALENHURTS](https://polymarket.com/profile/0xf68a281980f8c13828e84e147e3822381d6e5b1b) | 88 | +0.015 | nfl +0.06 |
+| [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | 33 | +0.096 | bra +0.25, mls +0.07 |
+| [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | 105 | +0.008 | nba +0.11, nhl +0.07 |
+| [robloxgamblemaster-2008-10-18](https://polymarket.com/profile/0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e) | 90 | +0.008 | nfl +0.22 |
+| [CUTJALENHURTS](https://polymarket.com/profile/0xf68a281980f8c13828e84e147e3822381d6e5b1b) | 94 | +0.002 | nba +0.03 |
 
 ## Open
 
