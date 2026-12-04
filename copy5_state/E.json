@@ -3,7 +3,7 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 29.0266,
+ "cash": 34.335,
  "since": 1795198438,
  "last_ts": 1796359627,
  "positions": {
@@ -19,32 +19,6 @@
    "kfee": 0.29,
    "opened": "2026-12-04T02:15:49+00:00",
    "mark": 0.0005
-  },
-  "51738532883890594857412402294155226406542993611108223872997065597049100022914": {
-   "cond": "0x9b8299a29f5eeceebb453b8288586424aab6b3ca99678d15c69630e1c03ae117",
-   "idx": 1,
-   "outcome": "Iowa Stormboar",
-   "title": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "slug": "cs2-dtn1-iowast-2026-12-03",
-   "event_slug": "cs2-dtn1-iowast-2026-12-03",
-   "shares": 5.5675675675675675,
-   "cost": 1.03,
-   "kfee": 0.06,
-   "opened": "2026-12-04T02:37:40+00:00",
-   "mark": 0.0005
-  },
-  "48823764188422482060841124286347025846716736335351873752543179220087324373173": {
-   "cond": "0x9b8299a29f5eeceebb453b8288586424aab6b3ca99678d15c69630e1c03ae117",
-   "idx": 0,
-   "outcome": "Detonate",
-   "title": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "slug": "cs2-dtn1-iowast-2026-12-03",
-   "event_slug": "cs2-dtn1-iowast-2026-12-03",
-   "shares": 1.844311377245509,
-   "cost": 1.54,
-   "kfee": 0.02,
-   "opened": "2026-12-04T02:38:34+00:00",
-   "mark": 0.9995
   },
   "64114290333955552850356262804812007594555698610201585889454690534012889306196": {
    "cond": "0x9b5f253ba06432a758f6c24aa798f032af4b0678c27fb6a242b7df13ea41b7cc",
@@ -70,19 +44,6 @@
    "cost": 8.84,
    "kfee": 0.42000000000000004,
    "opened": "2026-12-04T03:11:07+00:00",
-   "mark": 0.0005
-  },
-  "64167866072486901063073961089183733939756066244713129215025001669061369703417": {
-   "cond": "0x325fbddfda24edf61a712c9955c80b83ab458adf7efa6b46dec5f0d08d9828d4",
-   "idx": 1,
-   "outcome": "Iowa Stormboar",
-   "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 2 Winner",
-   "slug": "cs2-dtn1-iowast-2026-12-03-game2",
-   "event_slug": "cs2-dtn1-iowast-2026-12-03",
-   "shares": 6.935483870967742,
-   "cost": 2.15,
-   "kfee": 0.11,
-   "opened": "2026-12-04T03:12:43+00:00",
    "mark": 0.0005
   },
   "18788779146628108241811367908607261685174645248536099212100324639225767121842": {
@@ -122,19 +83,6 @@
    "cost": 7.77,
    "kfee": 0.30000000000000004,
    "opened": "2026-12-04T03:35:46+00:00",
-   "mark": 0.9995
-  },
-  "39021014887792523918049573625615714427930501048418311553750138151710954716711": {
-   "cond": "0x325fbddfda24edf61a712c9955c80b83ab458adf7efa6b46dec5f0d08d9828d4",
-   "idx": 0,
-   "outcome": "Detonate",
-   "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 2 Winner",
-   "slug": "cs2-dtn1-iowast-2026-12-03-game2",
-   "event_slug": "cs2-dtn1-iowast-2026-12-03",
-   "shares": 3.4640522875816995,
-   "cost": 2.12,
-   "kfee": 0.06,
-   "opened": "2026-12-04T03:41:34+00:00",
    "mark": 0.9995
   }
  },
@@ -2029,6 +1977,50 @@
    "kfee": 0.16,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T07:02:25+00:00",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "outcome": "Iowa Stormboar",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "cost": 1.03,
+   "pnl": -1.03,
+   "kfee": 0.06,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T07:02:25+00:00",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "outcome": "Detonate",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "cost": 1.54,
+   "pnl": 0.3,
+   "kfee": 0.02,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T07:02:25+00:00",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 2 Winner",
+   "outcome": "Iowa Stormboar",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "cost": 2.15,
+   "pnl": -2.15,
+   "kfee": 0.11,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T07:02:25+00:00",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 2 Winner",
+   "outcome": "Detonate",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "cost": 2.12,
+   "pnl": 1.34,
+   "kfee": 0.06,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -10956,6 +10948,10 @@
   {
    "t": "2026-12-04T06:47:13+00:00",
    "equity": 78.51
+  },
+  {
+   "t": "2026-12-04T07:02:25+00:00",
+   "equity": 78.5
   }
  ],
  "kfees": 26.5,
