@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 10.7855,
+ "cash": 3.5055,
  "since": 1795198438,
- "last_ts": 1796419484,
+ "last_ts": 1796422535,
  "positions": {
   "874402096953853186496076533822258356735156175384049251327656694874617413633": {
    "cond": "0x01eee4e05ca8e4c40c00966bddccf9acb1000000000000000000000000000000",
@@ -57,7 +57,7 @@
    "cost": 7.25,
    "kfee": 0.21000000000000002,
    "opened": "2026-12-04T20:58:23+00:00",
-   "mark": 0.0045
+   "mark": 0.003
   },
   "528686613654609669732856957090863792336264640360594247569142288698813972481": {
    "cond": "0x012b39dc643bd2afda4aca1c55b215403c000000000000000000000000000000",
@@ -84,6 +84,45 @@
    "kfee": 0.04,
    "opened": "2026-12-04T21:16:28+00:00",
    "mark": 0.9995
+  },
+  "804889316007440457155904135833320625430927228416396955426934158414441349120": {
+   "cond": "0x01c78d1c03fca6a313ba4ff502ac248d8e000000000000000000000000000000",
+   "idx": 0,
+   "outcome": "BORRACHEIROS",
+   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 1 Winner",
+   "slug": "cs2-chama-alkaa-2026-12-04-game1",
+   "event_slug": "cs2-chama-alkaa-2026-12-04",
+   "shares": 7.464788732394366,
+   "cost": 2.65,
+   "kfee": 0.12,
+   "opened": "2026-12-04T22:07:38+00:00",
+   "mark": 0.405
+  },
+  "714094486024597596589626860276748925190487619100563473148321382131103170561": {
+   "cond": "0x019429c498eb8b09e26ca3167a2ba4a759000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "paiN",
+   "title": "Counter-Strike: Galorys vs paiN - Map 1 Winner",
+   "slug": "cs2-gls1-pain-2026-12-04-game1",
+   "event_slug": "cs2-gls1-pain-2026-12-04",
+   "shares": 3.8613861386138613,
+   "cost": 1.95,
+   "kfee": 0.07,
+   "opened": "2026-12-04T22:08:41+00:00",
+   "mark": 0.505
+  },
+  "804889316007440457155904135833320625430927228416396955426934158414441349121": {
+   "cond": "0x01c78d1c03fca6a313ba4ff502ac248d8e000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "ALKA",
+   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 1 Winner",
+   "slug": "cs2-chama-alkaa-2026-12-04-game1",
+   "event_slug": "cs2-chama-alkaa-2026-12-04",
+   "shares": 4.030075187969925,
+   "cost": 2.68,
+   "kfee": 0.07,
+   "opened": "2026-12-04T22:13:13+00:00",
+   "mark": 0.595
   }
  },
  "leader_shares": {
@@ -508,7 +547,14 @@
   "812612764153162491224052346195246198807163298073762329839260686232963776513": 53.518519,
   "886843298026645458573872794152233608790363400498102174663148608345383895040": 25.0,
   "812612764153162491224052346195246198807163298073762329839260686232963776512": 25.0,
-  "589436928236733862289062977801181529527399082615949073288964627052531548160": 25.0
+  "589436928236733862289062977801181529527399082615949073288964627052531548160": 25.0,
+  "521552239087260145928915820805908045940208248738384282791954328376859164672": 25.510205,
+  "804889316007440457155904135833320625430927228416396955426934158414441349120": 50.0,
+  "714094486024597596589626860276748925190487619100563473148321382131103170561": 25.0,
+  "714094486024597596589626860276748925190487619100563473148321382131103170560": 11.0,
+  "521552239087260145928915820805908045940208248738384282791954328376859164673": 10.0,
+  "804889316007440457155904135833320625430927228416396955426934158414441349121": 50.0,
+  "852338883127459982416511659264736521723677148024687962117404045638620938240": 20.0
  },
  "median_usd": 11.5,
  "closed": [
@@ -2571,89 +2617,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T17:02:14+00:00",
-   "kind": "skip",
-   "title": "Valorant: NAVI Junior vs F9 EICAR - Map 1 Winner",
-   "outcome": "NAVI Junior",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 11.0,
-   "reason": "price ran away (0.20 -> 0.38)",
-   "price": 0.38,
-   "leader_price": 0.2
-  },
-  {
-   "ts": "2026-12-03T17:02:14+00:00",
-   "kind": "buy",
-   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 1 Winner",
-   "outcome": "Fire Flux Esports",
-   "event_slug": "val-pcfic-ff3-2026-12-03",
-   "leader_usd": 35.5,
-   "stake": 7.89,
-   "price": 0.495,
-   "leader_price": 0.67,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T17:02:14+00:00",
-   "kind": "buy",
-   "title": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff: T\u00fcrkiye - Qualifier Playoffs",
-   "outcome": "Pcific Esports",
-   "event_slug": "val-pcfic-ff3-2026-12-03",
-   "leader_usd": 34.0,
-   "stake": 7.89,
-   "price": 0.395,
-   "leader_price": 0.34,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T17:17:15+00:00",
-   "kind": "sell",
-   "title": "Valorant: Pcific Esports vs Fire Flux Esports (BO3) - VCT EMEA Kickoff: T\u00fcrkiye - Qualifier Playoffs",
-   "outcome": "Pcific Esports",
-   "event_slug": "val-pcfic-ff3-2026-12-03",
-   "leader_usd": 23.1,
-   "fraction": 0.6,
-   "price": 0.54,
-   "leader_price": 0.385,
-   "pnl": 1.74
-  },
-  {
-   "ts": "2026-12-03T17:17:15+00:00",
-   "kind": "sell",
-   "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-   "outcome": "Mandatory",
-   "event_slug": "val-sge-mdr-2026-12-03",
-   "leader_usd": 69.91,
-   "fraction": 1.0,
-   "price": 0.605,
-   "leader_price": 0.66,
-   "pnl": 5.38
-  },
-  {
-   "ts": "2026-12-03T17:17:15+00:00",
-   "kind": "buy",
-   "title": "Valorant: Eintracht Frankfurt vs Mandatory (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-   "outcome": "Eintracht Frankfurt",
-   "event_slug": "val-sge-mdr-2026-12-03",
-   "leader_usd": 39.9,
-   "stake": 8.37,
-   "price": 0.395,
-   "leader_price": 0.342,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T17:32:13+00:00",
-   "kind": "buy",
-   "title": "Valorant: NAVI Junior vs F9 EICAR - Map 2 Winner",
-   "outcome": "NAVI Junior",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 56.1,
-   "stake": 8.37,
-   "price": 0.755,
-   "leader_price": 0.689,
-   "mult": 2.0
-  },
   {
    "ts": "2026-12-03T17:32:13+00:00",
    "kind": "sell",
@@ -7136,6 +7099,86 @@
    "reason": "price ran away (0.33 -> 0.43)",
    "price": 0.435,
    "leader_price": 0.33
+  },
+  {
+   "ts": "2026-12-04T22:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Isurus vs RED Canids Academy - Map 1 Winner",
+   "outcome": "Isurus",
+   "event_slug": "cs2-isg-reda-2026-12-04",
+   "leader_usd": 12.5,
+   "reason": "price ran away (0.49 -> 0.76)",
+   "price": 0.755,
+   "leader_price": 0.49
+  },
+  {
+   "ts": "2026-12-04T22:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 1 Winner",
+   "outcome": "BORRACHEIROS",
+   "event_slug": "cs2-chama-alkaa-2026-12-04",
+   "leader_usd": 22.75,
+   "stake": 2.65,
+   "price": 0.355,
+   "leader_price": 0.455,
+   "mult": 1.98
+  },
+  {
+   "ts": "2026-12-04T22:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Galorys vs paiN - Map 1 Winner",
+   "outcome": "paiN",
+   "event_slug": "cs2-gls1-pain-2026-12-04",
+   "leader_usd": 16.75,
+   "stake": 1.95,
+   "price": 0.505,
+   "leader_price": 0.67,
+   "mult": 1.46
+  },
+  {
+   "ts": "2026-12-04T22:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Galorys vs paiN - Map 1 Winner",
+   "outcome": "Galorys",
+   "event_slug": "cs2-gls1-pain-2026-12-04",
+   "leader_usd": 4.95,
+   "reason": "below $1 minimum",
+   "price": 0.505,
+   "leader_price": 0.45
+  },
+  {
+   "ts": "2026-12-04T22:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Isurus vs RED Canids Academy - Map 1 Winner",
+   "outcome": "RED Canids Academy",
+   "event_slug": "cs2-isg-reda-2026-12-04",
+   "leader_usd": 2.35,
+   "reason": "below $1 minimum",
+   "price": 0.245,
+   "leader_price": 0.235
+  },
+  {
+   "ts": "2026-12-04T22:17:11+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 1 Winner",
+   "outcome": "ALKA",
+   "event_slug": "cs2-chama-alkaa-2026-12-04",
+   "leader_usd": 31.75,
+   "stake": 2.68,
+   "price": 0.665,
+   "leader_price": 0.635,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-04T22:17:11+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: ShindeN vs BARCA - Map 1 Winner",
+   "outcome": "ShindeN",
+   "event_slug": "cs2-shin-bar2-2026-12-04",
+   "leader_usd": 12.4,
+   "reason": "price ran away (0.62 -> 0.71)",
+   "price": 0.715,
+   "leader_price": 0.62
   }
  ],
  "history": [
@@ -11726,10 +11769,14 @@
   {
    "t": "2026-12-04T22:02:11+00:00",
    "equity": 35.95
+  },
+  {
+   "t": "2026-12-04T22:17:11+00:00",
+   "equity": 36.03
   }
  ],
- "kfees": 32.44,
- "copied": 216,
- "skipped": 432,
+ "kfees": 32.7,
+ "copied": 219,
+ "skipped": 436,
  "median_ts": 1796420830
 }
