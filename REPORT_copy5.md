@@ -1,14 +1,14 @@
 # Copy-5 paper accounts
 
-Updated 2026-12-04T20:32:15+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-12-04T20:47:16+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $93.62 | -6.38 | -13.26 | 21-22 | 1 | 0 ($0.00) | 36.3% |
-| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $77.97 | -22.03 | -26.51 | 11-20 | 2 | 5 ($22.43) | 42.1% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $63.94 | -36.06 | -57.21 | 93-80 | 0 | 12 ($49.06) | 73.4% |
+| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $77.98 | -22.02 | -26.50 | 11-20 | 2 | 5 ($22.43) | 42.1% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $65.55 | -34.45 | -55.60 | 93-80 | 0 | 12 ($49.06) | 73.4% |
 | D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $195.51 | +95.51 | +85.94 | 17-13 | 0 | 0 ($0.00) | 24.1% |
-| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $41.91 | -58.09 | -90.14 | 68-70 | 40 | 11 ($61.26) | 68.5% |
+| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $41.91 | -58.09 | -90.14 | 69-71 | 40 | 9 ($49.56) | 68.5% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
 

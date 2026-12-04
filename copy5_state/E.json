@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 0.004,
+ "cash": 11.2213,
  "since": 1795198438,
- "last_ts": 1796416193,
+ "last_ts": 1796417110,
  "positions": {
   "741272396559521870742188640672839526851809156785175141924206921314075672577": {
    "cond": "0x01a38b995397b8bde9b9ec6836d7a5d47c000000000000000000000000000000",
@@ -31,32 +31,6 @@
    "cost": 10.3,
    "kfee": 0.32,
    "opened": "2026-12-04T15:44:11+00:00",
-   "mark": 0.0005
-  },
-  "748508763967818154055736358910134304314693290266168098804356087551644139520": {
-   "cond": "0x01a7a4151c8d25299224e6cef3784f3638000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Johnny Speeds",
-   "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 2 Winner",
-   "slug": "cs2-js1-sawy-2026-12-04-game2",
-   "event_slug": "cs2-js1-sawy-2026-12-04",
-   "shares": 11.21730443469574,
-   "cost": 8.5,
-   "kfee": 0.15,
-   "opened": "2026-12-04T15:45:33+00:00",
-   "mark": 0.9995
-  },
-  "748508763967818154055736358910134304314693290266168098804356087551644139521": {
-   "cond": "0x01a7a4151c8d25299224e6cef3784f3638000000000000000000000000000000",
-   "idx": 1,
-   "outcome": "SAW Youngsters",
-   "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 2 Winner",
-   "slug": "cs2-js1-sawy-2026-12-04-game2",
-   "event_slug": "cs2-js1-sawy-2026-12-04",
-   "shares": 11.03448275862069,
-   "cost": 3.2,
-   "kfee": 0.16,
-   "opened": "2026-12-04T15:48:26+00:00",
    "mark": 0.0005
   },
   "892410193561107172609378383902568085199971906757190112078441271767169236993": {
@@ -538,7 +512,7 @@
   "500201451489557246442887079955246652724777496204129102762006216278160703489": 11.0,
   "805696345353118152815460246172731314163872690894352743308869743940202397696": 25.0,
   "850762488125667926178711367788040425081151743126880760097820516424657928193": 101.056082,
-  "809029985483135827015207450571944166228565894796721184853079455288319279104": 76.18,
+  "809029985483135827015207450571944166228565894796721184853079455288319279104": 101.775239,
   "850762488125667926178711367788040425081151743126880760097820516424657928192": 102.820024,
   "632433589508501865889849964213334062819515422109480714418025452429792772096": 14.0,
   "653399567000859414033190199989376293164192055573929736496671718932243021825": 25.322581,
@@ -546,15 +520,15 @@
   "653399567000859414033190199989376293164192055573929736496671718932243021824": 45.39125,
   "847038643245028445345576130871735403362892457045662627014991613481791258624": 10.0,
   "500201451489557246442887079955246652724777496204129102762006216278160703488": 25.108107,
-  "794229066331216225370287719128516942477524018730742242911165116359085391873": 76.401516,
+  "794229066331216225370287719128516942477524018730742242911165116359085391873": 101.832551,
   "528686613654609669732856957090863792336264640360594247569142288698813972481": 25.0,
   "809029985483135827015207450571944166228565894796721184853079455288319279105": 80.0,
   "489103926509328071708613427277756551195202700825286910972939345384785838080": 15.0,
   "837886873441788910987205336042863631597612145319846193832991013322484613120": 10.0,
   "837886873441788910987205336042863631597612145319846193832991013322484613121": 9.0,
-  "477468260661548421033068727341460726466026352174143788442246848474062520320": 26.041667,
+  "477468260661548421033068727341460726466026352174143788442246848474062520320": 51.041667000000004,
   "615079820031319597154496042487539060747340409245846691553715926136459886593": 26.027396,
-  "794229066331216225370287719128516942477524018730742242911165116359085391872": 51.997181,
+  "794229066331216225370287719128516942477524018730742242911165116359085391872": 76.997181,
   "499716910034061442546339041734707084239422086773771565234797072686927314945": 20.0,
   "787870760421154498797365092101736083778051319259367481067104844926075011073": 25.337838,
   "508701662124753907755907381726593825829006688929692521516530441498073759745": 25.0,
@@ -569,9 +543,10 @@
   "787870760421154498797365092101736083778051319259367481067104844926075011072": 26.222223,
   "806735469598236380334436596644595131770665072828741706684539630408733556736": 25.324676,
   "571540021297790295928803904217999783662235405866138526657737908199861780480": 25.0,
-  "477468260661548421033068727341460726466026352174143788442246848474062520321": 50.0,
-  "812612764153162491224052346195246198807163298073762329839260686232963776513": 25.0,
-  "886843298026645458573872794152233608790363400498102174663148608345383895040": 25.0
+  "477468260661548421033068727341460726466026352174143788442246848474062520321": 75.0,
+  "812612764153162491224052346195246198807163298073762329839260686232963776513": 53.518519,
+  "886843298026645458573872794152233608790363400498102174663148608345383895040": 25.0,
+  "812612764153162491224052346195246198807163298073762329839260686232963776512": 25.0
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2532,91 +2507,31 @@
    "kfee": 0.19,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T20:47:12+00:00",
+   "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 2 Winner",
+   "outcome": "Johnny Speeds",
+   "event_slug": "cs2-js1-sawy-2026-12-04",
+   "cost": 8.5,
+   "pnl": 2.72,
+   "kfee": 0.15,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T20:47:12+00:00",
+   "title": "Counter-Strike: Johnny Speeds vs SAW Youngsters - Map 2 Winner",
+   "outcome": "SAW Youngsters",
+   "event_slug": "cs2-js1-sawy-2026-12-04",
+   "cost": 3.2,
+   "pnl": -3.2,
+   "kfee": 0.16,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T15:32:15+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 2 Winner",
-   "outcome": "Inner Circle Academy",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "leader_usd": 18.62,
-   "stake": 4.34,
-   "price": 0.805,
-   "leader_price": 0.75,
-   "mult": 1.12
-  },
-  {
-   "ts": "2026-12-03T15:32:15+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: magic vs SAW Youngsters - Map 2 Winner",
-   "outcome": "SAW Youngsters",
-   "event_slug": "cs2-mgc-sawy-2026-12-03",
-   "leader_usd": 5.0,
-   "stake": 1.17,
-   "price": 0.205,
-   "leader_price": 0.19,
-   "mult": 0.3
-  },
-  {
-   "ts": "2026-12-03T15:32:15+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 2 Winner",
-   "outcome": "Lavked",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "leader_usd": 5.75,
-   "stake": 1.34,
-   "price": 0.215,
-   "leader_price": 0.23,
-   "mult": 0.35
-  },
-  {
-   "ts": "2026-12-03T15:47:14+00:00",
-   "kind": "sell",
-   "title": "Counter-Strike: magic vs SAW Youngsters - Map 2 Winner",
-   "outcome": "SAW Youngsters",
-   "event_slug": "cs2-mgc-sawy-2026-12-03",
-   "leader_usd": 4.75,
-   "fraction": 0.95,
-   "price": 0.018,
-   "leader_price": 0.19,
-   "pnl": -1.01
-  },
-  {
-   "ts": "2026-12-03T15:47:14+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 2 Winner",
-   "outcome": "Johnny Speeds",
-   "event_slug": "cs2-js1-wraith-2026-12-03",
-   "leader_usd": 5.6,
-   "stake": 1.3,
-   "price": 0.78,
-   "leader_price": 0.7,
-   "mult": 0.34
-  },
-  {
-   "ts": "2026-12-03T15:47:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Inner Circle Academy vs Lavked - Map 2 Winner",
-   "outcome": "Inner Circle Academy",
-   "event_slug": "cs2-innerc-lavked-2026-12-03",
-   "leader_usd": 17.2,
-   "reason": "price ran away (0.86 -> 0.97)",
-   "price": 0.975,
-   "leader_price": 0.86
-  },
-  {
-   "ts": "2026-12-03T16:17:15+00:00",
-   "kind": "skip",
-   "title": "Valorant: NAVI Junior vs F9 EICAR - Map 1 Winner",
-   "outcome": "F9 EICAR",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 24.5,
-   "reason": "price ran away (0.43 -> 0.69)",
-   "price": 0.69,
-   "leader_price": 0.43
-  },
   {
    "ts": "2026-12-03T16:17:15+00:00",
    "kind": "skip",
@@ -7104,6 +7019,83 @@
    "reason": "out of cash",
    "price": 0.11,
    "leader_price": 0.17
+  },
+  {
+   "ts": "2026-12-04T20:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Kappa Bar vs Minkens finest - Map 2 Winner",
+   "outcome": "Kappa Bar",
+   "event_slug": "cs2-kappa1-minken-2026-12-04",
+   "leader_usd": 17.75,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.71
+  },
+  {
+   "ts": "2026-12-04T20:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Kappa Bar vs Minkens finest - Map 2 Winner",
+   "outcome": "Minkens finest",
+   "event_slug": "cs2-kappa1-minken-2026-12-04",
+   "leader_usd": 7.5,
+   "reason": "too late: outcome already decided",
+   "price": 0.001,
+   "leader_price": 0.263
+  },
+  {
+   "ts": "2026-12-04T20:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Nice Try vs Inner Circle Academy (BO3) - ESL Challenger League Europe Cup #13 Playoffs",
+   "outcome": "Nice Try",
+   "event_slug": "cs2-nicetr-innerc-2026-12-04",
+   "leader_usd": 7.0,
+   "reason": "out of cash",
+   "price": 0.35,
+   "leader_price": 0.28
+  },
+  {
+   "ts": "2026-12-04T20:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: 33 vs Johnny Speeds (BO3) - ESL Challenger League Europe Cup #13 Playoffs",
+   "outcome": "33",
+   "event_slug": "cs2-331-js1-2026-12-04",
+   "leader_usd": 10.75,
+   "reason": "price ran away (0.42 -> 0.62)",
+   "price": 0.625,
+   "leader_price": 0.42
+  },
+  {
+   "ts": "2026-12-04T20:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: magic vs Infinite (BO3) - ESL Challenger League Europe Cup #13 Playoffs",
+   "outcome": "magic",
+   "event_slug": "cs2-mgc-inf6-2026-12-04",
+   "leader_usd": 16.0,
+   "reason": "out of cash",
+   "price": 0.6,
+   "leader_price": 0.64
+  },
+  {
+   "ts": "2026-12-04T20:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: magic vs Infinite (BO3) - ESL Challenger League Europe Cup #13 Playoffs",
+   "outcome": "Infinite",
+   "event_slug": "cs2-mgc-inf6-2026-12-04",
+   "leader_usd": 14.75,
+   "reason": "out of cash",
+   "price": 0.4,
+   "leader_price": 0.58
+  },
+  {
+   "ts": "2026-12-04T20:47:12+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Nice Try vs Inner Circle Academy (BO3) - ESL Challenger League Europe Cup #13 Playoffs",
+   "outcome": "Inner Circle Academy",
+   "event_slug": "cs2-nicetr-innerc-2026-12-04",
+   "leader_usd": 13.25,
+   "reason": "price ran away (0.53 -> 0.67)",
+   "price": 0.665,
+   "leader_price": 0.53
   }
  ],
  "history": [
@@ -11670,10 +11662,14 @@
   {
    "t": "2026-12-04T20:32:13+00:00",
    "equity": 41.91
+  },
+  {
+   "t": "2026-12-04T20:47:12+00:00",
+   "equity": 41.91
   }
  ],
  "kfees": 32.05,
  "copied": 211,
- "skipped": 422,
+ "skipped": 429,
  "median_ts": 1796333534
 }
