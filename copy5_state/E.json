@@ -3,37 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 59.9876,
+ "cash": 78.4868,
  "since": 1795198438,
  "last_ts": 1796359627,
- "positions": {
-  "25725972510531715577445460298653282460382514471076658861246231886903548063626": {
-   "cond": "0x6955e3619f007952526c832818dab4d1da1098510d4c63670090fa25db1b91f8",
-   "idx": 1,
-   "outcome": "NuTorious",
-   "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "slug": "cs2-lag-nt-2026-12-03",
-   "event_slug": "cs2-lag-nt-2026-12-03",
-   "shares": 10.64688316536021,
-   "cost": 5.29,
-   "kfee": 0.19,
-   "opened": "2026-12-04T03:24:52+00:00",
-   "mark": 0.0005
-  },
-  "88018740574007121178596870234263451865794634786639988214069512680521284585744": {
-   "cond": "0x6955e3619f007952526c832818dab4d1da1098510d4c63670090fa25db1b91f8",
-   "idx": 0,
-   "outcome": "LAG Gaming",
-   "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "slug": "cs2-lag-nt-2026-12-03",
-   "event_slug": "cs2-lag-nt-2026-12-03",
-   "shares": 18.49923247484223,
-   "cost": 7.77,
-   "kfee": 0.30000000000000004,
-   "opened": "2026-12-04T03:35:46+00:00",
-   "mark": 0.9995
-  }
- },
+ "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
   "57719040965472522531956495398689865168713413938727998823243271399081423543218": 5.051547,
@@ -2013,6 +1986,28 @@
    "kfee": 0.29,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T08:32:14+00:00",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "outcome": "NuTorious",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "cost": 5.29,
+   "pnl": -5.29,
+   "kfee": 0.19,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T08:32:14+00:00",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "outcome": "LAG Gaming",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "cost": 7.77,
+   "pnl": 10.73,
+   "kfee": 0.3,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -10964,6 +10959,10 @@
   {
    "t": "2026-12-04T08:17:12+00:00",
    "equity": 78.48
+  },
+  {
+   "t": "2026-12-04T08:32:14+00:00",
+   "equity": 78.49
   }
  ],
  "kfees": 26.5,
