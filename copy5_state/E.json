@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 4.4382,
+ "cash": -0.0018,
  "since": 1795198438,
- "last_ts": 1796351316,
+ "last_ts": 1796352276,
  "positions": {
   "459995767611210203789917966204991509668725416441174221419672491525589172224": {
    "cond": "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000",
@@ -213,7 +213,7 @@
    "cost": 3.65,
    "kfee": 0.16,
    "opened": "2026-12-04T02:06:49+00:00",
-   "mark": 0.035
+   "mark": 0.0005
   },
   "73065424875743831276774429954211124478535578522558404884935592213818749341521": {
    "cond": "0x85e77207735ffbcfa9065d29e44c43c491baf0486815c88cc273326a68e6e6c1",
@@ -226,7 +226,7 @@
    "cost": 5.37,
    "kfee": 0.15,
    "opened": "2026-12-04T02:07:51+00:00",
-   "mark": 0.965
+   "mark": 0.9995
   },
   "56487037773248994178595489402622066250589928524737064003600055325844031324728": {
    "cond": "0x034055ac63a98f8a4920ba4085acf21e92bde817e5f3b85d76f3c7555d343adb",
@@ -239,7 +239,7 @@
    "cost": 1.65,
    "kfee": 0.09,
    "opened": "2026-12-04T02:08:00+00:00",
-   "mark": 0.105
+   "mark": 0.075
   },
   "11182923346977775859935668247305627694387010595269162008922911567433688924011": {
    "cond": "0x5e9e18f51d2716661186dbdc9af18c9bcb8d323ee88fb33bd27d41304d7e96c1",
@@ -252,7 +252,7 @@
    "cost": 10.02,
    "kfee": 0.29,
    "opened": "2026-12-04T02:15:49+00:00",
-   "mark": 0.565
+   "mark": 0.705
   },
   "105347169248929804694528337326601833157036278452279892382993893660943873206135": {
    "cond": "0x475bf75bebc75cd6998090261f18562a023f3419f313457a8eb0030726dd5713",
@@ -265,7 +265,46 @@
    "cost": 2.8,
    "kfee": 0.12,
    "opened": "2026-12-04T02:28:15+00:00",
-   "mark": 0.355
+   "mark": 0.0005
+  },
+  "78964752707489398992095359914460743058171414567481549908931521943967116992072": {
+   "cond": "0x257b2a33b43e1da7699edc11b63694cb3f0b64380428e77ef50b27ba5445a2c3",
+   "idx": 1,
+   "outcome": "Iowa Stormboar",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 1 Winner",
+   "slug": "cs2-dtn1-iowast-2026-12-03-game1",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "shares": 41.55555555555556,
+   "cost": 1.87,
+   "kfee": 0.13,
+   "opened": "2026-12-04T02:32:13+00:00",
+   "mark": 0.035
+  },
+  "51738532883890594857412402294155226406542993611108223872997065597049100022914": {
+   "cond": "0x9b8299a29f5eeceebb453b8288586424aab6b3ca99678d15c69630e1c03ae117",
+   "idx": 1,
+   "outcome": "Iowa Stormboar",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "slug": "cs2-dtn1-iowast-2026-12-03",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "shares": 5.5675675675675675,
+   "cost": 1.03,
+   "kfee": 0.06,
+   "opened": "2026-12-04T02:37:40+00:00",
+   "mark": 0.195
+  },
+  "48823764188422482060841124286347025846716736335351873752543179220087324373173": {
+   "cond": "0x9b8299a29f5eeceebb453b8288586424aab6b3ca99678d15c69630e1c03ae117",
+   "idx": 0,
+   "outcome": "Detonate",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "slug": "cs2-dtn1-iowast-2026-12-03",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "shares": 1.844311377245509,
+   "cost": 1.54,
+   "kfee": 0.02,
+   "opened": "2026-12-04T02:38:34+00:00",
+   "mark": 0.805
   }
  },
  "leader_shares": {
@@ -553,7 +592,11 @@
   "11182923346977775859935668247305627694387010595269162008922911567433688924011": 50.261875,
   "68351588343411504776925715557548869780525505796497152875050516453128474452634": 25.0,
   "84391028247686988158660349890655233962885328347409842622501604219091439826295": 25.630253,
-  "105347169248929804694528337326601833157036278452279892382993893660943873206135": 20.0
+  "105347169248929804694528337326601833157036278452279892382993893660943873206135": 20.0,
+  "78964752707489398992095359914460743058171414567481549908931521943967116992072": 27.173914,
+  "51738532883890594857412402294155226406542993611108223872997065597049100022914": 15.0,
+  "48823764188422482060841124286347025846716736335351873752543179220087324373173": 25.0,
+  "96642520549820375682835698086006255816557407224759521274049700411315852672220": 13.51
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -1901,52 +1944,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-24T01:47:12+00:00",
-   "kind": "buy",
-   "title": "Jrue Holiday: Points O/U 9.5",
-   "outcome": "Yes",
-   "event_slug": "nba-por-phi-2026-11-23",
-   "leader_usd": 8.82,
-   "stake": 1.09,
-   "price": 0.97,
-   "leader_price": 0.97,
-   "mult": 0.35
-  },
-  {
-   "ts": "2026-11-24T02:02:13+00:00",
-   "kind": "buy",
-   "title": "Cedric Coward: Points O/U 14.5",
-   "outcome": "Yes",
-   "event_slug": "nba-mem-cha-2026-11-23",
-   "leader_usd": 9.8,
-   "stake": 1.22,
-   "price": 0.975,
-   "leader_price": 0.98,
-   "mult": 0.38
-  },
-  {
-   "ts": "2026-11-24T02:47:13+00:00",
-   "kind": "skip",
-   "title": "James Harden: Points O/U 14.5",
-   "outcome": "Yes",
-   "event_slug": "nba-cle-chi-2026-11-23",
-   "leader_usd": 42.14,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.95
-  },
-  {
-   "ts": "2026-11-24T03:02:12+00:00",
-   "kind": "skip",
-   "title": "Bucks vs. Raptors: O/U 225.5",
-   "outcome": "Over",
-   "event_slug": "nba-mil-tor-2026-11-23",
-   "leader_usd": 14.7,
-   "reason": "too late: outcome already decided",
-   "price": 0.995,
-   "leader_price": 0.94
-  },
   {
    "ts": "2026-11-24T03:32:11+00:00",
    "kind": "skip",
@@ -6472,6 +6469,53 @@
    "reason": "price ran away (0.36 -> 0.52)",
    "price": 0.515,
    "leader_price": 0.36
+  },
+  {
+   "ts": "2026-12-04T02:47:13+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 1 Winner",
+   "outcome": "Iowa Stormboar",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "leader_usd": 6.25,
+   "stake": 1.87,
+   "price": 0.045,
+   "leader_price": 0.23,
+   "mult": 0.71
+  },
+  {
+   "ts": "2026-12-04T02:47:13+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "outcome": "Iowa Stormboar",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "leader_usd": 3.45,
+   "stake": 1.03,
+   "price": 0.185,
+   "leader_price": 0.23,
+   "mult": 0.39
+  },
+  {
+   "ts": "2026-12-04T02:47:13+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "outcome": "Detonate",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "leader_usd": 20.0,
+   "stake": 1.54,
+   "price": 0.835,
+   "leader_price": 0.8,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-04T02:47:13+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Desi Boyz vs EMPIRE (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "outcome": "EMPIRE",
+   "event_slug": "cs2-db-emp2-2026-12-03",
+   "leader_usd": 5.0,
+   "reason": "out of cash",
+   "price": 0.245,
+   "leader_price": 0.37
   }
  ],
  "history": [
@@ -10750,10 +10794,14 @@
   {
    "t": "2026-12-04T02:32:13+00:00",
    "equity": 85.81
+  },
+  {
+   "t": "2026-12-04T02:47:13+00:00",
+   "equity": 85.14
   }
  ],
- "kfees": 24.33,
- "copied": 142,
- "skipped": 259,
+ "kfees": 24.54,
+ "copied": 145,
+ "skipped": 260,
  "median_ts": 1796333534
 }
