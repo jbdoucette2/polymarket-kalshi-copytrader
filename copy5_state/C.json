@@ -3,7 +3,7 @@
  "name": "ic4cream",
  "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
  "start": 100.0,
- "cash": 15.6873,
+ "cash": 20.7592,
  "since": 1795198438,
  "last_ts": 1796409197,
  "positions": {
@@ -110,19 +110,6 @@
    "kfee": 0.02,
    "opened": "2026-12-04T03:24:09+00:00",
    "mark": 0.745
-  },
-  "28274488133318831879289265122963028027275324796902207336221147044139740256980": {
-   "cond": "0xa0698e9780196ffd3569fbd8b1b5a0a5ae3463440ee0dc587dd8b5f1bbca7e3c",
-   "idx": 1,
-   "outcome": "RCD Espanyol de Barcelona",
-   "title": "Spread: Deportivo Alav\u00e9s (-1.5)",
-   "slug": "lal-ala-esp-2026-12-04-spread-home-1pt5",
-   "event_slug": "lal-ala-esp-2026-12-04-more-markets",
-   "shares": 5.071895424836601,
-   "cost": 3.88,
-   "kfee": 0.07,
-   "opened": "2026-12-04T15:32:14+00:00",
-   "mark": 0.9995
   },
   "110893021307995285291397159346661354282324940870247229707886958744985240660156": {
    "cond": "0xf4b039431a1bff6bbca92cc090e04b08f2b932650c2138efe9fc0e044be8a158",
@@ -2392,6 +2379,17 @@
    "kfee": 0.09,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T22:32:12+00:00",
+   "title": "Spread: Deportivo Alav\u00e9s (-1.5)",
+   "outcome": "RCD Espanyol de Barcelona",
+   "event_slug": "lal-ala-esp-2026-12-04-more-markets",
+   "cost": 3.88,
+   "pnl": 1.19,
+   "kfee": 0.07,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -11230,6 +11228,10 @@
   {
    "t": "2026-12-04T22:17:11+00:00",
    "equity": 65.86
+  },
+  {
+   "t": "2026-12-04T22:32:12+00:00",
+   "equity": 65.87
   }
  ],
  "kfees": 21.15,
