@@ -3,7 +3,7 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 1.1001,
+ "cash": 10.7855,
  "since": 1795198438,
  "last_ts": 1796419484,
  "positions": {
@@ -33,32 +33,6 @@
    "opened": "2026-12-04T16:15:29+00:00",
    "mark": 0.9995
   },
-  "461118045186374891969950116110626453628754075637863242505231094368524304385": {
-   "cond": "0x0104fbcae4dc0b864998bbf9b22516ba13000000000000000000000000000000",
-   "idx": 1,
-   "outcome": "G2 Ares",
-   "title": "Counter-Strike: Infinite vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
-   "slug": "cs2-inf6-g2a-2026-12-04",
-   "event_slug": "cs2-inf6-g2a-2026-12-04",
-   "shares": 27.938682827470014,
-   "cost": 13.74,
-   "kfee": 0.51,
-   "opened": "2026-12-04T16:21:36+00:00",
-   "mark": 0.0005
-  },
-  "461118045186374891969950116110626453628754075637863242505231094368524304384": {
-   "cond": "0x0104fbcae4dc0b864998bbf9b22516ba13000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Infinite",
-   "title": "Counter-Strike: Infinite vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
-   "slug": "cs2-inf6-g2a-2026-12-04",
-   "event_slug": "cs2-inf6-g2a-2026-12-04",
-   "shares": 9.685393258426965,
-   "cost": 4.31,
-   "kfee": 0.17,
-   "opened": "2026-12-04T16:54:38+00:00",
-   "mark": 0.9995
-  },
   "589436928236733862289062977801181529527399082615949073288964627052531548160": {
    "cond": "0x014d9c06cbeca99f3cfd060c84cc5286a5000000000000000000000000000000",
    "idx": 0,
@@ -83,7 +57,7 @@
    "cost": 7.25,
    "kfee": 0.21000000000000002,
    "opened": "2026-12-04T20:58:23+00:00",
-   "mark": 0.0005
+   "mark": 0.0045
   },
   "528686613654609669732856957090863792336264640360594247569142288698813972481": {
    "cond": "0x012b39dc643bd2afda4aca1c55b215403c000000000000000000000000000000",
@@ -2572,6 +2546,28 @@
    "kfee": 0.1,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T22:02:11+00:00",
+   "title": "Counter-Strike: Infinite vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
+   "outcome": "G2 Ares",
+   "event_slug": "cs2-inf6-g2a-2026-12-04",
+   "cost": 13.74,
+   "pnl": -13.74,
+   "kfee": 0.51,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T22:02:11+00:00",
+   "title": "Counter-Strike: Infinite vs G2 Ares (BO3) - ESL Challenger League Europe Cup #13 Group C",
+   "outcome": "Infinite",
+   "event_slug": "cs2-inf6-g2a-2026-12-04",
+   "cost": 4.31,
+   "pnl": 5.38,
+   "kfee": 0.17,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -11726,6 +11722,10 @@
   {
    "t": "2026-12-04T21:47:10+00:00",
    "equity": 35.91
+  },
+  {
+   "t": "2026-12-04T22:02:11+00:00",
+   "equity": 35.95
   }
  ],
  "kfees": 32.44,
