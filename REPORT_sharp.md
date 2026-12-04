@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-04T17:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-04T17:47:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$101.65** (+1.65; after Kalshi fees -2.76) · 19-17 · sold early 0 · 2 open ($7.55) · max drawdown 12.8%
+**$101.56** (+1.56; after Kalshi fees -3.02) · 19-17 · sold early 0 · 3 open ($12.64) · max drawdown 12.9%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,11 +17,13 @@ Updated 2026-12-04T17:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 58c |
+| Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 52c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-04 17:47 | buy | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 at 52c |
 | 12-04 03:32 | skip | Kansas State Wildcats vs. Seton Hall Pirates | Seton Hall Pirates | ic4cream | small bet for this wallet |
 | 12-04 02:17 | skip | Commanders vs. Titans | Titans | CUTJALENHURTS | small bet for this wallet |
 | 12-04 01:02 | skip | Emmett Johnson: Anytime Touchdown | No | CUTJALENHURTS | small bet for this wallet |
@@ -61,7 +63,6 @@ Updated 2026-12-04T17:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-01 04:47 | buy | Knicks vs. Bulls: O/U 221.5 | Under | ic4cream | $3.89 at 56c |
 | 12-01 04:32 | skip | Pepperdine Waves vs. Abilene Christian Wildcats: O/U 153.5 | Under | ic4cream | market didn't react |
 | 12-01 04:32 | buy | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 at 52c |
-| 11-30 22:32 | skip | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 
