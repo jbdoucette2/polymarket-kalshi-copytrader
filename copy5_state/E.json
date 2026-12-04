@@ -7,19 +7,6 @@
  "since": 1795198438,
  "last_ts": 1796359627,
  "positions": {
-  "11182923346977775859935668247305627694387010595269162008922911567433688924011": {
-   "cond": "0x5e9e18f51d2716661186dbdc9af18c9bcb8d323ee88fb33bd27d41304d7e96c1",
-   "idx": 0,
-   "outcome": "LAG Gaming",
-   "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 1 Winner",
-   "slug": "cs2-lag-nt-2026-12-03-game1",
-   "event_slug": "cs2-lag-nt-2026-12-03",
-   "shares": 17.17814659163758,
-   "cost": 10.02,
-   "kfee": 0.29,
-   "opened": "2026-12-04T02:15:49+00:00",
-   "mark": 0.0005
-  },
   "25725972510531715577445460298653282460382514471076658861246231886903548063626": {
    "cond": "0x6955e3619f007952526c832818dab4d1da1098510d4c63670090fa25db1b91f8",
    "idx": 1,
@@ -2013,6 +2000,17 @@
    "cost": 8.84,
    "pnl": -8.84,
    "kfee": 0.42,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T08:17:12+00:00",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 1 Winner",
+   "outcome": "LAG Gaming",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "cost": 10.02,
+   "pnl": -10.02,
+   "kfee": 0.29,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -10962,6 +10960,10 @@
   {
    "t": "2026-12-04T08:02:12+00:00",
    "equity": 78.49
+  },
+  {
+   "t": "2026-12-04T08:17:12+00:00",
+   "equity": 78.48
   }
  ],
  "kfees": 26.5,
