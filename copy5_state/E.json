@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": -0.0032,
  "since": 1795198438,
- "last_ts": 1796389326,
+ "last_ts": 1796390108,
  "positions": {
   "597964636476511516120219784242653939309805760585406387421429280893244014592": {
    "cond": "0x01526f9d133b397d8d2576898d73f89122000000000000000000000000000000",
@@ -70,7 +70,7 @@
    "cost": 3.52,
    "kfee": 0.2,
    "opened": "2026-12-04T09:50:24+00:00",
-   "mark": 0.325
+   "mark": 0.9995
   },
   "92126989547869663709229011038246308641329514937242530246961171940400993390007": {
    "cond": "0x1f1eab4daa2f24e2fd3ec81ae8ae02a7ce504ebf672c82485d2c2dbe2be82ebf",
@@ -148,7 +148,7 @@
    "cost": 4.71,
    "kfee": 0.07,
    "opened": "2026-12-04T10:29:15+00:00",
-   "mark": 0.675
+   "mark": 0.0005
   },
   "92266336200129586341172904244963903803086053732360141675971169390146423759798": {
    "cond": "0x9245e8981fc83cb6ae4bb7aa11cc69ece6ef3941c54274a3f34b84978397bed5",
@@ -252,7 +252,7 @@
    "cost": 3.14,
    "kfee": 0.11,
    "opened": "2026-12-04T11:35:42+00:00",
-   "mark": 0.355
+   "mark": 0.36
   },
   "77420325146973728214770214425251951020763267025079387924886449083239524488944": {
    "cond": "0xba459edb4f098493e9aa06cb3b06ba264e25a307d443cc2e1efebd7cc06f2249",
@@ -622,11 +622,14 @@
   "34040254625630926053612057606969595109388940461317542129366612853825988782979": 25.0,
   "475445624541057666357154040080102865223365124982370493244758968107989467136": 28.0,
   "101102188936830797482408985710093167241905050237629431521058245154511094837177": 50.0,
-  "704027810038417246344098633749350400915903014851819798882405405633248493569": 8.97,
-  "8708371698552390557866984534040281828171777441014776487944807996814195487277": 25.0,
+  "704027810038417246344098633749350400915903014851819798882405405633248493569": 16.97,
+  "8708371698552390557866984534040281828171777441014776487944807996814195487277": 64.07249999999999,
   "568338498468732147475614556303862296064744852364225614098421524740255514624": 25.0,
   "898838180585037661142229793106234998698740893058475425574464976116737114113": 5.0,
-  "704027810038417246344098633749350400915903014851819798882405405633248493568": 25.0
+  "704027810038417246344098633749350400915903014851819798882405405633248493568": 25.0,
+  "67143087858355079282758327422875454194811292181626404024796359487566263549741": 10.0,
+  "80936724581455997861280478093622706954259873671594421276465838396833778971293": 51.362646,
+  "108384495070560349881552282962782574037857104462815997049912342399799885091038": 67.423334
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2326,61 +2329,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-02T18:47:14+00:00",
-   "kind": "skip",
-   "title": "Dota 2: Natus Vincere vs Yellow Submarine - Game 1 Winner",
-   "outcome": "Yellow Submarine",
-   "event_slug": "dota2-navi-yes-2026-12-02",
-   "leader_usd": 0.38,
-   "reason": "too late: outcome already decided",
-   "price": 0.001,
-   "leader_price": 0.22
-  },
-  {
-   "ts": "2026-12-02T19:02:16+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Butterfly vs MOUZ NXT (BO3) - CCT Europe Group Stage",
-   "outcome": "Butterfly",
-   "event_slug": "cs2-btf-mouzn-2026-12-02",
-   "leader_usd": 3.4,
-   "reason": "below $1 minimum",
-   "price": 0.455,
-   "leader_price": 0.68
-  },
-  {
-   "ts": "2026-12-02T19:02:16+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Fortress vs Vitality Academy - Map 2 Winner",
-   "outcome": "Fortress",
-   "event_slug": "cs2-for10-vita-2026-12-02",
-   "leader_usd": 3.0,
-   "reason": "price ran away (0.29 -> 0.46)",
-   "price": 0.455,
-   "leader_price": 0.291
-  },
-  {
-   "ts": "2026-12-02T19:02:16+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Butterfly vs MOUZ NXT (BO3) - CCT Europe Group Stage",
-   "outcome": "MOUZ NXT",
-   "event_slug": "cs2-btf-mouzn-2026-12-02",
-   "leader_usd": 2.25,
-   "reason": "price ran away (0.45 -> 0.55)",
-   "price": 0.545,
-   "leader_price": 0.45
-  },
-  {
-   "ts": "2026-12-02T19:02:16+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Leo Team vs Lunacy Team (BO3) - CCT Europe Series #15 Group Stage",
-   "outcome": "Lunacy Team",
-   "event_slug": "cs2-leo2-lt-2026-12-02",
-   "leader_usd": 1.9,
-   "reason": "below $1 minimum",
-   "price": 0.305,
-   "leader_price": 0.36
-  },
   {
    "ts": "2026-12-02T19:17:20+00:00",
    "kind": "skip",
@@ -6927,6 +6875,61 @@
    "reason": "out of cash",
    "price": 0.485,
    "leader_price": 0.51
+  },
+  {
+   "ts": "2026-12-04T13:17:21+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 2 Winner",
+   "outcome": "WRAITH PCIFIC",
+   "event_slug": "cs2-wraith-copenh1-2026-12-04",
+   "leader_usd": 6.25,
+   "reason": "out of cash",
+   "price": 0.495,
+   "leader_price": 0.625
+  },
+  {
+   "ts": "2026-12-04T13:17:21+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: ABT Esports vs Spirit Academy Green - Map 2 Winner",
+   "outcome": "Spirit Academy Green",
+   "event_slug": "cs2-abt-spi-2026-12-04",
+   "leader_usd": 19.25,
+   "reason": "price ran away (0.37 -> 0.86)",
+   "price": 0.865,
+   "leader_price": 0.375
+  },
+  {
+   "ts": "2026-12-04T13:17:21+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: ABT Esports vs Spirit Academy Green - Map 2 Winner",
+   "outcome": "ABT Esports",
+   "event_slug": "cs2-abt-spi-2026-12-04",
+   "leader_usd": 31.01,
+   "reason": "out of cash",
+   "price": 0.14,
+   "leader_price": 0.46
+  },
+  {
+   "ts": "2026-12-04T13:17:21+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: ABT Esports vs Spirit Academy Green (BO3) - European Pro League Series 11 Closed Qualifier Play-In",
+   "outcome": "ABT Esports",
+   "event_slug": "cs2-abt-spi-2026-12-04",
+   "leader_usd": 14.88,
+   "reason": "out of cash",
+   "price": 0.135,
+   "leader_price": 0.381
+  },
+  {
+   "ts": "2026-12-04T13:17:21+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: maybe vs Nice Try (BO3) - CCT Europe Group Stage",
+   "outcome": "Nice Try",
+   "event_slug": "cs2-maybe-nicetr-2026-12-04",
+   "leader_usd": 3.52,
+   "reason": "out of cash",
+   "price": 0.425,
+   "leader_price": 0.44
   }
  ],
  "history": [
@@ -11373,10 +11376,14 @@
   {
    "t": "2026-12-04T13:02:13+00:00",
    "equity": 65.22
+  },
+  {
+   "t": "2026-12-04T13:17:21+00:00",
+   "equity": 71.44
   }
  ],
  "kfees": 29.4,
  "copied": 188,
- "skipped": 311,
+ "skipped": 316,
  "median_ts": 1796333534
 }
