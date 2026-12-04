@@ -33,19 +33,6 @@
    "opened": "2026-12-04T02:15:49+00:00",
    "mark": 0.0005
   },
-  "78964752707489398992095359914460743058171414567481549908931521943967116992072": {
-   "cond": "0x257b2a33b43e1da7699edc11b63694cb3f0b64380428e77ef50b27ba5445a2c3",
-   "idx": 1,
-   "outcome": "Iowa Stormboar",
-   "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 1 Winner",
-   "slug": "cs2-dtn1-iowast-2026-12-03-game1",
-   "event_slug": "cs2-dtn1-iowast-2026-12-03",
-   "shares": 41.55555555555556,
-   "cost": 1.87,
-   "kfee": 0.13,
-   "opened": "2026-12-04T02:32:13+00:00",
-   "mark": 0.0005
-  },
   "51738532883890594857412402294155226406542993611108223872997065597049100022914": {
    "cond": "0x9b8299a29f5eeceebb453b8288586424aab6b3ca99678d15c69630e1c03ae117",
    "idx": 1,
@@ -2035,6 +2022,17 @@
    "cost": 2.8,
    "pnl": -2.8,
    "kfee": 0.12,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T06:17:10+00:00",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 1 Winner",
+   "outcome": "Iowa Stormboar",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "cost": 1.87,
+   "pnl": -1.87,
+   "kfee": 0.13,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -10952,6 +10950,10 @@
   {
    "t": "2026-12-04T06:02:12+00:00",
    "equity": 78.54
+  },
+  {
+   "t": "2026-12-04T06:17:10+00:00",
+   "equity": 78.52
   }
  ],
  "kfees": 26.5,
