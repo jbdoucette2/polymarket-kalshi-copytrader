@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 11.2378,
+ "cash": 8.7078,
  "since": 1795198438,
- "last_ts": 1796354199,
+ "last_ts": 1796354814,
  "positions": {
   "459995767611210203789917966204991509668725416441174221419672491525589172224": {
    "cond": "0x0104592f4e1d72718ace7c93561a966bdc000000000000000000000000000000",
@@ -18,19 +18,6 @@
    "cost": 1.38,
    "kfee": 0.08,
    "opened": "2026-12-03T21:30:16+00:00",
-   "mark": 0.0005
-  },
-  "53825270935510419474548278024994118460842359328348341662754297430045380839152": {
-   "cond": "0x10f2146e65cb5800caab4b23349309e797a01da67bddeafa5ae0343f976ca55a",
-   "idx": 0,
-   "outcome": "Isurus",
-   "title": "Counter-Strike: Isurus vs Galorys (BO3) - ESL Challenger League South America Cup #4 Playoffs",
-   "slug": "cs2-isg-gls1-2026-12-03",
-   "event_slug": "cs2-isg-gls1-2026-12-03",
-   "shares": 16.88,
-   "cost": 2.11,
-   "kfee": 0.13,
-   "opened": "2026-12-03T22:42:22+00:00",
    "mark": 0.0005
   },
   "71568479621594646097217206623369509016458611707377036714349204576827401453804": {
@@ -46,19 +33,6 @@
    "opened": "2026-12-03T22:44:13+00:00",
    "mark": 0.9995
   },
-  "105742962511932431581542446546830544937418945602807449861165736207435477854623": {
-   "cond": "0x87695bd8d711c0a949e7cf8162ce77b8ab317ab27386f7f40f47d6447b32d224",
-   "idx": 1,
-   "outcome": "Procyon Gaming",
-   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 1 Winner",
-   "slug": "cs2-axorfy-pcy-2026-12-03-game1",
-   "event_slug": "cs2-axorfy-pcy-2026-12-03",
-   "shares": 6.999999999999999,
-   "cost": 2.38,
-   "kfee": 0.11,
-   "opened": "2026-12-03T22:46:42+00:00",
-   "mark": 0.9995
-  },
   "103004139335153623238765038193291663792342986223910480781087312397659223770187": {
    "cond": "0x0729aa5f8c1736edccbea142d7bb785952312b235ad43a887f85955a545e9d83",
    "idx": 1,
@@ -71,19 +45,6 @@
    "kfee": 0.4,
    "opened": "2026-12-03T22:46:42+00:00",
    "mark": 0.9995
-  },
-  "107173159174064449856778099786760968696585350422491811862332437136070487405734": {
-   "cond": "0x87695bd8d711c0a949e7cf8162ce77b8ab317ab27386f7f40f47d6447b32d224",
-   "idx": 0,
-   "outcome": "Axorfy Gaming",
-   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 1 Winner",
-   "slug": "cs2-axorfy-pcy-2026-12-03-game1",
-   "event_slug": "cs2-axorfy-pcy-2026-12-03",
-   "shares": 3.4567901234567895,
-   "cost": 1.4,
-   "kfee": 0.06,
-   "opened": "2026-12-03T22:48:30+00:00",
-   "mark": 0.0005
   },
   "77843508747439055060760984755062698300061460905000727391519916633871847476499": {
    "cond": "0x0729aa5f8c1736edccbea142d7bb785952312b235ad43a887f85955a545e9d83",
@@ -161,7 +122,7 @@
    "cost": 1.65,
    "kfee": 0.09,
    "opened": "2026-12-04T02:08:00+00:00",
-   "mark": 0.0985
+   "mark": 0.0005
   },
   "11182923346977775859935668247305627694387010595269162008922911567433688924011": {
    "cond": "0x5e9e18f51d2716661186dbdc9af18c9bcb8d323ee88fb33bd27d41304d7e96c1",
@@ -213,7 +174,7 @@
    "cost": 1.03,
    "kfee": 0.06,
    "opened": "2026-12-04T02:37:40+00:00",
-   "mark": 0.075
+   "mark": 0.011
   },
   "48823764188422482060841124286347025846716736335351873752543179220087324373173": {
    "cond": "0x9b8299a29f5eeceebb453b8288586424aab6b3ca99678d15c69630e1c03ae117",
@@ -226,7 +187,7 @@
    "cost": 1.54,
    "kfee": 0.02,
    "opened": "2026-12-04T02:38:34+00:00",
-   "mark": 0.925
+   "mark": 0.989
   },
   "113444663092467707468563976934686866737222384350499410927619415313588236210968": {
    "cond": "0x4014358072f380fecc41767e7894e87839bc7870846597eecf8199c3dae9bb65",
@@ -239,7 +200,7 @@
    "cost": 2.43,
    "kfee": 0.16,
    "opened": "2026-12-04T03:06:31+00:00",
-   "mark": 0.06
+   "mark": 0.0005
   },
   "64114290333955552850356262804812007594555698610201585889454690534012889306196": {
    "cond": "0x9b5f253ba06432a758f6c24aa798f032af4b0678c27fb6a242b7df13ea41b7cc",
@@ -248,11 +209,11 @@
    "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 2 Winner",
    "slug": "cs2-lag-nt-2026-12-03-game2",
    "event_slug": "cs2-lag-nt-2026-12-03",
-   "shares": 6.651162790697674,
-   "cost": 1.43,
-   "kfee": 0.08,
+   "shares": 13.542729055757915,
+   "cost": 4.29,
+   "kfee": 0.2,
    "opened": "2026-12-04T03:09:55+00:00",
-   "mark": 0.115
+   "mark": 0.405
   },
   "68351588343411504776925715557548869780525505796497152875050516453128474452634": {
    "cond": "0xaf7023f8003be6540fd9d1ae94c84dafea6446cae61c31f25bb11895725484c6",
@@ -265,7 +226,7 @@
    "cost": 4.22,
    "kfee": 0.15,
    "opened": "2026-12-04T03:11:07+00:00",
-   "mark": 0.485
+   "mark": 0.445
   },
   "64167866072486901063073961089183733939756066244713129215025001669061369703417": {
    "cond": "0x325fbddfda24edf61a712c9955c80b83ab458adf7efa6b46dec5f0d08d9828d4",
@@ -278,7 +239,7 @@
    "cost": 2.15,
    "kfee": 0.11,
    "opened": "2026-12-04T03:12:43+00:00",
-   "mark": 0.195
+   "mark": 0.03
   },
   "56769750662681400151632278346756082558606687436458183795589492625786454602882": {
    "cond": "0x36b46774ad89f2858ece8b0c1084183d8e18144588246043b3b1a61802817ac0",
@@ -291,7 +252,33 @@
    "cost": 3.22,
    "kfee": 0.12,
    "opened": "2026-12-04T03:16:39+00:00",
-   "mark": 0.5485
+   "mark": 0.9995
+  },
+  "18788779146628108241811367908607261685174645248536099212100324639225767121842": {
+   "cond": "0x9b5f253ba06432a758f6c24aa798f032af4b0678c27fb6a242b7df13ea41b7cc",
+   "idx": 0,
+   "outcome": "LAG Gaming",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 2 Winner",
+   "slug": "cs2-lag-nt-2026-12-03-game2",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "shares": 8.330578512396695,
+   "cost": 5.04,
+   "kfee": 0.14,
+   "opened": "2026-12-04T03:20:28+00:00",
+   "mark": 0.595
+  },
+  "25725972510531715577445460298653282460382514471076658861246231886903548063626": {
+   "cond": "0x6955e3619f007952526c832818dab4d1da1098510d4c63670090fa25db1b91f8",
+   "idx": 1,
+   "outcome": "NuTorious",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "slug": "cs2-lag-nt-2026-12-03",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "shares": 2.8596491228070176,
+   "cost": 1.63,
+   "kfee": 0.05,
+   "opened": "2026-12-04T03:24:52+00:00",
+   "mark": 0.565
   }
  },
  "leader_shares": {
@@ -588,13 +575,15 @@
   "14341727727197566067897304094493223046840480792301360323365249015850898022808": 30.0,
   "100043816960803133387540345054210396669561444946828251355106098893210553252194": 35.0,
   "58878287315506637575416464102368734260929015608852027139422101406188195788704": 20.0,
-  "39021014887792523918049573625615714427930501048418311553750138151710954716711": 5.0,
+  "39021014887792523918049573625615714427930501048418311553750138151710954716711": 15.0,
   "20373711339836762289294295858351141204338805646623053453063829480340627957709": 17.0,
   "113444663092467707468563976934686866737222384350499410927619415313588236210968": 25.0,
-  "64114290333955552850356262804812007594555698610201585889454690534012889306196": 27.777778,
+  "64114290333955552850356262804812007594555698610201585889454690534012889306196": 54.619884,
   "97455450950196423849419304058392836054499524754813389828255220490546853420627": 8.0,
   "64167866072486901063073961089183733939756066244713129215025001669061369703417": 25.0,
-  "56769750662681400151632278346756082558606687436458183795589492625786454602882": 25.730594
+  "56769750662681400151632278346756082558606687436458183795589492625786454602882": 25.730594,
+  "18788779146628108241811367908607261685174645248536099212100324639225767121842": 50.632909,
+  "25725972510531715577445460298653282460382514471076658861246231886903548063626": 10.59
  },
  "median_usd": 8.8199929998468,
  "closed": [
@@ -2005,54 +1994,42 @@
    "kfee": 0.11,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T03:32:13+00:00",
+   "title": "Counter-Strike: Isurus vs Galorys (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcome": "Isurus",
+   "event_slug": "cs2-isg-gls1-2026-12-03",
+   "cost": 2.11,
+   "pnl": -2.11,
+   "kfee": 0.13,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-04T03:32:13+00:00",
+   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 1 Winner",
+   "outcome": "Procyon Gaming",
+   "event_slug": "cs2-axorfy-pcy-2026-12-03",
+   "cost": 2.38,
+   "pnl": 4.62,
+   "kfee": 0.11,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-04T03:32:13+00:00",
+   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 1 Winner",
+   "outcome": "Axorfy Gaming",
+   "event_slug": "cs2-axorfy-pcy-2026-12-03",
+   "cost": 1.4,
+   "pnl": -1.4,
+   "kfee": 0.06,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-26T02:47:17+00:00",
-   "kind": "buy",
-   "title": "Suns vs. Rockets: 2Q O/U 56.5",
-   "outcome": "Over",
-   "event_slug": "nba-phx-hou-2026-11-25",
-   "leader_usd": 58.8,
-   "stake": 6.38,
-   "price": 0.855,
-   "leader_price": 0.98,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-11-26T03:32:10+00:00",
-   "kind": "skip",
-   "title": "Clippers vs. Grizzlies: 4Q O/U 57.5",
-   "outcome": "Over",
-   "event_slug": "nba-lac-mem-2026-11-25",
-   "leader_usd": 58.8,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.98
-  },
-  {
-   "ts": "2026-11-26T04:17:11+00:00",
-   "kind": "skip",
-   "title": "Kings vs. Warriors: 1H O/U 116.5",
-   "outcome": "Over",
-   "event_slug": "nba-sac-gsw-2026-11-25",
-   "leader_usd": 205.8,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.968
-  },
-  {
-   "ts": "2026-11-28T00:32:22+00:00",
-   "kind": "skip",
-   "title": "Heat vs. Knicks: Race to 10 Points",
-   "outcome": "Heat",
-   "event_slug": "nba-mia-nyk-2026-11-27",
-   "leader_usd": 19.6,
-   "reason": "too late: outcome already decided",
-   "price": 0.985,
-   "leader_price": 0.98
-  },
   {
    "ts": "2026-11-28T03:47:11+00:00",
    "kind": "skip",
@@ -6582,6 +6559,53 @@
    "price": 0.474,
    "leader_price": 0.437,
    "mult": 1.28
+  },
+  {
+   "ts": "2026-12-04T03:32:13+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 2 Winner",
+   "outcome": "LAG Gaming",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "leader_usd": 35.5,
+   "stake": 5.04,
+   "price": 0.605,
+   "leader_price": 0.701,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-04T03:32:13+00:00",
+   "kind": "skip",
+   "title": "Counter-Strike: Detonate vs Iowa Stormboar - Map 2 Winner",
+   "outcome": "Detonate",
+   "event_slug": "cs2-dtn1-iowast-2026-12-03",
+   "leader_usd": 6.8,
+   "reason": "price ran away (0.68 -> 0.96)",
+   "price": 0.965,
+   "leader_price": 0.68
+  },
+  {
+   "ts": "2026-12-04T03:32:13+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "outcome": "NuTorious",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "leader_usd": 5.72,
+   "stake": 1.63,
+   "price": 0.57,
+   "leader_price": 0.54,
+   "mult": 0.65
+  },
+  {
+   "ts": "2026-12-04T03:32:13+00:00",
+   "kind": "buy",
+   "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 2 Winner",
+   "outcome": "NuTorious",
+   "event_slug": "cs2-lag-nt-2026-12-03",
+   "leader_usd": 10.0,
+   "stake": 2.86,
+   "price": 0.415,
+   "leader_price": 0.373,
+   "mult": 1.13
   }
  ],
  "history": [
@@ -10872,10 +10896,14 @@
   {
    "t": "2026-12-04T03:17:10+00:00",
    "equity": 69.64
+  },
+  {
+   "t": "2026-12-04T03:32:13+00:00",
+   "equity": 70.32
   }
  ],
- "kfees": 25.16,
- "copied": 150,
- "skipped": 270,
+ "kfees": 25.47,
+ "copied": 153,
+ "skipped": 271,
  "median_ts": 1796333534
 }

@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-04T03:17:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
+Updated 2026-12-04T03:32:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-11-27.
 
-**$105.41** (+5.41; after Kalshi fees +1.00) · 19-15 · sold early 0 · 4 open ($12.80) · max drawdown 11.2%
+**$107.19** (+7.19; after Kalshi fees +2.78) · 19-15 · sold early 0 · 4 open ($12.80) · max drawdown 11.2%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,13 +17,14 @@ Updated 2026-12-04T03:17:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | --- | --- | --- | --- | --- |
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 60c |
-| Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 | 54c |
+| Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 | 80c |
 | Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5 | Under | ic4cream | $1.38 | 0c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-04 03:32 | skip | Kansas State Wildcats vs. Seton Hall Pirates | Seton Hall Pirates | ic4cream | small bet for this wallet |
 | 12-04 02:17 | skip | Commanders vs. Titans | Titans | CUTJALENHURTS | small bet for this wallet |
 | 12-04 01:02 | skip | Emmett Johnson: Anytime Touchdown | No | CUTJALENHURTS | small bet for this wallet |
 | 12-04 01:02 | skip | Spread: Chiefs (-7.5) | Rams | CUTJALENHURTS | small bet for this wallet |
@@ -63,7 +64,6 @@ Updated 2026-12-04T03:17:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-01 04:32 | skip | Pepperdine Waves vs. Abilene Christian Wildcats: O/U 153.5 | Under | ic4cream | market didn't react |
 | 12-01 04:32 | buy | Wake Forest Demon Deacons vs. LSU Tigers: O/U 154.5 | Under | ic4cream | $1.27 at 52c |
 | 11-30 22:32 | skip | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | already have a bet on this game |
-| 11-30 22:17 | buy | Panthers vs. Buccaneers: O/U 38.5 | Under | CUTJALENHURTS | $1.92 at 35c |
 
 ## Walk-forward test (2026-11-24)
 

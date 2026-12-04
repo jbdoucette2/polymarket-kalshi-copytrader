@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 849.0,
    "edge": 0.0588,
-   "mark": 0.535
+   "mark": 0.795
   },
   "58649289139205333495160079555392493727464695505285894909805235381694677652235": {
    "cond": "0x45a44846a69e85f6fee95c6e5caa70c7cd149a2c1e224f447ca3808feeffbe1a",
@@ -1934,6 +1934,18 @@
    "price": 0.345,
    "leader_price": 0.34,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-04T03:32:17+00:00",
+   "kind": "skip",
+   "title": "Kansas State Wildcats vs. Seton Hall Pirates",
+   "outcome": "Seton Hall Pirates",
+   "event_slug": "cbb-kanst-seton-2026-12-04",
+   "leader_usd": 197.34,
+   "reason": "small bet for this wallet",
+   "price": 0.775,
+   "leader_price": 0.78,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -6220,11 +6232,15 @@
   {
    "t": "2026-12-04T03:17:13+00:00",
    "equity": 105.41
+  },
+  {
+   "t": "2026-12-04T03:32:17+00:00",
+   "equity": 107.19
   }
  ],
  "kfees": 4.41,
  "copied": 38,
- "skipped": 79,
+ "skipped": 80,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -6235,8 +6251,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796353918,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796353452
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796354700,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796354649
  },
  "day": {
   "2026-12-01": 14.69,
@@ -6442,18 +6458,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x030fefd88a0b04243f19a05dab9e27d292e472a4b0a1f8376e558b6a0d5397e7": [
-    1
-   ],
-   "0x5ae32be3559d52dbd98fd03c2d3254a2fb4487a6c0716b15f445eeed3efd07a6": [
-    1
-   ],
-   "0xaf9e7395196d7c56932e167d3a746260d2d6668a7d11c300d0da4af8ccab54f5": [
-    1
-   ],
-   "0xf410e3db7b2261f7ca2729557324bb93a11e90ed67a99a93c4e6c21d43cb54eb": [
-    0
-   ],
    "0xb8068a0181b1a5854da5c30e9545acafe12e243ee438ac51ed3e9d42df49f7e7": [
     0
    ],
@@ -7370,6 +7374,18 @@
    ],
    "0x5bd1443996c66b858ace4cd1dab8af8ff89919396dfb61ed0b93f46e530a51eb": [
     0
+   ],
+   "0x49dfe5041d4fa0170f587f1434a78a5e8595246d516d6cae8fbe7980149b8b63": [
+    0
+   ],
+   "0x28b7817e24016b8d9e964a57bce43ec1cd3873d1c9f24689ec16bbcd60dd8e80": [
+    1
+   ],
+   "0x8c8e193baee8165c0179eb32e1144063c0c194e2c96b22743e7692d8f1423fe7": [
+    0
+   ],
+   "0x017a87811f6292efa819bb833dc8e8611b000000000000000000000000000000": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -7795,6 +7811,9 @@
    ],
    "0x48a3e3e5f54f9576620aa0cb3b163ca365f378381c63db58ad1fdacc151eceb7": [
     0
+   ],
+   "0x1ca307e3874990a3eeaddead9dd73f7f3d5f4769499b57f9ad6cd1b9f77cfc7f": [
+    1
    ]
   }
  }
