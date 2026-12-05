@@ -1,14 +1,14 @@
 # Copy-5 paper accounts
 
-Updated 2026-12-05T21:47:12+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-12-05T22:02:17+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $64.51 | -35.49 | -44.06 | 23-25 | 1 | 0 ($0.00) | 39.7% |
-| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $60.96 | -39.04 | -44.46 | 15-27 | 2 | 5 ($19.96) | 52.5% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $67.36 | -32.64 | -55.53 | 102-84 | 0 | 14 ($47.70) | 73.4% |
-| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $234.08 | +134.08 | +122.18 | 17-13 | 0 | 5 ($67.31) | 24.1% |
-| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $28.33 | -71.67 | -105.24 | 86-87 | 40 | 5 ($7.07) | 80.6% |
+| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $60.20 | -39.80 | -45.22 | 15-27 | 2 | 5 ($19.96) | 52.5% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $67.18 | -32.82 | -55.71 | 102-84 | 0 | 14 ($47.70) | 73.4% |
+| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $233.55 | +133.55 | +121.65 | 17-13 | 0 | 5 ($67.31) | 24.1% |
+| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $28.33 | -71.67 | -105.24 | 86-88 | 40 | 4 ($5.62) | 80.6% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
 
