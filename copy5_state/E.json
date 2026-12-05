@@ -3,7 +3,7 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 20.1176,
+ "cash": 23.0065,
  "since": 1795198438,
  "last_ts": 1796436829,
  "positions": {
@@ -32,32 +32,6 @@
    "kfee": 0.05,
    "opened": "2026-12-04T22:17:58+00:00",
    "mark": 0.0005
-  },
-  "647827640204259792216303674674175182428915599339003240193935767976317812737": {
-   "cond": "0x016ea84ead229ff2e103bfdc1451cf6210000000000000000000000000000000",
-   "idx": 1,
-   "outcome": "BESTIA",
-   "title": "Counter-Strike: Turma do Pagode vs BESTIA - Map 1 Winner",
-   "slug": "cs2-tdp-bst-2026-12-04-game1",
-   "event_slug": "cs2-tdp-bst-2026-12-04",
-   "shares": 2.881987577639751,
-   "cost": 2.32,
-   "kfee": 0.04,
-   "opened": "2026-12-04T22:45:59+00:00",
-   "mark": 0.0015
-  },
-  "597674355555074767228520608645791087941113835820830582316829888378753253376": {
-   "cond": "0x0152458df513983d99446b3ccb380540f5000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "DENDELE CS",
-   "title": "Counter-Strike: DENDELE CS vs Procyon Gaming - Map 1 Winner",
-   "slug": "cs2-dendel-pcy-2026-12-04-game1",
-   "event_slug": "cs2-dendel-pcy-2026-12-04",
-   "shares": 2.8888888888888884,
-   "cost": 1.17,
-   "kfee": 0.05,
-   "opened": "2026-12-04T22:46:11+00:00",
-   "mark": 0.9995
   },
   "841746510890473222733357057518480035516584137256785952611593462383168716801": {
    "cond": "0x01dc69615aeadc7a03c47fc72ed0509521000000000000000000000000000000",
@@ -2699,6 +2673,28 @@
    "kfee": 0.03,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T03:32:12+00:00",
+   "title": "Counter-Strike: Turma do Pagode vs BESTIA - Map 1 Winner",
+   "outcome": "BESTIA",
+   "event_slug": "cs2-tdp-bst-2026-12-04",
+   "cost": 2.32,
+   "pnl": -2.32,
+   "kfee": 0.04,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T03:32:12+00:00",
+   "title": "Counter-Strike: DENDELE CS vs Procyon Gaming - Map 1 Winner",
+   "outcome": "DENDELE CS",
+   "event_slug": "cs2-dendel-pcy-2026-12-04",
+   "cost": 1.17,
+   "pnl": 1.72,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -11923,6 +11919,10 @@
   },
   {
    "t": "2026-12-05T03:17:13+00:00",
+   "equity": 26.47
+  },
+  {
+   "t": "2026-12-05T03:32:12+00:00",
    "equity": 26.47
   }
  ],
