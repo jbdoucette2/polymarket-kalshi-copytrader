@@ -73,7 +73,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 2185.59091,
    "edge": 0.067,
-   "mark": 0.275
+   "mark": 0.495
   },
   "54665483892376492547391259593485842285432735494263011650078805917346767825890": {
    "cond": "0x0eed9f258828029fb70d4778836f61f40771b84e7492e6b24088dc45604b045a",
@@ -2107,6 +2107,18 @@
    "leader": "ic4cream",
    "edge": 0.105,
    "agree": false
+  },
+  {
+   "ts": "2026-12-05T20:32:14+00:00",
+   "kind": "skip",
+   "title": "Grizzlies vs. Trail Blazers: O/U 224.5",
+   "outcome": "Under",
+   "event_slug": "nba-mem-por-2026-12-05",
+   "leader_usd": 100.36,
+   "reason": "small bet for this wallet",
+   "price": 0.515,
+   "leader_price": 0.52,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -7049,11 +7061,15 @@
   {
    "t": "2026-12-05T20:17:13+00:00",
    "equity": 102.01
+  },
+  {
+   "t": "2026-12-05T20:32:14+00:00",
+   "equity": 103.58
   }
  ],
  "kfees": 4.98,
  "copied": 43,
- "skipped": 82,
+ "skipped": 83,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7064,8 +7080,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796501125,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796499944,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796502265,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796502598,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796493692,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796501539
  },
@@ -7292,9 +7308,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x3d17d51c10a0f32ced831bcfdb8cf878d51196f5eeeeddad99c6be887962eef4": [
-    1
-   ],
    "0xc5a8180730aecb35217d2ad9b601d029352cf6dc480c4ff0ada366917242fc64": [
     0
    ],
@@ -8217,6 +8230,9 @@
    ],
    "0xc049d2c771354748cd441a703aab8e181905d28ceccb3435a90536a2bb9e792b": [
     1
+   ],
+   "0xded1bc9ed8fc2abd46abff399112b308404897c9049c21a8c30658ead3ca0ca3": [
+    0
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -8740,6 +8756,12 @@
     1
    ],
    "0xf43f0629802a134c0163367568f09d39410a6e507368750c50f3c1e77a1545ad": [
+    1
+   ],
+   "0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1": [
+    0
+   ],
+   "0x9244b7fa98d750a6f5251c38ebb259d73c13793df5a5afe851b770ac3f29f631": [
     1
    ]
   },

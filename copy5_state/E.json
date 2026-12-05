@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 16.6024,
+ "cash": 19.5811,
  "since": 1795198438,
  "last_ts": 1796500544,
  "positions": {
-  "892610483917815909274310817755628380603459634770415910031157780704818888704": {
-   "cond": "0x01f9331af89df7887ea337a2c960e4b363000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Team Spirit",
-   "title": "Dota 2: Team Spirit vs LGD Gaming - Game 1 Winner",
-   "slug": "dota2-ts8-lgd-2026-12-05-game1",
-   "event_slug": "dota2-ts8-lgd-2026-12-05",
-   "shares": 2.134453781512605,
-   "cost": 1.27,
-   "kfee": 0.04,
-   "opened": "2026-12-05T14:49:13+00:00",
-   "mark": 0.0005
-  },
   "452473853771222634539045862306601572018834719889543901429975160573749362688": {
    "cond": "0x0100175403ab6ea996d7bd61b943f6e4a0000000000000000000000000000000",
    "idx": 0,
@@ -31,19 +18,6 @@
    "cost": 1.51,
    "kfee": 0.02,
    "opened": "2026-12-05T14:53:08+00:00",
-   "mark": 0.9995
-  },
-  "789281622003672727378472477630585907652262395312531331915905879922431754240": {
-   "cond": "0x01beb7b2783813ce3ba1df52fa7ae3d285000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Team Resilience",
-   "title": "Dota 2: Team Resilience vs Team Lynx - Game 1 Winner",
-   "slug": "dota2-tr7-lynx-2026-12-05-game1",
-   "event_slug": "dota2-tr7-lynx-2026-12-05",
-   "shares": 2.978723404255319,
-   "cost": 1.4,
-   "kfee": 0.06,
-   "opened": "2026-12-05T14:53:31+00:00",
    "mark": 0.9995
   },
   "517527898460047400617649583074657556800036229364017705593723203336588492800": {
@@ -122,7 +96,7 @@
    "cost": 1.52,
    "kfee": 0.02,
    "opened": "2026-12-05T19:55:44+00:00",
-   "mark": 0.65
+   "mark": 0.988
   }
  },
  "leader_shares": {
@@ -2897,6 +2871,28 @@
    "cost": 1.53,
    "pnl": 0.3,
    "kfee": 0.02,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T20:32:11+00:00",
+   "title": "Dota 2: Team Spirit vs LGD Gaming - Game 1 Winner",
+   "outcome": "Team Spirit",
+   "event_slug": "dota2-ts8-lgd-2026-12-05",
+   "cost": 1.27,
+   "pnl": -1.27,
+   "kfee": 0.04,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T20:32:11+00:00",
+   "title": "Dota 2: Team Resilience vs Team Lynx - Game 1 Winner",
+   "outcome": "Team Resilience",
+   "event_slug": "dota2-tr7-lynx-2026-12-05",
+   "cost": 1.4,
+   "pnl": 1.58,
+   "kfee": 0.06,
    "how": "won",
    "exit_price": 1.0
   }
@@ -12390,6 +12386,10 @@
   {
    "t": "2026-12-05T20:17:11+00:00",
    "equity": 27.71
+  },
+  {
+   "t": "2026-12-05T20:32:11+00:00",
+   "equity": 28.31
   }
  ],
  "kfees": 33.57,

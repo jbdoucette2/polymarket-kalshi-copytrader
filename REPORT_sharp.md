@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-05T20:17:13+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-05T20:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$102.01** (+2.01; after Kalshi fees -2.97) · 20-17 · sold early 0 · 6 open ($22.80) · max drawdown 13.4%
+**$103.58** (+3.58; after Kalshi fees -1.40) · 20-17 · sold early 0 · 6 open ($22.80) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,7 +20,7 @@ Updated 2026-12-05T20:17:13+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 60c |
 | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 56c |
-| Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 | 28c |
+| Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 | 50c |
 | Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 | 54c |
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 58c |
 
@@ -28,6 +28,7 @@ Updated 2026-12-05T20:17:13+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-05 20:32 | skip | Grizzlies vs. Trail Blazers: O/U 224.5 | Under | ic4cream | small bet for this wallet |
 | 12-05 19:47 | buy | Bucks vs. Jazz | Jazz | ic4cream | $5.16 at 60c |
 | 12-05 19:32 | buy | Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 at 55c |
 | 12-05 04:02 | buy | Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 at 46c |
@@ -67,7 +68,6 @@ Updated 2026-12-05T20:17:13+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-01 18:17 | buy | Hawks vs. Heat | Heat | ic4cream | $4.52 at 62c |
 | 12-01 16:47 | buy | Clippers vs. Suns: O/U 222.5 | Under | ic4cream | $3.64 at 52c |
 | 12-01 16:47 | skip | Raptors vs. Rockets: O/U 215.5 | Under | ic4cream | small bet for this wallet |
-| 12-01 15:02 | skip | Spread: 76ers (-4.5) | Grizzlies | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
