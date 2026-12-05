@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 89.1836,
+ "cash": 87.2836,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -57,6 +57,23 @@
    "leader_shares": 2812.0,
    "edge": 0.0917,
    "mark": 0.555
+  },
+  "111493253229109239726392678319982524153771367804839882875040567928518205417129": {
+   "cond": "0x22037572ca5308ead1ee7b1c0ecc3a6cd2f00083aa8cdbc2103cfa27bba55155",
+   "idx": 1,
+   "outcome": "No",
+   "title": "Stephon Castle: Assists O/U 6.5",
+   "slug": "nba-sas-dal-2026-12-04-assists-stephon-castle-6pt5",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "shares": 3.2758620689655173,
+   "cost": 1.9,
+   "kfee": 0.06,
+   "opened": "2026-12-05T00:17:18+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 2889.09,
+   "edge": 0.03,
+   "mark": 0.57
   }
  },
  "leader_shares": {},
@@ -1977,6 +1994,20 @@
    "price": 0.735,
    "leader_price": 0.7,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-05T00:17:18+00:00",
+   "kind": "buy",
+   "title": "Stephon Castle: Assists O/U 6.5",
+   "outcome": "No",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "leader_usd": 1357.87,
+   "stake": 1.9,
+   "price": 0.58,
+   "leader_price": 0.47,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.03,
+   "agree": false
   }
  ],
  "history": [
@@ -6595,10 +6626,14 @@
   {
    "t": "2026-12-05T00:02:15+00:00",
    "equity": 102.04
+  },
+  {
+   "t": "2026-12-05T00:17:18+00:00",
+   "equity": 102.0
   }
  ],
- "kfees": 4.58,
- "copied": 39,
+ "kfees": 4.64,
+ "copied": 40,
  "skipped": 81,
  "lead": {},
  "seen": {
@@ -6610,15 +6645,16 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796418353,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796428891,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796428610,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796429395,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796429107,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796429665,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796409134
  },
  "day": {
   "2026-12-02": 21.18,
   "2026-12-03": 5.25,
-  "2026-12-04": 5.09
+  "2026-12-04": 5.09,
+  "2026-12-05": 1.9
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -6655,6 +6691,12 @@
    "0xde3f1b205ec1e97150a18136d877595040b9917349d4411537c43ac1c3269ef0",
    0,
    "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796429838,
+   "0x22037572ca5308ead1ee7b1c0ecc3a6cd2f00083aa8cdbc2103cfa27bba55155",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
  "sides": {
@@ -6819,19 +6861,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x8e1f98e83a6a4c1cadbb86dc44baf156ad8e9325b8dd5d769d8870a0d46b2a37": [
-    1,
-    0
-   ],
-   "0xae4ec7a6ff3ea29c73ef251947d3455e1f92041e7fd3173cb9098bc50b721580": [
-    1
-   ],
-   "0x7e8e967bdb9984603aa8afa6b5f9e4ab1b86146110d138f5bc8da0a6d08c8578": [
-    1
-   ],
-   "0x6302eb376d4d9047448cf2a90a91ca6be55f593c5a8a97fd7d2550b3ec7318cd": [
-    1
-   ],
    "0x2817e12f47a63e30c92c9df9189bf2cf92a75d52191d838aa14e8196e7d692a3": [
     1
    ],
@@ -7748,6 +7777,18 @@
    ],
    "0xc99b165c758e12cd38d5a3de178bfbc006bec84a3aa10a96cd596fe5e178bd22": [
     0
+   ],
+   "0x2ae093f5261230289a3474fbd3562eacab7b9d672cb736f9c5a4157df030f30f": [
+    1
+   ],
+   "0xb833f33f0e73e996b838681a359bc79df8ef12eacad28b8006af0dbb1f0af506": [
+    1
+   ],
+   "0x22037572ca5308ead1ee7b1c0ecc3a6cd2f00083aa8cdbc2103cfa27bba55155": [
+    1
+   ],
+   "0x5dc8ab43027ada58b68cfa8f934afe363a0496362c3c2d7aef9688a14b50ee84": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -8200,11 +8241,26 @@
    ],
    "0x68f2c839197fc58277e701036983ee3685846d122cbdece4ae0b1324f2f5b53d": [
     1
+   ],
+   "0xbd6969fd3470cd7b2556198e7027a67089cd48f98e9b7db1d138a56bf7c526e7": [
+    1
+   ],
+   "0x126a26b6c67eccde911b76a204084a05e467fd19af7fb1337c4dd90e5ee344bb": [
+    1
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
    "0xd36da6af4539cc80269312b76ace6629cdd73a86962af28bb58e794634330e8d": [
     0
+   ],
+   "0xd0a2a6aac0374d1476e7a11de6f727fcfb855ccaf9f9e7004bacada49d4e2386": [
+    1
+   ],
+   "0xdb49cf7f22086da9aa655bf02a7d92696b7cee7baa980184ca1687143d4bd384": [
+    1
+   ],
+   "0xeb6a1eb4ac1e68f1a60adfe74ee245b35f98df09ea1ac8ecf8b6924ff1658973": [
+    1
    ]
   }
  }
