@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 22.9957,
+ "cash": 24.7827,
  "since": 1795198438,
  "last_ts": 1796500544,
  "positions": {
-  "831157162581700228096036743701105823373169530387971736607332960017422745600": {
-   "cond": "0x01d66b1498ab03bce03e0045610dc7aa7d000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "DO KONCA",
-   "title": "Dota 2: DO KONCA vs Inner Circle - Game 1 Winner",
-   "slug": "dota2-konca-ic-2026-12-05-game1",
-   "event_slug": "dota2-konca-ic-2026-12-05",
-   "shares": 1.78698224852071,
-   "cost": 1.51,
-   "kfee": 0.02,
-   "opened": "2026-12-05T18:10:17+00:00",
-   "mark": 0.9995
-  },
   "755918970021042004693699926003724745423902790593350747235005852355527704576": {
    "cond": "0x01abd5c0ee23c846a136724de47e4bab78000000000000000000000000000000",
    "idx": 0,
@@ -2889,6 +2876,17 @@
    "kfee": 0.04,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T23:32:13+00:00",
+   "title": "Dota 2: DO KONCA vs Inner Circle - Game 1 Winner",
+   "outcome": "DO KONCA",
+   "event_slug": "dota2-konca-ic-2026-12-05",
+   "cost": 1.51,
+   "pnl": 0.28,
+   "kfee": 0.02,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -12427,6 +12425,10 @@
   },
   {
    "t": "2026-12-05T23:17:12+00:00",
+   "equity": 28.33
+  },
+  {
+   "t": "2026-12-05T23:32:13+00:00",
    "equity": 28.33
   }
  ],
