@@ -3,49 +3,10 @@
  "name": "GetsOnBase",
  "addr": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
  "start": 100.0,
- "cash": 128.197,
+ "cash": 211.9206,
  "since": 1795198438,
  "last_ts": 1796501539,
  "positions": {
-  "50967500983936168685687234457279323587045731047981316952876298068893986665414": {
-   "cond": "0x5a8278462088b5feaaf465f9bfc546fd230d1dc4678be2b8b2f0db6668e1be8d",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "CD Santa Clara vs. FC Porto: O/U 2.5",
-   "slug": "por-cds-por-2026-12-05-total-2pt5",
-   "event_slug": "por-cds-por-2026-12-05-more-markets",
-   "shares": 27.63809523809524,
-   "cost": 15.53,
-   "kfee": 0.48,
-   "opened": "2026-12-05T12:22:59+00:00",
-   "mark": 0.0005
-  },
-  "72386052270625331167188421160809895170307517960014240229467440289376974351921": {
-   "cond": "0x9db194ffe2559a9384e65a8718369a4152100f6d8b7ca89f198c3fd0cd6e7556",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Will FC Porto win on 2026-12-05?",
-   "slug": "por-cds-por-2026-12-05-por",
-   "event_slug": "por-cds-por-2026-12-05",
-   "shares": 66.08450704225352,
-   "cost": 23.46,
-   "kfee": 1.06,
-   "opened": "2026-12-05T16:54:17+00:00",
-   "mark": 0.9995
-  },
-  "63710350519357933089558019689691287502908329737099074842185092204197953011239": {
-   "cond": "0x46395f9be2b12b80e8d25b28bae4dcbf5bbe19b4ec4f3d7bf8cec271d855d95d",
-   "idx": 1,
-   "outcome": "CD Santa Clara",
-   "title": "Spread: FC Porto (-1.5)",
-   "slug": "por-cds-por-2026-12-05-spread-away-1pt5",
-   "event_slug": "por-cds-por-2026-12-05-more-markets",
-   "shares": 17.639097744360903,
-   "cost": 11.73,
-   "kfee": 0.28,
-   "opened": "2026-12-05T16:55:26+00:00",
-   "mark": 0.9995
-  },
   "64423184820296164718876794560913670386652198220505928439026912307310401269756": {
    "cond": "0xd0fd205c28e4e71ba907c8d73d8cdd8cd6b0df57fecb4b280467fc71a1bef742",
    "idx": 1,
@@ -70,7 +31,7 @@
    "cost": 4.86,
    "kfee": 0.16,
    "opened": "2026-12-05T20:12:19+00:00",
-   "mark": 0.185
+   "mark": 0.135
   }
  },
  "leader_shares": {
@@ -440,6 +401,39 @@
    "cost": 11.38,
    "pnl": 6.83,
    "kfee": 0.3,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T22:17:10+00:00",
+   "title": "CD Santa Clara vs. FC Porto: O/U 2.5",
+   "outcome": "Under",
+   "event_slug": "por-cds-por-2026-12-05-more-markets",
+   "cost": 15.53,
+   "pnl": -15.53,
+   "kfee": 0.48,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T22:17:10+00:00",
+   "title": "Will FC Porto win on 2026-12-05?",
+   "outcome": "No",
+   "event_slug": "por-cds-por-2026-12-05",
+   "cost": 23.46,
+   "pnl": 42.62,
+   "kfee": 1.06,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T22:17:10+00:00",
+   "title": "Spread: FC Porto (-1.5)",
+   "outcome": "CD Santa Clara",
+   "event_slug": "por-cds-por-2026-12-05-more-markets",
+   "cost": 11.73,
+   "pnl": 5.91,
+   "kfee": 0.28,
    "how": "won",
    "exit_price": 1.0
   }
@@ -6076,6 +6070,10 @@
   {
    "t": "2026-12-05T22:02:14+00:00",
    "equity": 233.55
+  },
+  {
+   "t": "2026-12-05T22:17:10+00:00",
+   "equity": 233.14
   }
  ],
  "kfees": 11.9,
