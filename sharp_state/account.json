@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 84.0536,
+ "cash": 87.3295,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -57,23 +57,6 @@
    "leader_shares": 2812.0,
    "edge": 0.0917,
    "mark": 0.555
-  },
-  "111493253229109239726392678319982524153771367804839882875040567928518205417129": {
-   "cond": "0x22037572ca5308ead1ee7b1c0ecc3a6cd2f00083aa8cdbc2103cfa27bba55155",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Stephon Castle: Assists O/U 6.5",
-   "slug": "nba-sas-dal-2026-12-04-assists-stephon-castle-6pt5",
-   "event_slug": "nba-sas-dal-2026-12-04",
-   "shares": 3.2758620689655173,
-   "cost": 1.9,
-   "kfee": 0.06,
-   "opened": "2026-12-05T00:17:18+00:00",
-   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
-   "leader_name": "CUTJALENHURTS",
-   "leader_shares": 2889.09,
-   "edge": 0.03,
-   "mark": 0.998
   },
   "72686331603727482426358647431125174574333872228713985496458477374411622873002": {
    "cond": "0xeef85a277572bef45841990c3b555a61f218f7b4d013b0bc8a1f9036f5c9becf",
@@ -491,6 +474,17 @@
    "kfee": 0.12,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T05:47:15+00:00",
+   "title": "Stephon Castle: Assists O/U 6.5",
+   "outcome": "No",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "cost": 1.9,
+   "pnl": 1.38,
+   "kfee": 0.06,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -6757,6 +6751,10 @@
   {
    "t": "2026-12-05T05:32:16+00:00",
    "equity": 103.33
+  },
+  {
+   "t": "2026-12-05T05:47:15+00:00",
+   "equity": 103.34
   }
  ],
  "kfees": 4.77,
@@ -6774,7 +6772,7 @@
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796447098,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796442664,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796433788,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796449393,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796409134
  },
  "day": {
@@ -6800,9 +6798,9 @@
    "cost": 91.99
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "n": 2,
-   "net": -4.51,
-   "cost": 4.3
+   "n": 3,
+   "net": -3.19,
+   "cost": 6.2
   }
  },
  "bench": [],
@@ -8410,6 +8408,9 @@
     1
    ],
    "0x2420ee6b1d53d4f2f10c0b0c7921c1522b424d82aec0bf9d937b4dc82b521167": [
+    0
+   ],
+   "0x01d91206d2c7fa7ecc225b0c20fbf177a8000000000000000000000000000000": [
     0
    ]
   }
