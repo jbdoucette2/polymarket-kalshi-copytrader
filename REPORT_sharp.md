@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-05T19:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-05T20:02:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$102.27** (+2.27; after Kalshi fees -2.71) · 20-17 · sold early 0 · 6 open ($22.80) · max drawdown 13.4%
+**$102.23** (+2.23; after Kalshi fees -2.75) · 20-17 · sold early 0 · 6 open ($22.80) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -22,7 +22,7 @@ Updated 2026-12-05T19:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 56c |
 | Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 | 30c |
 | Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 | 54c |
-| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 59c |
+| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 58c |
 
 ## Recent decisions
 
