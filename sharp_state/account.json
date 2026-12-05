@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 80.3995,
+ "cash": 85.9984,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -58,23 +58,6 @@
    "edge": 0.0917,
    "mark": 0.555
   },
-  "72686331603727482426358647431125174574333872228713985496458477374411622873002": {
-   "cond": "0xeef85a277572bef45841990c3b555a61f218f7b4d013b0bc8a1f9036f5c9becf",
-   "idx": 0,
-   "outcome": "Blue Jackets",
-   "title": "Blue Jackets vs. Predators",
-   "slug": "nhl-cbj-nsh-2026-12-05",
-   "event_slug": "nhl-cbj-nsh-2026-12-05",
-   "shares": 7.0989010989010985,
-   "cost": 3.23,
-   "kfee": 0.13,
-   "opened": "2026-12-05T04:02:23+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 2185.59091,
-   "edge": 0.067,
-   "mark": 0.995
-  },
   "54665483892376492547391259593485842285432735494263011650078805917346767825890": {
    "cond": "0x0eed9f258828029fb70d4778836f61f40771b84e7492e6b24088dc45604b045a",
    "idx": 1,
@@ -108,6 +91,23 @@
    "leader_shares": 1618.0,
    "edge": 0.1052,
    "mark": 0.585
+  },
+  "82896233661606052800335316439315952066689170297085641230995000305282278597930": {
+   "cond": "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843",
+   "idx": 1,
+   "outcome": "Under",
+   "title": "Suns vs. Rockets: O/U 219.5",
+   "slug": "nba-phx-hou-2026-12-06-total-219pt5",
+   "event_slug": "nba-phx-hou-2026-12-06",
+   "shares": 3.225806451612903,
+   "cost": 1.5,
+   "kfee": 0.06,
+   "opened": "2026-12-05T21:47:12+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 17882.93,
+   "edge": 0.03,
+   "mark": 0.455
   }
  },
  "leader_shares": {},
@@ -517,6 +517,17 @@
    "cost": 1.9,
    "pnl": 1.38,
    "kfee": 0.06,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T21:47:12+00:00",
+   "title": "Blue Jackets vs. Predators",
+   "outcome": "Blue Jackets",
+   "event_slug": "nhl-cbj-nsh-2026-12-05",
+   "cost": 3.23,
+   "pnl": 3.87,
+   "kfee": 0.13,
    "how": "won",
    "exit_price": 1.0
   }
@@ -2131,6 +2142,32 @@
    "price": 0.49,
    "leader_price": 0.44,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-05T21:47:12+00:00",
+   "kind": "skip",
+   "title": "Suns vs. Rockets: O/U 219.5",
+   "outcome": "Under",
+   "event_slug": "nba-phx-hou-2026-12-06",
+   "leader_usd": 192.72,
+   "reason": "small bet for this wallet",
+   "price": 0.455,
+   "leader_price": 0.44,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-05T21:47:12+00:00",
+   "kind": "buy",
+   "title": "Suns vs. Rockets: O/U 219.5",
+   "outcome": "Under",
+   "event_slug": "nba-phx-hou-2026-12-06",
+   "leader_usd": 7868.49,
+   "stake": 1.5,
+   "price": 0.465,
+   "leader_price": 0.44,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.03,
+   "agree": false
   }
  ],
  "history": [
@@ -7093,11 +7130,15 @@
   {
    "t": "2026-12-05T21:32:23+00:00",
    "equity": 107.16
+  },
+  {
+   "t": "2026-12-05T21:47:12+00:00",
+   "equity": 107.16
   }
  ],
- "kfees": 4.98,
- "copied": 43,
- "skipped": 84,
+ "kfees": 5.04,
+ "copied": 44,
+ "skipped": 85,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7108,8 +7149,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796505537,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796502598,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796506948,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796506798,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796493692,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796501539
  },
@@ -7117,7 +7158,7 @@
   "2026-12-02": 21.18,
   "2026-12-03": 5.25,
   "2026-12-04": 5.09,
-  "2026-12-05": 12.06
+  "2026-12-05": 13.56
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -7131,9 +7172,9 @@
    "cost": 21.3
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
-   "n": 29,
-   "net": -10.1,
-   "cost": 91.99
+   "n": 30,
+   "net": -6.36,
+   "cost": 95.22
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
    "n": 3,
@@ -7176,6 +7217,12 @@
   [
    1796506343,
    "0x61f8d4e185bf22a3f60ede3f428ebad3736857203a0cafb16fbca6b45298cc75",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796507232,
+   "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
@@ -7342,15 +7389,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xb1f9856ab7fd77821a0f6732ac7859fa9612b8a1fb994cffb6944fe9a07494d1": [
-    0
-   ],
-   "0x924147f70c528ba08b5cea5920b572b57d8acd14ed08744f81c8329f5d9fd887": [
-    1
-   ],
-   "0x38d6e77ce75b99881f69b23a073f7b73bf74f93fca5302b9750a91ed2ecb909f": [
-    0
-   ],
    "0x6511d9f37b74137ff2f78a45aca76fcdad300eb32b78e9a24fcd930fb06661a3": [
     0
    ],
@@ -8268,6 +8306,15 @@
    ],
    "0x61f8d4e185bf22a3f60ede3f428ebad3736857203a0cafb16fbca6b45298cc75": [
     1
+   ],
+   "0xf7d46dcb2420470f667b676ed4d2c6667a488be5263932bd3be578c136655840": [
+    1
+   ],
+   "0x625c06f2d0a30a5c77d57dd665184121577f4b21c0db543dce64599cca8afb24": [
+    1
+   ],
+   "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -8797,6 +8844,9 @@
     0
    ],
    "0x9244b7fa98d750a6f5251c38ebb259d73c13793df5a5afe851b770ac3f29f631": [
+    1
+   ],
+   "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843": [
     1
    ]
   },
