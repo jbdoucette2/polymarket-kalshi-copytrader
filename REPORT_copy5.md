@@ -1,14 +1,14 @@
 # Copy-5 paper accounts
 
-Updated 2026-12-05T15:02:20+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-12-05T15:17:13+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $91.61 | -8.39 | -16.24 | 21-23 | 1 | 3 ($25.16) | 36.3% |
+| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $89.45 | -10.55 | -18.70 | 21-23 | 1 | 3 ($30.65) | 36.3% |
 | B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $77.64 | -22.36 | -27.07 | 14-21 | 2 | 4 ($18.51) | 42.1% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $62.24 | -37.76 | -60.51 | 99-82 | 0 | 17 ($62.22) | 73.4% |
-| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $195.43 | +95.43 | +85.73 | 17-13 | 0 | 1 ($3.80) | 24.1% |
-| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $29.02 | -70.98 | -104.39 | 81-86 | 40 | 5 ($6.76) | 80.6% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $62.79 | -37.21 | -59.96 | 99-82 | 0 | 17 ($62.22) | 73.4% |
+| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $195.51 | +95.51 | +85.81 | 17-13 | 0 | 1 ($3.80) | 24.1% |
+| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $29.21 | -70.79 | -104.20 | 81-86 | 40 | 5 ($6.76) | 80.6% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
 
