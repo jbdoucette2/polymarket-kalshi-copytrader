@@ -3,7 +3,7 @@
  "name": "Flipadelphia",
  "addr": "0x448861155279dbf833d041b963e3ac854599e319",
  "start": 100.0,
- "cash": 33.2491,
+ "cash": 39.4773,
  "since": 1795198438,
  "last_ts": 1796503971,
  "positions": {
@@ -44,7 +44,7 @@
    "cost": 4.67,
    "kfee": 0.01,
    "opened": "2026-11-30T17:44:56+00:00",
-   "mark": 0.9655
+   "mark": 0.965
   },
   "39839649379979262874224474703228993451530996696316314037781119946088999891171": {
    "cond": "0x0fcfcfc35d71424c0693c717d2e3bc9b8992910835d124d80cd2f01498f1d3dc",
@@ -58,58 +58,6 @@
    "kfee": 0.03,
    "opened": "2026-12-03T13:40:12+00:00",
    "mark": 0.865
-  },
-  "82381132691878004387974161345160059507442831660393688917982776143775264323934": {
-   "cond": "0x09e363912293b5b7b129b3af83120660022ccf24b0a76d2bfb371492eeb9e4f9",
-   "idx": 0,
-   "outcome": "Toledo",
-   "title": "Spread: Toledo (-6.5)",
-   "slug": "cfb-toledo-buf-2026-12-05-spread-away-6pt5",
-   "event_slug": "cfb-toledo-buf-2026-12-05",
-   "shares": 5.384615384615385,
-   "cost": 3.15,
-   "kfee": 0.1,
-   "opened": "2026-12-05T16:38:46+00:00",
-   "mark": 0.0005
-  },
-  "9180010302900608067757725390828499361752264140978897069386497948702601788190": {
-   "cond": "0xc2f9910761a2a0ed16d85f5ce19c5a285df34882b021cd53772fc54a775d2a86",
-   "idx": 0,
-   "outcome": "Toledo",
-   "title": "Spread: Toledo (-7.5)",
-   "slug": "cfb-toledo-buf-2026-12-05-spread-away-7pt5",
-   "event_slug": "cfb-toledo-buf-2026-12-05",
-   "shares": 8.838095238095237,
-   "cost": 4.64,
-   "kfee": 0.16,
-   "opened": "2026-12-05T16:58:05+00:00",
-   "mark": 0.0005
-  },
-  "84628372105938565839044715671480312802254980238604972503065593460578918769413": {
-   "cond": "0x3beb23fb53e9fae026cceacd898ffd8fcfce45de0dfddc97abb442ef60b48048",
-   "idx": 0,
-   "outcome": "Toledo",
-   "title": "Toledo vs. Buffalo",
-   "slug": "cfb-toledo-buf-2026-12-05",
-   "event_slug": "cfb-toledo-buf-2026-12-05",
-   "shares": 6.228187919463087,
-   "cost": 4.64,
-   "kfee": 0.09,
-   "opened": "2026-12-05T16:59:20+00:00",
-   "mark": 0.9995
-  },
-  "31719535821468254931011550708152889269067058203774925586121891257329807366635": {
-   "cond": "0x8789f42beb6ab16fce87ad62b819c78ffefe41b0eb905ba997f84461113d88c1",
-   "idx": 0,
-   "outcome": "Toledo",
-   "title": "Spread: Toledo (-4.5)",
-   "slug": "cfb-toledo-buf-2026-12-05-spread-away-4pt5",
-   "event_slug": "cfb-toledo-buf-2026-12-05",
-   "shares": 2.4390243902439024,
-   "cost": 1.5,
-   "kfee": 0.05,
-   "opened": "2026-12-05T16:59:53+00:00",
-   "mark": 0.0005
   },
   "110633970159844234786982000343555676642576749439569648097887322684608523444353": {
    "cond": "0x53b44fd498b2fc4f07b1b3f11bece2c56942d99b8f95631ec9c5288c59162c9d",
@@ -671,6 +619,50 @@
    "cost": 6.97,
    "pnl": -6.97,
    "kfee": 0.14,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T21:17:11+00:00",
+   "title": "Spread: Toledo (-6.5)",
+   "outcome": "Toledo",
+   "event_slug": "cfb-toledo-buf-2026-12-05",
+   "cost": 3.15,
+   "pnl": -3.15,
+   "kfee": 0.1,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T21:17:11+00:00",
+   "title": "Spread: Toledo (-7.5)",
+   "outcome": "Toledo",
+   "event_slug": "cfb-toledo-buf-2026-12-05",
+   "cost": 4.64,
+   "pnl": -4.64,
+   "kfee": 0.16,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T21:17:11+00:00",
+   "title": "Toledo vs. Buffalo",
+   "outcome": "Toledo",
+   "event_slug": "cfb-toledo-buf-2026-12-05",
+   "cost": 4.64,
+   "pnl": 1.59,
+   "kfee": 0.09,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T21:17:11+00:00",
+   "title": "Spread: Toledo (-4.5)",
+   "outcome": "Toledo",
+   "event_slug": "cfb-toledo-buf-2026-12-05",
+   "cost": 1.5,
+   "pnl": -1.5,
+   "kfee": 0.05,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -7228,6 +7220,10 @@
   {
    "t": "2026-12-05T21:02:15+00:00",
    "equity": 60.27
+  },
+  {
+   "t": "2026-12-05T21:17:11+00:00",
+   "equity": 60.26
   }
  ],
  "kfees": 5.42,
