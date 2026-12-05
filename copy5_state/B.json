@@ -3,7 +3,7 @@
  "name": "Flipadelphia",
  "addr": "0x448861155279dbf833d041b963e3ac854599e319",
  "start": 100.0,
- "cash": 48.2473,
+ "cash": 53.771,
  "since": 1795198438,
  "last_ts": 1796432494,
  "positions": {
@@ -70,33 +70,7 @@
    "cost": 3.92,
    "kfee": 0.07,
    "opened": "2026-12-04T16:59:21+00:00",
-   "mark": 0.815
-  },
-  "33614336374008446451156582915528599320704474780606195975846164380222008393234": {
-   "cond": "0x4677ea549456cb37165f7eaea049e1a475064fc0304d3fdc5fe8c4be2428c53c",
-   "idx": 0,
-   "outcome": "Georgia Southern",
-   "title": "Spread: Georgia Southern (-1.5)",
-   "slug": "cfb-loutch-gas-2026-12-04-spread-home-1pt5",
-   "event_slug": "cfb-loutch-gas-2026-12-04",
-   "shares": 2.689075630252101,
-   "cost": 1.6,
-   "kfee": 0.05,
-   "opened": "2026-12-04T23:59:31+00:00",
-   "mark": 0.9995
-  },
-  "50551045818172624556353077792527144958988013450657227163263204955874349849955": {
-   "cond": "0x942445917bf7a1090eed85db1a748cd1468b9f0cc4b28bb2af3779059423e16a",
-   "idx": 1,
-   "outcome": "Georgia Southern",
-   "title": "Louisiana Tech vs. Georgia Southern",
-   "slug": "cfb-loutch-gas-2026-12-04",
-   "event_slug": "cfb-loutch-gas-2026-12-04",
-   "shares": 2.8346456692913384,
-   "cost": 1.8,
-   "kfee": 0.05,
-   "opened": "2026-12-05T00:00:23+00:00",
-   "mark": 0.9995
+   "mark": 0.605
   },
   "97624168502351303737303306890724248977605049649785209551058607767939940487602": {
    "cond": "0x2375119fb994685c52db8574c2a3fc2031132260016183812335f3b44e57ff32",
@@ -109,7 +83,7 @@
    "cost": 3.63,
    "kfee": 0.13,
    "opened": "2026-12-05T01:01:34+00:00",
-   "mark": 0.835
+   "mark": 0.775
   }
  },
  "leader_shares": {
@@ -570,6 +544,28 @@
    "cost": 2.14,
    "pnl": 0.03,
    "kfee": 0.01,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T04:02:20+00:00",
+   "title": "Spread: Georgia Southern (-1.5)",
+   "outcome": "Georgia Southern",
+   "event_slug": "cfb-loutch-gas-2026-12-04",
+   "cost": 1.6,
+   "pnl": 1.09,
+   "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T04:02:20+00:00",
+   "title": "Louisiana Tech vs. Georgia Southern",
+   "outcome": "Georgia Southern",
+   "event_slug": "cfb-loutch-gas-2026-12-04",
+   "cost": 1.8,
+   "pnl": 1.03,
+   "kfee": 0.05,
    "how": "won",
    "exit_price": 1.0
   }
@@ -6710,6 +6706,10 @@
   {
    "t": "2026-12-05T03:47:11+00:00",
    "equity": 82.89
+  },
+  {
+   "t": "2026-12-05T04:02:20+00:00",
+   "equity": 81.39
   }
  ],
  "kfees": 4.71,

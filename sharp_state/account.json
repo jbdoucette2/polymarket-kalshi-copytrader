@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 87.2836,
+ "cash": 84.0536,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -74,6 +74,23 @@
    "leader_shares": 2889.09,
    "edge": 0.03,
    "mark": 0.495
+  },
+  "72686331603727482426358647431125174574333872228713985496458477374411622873002": {
+   "cond": "0xeef85a277572bef45841990c3b555a61f218f7b4d013b0bc8a1f9036f5c9becf",
+   "idx": 0,
+   "outcome": "Blue Jackets",
+   "title": "Blue Jackets vs. Predators",
+   "slug": "nhl-cbj-nsh-2026-12-05",
+   "event_slug": "nhl-cbj-nsh-2026-12-05",
+   "shares": 7.0989010989010985,
+   "cost": 3.23,
+   "kfee": 0.13,
+   "opened": "2026-12-05T04:02:23+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 2185.59091,
+   "edge": 0.067,
+   "mark": 0.445
   }
  },
  "leader_shares": {},
@@ -2020,6 +2037,20 @@
    "price": 0.515,
    "leader_price": 0.5,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-05T04:02:23+00:00",
+   "kind": "buy",
+   "title": "Blue Jackets vs. Predators",
+   "outcome": "Blue Jackets",
+   "event_slug": "nhl-cbj-nsh-2026-12-05",
+   "leader_usd": 961.66,
+   "stake": 3.23,
+   "price": 0.455,
+   "leader_price": 0.44,
+   "leader": "ic4cream",
+   "edge": 0.067,
+   "agree": false
   }
  ],
  "history": [
@@ -6698,10 +6729,14 @@
   {
    "t": "2026-12-05T03:47:14+00:00",
    "equity": 101.76
+  },
+  {
+   "t": "2026-12-05T04:02:23+00:00",
+   "equity": 101.69
   }
  ],
- "kfees": 4.64,
- "copied": 40,
+ "kfees": 4.77,
+ "copied": 41,
  "skipped": 82,
  "lead": {},
  "seen": {
@@ -6713,8 +6748,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796442221,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796439047,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796442833,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796442664,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796433788,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796409134
  },
@@ -6722,7 +6757,7 @@
   "2026-12-02": 21.18,
   "2026-12-03": 5.25,
   "2026-12-04": 5.09,
-  "2026-12-05": 1.9
+  "2026-12-05": 5.13
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -6770,6 +6805,12 @@
    1796435232,
    "0x4533f5c167d288b6899f89e0dbfc4974ae040a1058a4de05fc2e0466543a1c56",
    1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796443343,
+   "0xeef85a277572bef45841990c3b555a61f218f7b4d013b0bc8a1f9036f5c9becf",
+   0,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
@@ -6935,12 +6976,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x664d2a6fe56e8d2fedddd2fe2f41d8e6822aecaefd295185903c7e87936e0a23": [
-    0
-   ],
-   "0x0ff6d940afed967a910415dfff4a7cec34c3011f2bb314ce4e902fcc48b29ff4": [
-    1
-   ],
    "0x96e3901c763ff4c75047d75614ba6513ff17f4ad74d02d5f5279ee88b2d70454": [
     0
    ],
@@ -7862,6 +7897,12 @@
    ],
    "0x566cd74dc8e71b9d67c3ff0200da3ce6ca35f035b9daf25dcd242a7e4344942c": [
     0
+   ],
+   "0x9a0cb4ac4fdf6095016f9600229acc1a4fa451bea7f8300038769d7c4deffec2": [
+    1
+   ],
+   "0x80433dcef48b7459bd9d34ea7b32bba95250f322d3a7e8c94f954d152accd90d": [
+    0
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -8325,6 +8366,9 @@
     1
    ],
    "0xf7790a770a36c1c2a5812c47dded8dbfd372314774a150dc0301e43a2a93109e": [
+    0
+   ],
+   "0xeef85a277572bef45841990c3b555a61f218f7b4d013b0bc8a1f9036f5c9becf": [
     0
    ]
   },

@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-05T03:47:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-05T04:02:24+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$101.76** (+1.76; after Kalshi fees -2.88) · 19-17 · sold early 0 · 4 open ($14.54) · max drawdown 13.4%
+**$101.69** (+1.69; after Kalshi fees -3.08) · 19-17 · sold early 0 · 5 open ($17.77) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -21,11 +21,13 @@ Updated 2026-12-05T03:47:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 60c |
 | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 56c |
 | Stephon Castle: Assists O/U 6.5 | No | CUTJALENHURTS | $1.90 | 50c |
+| Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 | 44c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-05 04:02 | buy | Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 at 46c |
 | 12-05 01:47 | skip | Spurs vs. Mavericks: O/U 224.5 | Under | ic4cream | already have a bet on this game |
 | 12-05 00:17 | buy | Stephon Castle: Assists O/U 6.5 | No | CUTJALENHURTS | $1.90 at 58c |
 | 12-04 18:47 | skip | Lions vs. Falcons | Lions | ic4cream | already have a bet on this game |
@@ -65,7 +67,6 @@ Updated 2026-12-05T03:47:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-01 15:02 | skip | Spread: 76ers (-4.5) | Grizzlies | ic4cream | small bet for this wallet |
 | 12-01 15:02 | skip | Spread: 76ers (-5.5) | Grizzlies | ic4cream | already have a bet on this game |
 | 12-01 14:17 | skip | Spread: Cavaliers (-3.5) | Pacers | ic4cream | already have a bet on this game |
-| 12-01 14:17 | buy | North Alabama Lions vs. DePaul Blue Demons: O/U 137.5 | Under | ic4cream | $1.37 at 55c |
 
 ## Walk-forward test (2026-11-24)
 
