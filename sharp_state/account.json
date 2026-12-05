@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 87.3295,
+ "cash": 85.5595,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -73,7 +73,24 @@
    "leader_name": "ic4cream",
    "leader_shares": 2185.59091,
    "edge": 0.067,
-   "mark": 0.335
+   "mark": 0.325
+  },
+  "54665483892376492547391259593485842285432735494263011650078805917346767825890": {
+   "cond": "0x0eed9f258828029fb70d4778836f61f40771b84e7492e6b24088dc45604b045a",
+   "idx": 1,
+   "outcome": "No",
+   "title": "Isaiah Joe: 3-Pointers Made O/U 3.5",
+   "slug": "nba-bos-det-2026-12-05-threes-isaiah-joe-3pt5",
+   "event_slug": "nba-bos-det-2026-12-05",
+   "shares": 3.2477064220183482,
+   "cost": 1.77,
+   "kfee": 0.06,
+   "opened": "2026-12-05T19:32:16+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 4995.0,
+   "edge": 0.03,
+   "mark": 0.535
   }
  },
  "leader_shares": {},
@@ -2044,6 +2061,20 @@
    "leader_price": 0.44,
    "leader": "ic4cream",
    "edge": 0.067,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-05T19:32:16+00:00",
+   "kind": "buy",
+   "title": "Isaiah Joe: 3-Pointers Made O/U 3.5",
+   "outcome": "No",
+   "event_slug": "nba-bos-det-2026-12-05",
+   "leader_usd": 2697.3,
+   "stake": 1.77,
+   "price": 0.545,
+   "leader_price": 0.54,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.03,
    "agree": false
   }
  ],
@@ -6971,10 +7002,14 @@
   {
    "t": "2026-12-05T19:17:12+00:00",
    "equity": 102.56
+  },
+  {
+   "t": "2026-12-05T19:32:16+00:00",
+   "equity": 102.46
   }
  ],
- "kfees": 4.77,
- "copied": 41,
+ "kfees": 4.83,
+ "copied": 42,
  "skipped": 82,
  "lead": {},
  "seen": {
@@ -6986,7 +7021,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796497939,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796498809,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796496370,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796493692,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796494322
@@ -6995,7 +7030,7 @@
   "2026-12-02": 21.18,
   "2026-12-03": 5.25,
   "2026-12-04": 5.09,
-  "2026-12-05": 5.13
+  "2026-12-05": 6.9
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -7038,6 +7073,12 @@
    "0xeef85a277572bef45841990c3b555a61f218f7b4d013b0bc8a1f9036f5c9becf",
    0,
    "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796499136,
+   "0x0eed9f258828029fb70d4778836f61f40771b84e7492e6b24088dc45604b045a",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
  "sides": {
@@ -7202,12 +7243,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xbe0d952cbf8c52c59618480fcba71cd13fad2ef9a27af9e026f7c990dbbfa59f": [
-    1
-   ],
-   "0xfba50e814202c3a2de1ff4977fc38b6d4cf6454bc3088e44bd73b8954c3815ec": [
-    1
-   ],
    "0xb81eda13642264f14b4737b2f940fc1d50a5f31e1c41d1554c8d2cb59f5658c6": [
     0
    ],
@@ -8126,6 +8161,12 @@
     0
    ],
    "0x9e9aff2a2d92cb78076d6c69355b759e2f62e6e87f0f3279fc8f7086e43640f2": [
+    1
+   ],
+   "0x0f9883c3ae487ab74ebb614c266f0e7a3f2ecc861afe06f867ebac5bbf448c0e": [
+    0
+   ],
+   "0x0eed9f258828029fb70d4778836f61f40771b84e7492e6b24088dc45604b045a": [
     1
    ]
   },

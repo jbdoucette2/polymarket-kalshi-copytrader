@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-05T19:17:13+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-05T19:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$102.56** (+2.56; after Kalshi fees -2.21) · 20-17 · sold early 0 · 4 open ($15.87) · max drawdown 13.4%
+**$102.46** (+2.46; after Kalshi fees -2.37) · 20-17 · sold early 0 · 5 open ($17.64) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,12 +20,14 @@ Updated 2026-12-05T19:17:13+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 60c |
 | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 56c |
-| Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 | 34c |
+| Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 | 32c |
+| Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 | 54c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-05 19:32 | buy | Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 at 55c |
 | 12-05 04:02 | buy | Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 at 46c |
 | 12-05 01:47 | skip | Spurs vs. Mavericks: O/U 224.5 | Under | ic4cream | already have a bet on this game |
 | 12-05 00:17 | buy | Stephon Castle: Assists O/U 6.5 | No | CUTJALENHURTS | $1.90 at 58c |
@@ -65,7 +67,6 @@ Updated 2026-12-05T19:17:13+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-01 16:47 | skip | Raptors vs. Rockets: O/U 215.5 | Under | ic4cream | small bet for this wallet |
 | 12-01 15:02 | skip | Spread: 76ers (-4.5) | Grizzlies | ic4cream | small bet for this wallet |
 | 12-01 15:02 | skip | Spread: 76ers (-5.5) | Grizzlies | ic4cream | already have a bet on this game |
-| 12-01 14:17 | skip | Spread: Cavaliers (-3.5) | Pacers | ic4cream | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 
