@@ -3,50 +3,10 @@
  "name": "BreakTheBank",
  "addr": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
  "start": 100.0,
- "cash": 58.084,
+ "cash": 64.5051,
  "since": 1795198438,
  "last_ts": 1796485066,
- "positions": {
-  "32353220969895252414056221577454908409193311602306461198475252256727599945814": {
-   "cond": "0x288b6cce271651a283ef7cd2a393014a19d2df004f0806fd1d20ac61221b0c72",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Will Manchester United FC win on 2026-12-05?",
-   "slug": "epl-mun-cov-2026-12-05-mun",
-   "event_slug": "epl-mun-cov-2026-12-05",
-   "shares": 36.62217408961689,
-   "cost": 15.9,
-   "kfee": 0.65,
-   "opened": "2026-12-05T14:28:11+00:00",
-   "mark": 0.0005
-  },
-  "38443722976049209235831162219137284163989087605243560523586864598090490831179": {
-   "cond": "0x8b7565baa0b691254dd7068bccd915631f2b559720d64e2c375791e1872bdf6a",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Will Coventry City FC win on 2026-12-05?",
-   "slug": "epl-mun-cov-2026-12-05-cov",
-   "event_slug": "epl-mun-cov-2026-12-05",
-   "shares": 6.421052631578948,
-   "cost": 5.49,
-   "kfee": 0.06,
-   "opened": "2026-12-05T14:35:40+00:00",
-   "mark": 0.9995
-  },
-  "93058002992048368206695258998551209953447411269639179525013215194878176792203": {
-   "cond": "0x2dcd8e785d410a449ec1f403ad300d447f7f1455e19cc625ab7059b2cf87faed",
-   "idx": 0,
-   "outcome": "Yes",
-   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-   "slug": "epl-mun-cov-2026-12-05-draw",
-   "event_slug": "epl-mun-cov-2026-12-05",
-   "shares": 59.50306527226831,
-   "cost": 14.75,
-   "kfee": 0.79,
-   "opened": "2026-12-05T14:55:08+00:00",
-   "mark": 0.0005
-  }
- },
+ "positions": {},
  "leader_shares": {
   "11376846649846397637629515718287737992489767404893188768280033139373736291692": 139143.03,
   "12042500102922379995800896870229961180519863063448798221842069005259042944123": 15786.47,
@@ -638,6 +598,39 @@
    "kfee": 0.12,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T19:02:12+00:00",
+   "title": "Will Manchester United FC win on 2026-12-05?",
+   "outcome": "No",
+   "event_slug": "epl-mun-cov-2026-12-05",
+   "cost": 15.9,
+   "pnl": -15.9,
+   "kfee": 0.65,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T19:02:12+00:00",
+   "title": "Will Coventry City FC win on 2026-12-05?",
+   "outcome": "No",
+   "event_slug": "epl-mun-cov-2026-12-05",
+   "cost": 5.49,
+   "pnl": 0.93,
+   "kfee": 0.06,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T19:02:12+00:00",
+   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
+   "outcome": "Yes",
+   "event_slug": "epl-mun-cov-2026-12-05",
+   "cost": 14.75,
+   "pnl": -14.75,
+   "kfee": 0.79,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -6821,6 +6814,10 @@
   {
    "t": "2026-12-05T18:47:10+00:00",
    "equity": 64.55
+  },
+  {
+   "t": "2026-12-05T19:02:12+00:00",
+   "equity": 64.51
   }
  ],
  "kfees": 8.57,

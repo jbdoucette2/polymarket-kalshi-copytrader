@@ -3,7 +3,7 @@
  "name": "ic4cream",
  "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
  "start": 100.0,
- "cash": 0.0035,
+ "cash": 7.6171,
  "since": 1795198438,
  "last_ts": 1796496370,
  "positions": {
@@ -135,7 +135,7 @@
    "cost": 3.91,
    "kfee": 0.15,
    "opened": "2026-12-05T02:50:47+00:00",
-   "mark": 0.495
+   "mark": 0.27
   },
   "72686331603727482426358647431125174574333872228713985496458477374411622873002": {
    "cond": "0xeef85a277572bef45841990c3b555a61f218f7b4d013b0bc8a1f9036f5c9becf",
@@ -174,7 +174,7 @@
    "cost": 3.73,
    "kfee": 0.13,
    "opened": "2026-12-05T13:45:08+00:00",
-   "mark": 0.74
+   "mark": 0.57
   },
   "65933522917598494677180523852917002411149060915698762670673904408548082302113": {
    "cond": "0x14e811525428f64e29650b04a48d93c0d84866b0c70fd3cbf792c30618f54ca5",
@@ -187,20 +187,7 @@
    "cost": 2.0,
    "kfee": 0.06,
    "opened": "2026-12-05T13:52:41+00:00",
-   "mark": 0.555
-  },
-  "100077576570490429072094204124747115206488403944064166122473163713753973816257": {
-   "cond": "0x778fad4adcbb4279f15d93484564d3a0b69a1d4c3a9c262ca4936e65d2ed1e25",
-   "idx": 1,
-   "outcome": "Coventry City FC",
-   "title": "Spread: Manchester United FC (-1.5)",
-   "slug": "epl-mun-cov-2026-12-05-spread-home-1pt5",
-   "event_slug": "epl-mun-cov-2026-12-05-more-markets",
-   "shares": 2.5426356589147283,
-   "cost": 1.64,
-   "kfee": 0.05,
-   "opened": "2026-12-05T13:54:31+00:00",
-   "mark": 0.0005
+   "mark": 0.5
   },
   "88815674568126755496940483543149715449609389420701538286417856260233442728611": {
    "cond": "0xc859144bcd8822d6d803b07feab24015cf451df53bbc4a8ed62ff65593e45e7f",
@@ -214,19 +201,6 @@
    "kfee": 0.08,
    "opened": "2026-12-05T14:09:04+00:00",
    "mark": 0.535
-  },
-  "69777063333712130236415236588208394764482296412270839173508793672875572192037": {
-   "cond": "0x2dcd8e785d410a449ec1f403ad300d447f7f1455e19cc625ab7059b2cf87faed",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-   "slug": "epl-mun-cov-2026-12-05-draw",
-   "event_slug": "epl-mun-cov-2026-12-05",
-   "shares": 7.6136079611201115,
-   "cost": 5.62,
-   "kfee": 0.11000000000000001,
-   "opened": "2026-12-05T14:30:25+00:00",
-   "mark": 0.9995
   }
  },
  "leader_shares": {
@@ -2571,6 +2545,28 @@
    "kfee": 0.23,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T19:02:12+00:00",
+   "title": "Spread: Manchester United FC (-1.5)",
+   "outcome": "Coventry City FC",
+   "event_slug": "epl-mun-cov-2026-12-05-more-markets",
+   "cost": 1.64,
+   "pnl": -1.64,
+   "kfee": 0.05,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T19:02:12+00:00",
+   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
+   "outcome": "No",
+   "event_slug": "epl-mun-cov-2026-12-05",
+   "cost": 5.62,
+   "pnl": 1.99,
+   "kfee": 0.11,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -12082,6 +12078,10 @@
   {
    "t": "2026-12-05T18:47:10+00:00",
    "equity": 64.48
+  },
+  {
+   "t": "2026-12-05T19:02:12+00:00",
+   "equity": 61.21
   }
  ],
  "kfees": 22.75,
