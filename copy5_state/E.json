@@ -3,36 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 19.5811,
+ "cash": 22.9957,
  "since": 1795198438,
  "last_ts": 1796500544,
  "positions": {
-  "452473853771222634539045862306601572018834719889543901429975160573749362688": {
-   "cond": "0x0100175403ab6ea996d7bd61b943f6e4a0000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Team Yandex",
-   "title": "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
-   "slug": "dota2-ty-navi-2026-12-05",
-   "event_slug": "dota2-ty-navi-2026-12-05",
-   "shares": 1.7660818713450293,
-   "cost": 1.51,
-   "kfee": 0.02,
-   "opened": "2026-12-05T14:53:08+00:00",
-   "mark": 0.9995
-  },
-  "517527898460047400617649583074657556800036229364017705593723203336588492800": {
-   "cond": "0x0124e910a425e875eaf20c06cdfcf3e6f5000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Team Yandex",
-   "title": "Dota 2: Team Yandex vs Natus Vincere - Game 2 Winner",
-   "slug": "dota2-ty-navi-2026-12-05-game2",
-   "event_slug": "dota2-ty-navi-2026-12-05",
-   "shares": 1.6484848484848487,
-   "cost": 1.36,
-   "kfee": 0.02,
-   "opened": "2026-12-05T15:51:20+00:00",
-   "mark": 0.9995
-  },
   "772334965529291373269056597225646078358366463740949895766347402113147994112": {
    "cond": "0x01b520480b9a39d8835689c9206ffed2c4000000000000000000000000000000",
    "idx": 0,
@@ -2893,6 +2867,28 @@
    "cost": 1.4,
    "pnl": 1.58,
    "kfee": 0.06,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T21:02:15+00:00",
+   "title": "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
+   "outcome": "Team Yandex",
+   "event_slug": "dota2-ty-navi-2026-12-05",
+   "cost": 1.51,
+   "pnl": 0.26,
+   "kfee": 0.02,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T21:02:15+00:00",
+   "title": "Dota 2: Team Yandex vs Natus Vincere - Game 2 Winner",
+   "outcome": "Team Yandex",
+   "event_slug": "dota2-ty-navi-2026-12-05",
+   "cost": 1.36,
+   "pnl": 0.29,
+   "kfee": 0.02,
    "how": "won",
    "exit_price": 1.0
   }
@@ -12393,6 +12389,10 @@
   },
   {
    "t": "2026-12-05T20:47:10+00:00",
+   "equity": 28.33
+  },
+  {
+   "t": "2026-12-05T21:02:15+00:00",
    "equity": 28.33
   }
  ],
