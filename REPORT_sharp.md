@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-05T02:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-05T02:32:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$101.97** (+1.97; after Kalshi fees -2.67) · 19-17 · sold early 0 · 4 open ($14.54) · max drawdown 12.9%
+**$101.76** (+1.76; after Kalshi fees -2.88) · 19-17 · sold early 0 · 4 open ($14.54) · max drawdown 12.9%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,7 +20,7 @@ Updated 2026-12-05T02:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 60c |
 | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 56c |
-| Stephon Castle: Assists O/U 6.5 | No | CUTJALENHURTS | $1.90 | 56c |
+| Stephon Castle: Assists O/U 6.5 | No | CUTJALENHURTS | $1.90 | 50c |
 
 ## Recent decisions
 
