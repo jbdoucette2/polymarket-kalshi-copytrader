@@ -73,7 +73,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 2889.09,
    "edge": 0.03,
-   "mark": 0.57
+   "mark": 0.555
   }
  },
  "leader_shares": {},
@@ -2008,6 +2008,18 @@
    "leader": "CUTJALENHURTS",
    "edge": 0.03,
    "agree": false
+  },
+  {
+   "ts": "2026-12-05T01:47:12+00:00",
+   "kind": "skip",
+   "title": "Spurs vs. Mavericks: O/U 224.5",
+   "outcome": "Under",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "leader_usd": 1550.15,
+   "reason": "already have a bet on this game",
+   "price": 0.515,
+   "leader_price": 0.5,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -6650,11 +6662,15 @@
   {
    "t": "2026-12-05T01:32:13+00:00",
    "equity": 102.0
+  },
+  {
+   "t": "2026-12-05T01:47:12+00:00",
+   "equity": 101.95
   }
  ],
  "kfees": 4.64,
  "copied": 40,
- "skipped": 81,
+ "skipped": 82,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -6666,7 +6682,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796434217,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796429107,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796434439,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796433788,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796409134
  },
@@ -6717,6 +6733,12 @@
    "0x22037572ca5308ead1ee7b1c0ecc3a6cd2f00083aa8cdbc2103cfa27bba55155",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796435232,
+   "0x4533f5c167d288b6899f89e0dbfc4974ae040a1058a4de05fc2e0466543a1c56",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
  "sides": {
@@ -8264,6 +8286,9 @@
     1
    ],
    "0x126a26b6c67eccde911b76a204084a05e467fd19af7fb1337c4dd90e5ee344bb": [
+    1
+   ],
+   "0x4533f5c167d288b6899f89e0dbfc4974ae040a1058a4de05fc2e0466543a1c56": [
     1
    ]
   },
