@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 20.7124,
+ "cash": 19.5324,
  "since": 1795198438,
- "last_ts": 1796494217,
+ "last_ts": 1796495771,
  "positions": {
   "892610483917815909274310817755628380603459634770415910031157780704818888704": {
    "cond": "0x01f9331af89df7887ea337a2c960e4b363000000000000000000000000000000",
@@ -83,7 +83,20 @@
    "cost": 1.51,
    "kfee": 0.02,
    "opened": "2026-12-05T18:10:17+00:00",
-   "mark": 0.965
+   "mark": 0.97
+  },
+  "755918970021042004693699926003724745423902790593350747235005852355527704576": {
+   "cond": "0x01abd5c0ee23c846a136724de47e4bab78000000000000000000000000000000",
+   "idx": 0,
+   "outcome": "GamerLegion",
+   "title": "Dota 2: GamerLegion vs Froglings - Game 1 Winner",
+   "slug": "dota2-gl-frogli-2026-12-05-game1",
+   "event_slug": "dota2-gl-frogli-2026-12-05",
+   "shares": 1.722627737226277,
+   "cost": 1.18,
+   "kfee": 0.03,
+   "opened": "2026-12-05T18:36:11+00:00",
+   "mark": 0.685
   }
  },
  "leader_shares": {
@@ -553,7 +566,9 @@
   "574705000488443932981253577357471804997418697445213137256706706090743562240": 25.0,
   "772334965529291373269056597225646078358366463740949895766347402113147994112": 25.0,
   "530443674155312551910095181966972211471659064024574588027987096250110443521": 29.4,
-  "831157162581700228096036743701105823373169530387971736607332960017422745600": 25.0
+  "831157162581700228096036743701105823373169530387971736607332960017422745600": 25.0,
+  "514734373420295052935534254207612054744272231874154884268426495360698941440": 25.0,
+  "755918970021042004693699926003724745423902790593350747235005852355527704576": 25.0
  },
  "median_usd": 11.5,
  "closed": [
@@ -2858,30 +2873,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T20:17:15+00:00",
-   "kind": "buy",
-   "title": "Valorant: 9z Team vs University War - Map 2 Winner",
-   "outcome": "University War",
-   "event_slug": "val-9z-uw1-2026-12-03",
-   "leader_usd": 15.5,
-   "stake": 2.58,
-   "price": 0.33,
-   "leader_price": 0.257,
-   "mult": 0.93
-  },
-  {
-   "ts": "2026-12-03T20:17:15+00:00",
-   "kind": "buy",
-   "title": "Valorant: 9z Team vs University War (BO3) - VCT Americas Kickoff: LATAM South - Qualifier Playoffs",
-   "outcome": "University War",
-   "event_slug": "val-9z-uw1-2026-12-03",
-   "leader_usd": 15.0,
-   "stake": 2.5,
-   "price": 0.125,
-   "leader_price": 0.118,
-   "mult": 0.9
-  },
   {
    "ts": "2026-12-03T20:32:21+00:00",
    "kind": "sell",
@@ -7402,6 +7393,29 @@
    "price": 0.845,
    "leader_price": 0.79,
    "mult": 1.72
+  },
+  {
+   "ts": "2026-12-05T18:47:10+00:00",
+   "kind": "skip",
+   "title": "Dota 2: PARIVISION vs 1win - Game 1 Winner",
+   "outcome": "PARIVISION",
+   "event_slug": "dota2-pari-1win-2026-12-05",
+   "leader_usd": 5.0,
+   "reason": "below $1 minimum",
+   "price": 0.105,
+   "leader_price": 0.2
+  },
+  {
+   "ts": "2026-12-05T18:47:10+00:00",
+   "kind": "buy",
+   "title": "Dota 2: GamerLegion vs Froglings - Game 1 Winner",
+   "outcome": "GamerLegion",
+   "event_slug": "dota2-gl-frogli-2026-12-05",
+   "leader_usd": 15.5,
+   "stake": 1.18,
+   "price": 0.685,
+   "leader_price": 0.62,
+   "mult": 1.35
   }
  ],
  "history": [
@@ -12320,10 +12334,14 @@
   {
    "t": "2026-12-05T18:32:16+00:00",
    "equity": 28.83
+  },
+  {
+   "t": "2026-12-05T18:47:10+00:00",
+   "equity": 28.84
   }
  ],
- "kfees": 33.49,
- "copied": 238,
- "skipped": 466,
+ "kfees": 33.52,
+ "copied": 239,
+ "skipped": 467,
  "median_ts": 1796420830
 }
