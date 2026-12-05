@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:17:13+00:00",
+ "updated": "2026-12-05T11:32:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -939,7 +939,7 @@
      "equity": 91.54
     },
     {
-     "t": "2026-12-05T11:17:11+00:00",
+     "t": "2026-12-05T11:32:14+00:00",
      "equity": 91.54
     }
    ],
@@ -3363,7 +3363,7 @@
      "equity": 77.69
     },
     {
-     "t": "2026-12-05T11:17:11+00:00",
+     "t": "2026-12-05T11:32:14+00:00",
      "equity": 77.7
     }
    ],
@@ -3385,7 +3385,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.974,
+     "mark": 0.975,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -5728,7 +5728,7 @@
      "equity": 61.79
     },
     {
-     "t": "2026-12-05T11:17:11+00:00",
+     "t": "2026-12-05T11:32:14+00:00",
      "equity": 61.83
     }
    ],
@@ -7913,7 +7913,7 @@
      "equity": 195.51
     },
     {
-     "t": "2026-12-05T11:17:11+00:00",
+     "t": "2026-12-05T11:32:14+00:00",
      "equity": 195.51
     }
    ],
@@ -8832,11 +8832,11 @@
    "name": "dabossrealman",
    "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 28.19,
+   "equity": 28.75,
    "cash": 25.66,
-   "pnl": -71.81,
-   "pnl_after_kalshi_fees": -105.1,
-   "return_pct": -71.8,
+   "pnl": -71.25,
+   "pnl_after_kalshi_fees": -104.54,
+   "return_pct": -71.2,
    "realized": -71.77,
    "kalshi_fees": 33.29,
    "settled": 167,
@@ -8846,7 +8846,7 @@
    "open": 2,
    "at_risk": 2.58,
    "copied": 232,
-   "skipped": 458,
+   "skipped": 459,
    "max_drawdown_pct": 80.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -9920,6 +9920,10 @@
     {
      "t": "2026-12-05T11:17:11+00:00",
      "equity": 28.19
+    },
+    {
+     "t": "2026-12-05T11:32:14+00:00",
+     "equity": 28.75
     }
    ],
    "positions": [
@@ -9930,7 +9934,7 @@
      "cost": 1.05,
      "shares": 1.72,
      "avg": 0.61,
-     "mark": 0.595,
+     "mark": 0.855,
      "opened": "2026-12-05T11:14:25+00:00"
     },
     {
@@ -9940,7 +9944,7 @@
      "cost": 1.53,
      "shares": 1.83,
      "avg": 0.835,
-     "mark": 0.825,
+     "mark": 0.885,
      "opened": "2026-12-05T11:16:17+00:00"
     }
    ],
@@ -10607,6 +10611,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-05T11:32:14+00:00",
+     "kind": "skip",
+     "title": "Dota 2: PlayTime vs Xtreme Gaming - Game 1 Winner",
+     "outcome": "PlayTime",
+     "event_slug": "dota2-playti-xtreme-2026-12-05",
+     "leader_usd": 7.75,
+     "reason": "below $1 minimum",
+     "price": 0.085,
+     "leader_price": 0.31
+    },
     {
      "ts": "2026-12-05T11:17:11+00:00",
      "kind": "buy",
@@ -11276,17 +11291,6 @@
      "reason": "out of cash",
      "price": 0.805,
      "leader_price": 0.86
-    },
-    {
-     "ts": "2026-12-04T20:32:13+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: magic vs Infinite (BO3) - ESL Challenger League Europe Cup #13 Playoffs",
-     "outcome": "magic",
-     "event_slug": "cs2-mgc-inf6-2026-12-04",
-     "leader_usd": 19.5,
-     "reason": "price ran away (0.76 -> 0.89)",
-     "price": 0.89,
-     "leader_price": 0.76
     }
    ]
   }
