@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 11.1101,
+ "cash": 16.0875,
  "since": 1795198438,
  "last_ts": 1796425349,
  "positions": {
-  "589436928236733862289062977801181529527399082615949073288964627052531548160": {
-   "cond": "0x014d9c06cbeca99f3cfd060c84cc5286a5000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Team Tidebound",
-   "title": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
-   "slug": "dota2-tt2-frogli-2026-12-04",
-   "event_slug": "dota2-tt2-frogli-2026-12-04",
-   "shares": 4.977443609022556,
-   "cost": 3.31,
-   "kfee": 0.08,
-   "opened": "2026-12-04T20:53:17+00:00",
-   "mark": 0.9995
-  },
   "804889316007440457155904135833320625430927228416396955426934158414441349120": {
    "cond": "0x01c78d1c03fca6a313ba4ff502ac248d8e000000000000000000000000000000",
    "idx": 0,
@@ -2708,6 +2695,17 @@
    "kfee": 0.21,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T02:02:15+00:00",
+   "title": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
+   "outcome": "Team Tidebound",
+   "event_slug": "dota2-tt2-frogli-2026-12-04",
+   "cost": 3.31,
+   "pnl": 1.67,
+   "kfee": 0.08,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -11909,6 +11907,10 @@
   },
   {
    "t": "2026-12-05T01:47:10+00:00",
+   "equity": 26.48
+  },
+  {
+   "t": "2026-12-05T02:02:15+00:00",
    "equity": 26.48
   }
  ],
