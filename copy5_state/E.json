@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 25.6588,
  "since": 1795198438,
- "last_ts": 1796472805,
+ "last_ts": 1796473270,
  "positions": {
   "783055154166239858811535215367681265361362725403019773512970961231863087104": {
    "cond": "0x01bb3189f10d4a3aa81d37bea3809df469000000000000000000000000000000",
@@ -489,7 +489,9 @@
   "783055154166239858811535215367681265361362725403019773512970961231863087104": 25.446429,
   "719402258635712727068481946293024930151487205518261684393941969166640611328": 25.0,
   "782116658048408438331747619621536047019523822231935196998816675451889516544": 25.0,
-  "760547738082077659731826936268175409924590888342646424109768201204049903616": 25.0
+  "760547738082077659731826936268175409924590888342646424109768201204049903616": 25.0,
+  "695057333080991125396107029540574934856899939435198048734089686806245146624": 25.0,
+  "471053300417013301148333759231076721713435798693444292190835588924268609536": 25.0
  },
  "median_usd": 11.5,
  "closed": [
@@ -2772,30 +2774,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T19:17:13+00:00",
-   "kind": "buy",
-   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 1 Winner",
-   "outcome": "Bar\u00e7a eSports",
-   "event_slug": "val-ucam-bar-2026-12-03",
-   "leader_usd": 36.26,
-   "stake": 6.44,
-   "price": 0.82,
-   "leader_price": 0.74,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T19:17:13+00:00",
-   "kind": "sell",
-   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-   "outcome": "MIR",
-   "event_slug": "val-mir-cgn-2026-12-03",
-   "leader_usd": 1.7,
-   "fraction": 0.05,
-   "price": 0.365,
-   "leader_price": 0.34,
-   "pnl": -0.02
-  },
   {
    "ts": "2026-12-03T19:32:14+00:00",
    "kind": "buy",
@@ -7319,6 +7297,28 @@
    "reason": "price ran away (0.79 -> 0.89)",
    "price": 0.885,
    "leader_price": 0.79
+  },
+  {
+   "ts": "2026-12-05T12:32:22+00:00",
+   "kind": "skip",
+   "title": "Dota 2: PlayTime vs Xtreme Gaming - Game 2 Winner",
+   "outcome": "PlayTime",
+   "event_slug": "dota2-playti-xtreme-2026-12-05",
+   "leader_usd": 4.5,
+   "reason": "below $1 minimum",
+   "price": 0.125,
+   "leader_price": 0.18
+  },
+  {
+   "ts": "2026-12-05T12:32:22+00:00",
+   "kind": "skip",
+   "title": "Dota 2: RISE vs HULIGANI (BO3) - DreamLeague Group Stage",
+   "outcome": "RISE",
+   "event_slug": "dota2-rise1-huliga-2026-12-05",
+   "leader_usd": 4.75,
+   "reason": "below $1 minimum",
+   "price": 0.13,
+   "leader_price": 0.19
   }
  ],
  "history": [
@@ -12137,10 +12137,14 @@
   {
    "t": "2026-12-05T12:17:13+00:00",
    "equity": 29.21
+  },
+  {
+   "t": "2026-12-05T12:32:22+00:00",
+   "equity": 29.21
   }
  ],
  "kfees": 33.29,
  "copied": 232,
- "skipped": 460,
+ "skipped": 462,
  "median_ts": 1796420830
 }
