@@ -3,7 +3,7 @@
  "name": "ic4cream",
  "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
  "start": 100.0,
- "cash": 15.1825,
+ "cash": 20.4635,
  "since": 1795198438,
  "last_ts": 1796442664,
  "positions": {
@@ -32,45 +32,6 @@
    "kfee": 0.19,
    "opened": "2026-12-02T19:44:43+00:00",
    "mark": 0.275
-  },
-  "29427302060716189692460330855401367951098229218769135269169164497744228429726": {
-   "cond": "0x86151fee8001909218ef5ad3cf651430772865b1810ef71c04372b9658d3d616",
-   "idx": 1,
-   "outcome": "New Mexico",
-   "title": "North Dakota State vs. New Mexico",
-   "slug": "cfb-ndkst-nmx-2026-12-04",
-   "event_slug": "cfb-ndkst-nmx-2026-12-04",
-   "shares": 5.281045751633987,
-   "cost": 4.04,
-   "kfee": 0.07,
-   "opened": "2026-12-03T19:30:36+00:00",
-   "mark": 0.9995
-  },
-  "102957093427447908755532384719906193444552405086846214967806507224661511819161": {
-   "cond": "0xcdf1b0161ae03a932c339aac22d966e70dbbb00d04aaaed7d8ea433b18414a6a",
-   "idx": 0,
-   "outcome": "New Mexico",
-   "title": "Spread: New Mexico (-9.5)",
-   "slug": "cfb-ndkst-nmx-2026-12-04-spread-home-9pt5",
-   "event_slug": "cfb-ndkst-nmx-2026-12-04",
-   "shares": 15.695238095238095,
-   "cost": 8.08,
-   "kfee": 0.28,
-   "opened": "2026-12-04T00:43:25+00:00",
-   "mark": 0.0005
-  },
-  "61617243958987086163659241972800370643366654809788340667839107605081458227681": {
-   "cond": "0x6dea23487f211f5002a4e362c0d29b1af05ec56852a091516fe7e26635ce1777",
-   "idx": 0,
-   "outcome": "New Mexico",
-   "title": "Spread: New Mexico (-7.5)",
-   "slug": "cfb-ndkst-nmx-2026-12-04-spread-home-7pt5",
-   "event_slug": "cfb-ndkst-nmx-2026-12-04",
-   "shares": 12.261682242990654,
-   "cost": 6.56,
-   "kfee": 0.23,
-   "opened": "2026-12-04T00:52:33+00:00",
-   "mark": 0.0005
   },
   "110893021307995285291397159346661354282324940870247229707886958744985240660156": {
    "cond": "0xf4b039431a1bff6bbca92cc090e04b08f2b932650c2138efe9fc0e044be8a158",
@@ -2481,6 +2442,39 @@
    "kfee": 0.11,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T06:32:12+00:00",
+   "title": "North Dakota State vs. New Mexico",
+   "outcome": "New Mexico",
+   "event_slug": "cfb-ndkst-nmx-2026-12-04",
+   "cost": 4.04,
+   "pnl": 1.24,
+   "kfee": 0.07,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-05T06:32:12+00:00",
+   "title": "Spread: New Mexico (-9.5)",
+   "outcome": "New Mexico",
+   "event_slug": "cfb-ndkst-nmx-2026-12-04",
+   "cost": 8.08,
+   "pnl": -8.08,
+   "kfee": 0.28,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T06:32:12+00:00",
+   "title": "Spread: New Mexico (-7.5)",
+   "outcome": "New Mexico",
+   "event_slug": "cfb-ndkst-nmx-2026-12-04",
+   "cost": 6.56,
+   "pnl": -6.56,
+   "kfee": 0.23,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -11542,6 +11536,10 @@
   {
    "t": "2026-12-05T06:17:13+00:00",
    "equity": 61.81
+  },
+  {
+   "t": "2026-12-05T06:32:12+00:00",
+   "equity": 61.79
   }
  ],
  "kfees": 22.14,
