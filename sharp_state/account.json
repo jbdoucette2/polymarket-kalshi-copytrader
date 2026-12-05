@@ -90,7 +90,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1618.0,
    "edge": 0.1052,
-   "mark": 0.585
+   "mark": 0.575
   },
   "82896233661606052800335316439315952066689170297085641230995000305282278597930": {
    "cond": "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843",
@@ -2168,6 +2168,18 @@
    "leader": "CUTJALENHURTS",
    "edge": 0.03,
    "agree": false
+  },
+  {
+   "ts": "2026-12-05T23:02:15+00:00",
+   "kind": "skip",
+   "title": "Wizards vs. Knicks",
+   "outcome": "Knicks",
+   "event_slug": "nba-was-nyk-2026-12-06",
+   "leader_usd": 1272.79,
+   "reason": "small bet for this wallet",
+   "price": 0.815,
+   "leader_price": 0.807,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -7150,11 +7162,15 @@
   {
    "t": "2026-12-05T22:47:24+00:00",
    "equity": 107.19
+  },
+  {
+   "t": "2026-12-05T23:02:15+00:00",
+   "equity": 107.11
   }
  ],
  "kfees": 5.04,
  "copied": 44,
- "skipped": 85,
+ "skipped": 86,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7165,7 +7181,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796508982,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796510877,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796506798,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796493692,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796501539
@@ -7405,9 +7421,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x179c8a283f5aaa49268143ac9e641cee081c64366829d96e12eb1ec86a117e1f": [
-    0
-   ],
    "0x3351afde1fa1787afc1038fdd5afaaae6a4130d0e2c208d7eddcea0243da8b50": [
     1
    ],
@@ -8331,6 +8344,9 @@
    ],
    "0x5351196141e4d7fe948558e7cea311cd0be1089d26105596dba74a7b9048e9ad": [
     0
+   ],
+   "0x96c106c985521bd4f506be3367049d6c6f0140539d14b21064b0cd8df47bfa52": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
