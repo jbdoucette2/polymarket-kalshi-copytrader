@@ -73,7 +73,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 2185.59091,
    "edge": 0.067,
-   "mark": 0.435
+   "mark": 0.995
   },
   "54665483892376492547391259593485842285432735494263011650078805917346767825890": {
    "cond": "0x0eed9f258828029fb70d4778836f61f40771b84e7492e6b24088dc45604b045a",
@@ -2119,6 +2119,18 @@
    "price": 0.515,
    "leader_price": 0.52,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-05T21:32:23+00:00",
+   "kind": "skip",
+   "title": "Paul George: Points O/U 17.5",
+   "outcome": "No",
+   "event_slug": "nba-bos-det-2026-12-05",
+   "leader_usd": 1340.64,
+   "reason": "already have a bet on this game",
+   "price": 0.49,
+   "leader_price": 0.44,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -7077,11 +7089,15 @@
   {
    "t": "2026-12-05T21:17:14+00:00",
    "equity": 103.18
+  },
+  {
+   "t": "2026-12-05T21:32:23+00:00",
+   "equity": 107.16
   }
  ],
  "kfees": 4.98,
  "copied": 43,
- "skipped": 83,
+ "skipped": 84,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7092,7 +7108,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796505393,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796505537,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796502598,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796493692,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796501539
@@ -7156,6 +7172,12 @@
    "0xf43f0629802a134c0163367568f09d39410a6e507368750c50f3c1e77a1545ad",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796506343,
+   "0x61f8d4e185bf22a3f60ede3f428ebad3736857203a0cafb16fbca6b45298cc75",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
  "sides": {
@@ -7320,9 +7342,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xc2b8f46a69ed14ffcd19156ba7347ffc23e4512c64ad14f1b652dd3960c0afae": [
-    1
-   ],
    "0xb1f9856ab7fd77821a0f6732ac7859fa9612b8a1fb994cffb6944fe9a07494d1": [
     0
    ],
@@ -8245,6 +8264,9 @@
     1
    ],
    "0xfebf20e23b4e75f0a6d3766f800ed201c823c3d4fa949800840e5a46f121cddf": [
+    1
+   ],
+   "0x61f8d4e185bf22a3f60ede3f428ebad3736857203a0cafb16fbca6b45298cc75": [
     1
    ]
   },
