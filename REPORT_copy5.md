@@ -1,14 +1,14 @@
 # Copy-5 paper accounts
 
-Updated 2026-12-05T15:32:14+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-12-05T15:47:10+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $89.28 | -10.72 | -19.17 | 21-23 | 1 | 3 ($36.14) | 36.3% |
-| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $77.64 | -22.36 | -27.07 | 14-21 | 2 | 4 ($18.51) | 42.1% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $62.70 | -37.30 | -60.05 | 99-82 | 0 | 17 ($62.22) | 73.4% |
+| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $89.21 | -10.79 | -19.36 | 21-23 | 1 | 4 ($40.09) | 36.3% |
+| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $77.69 | -22.31 | -27.02 | 14-21 | 2 | 4 ($18.51) | 42.1% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $62.85 | -37.15 | -59.90 | 99-82 | 0 | 17 ($62.22) | 73.4% |
 | D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $195.51 | +95.51 | +85.81 | 17-13 | 0 | 1 ($3.80) | 24.1% |
-| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $30.65 | -69.35 | -102.76 | 81-86 | 40 | 5 ($6.76) | 80.6% |
+| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $29.91 | -70.09 | -103.50 | 81-86 | 40 | 5 ($6.76) | 80.6% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
 
