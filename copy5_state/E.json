@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 22.9989,
+ "cash": 21.5789,
  "since": 1795198438,
- "last_ts": 1796445904,
+ "last_ts": 1796446861,
  "positions": {
   "757605911917091265446045533959545151918014055456617525362143742684311846912": {
    "cond": "0x01acca2d153266229352b77f8c2ff670fb000000000000000000000000000000",
@@ -44,7 +44,7 @@
    "cost": 1.68,
    "kfee": 0.06,
    "opened": "2026-12-05T04:32:01+00:00",
-   "mark": 0.84
+   "mark": 0.72
   },
   "52728240203350667794532021070344825634849052720596029114086851713726782079334": {
    "cond": "0x987606d8d283565ca6c2195e4c0e7fa378595fad85b27d71b2ae8bbfafc2ee6a",
@@ -57,7 +57,20 @@
    "cost": 1.79,
    "kfee": 0.02,
    "opened": "2026-12-05T04:45:04+00:00",
-   "mark": 0.855
+   "mark": 0.9995
+  },
+  "99824759834265478237066331978564816164589225630110545316496814094135921179792": {
+   "cond": "0x864526240230eff8ebbfa98d0c4d498232b611acbbba71ea539db5ae7113ca84",
+   "idx": 0,
+   "outcome": "Yes",
+   "title": "Cooper Flagg: Points O/U 34.5",
+   "slug": "nba-sas-dal-2026-12-04-points-cooper-flagg-34pt5",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "shares": 1.5187165775401068,
+   "cost": 1.42,
+   "kfee": 0.01,
+   "opened": "2026-12-05T05:01:01+00:00",
+   "mark": 0.81
   }
  },
  "leader_shares": {
@@ -505,7 +518,11 @@
   "626095340917314807544088360838559100056913122000153458918292514020775690240": 25.0,
   "18531286336967859854269304055798466495905324109640529147538123631237222410418": 80.099766,
   "50241283167780127034660294389481292258257679029708474077434575096442163211788": 65.6923,
-  "52728240203350667794532021070344825634849052720596029114086851713726782079334": 499.483871
+  "52728240203350667794532021070344825634849052720596029114086851713726782079334": 499.483871,
+  "59777206881035248770223641266512267237537764587970507638835850730043762796360": 5.0,
+  "88320318304860831845150703426173455512722684608491100834240315600252905896361": 5.0,
+  "112709501099408577284906661810246158969548634835542238410251457255011414716091": 5.0,
+  "99824759834265478237066331978564816164589225630110545316496814094135921179792": 18.76
  },
  "median_usd": 11.5,
  "closed": [
@@ -2722,53 +2739,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T18:17:12+00:00",
-   "kind": "sell",
-   "title": "Valorant: Eintracht Frankfurt vs Mandatory - Map 2 Winner",
-   "outcome": "Mandatory",
-   "event_slug": "val-sge-mdr-2026-12-03",
-   "leader_usd": 33.06,
-   "fraction": 1.0,
-   "price": 0.47,
-   "leader_price": 0.6,
-   "pnl": 1.62
-  },
-  {
-   "ts": "2026-12-03T18:32:18+00:00",
-   "kind": "skip",
-   "title": "Valorant: Pcific Esports vs Fire Flux Esports - Map 2 Winner",
-   "outcome": "Fire Flux Esports",
-   "event_slug": "val-pcfic-ff3-2026-12-03",
-   "leader_usd": 11.35,
-   "reason": "too late: outcome already decided",
-   "price": 0.001,
-   "leader_price": 0.211
-  },
-  {
-   "ts": "2026-12-03T18:32:18+00:00",
-   "kind": "sell",
-   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "outcome": "NAVI Junior",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 107.67,
-   "fraction": 1.0,
-   "price": 0.31,
-   "leader_price": 0.541,
-   "pnl": -0.15
-  },
-  {
-   "ts": "2026-12-03T18:32:18+00:00",
-   "kind": "buy",
-   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "outcome": "NAVI Junior",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 58.8,
-   "stake": 7.96,
-   "price": 0.33,
-   "leader_price": 0.587,
-   "mult": 2.0
-  },
   {
    "ts": "2026-12-03T18:32:18+00:00",
    "kind": "skip",
@@ -7271,6 +7241,51 @@
    "price": 0.865,
    "leader_price": 0.93,
    "mult": 2.0
+  },
+  {
+   "ts": "2026-12-05T05:02:11+00:00",
+   "kind": "skip",
+   "title": "P.J. Washington: Points O/U 9.5",
+   "outcome": "Yes",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "leader_usd": 3.95,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.79
+  },
+  {
+   "ts": "2026-12-05T05:02:11+00:00",
+   "kind": "skip",
+   "title": "P.J. Washington: 3-Pointers Made O/U 1.5",
+   "outcome": "Yes",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "leader_usd": 4.9,
+   "reason": "too late: outcome already decided",
+   "price": 0.995,
+   "leader_price": 0.98
+  },
+  {
+   "ts": "2026-12-05T05:02:11+00:00",
+   "kind": "skip",
+   "title": "P.J. Washington: 3-Pointers Made O/U 2.5",
+   "outcome": "Yes",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "leader_usd": 3.85,
+   "reason": "too late: outcome already decided",
+   "price": 0.995,
+   "leader_price": 0.77
+  },
+  {
+   "ts": "2026-12-05T05:02:11+00:00",
+   "kind": "buy",
+   "title": "Cooper Flagg: Points O/U 34.5",
+   "outcome": "Yes",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "leader_usd": 18.2,
+   "stake": 1.42,
+   "price": 0.935,
+   "leader_price": 0.97,
+   "mult": 1.58
   }
  ],
  "history": [
@@ -11969,10 +11984,14 @@
   {
    "t": "2026-12-05T04:47:12+00:00",
    "equity": 27.25
+  },
+  {
+   "t": "2026-12-05T05:02:11+00:00",
+   "equity": 27.0
   }
  ],
- "kfees": 33.22,
- "copied": 228,
- "skipped": 454,
+ "kfees": 33.23,
+ "copied": 229,
+ "skipped": 457,
  "median_ts": 1796420830
 }
