@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 16.0875,
+ "cash": 20.1176,
  "since": 1795198438,
  "last_ts": 1796436829,
  "positions": {
-  "804889316007440457155904135833320625430927228416396955426934158414441349120": {
-   "cond": "0x01c78d1c03fca6a313ba4ff502ac248d8e000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "BORRACHEIROS",
-   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 1 Winner",
-   "slug": "cs2-chama-alkaa-2026-12-04-game1",
-   "event_slug": "cs2-chama-alkaa-2026-12-04",
-   "shares": 7.464788732394366,
-   "cost": 2.65,
-   "kfee": 0.12,
-   "opened": "2026-12-04T22:07:38+00:00",
-   "mark": 0.0005
-  },
   "714094486024597596589626860276748925190487619100563473148321382131103170561": {
    "cond": "0x019429c498eb8b09e26ca3167a2ba4a759000000000000000000000000000000",
    "idx": 1,
@@ -32,19 +19,6 @@
    "kfee": 0.07,
    "opened": "2026-12-04T22:08:41+00:00",
    "mark": 0.0005
-  },
-  "804889316007440457155904135833320625430927228416396955426934158414441349121": {
-   "cond": "0x01c78d1c03fca6a313ba4ff502ac248d8e000000000000000000000000000000",
-   "idx": 1,
-   "outcome": "ALKA",
-   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 1 Winner",
-   "slug": "cs2-chama-alkaa-2026-12-04-game1",
-   "event_slug": "cs2-chama-alkaa-2026-12-04",
-   "shares": 4.030075187969925,
-   "cost": 2.68,
-   "kfee": 0.07,
-   "opened": "2026-12-04T22:13:13+00:00",
-   "mark": 0.9995
   },
   "757605911917091265446045533959545151918014055456617525362143742684311846912": {
    "cond": "0x01acca2d153266229352b77f8c2ff670fb000000000000000000000000000000",
@@ -2705,6 +2679,28 @@
    "kfee": 0.14,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T03:02:13+00:00",
+   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 1 Winner",
+   "outcome": "BORRACHEIROS",
+   "event_slug": "cs2-chama-alkaa-2026-12-04",
+   "cost": 2.65,
+   "pnl": -2.65,
+   "kfee": 0.12,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T03:02:13+00:00",
+   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 1 Winner",
+   "outcome": "ALKA",
+   "event_slug": "cs2-chama-alkaa-2026-12-04",
+   "cost": 2.68,
+   "pnl": 1.35,
+   "kfee": 0.07,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -11921,6 +11917,10 @@
   },
   {
    "t": "2026-12-05T02:47:10+00:00",
+   "equity": 26.47
+  },
+  {
+   "t": "2026-12-05T03:02:13+00:00",
    "equity": 26.47
   }
  ],
