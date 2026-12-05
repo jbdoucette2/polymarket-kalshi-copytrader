@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 23.0065,
+ "cash": 24.7889,
  "since": 1795198438,
- "last_ts": 1796436829,
+ "last_ts": 1796445121,
  "positions": {
   "757605911917091265446045533959545151918014055456617525362143742684311846912": {
    "cond": "0x01acca2d153266229352b77f8c2ff670fb000000000000000000000000000000",
@@ -33,18 +33,18 @@
    "opened": "2026-12-04T22:48:28+00:00",
    "mark": 0.0005
   },
-  "626095340917314807544088360838559100056913122000153458918292514020775690240": {
-   "cond": "0x01625b7ee4fc250153fc447044d7d2c740000000000000000000000000000000",
+  "50241283167780127034660294389481292258257679029708474077434575096442163211788": {
+   "cond": "0x277d2ad92b9abe72449e23eb54745ba1de2df665a00ede02964c9a6c51b9d853",
    "idx": 0,
-   "outcome": "BORRACHEIROS",
-   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 2 Winner",
-   "slug": "cs2-chama-alkaa-2026-12-04-game2",
-   "event_slug": "cs2-chama-alkaa-2026-12-04",
-   "shares": 3.4623655913978495,
-   "cost": 1.61,
-   "kfee": 0.07,
-   "opened": "2026-12-04T23:02:29+00:00",
-   "mark": 0.9995
+   "outcome": "Yes",
+   "title": "Julian Champagnie: Assists O/U 1.5",
+   "slug": "nba-sas-dal-2026-12-04-assists-julian-champagnie-1pt5",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "shares": 2.947368421052632,
+   "cost": 1.68,
+   "kfee": 0.06,
+   "opened": "2026-12-05T04:32:01+00:00",
+   "mark": 0.345
   }
  },
  "leader_shares": {
@@ -490,7 +490,8 @@
   "841746510890473222733357057518480035516584137256785952611593462383168716801": 25.0,
   "674035457073102245210374087516983044405604248555366479062650161724349480961": 25.0,
   "626095340917314807544088360838559100056913122000153458918292514020775690240": 25.0,
-  "18531286336967859854269304055798466495905324109640529147538123631237222410418": 80.099766
+  "18531286336967859854269304055798466495905324109640529147538123631237222410418": 80.099766,
+  "50241283167780127034660294389481292258257679029708474077434575096442163211788": 65.6923
  },
  "median_usd": 11.5,
  "closed": [
@@ -2693,20 +2694,20 @@
    "kfee": 0.07,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-05T04:32:13+00:00",
+   "title": "Counter-Strike: BORRACHEIROS vs ALKA - Map 2 Winner",
+   "outcome": "BORRACHEIROS",
+   "event_slug": "cs2-chama-alkaa-2026-12-04",
+   "cost": 1.61,
+   "pnl": 1.85,
+   "kfee": 0.07,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T18:17:12+00:00",
-   "kind": "skip",
-   "title": "Valorant: NAVI Junior vs F9 EICAR (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "outcome": "NAVI Junior",
-   "event_slug": "val-navij-f9-2026-12-03",
-   "leader_usd": 58.0,
-   "reason": "price ran away (0.59 -> 0.69)",
-   "price": 0.685,
-   "leader_price": 0.587
-  },
   {
    "ts": "2026-12-03T18:17:12+00:00",
    "kind": "sell",
@@ -7244,6 +7245,18 @@
    "reason": "too late: outcome already decided",
    "price": 0.995,
    "leader_price": 0.954
+  },
+  {
+   "ts": "2026-12-05T04:32:13+00:00",
+   "kind": "buy",
+   "title": "Julian Champagnie: Assists O/U 1.5",
+   "outcome": "Yes",
+   "event_slug": "nba-sas-dal-2026-12-04",
+   "leader_usd": 59.78,
+   "stake": 1.68,
+   "price": 0.57,
+   "leader_price": 0.91,
+   "mult": 2.0
   }
  ],
  "history": [
@@ -11934,10 +11947,14 @@
   {
    "t": "2026-12-05T04:17:12+00:00",
    "equity": 26.47
+  },
+  {
+   "t": "2026-12-05T04:32:13+00:00",
+   "equity": 25.81
   }
  ],
- "kfees": 33.14,
- "copied": 226,
+ "kfees": 33.2,
+ "copied": 227,
  "skipped": 454,
  "median_ts": 1796420830
 }
