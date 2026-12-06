@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T20:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T21:02:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$116.74** (+16.74; after Kalshi fees +11.01) · 22-19 · sold early 0 · 9 open ($32.93) · max drawdown 14.6%
+**$116.42** (+16.42; after Kalshi fees +10.69) · 23-19 · sold early 0 · 8 open ($27.76) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,20 +17,21 @@ Updated 2026-12-06T20:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 86c |
-| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 14c |
-| Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 76c |
+| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 98c |
+| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 0c |
+| Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 74c |
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
-| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 45c |
+| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 44c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 56c |
 | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 58c |
-| Commanders vs. Titans: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 100c |
 | Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 72c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 21:02 | skip | Panthers vs. Vikings: O/U 46.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
+| 12-06 21:02 | skip | Eagles vs. Cardinals: O/U 40.5 | Over | robloxgamblemaster-2008-10-18 | daily limit or cash |
 | 12-06 20:47 | buy | Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 at 74c |
 | 12-06 20:32 | skip | Kel'el Ware: Rebounds O/U 10.5 | No | CUTJALENHURTS | small bet for this wallet |
 | 12-06 17:32 | skip | Spread: Knicks (-10.5) | Knicks | ic4cream | already have a bet on this game |
@@ -69,8 +70,6 @@ Updated 2026-12-06T20:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-04 18:47 | skip | Lions vs. Falcons | Lions | ic4cream | already have a bet on this game |
 | 12-04 17:47 | buy | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 at 52c |
 | 12-04 03:32 | skip | Kansas State Wildcats vs. Seton Hall Pirates | Seton Hall Pirates | ic4cream | small bet for this wallet |
-| 12-04 02:17 | skip | Commanders vs. Titans | Titans | CUTJALENHURTS | small bet for this wallet |
-| 12-04 01:02 | skip | Emmett Johnson: Anytime Touchdown | No | CUTJALENHURTS | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 

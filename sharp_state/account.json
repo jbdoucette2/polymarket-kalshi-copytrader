@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 74.982,
+ "cash": 85.8662,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 6865.61,
    "edge": 0.0573,
-   "mark": 0.855
+   "mark": 0.985
   },
   "32462147512728448560860157552941907847451912814053764569825631773905882923004": {
    "cond": "0x91b8f92d4df5b1873de34c55b6440fde43f3d856261509d07677d3da6448bf0a",
@@ -39,7 +39,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 3891.99193,
    "edge": 0.0917,
-   "mark": 0.14
+   "mark": 0.0005
   },
   "110893021307995285291397159346661354282324940870247229707886958744985240660156": {
    "cond": "0xf4b039431a1bff6bbca92cc090e04b08f2b932650c2138efe9fc0e044be8a158",
@@ -56,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 2812.0,
    "edge": 0.0917,
-   "mark": 0.76
+   "mark": 0.745
   },
   "10128731752230532618205145231665429680997365102183852935685848237735394868683": {
    "cond": "0xf43f0629802a134c0163367568f09d39410a6e507368750c50f3c1e77a1545ad",
@@ -90,7 +90,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 17882.93,
    "edge": 0.03,
-   "mark": 0.45
+   "mark": 0.445
   },
   "53315223304070751901558410301272334338888510170036197079720039523438259996897": {
    "cond": "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8",
@@ -125,23 +125,6 @@
    "leader_shares": 34284.04,
    "edge": 0.03,
    "mark": 0.585
-  },
-  "60964492891864243509373503535368301380081867716192549843415714872851995047200": {
-   "cond": "0x30c69f12e336af39f4845055282f159d894419d17bc85dd22e45cc28f40796fd",
-   "idx": 0,
-   "outcome": "Over",
-   "title": "Commanders vs. Titans: O/U 42.5",
-   "slug": "nfl-was-ten-2026-12-06-total-42pt5",
-   "event_slug": "nfl-was-ten-2026-12-06",
-   "shares": 10.884210526315789,
-   "cost": 5.17,
-   "kfee": 0.19,
-   "opened": "2026-12-06T17:17:22+00:00",
-   "leader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-   "leader_name": "robloxgamblemaster-2008-10-18",
-   "leader_shares": 27131.879999999997,
-   "edge": 0.2235,
-   "mark": 0.9995
   },
   "104300681607538135741049048146573085527500426863043533510090385653215153663949": {
    "cond": "0xdb67800572eb87e409a3aed6111625a7e5498be2517720d62e5cd6d33c9f9fd5",
@@ -612,6 +595,17 @@
    "cost": 5.17,
    "pnl": 4.49,
    "kfee": 0.17,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-06T21:02:14+00:00",
+   "title": "Commanders vs. Titans: O/U 42.5",
+   "outcome": "Over",
+   "event_slug": "nfl-was-ten-2026-12-06",
+   "cost": 5.17,
+   "pnl": 5.71,
+   "kfee": 0.19,
    "how": "won",
    "exit_price": 1.0
   }
@@ -2576,6 +2570,28 @@
    "leader": "robloxgamblemaster-2008-10-18",
    "edge": 0.224,
    "agree": false
+  },
+  {
+   "ts": "2026-12-06T21:02:14+00:00",
+   "kind": "skip",
+   "title": "Eagles vs. Cardinals: O/U 40.5",
+   "outcome": "Over",
+   "event_slug": "nfl-phi-ari-2026-12-06",
+   "leader_usd": 12900.0,
+   "reason": "daily limit or cash",
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T21:02:14+00:00",
+   "kind": "skip",
+   "title": "Panthers vs. Vikings: O/U 46.5",
+   "outcome": "Over",
+   "event_slug": "nfl-car-min-2026-12-06",
+   "leader_usd": 9000.0,
+   "reason": "already have a bet on this game",
+   "price": 0.445,
+   "leader_price": 0.45,
+   "leader": "robloxgamblemaster-2008-10-18"
   }
  ],
  "history": [
@@ -7910,11 +7926,15 @@
   {
    "t": "2026-12-06T20:47:14+00:00",
    "equity": 116.74
+  },
+  {
+   "t": "2026-12-06T21:02:14+00:00",
+   "equity": 116.42
   }
  ],
  "kfees": 5.73,
  "copied": 50,
- "skipped": 105,
+ "skipped": 107,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7925,9 +7945,9 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796589322,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796590000,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796577783,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796589737,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796590081,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796589074
  },
  "day": {
@@ -7958,9 +7978,9 @@
    "cost": 9.85
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-   "n": 1,
-   "net": 4.32,
-   "cost": 5.17
+   "n": 2,
+   "net": 9.84,
+   "cost": 10.34
   }
  },
  "bench": [],
@@ -8059,6 +8079,18 @@
    1796590034,
    "0xdb67800572eb87e409a3aed6111625a7e5498be2517720d62e5cd6d33c9f9fd5",
    1,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796590934,
+   "0xdd490d1fbd9a338ac23eacdb359713f46c54d481136f10be04af2fd5cc8761eb",
+   0,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796590934,
+   "0x057655c203368e9e20924badb80f32e4e0ba6eff5b7bc8bfcfb0be7a92a3843e",
+   0,
    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
   ]
  ],
@@ -8224,9 +8256,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x4b6ea338018ca5e8db1a9b6329aa9b3e95e385ffb72292dc8f41f85d4836b78c": [
-    1
-   ],
    "0x83facbba0b00b0b92f0c249ff3774a2a8d413b17769dd669feeb1fa83344d8a9": [
     0
    ],
@@ -9150,6 +9179,9 @@
    ],
    "0x7acb8e6405cae27e9decdeb4f8312dfdda045f31375a803b51c682e8231d93d8": [
     0
+   ],
+   "0x38c6bef00b648da7d09a21cdd0ba5a4a58607ac699f9cafceee885f9578cda0e": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -9844,6 +9876,12 @@
    ],
    "0xdb67800572eb87e409a3aed6111625a7e5498be2517720d62e5cd6d33c9f9fd5": [
     1
+   ],
+   "0xdd490d1fbd9a338ac23eacdb359713f46c54d481136f10be04af2fd5cc8761eb": [
+    0
+   ],
+   "0x057655c203368e9e20924badb80f32e4e0ba6eff5b7bc8bfcfb0be7a92a3843e": [
+    0
    ]
   },
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": {
