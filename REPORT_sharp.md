@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T21:02:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T21:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$116.42** (+16.42; after Kalshi fees +10.69) · 23-19 · sold early 0 · 8 open ($27.76) · max drawdown 14.6%
+**$119.83** (+19.83; after Kalshi fees +14.10) · 23-20 · sold early 0 · 7 open ($22.46) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,11 +17,10 @@ Updated 2026-12-06T21:02:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 98c |
-| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 0c |
-| Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 74c |
+| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 100c |
+| Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 100c |
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
-| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 44c |
+| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 70c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 56c |
 | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 58c |
 | Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 72c |
