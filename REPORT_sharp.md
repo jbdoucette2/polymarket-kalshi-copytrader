@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T20:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T20:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$106.74** (+6.74; after Kalshi fees +1.04) · 21-19 · sold early 0 · 9 open ($36.94) · max drawdown 14.6%
+**$115.28** (+15.28; after Kalshi fees +9.58) · 21-19 · sold early 0 · 9 open ($36.94) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,15 +17,15 @@ Updated 2026-12-06T20:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 68c |
-| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 44c |
-| Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 58c |
+| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 80c |
+| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 64c |
+| Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 68c |
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
 | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 52c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 56c |
 | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 58c |
-| Packers vs. Saints: O/U 44.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 74c |
-| Commanders vs. Titans: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 33c |
+| Packers vs. Saints: O/U 44.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 68c |
+| Commanders vs. Titans: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 82c |
 
 ## Recent decisions
 

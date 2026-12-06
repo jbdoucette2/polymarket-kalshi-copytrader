@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 23.2724,
+ "cash": 25.0586,
  "since": 1795198438,
  "last_ts": 1796586980,
  "positions": {
-  "664488307751213865514691591905516872296328802108370365386845196435629015040": {
-   "cond": "0x017816492e8455ffe67b747b735a4ed373000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "DO KONCA",
-   "title": "Dota 2: DO KONCA vs HULIGANI - Game 1 Winner",
-   "slug": "dota2-konca-huliga-2026-12-06-game1",
-   "event_slug": "dota2-konca-huliga-2026-12-06",
-   "shares": 1.7861635220125784,
-   "cost": 1.42,
-   "kfee": 0.03,
-   "opened": "2026-12-06T14:44:27+00:00",
-   "mark": 0.9995
-  },
   "796771783770544446298588723929190673844598120580707178245842170728341831680": {
    "cond": "0x01c2f4f402b3fd37731fb7377c167f6825000000000000000000000000000000",
    "idx": 0,
@@ -57,7 +44,7 @@
    "cost": 1.34,
    "kfee": 0.03,
    "opened": "2026-12-06T19:56:20+00:00",
-   "mark": 0.725
+   "mark": 0.275
   }
  },
  "leader_shares": {
@@ -2977,6 +2964,17 @@
    "event_slug": "dota2-navi-xtreme-2026-12-06",
    "cost": 1.5,
    "pnl": 0.6,
+   "kfee": 0.03,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-06T20:17:13+00:00",
+   "title": "Dota 2: DO KONCA vs HULIGANI - Game 1 Winner",
+   "outcome": "DO KONCA",
+   "event_slug": "dota2-konca-huliga-2026-12-06",
+   "cost": 1.42,
+   "pnl": 0.37,
    "kfee": 0.03,
    "how": "won",
    "exit_price": 1.0
@@ -12840,6 +12838,10 @@
   {
    "t": "2026-12-06T20:02:12+00:00",
    "equity": 28.22
+  },
+  {
+   "t": "2026-12-06T20:17:13+00:00",
+   "equity": 27.4
   }
  ],
  "kfees": 33.72,

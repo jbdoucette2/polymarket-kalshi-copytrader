@@ -1,14 +1,14 @@
 # Copy-5 paper accounts
 
-Updated 2026-12-06T20:02:14+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-12-06T20:17:15+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $59.01 | -40.99 | -50.13 | 23-25 | 1 | 4 ($13.04) | 44.8% |
-| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $65.52 | -34.48 | -40.70 | 16-28 | 2 | 9 ($36.67) | 52.5% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $49.48 | -50.52 | -74.63 | 106-88 | 0 | 15 ($58.58) | 73.4% |
+| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $63.44 | -36.56 | -45.70 | 23-25 | 1 | 4 ($13.04) | 44.8% |
+| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $66.21 | -33.79 | -40.01 | 16-28 | 2 | 9 ($36.67) | 52.5% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $58.42 | -41.58 | -65.69 | 106-88 | 0 | 15 ($58.58) | 73.4% |
 | D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $223.12 | +123.12 | +110.84 | 20-16 | 0 | 1 ($7.12) | 24.1% |
-| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $28.22 | -71.78 | -105.50 | 91-89 | 40 | 4 ($5.75) | 80.6% |
+| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $27.40 | -72.60 | -106.32 | 92-89 | 40 | 3 ($4.33) | 80.6% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
 
