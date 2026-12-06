@@ -124,7 +124,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 34284.04,
    "edge": 0.03,
-   "mark": 0.575
+   "mark": 0.58
   }
  },
  "leader_shares": {},
@@ -7551,6 +7551,10 @@
   {
    "t": "2026-12-06T15:47:13+00:00",
    "equity": 103.22
+  },
+  {
+   "t": "2026-12-06T16:02:14+00:00",
+   "equity": 103.24
   }
  ],
  "kfees": 5.34,
@@ -7566,7 +7570,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796572021,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796572581,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796571903,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796535928,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796566255
@@ -7818,12 +7822,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xa73207488ccd8cf750fafd21a4430b6fa1186e58300008698c6e7ac51ec6cade": [
-    1
-   ],
-   "0xf912eaa27ecd8eaa4f6fe3b98ccd77fea4ba2c3c2c86ac4be1c6fef47c6b04b0": [
-    0
-   ],
    "0xb44baeecc0fa83f75ac0a97c56e6df8c680bbcc3ec1a38c27eafe0055c7f5184": [
     1
    ],
@@ -8747,6 +8745,13 @@
    ],
    "0x0ecf706aa71df0fa529fd9acf277bc33e0b187df0dd3b57bdd5c4efd9ceedb37": [
     1
+   ],
+   "0x7d7092dca13f9eb5486d9040ae36081fe02ba9312cbf6c0d5ba1bcdf70be93fc": [
+    0,
+    1
+   ],
+   "0x5cd8b86468b26f4a6a2114733fea0516a098c8b1ca946506cee34ac5cb17d3cf": [
+    0
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
