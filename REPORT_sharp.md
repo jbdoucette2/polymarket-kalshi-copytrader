@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T17:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T17:47:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$103.15** (+3.15; after Kalshi fees -2.55) · 21-19 · sold early 0 · 9 open ($36.94) · max drawdown 13.4%
+**$103.24** (+3.24; after Kalshi fees -2.46) · 21-19 · sold early 0 · 9 open ($36.94) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -24,7 +24,7 @@ Updated 2026-12-06T17:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 46c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 56c |
 | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 58c |
-| Packers vs. Saints: O/U 44.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 52c |
+| Packers vs. Saints: O/U 44.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 54c |
 | Commanders vs. Titans: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 46c |
 
 ## Recent decisions

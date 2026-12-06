@@ -1,13 +1,13 @@
 # Copy-5 paper accounts
 
-Updated 2026-12-06T17:32:17+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-12-06T17:47:13+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $64.47 | -35.53 | -44.14 | 23-25 | 1 | 1 ($1.15) | 39.7% |
-| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $59.50 | -40.50 | -46.60 | 16-28 | 2 | 8 ($33.10) | 52.5% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $57.43 | -42.57 | -66.68 | 106-88 | 0 | 15 ($58.58) | 73.4% |
-| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $230.05 | +130.05 | +117.77 | 20-15 | 0 | 2 ($8.86) | 24.1% |
+| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $64.49 | -35.51 | -44.12 | 23-25 | 1 | 1 ($1.15) | 39.7% |
+| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $59.54 | -40.46 | -46.56 | 16-28 | 2 | 8 ($33.10) | 52.5% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $57.39 | -42.61 | -66.72 | 106-88 | 0 | 15 ($58.58) | 73.4% |
+| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $230.23 | +130.23 | +117.95 | 20-15 | 0 | 2 ($8.86) | 24.1% |
 | E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $28.24 | -71.76 | -105.45 | 91-89 | 40 | 3 ($4.41) | 80.6% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
