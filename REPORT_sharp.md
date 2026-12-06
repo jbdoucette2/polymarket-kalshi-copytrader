@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T06:02:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T06:17:13+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$103.39** (+3.39; after Kalshi fees -1.89) · 21-19 · sold early 0 · 6 open ($24.65) · max drawdown 13.4%
+**$103.27** (+3.27; after Kalshi fees -2.01) · 21-19 · sold early 0 · 6 open ($24.65) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,8 +20,8 @@ Updated 2026-12-06T06:02:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 60c |
 | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 56c |
-| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
-| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 48c |
+| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 56c |
+| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 46c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 54c |
 
 ## Recent decisions
