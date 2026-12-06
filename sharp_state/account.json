@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 76.8184,
+ "cash": 66.4784,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 6865.61,
    "edge": 0.0573,
-   "mark": 0.245
+   "mark": 0.235
   },
   "32462147512728448560860157552941907847451912814053764569825631773905882923004": {
    "cond": "0x91b8f92d4df5b1873de34c55b6440fde43f3d856261509d07677d3da6448bf0a",
@@ -124,7 +124,41 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 34284.04,
    "edge": 0.03,
-   "mark": 0.585
+   "mark": 0.59
+  },
+  "84378073854102261611796948893378798434010366880666063851924900905425534632037": {
+   "cond": "0x8a313c619273a5f562378f1417ce5c382b7d5dee2f89f69aca1e45371c0cf7fc",
+   "idx": 0,
+   "outcome": "Over",
+   "title": "Packers vs. Saints: O/U 44.5",
+   "slug": "nfl-gb-no-2026-12-06-total-44pt5",
+   "event_slug": "nfl-gb-no-2026-12-06",
+   "shares": 9.663551401869158,
+   "cost": 5.17,
+   "kfee": 0.17,
+   "opened": "2026-12-06T17:17:22+00:00",
+   "leader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+   "leader_name": "robloxgamblemaster-2008-10-18",
+   "leader_shares": 17778.87,
+   "edge": 0.2235,
+   "mark": 0.525
+  },
+  "60964492891864243509373503535368301380081867716192549843415714872851995047200": {
+   "cond": "0x30c69f12e336af39f4845055282f159d894419d17bc85dd22e45cc28f40796fd",
+   "idx": 0,
+   "outcome": "Over",
+   "title": "Commanders vs. Titans: O/U 42.5",
+   "slug": "nfl-was-ten-2026-12-06-total-42pt5",
+   "event_slug": "nfl-was-ten-2026-12-06",
+   "shares": 10.884210526315789,
+   "cost": 5.17,
+   "kfee": 0.19,
+   "opened": "2026-12-06T17:17:22+00:00",
+   "leader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+   "leader_name": "robloxgamblemaster-2008-10-18",
+   "leader_shares": 27131.879999999997,
+   "edge": 0.2235,
+   "mark": 0.465
   }
  },
  "leader_shares": {},
@@ -2345,6 +2379,106 @@
    "price": 0.595,
    "leader_price": 0.6,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-06T17:17:22+00:00",
+   "kind": "buy",
+   "title": "Packers vs. Saints: O/U 44.5",
+   "outcome": "Over",
+   "event_slug": "nfl-gb-no-2026-12-06",
+   "leader_usd": 9245.01,
+   "stake": 5.17,
+   "price": 0.535,
+   "leader_price": 0.52,
+   "leader": "robloxgamblemaster-2008-10-18",
+   "edge": 0.224,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-06T17:17:22+00:00",
+   "kind": "skip",
+   "title": "Packers vs. Saints: O/U 42.5",
+   "outcome": "Over",
+   "event_slug": "nfl-gb-no-2026-12-06",
+   "leader_usd": 14822.49,
+   "reason": "already have a bet on this game",
+   "price": 0.595,
+   "leader_price": 0.59,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T17:17:22+00:00",
+   "kind": "skip",
+   "title": "Packers vs. Saints: O/U 46.5",
+   "outcome": "Over",
+   "event_slug": "nfl-gb-no-2026-12-06",
+   "leader_usd": 9794.95,
+   "reason": "market didn't react",
+   "price": 0.455,
+   "leader_price": 0.46,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T17:17:22+00:00",
+   "kind": "buy",
+   "title": "Commanders vs. Titans: O/U 42.5",
+   "outcome": "Over",
+   "event_slug": "nfl-was-ten-2026-12-06",
+   "leader_usd": 13023.3,
+   "stake": 5.17,
+   "price": 0.475,
+   "leader_price": 0.48,
+   "leader": "robloxgamblemaster-2008-10-18",
+   "edge": 0.224,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-06T17:17:22+00:00",
+   "kind": "skip",
+   "title": "Commanders vs. Titans: O/U 40.5",
+   "outcome": "Over",
+   "event_slug": "nfl-was-ten-2026-12-06",
+   "leader_usd": 21312.77,
+   "reason": "already have a bet on this game",
+   "price": 0.535,
+   "leader_price": 0.55,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T17:17:22+00:00",
+   "kind": "skip",
+   "title": "Bengals vs. Browns",
+   "outcome": "Bengals",
+   "event_slug": "nfl-cin-cle-2026-12-06",
+   "leader_usd": 34687.59,
+   "reason": "already have a bet on this game",
+   "price": 0.765,
+   "leader_price": 0.76,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T17:17:22+00:00",
+   "kind": "skip",
+   "title": "Blue Jackets vs. Lightning",
+   "outcome": "Lightning",
+   "event_slug": "nhl-cbj-tb-2026-12-07",
+   "leader_usd": 2.9,
+   "reason": "small bet for this wallet",
+   "price": 0.575,
+   "leader_price": 0.58,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-06T17:17:22+00:00",
+   "kind": "skip",
+   "title": "Commanders vs. Titans: O/U 44.5",
+   "outcome": "Under",
+   "event_slug": "nfl-was-ten-2026-12-06",
+   "leader_usd": 17224.81,
+   "reason": "market didn't react",
+   "price": 0.615,
+   "leader_price": 0.61,
+   "leader": "robloxgamblemaster-2008-10-18"
   }
  ],
  "history": [
@@ -7619,11 +7753,15 @@
   {
    "t": "2026-12-06T17:02:26+00:00",
    "equity": 103.35
+  },
+  {
+   "t": "2026-12-06T17:17:22+00:00",
+   "equity": 103.08
   }
  ],
- "kfees": 5.34,
- "copied": 47,
- "skipped": 93,
+ "kfees": 5.7,
+ "copied": 49,
+ "skipped": 99,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7635,15 +7773,15 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796575744,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796575846,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796535928,
-  "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796566255
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796577072,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796577241,
+  "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796576817
  },
  "day": {
   "2026-12-03": 5.25,
   "2026-12-04": 5.09,
   "2026-12-05": 13.56,
-  "2026-12-06": 9.18
+  "2026-12-06": 19.52
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -7728,6 +7866,36 @@
    "0x3639c09fa722fe8f47c7db8b1ec221edbba3a54dd0578d069500fa12f9988762",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796577442,
+   "0x8a313c619273a5f562378f1417ce5c382b7d5dee2f89f69aca1e45371c0cf7fc",
+   0,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796577442,
+   "0x642a96e8cb0e4e98046c8f08e3028fdcab86395c8b03d0296d1561397e41cab9",
+   0,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796577442,
+   "0x30c69f12e336af39f4845055282f159d894419d17bc85dd22e45cc28f40796fd",
+   0,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796577442,
+   "0x73837a31a2abc540a561e46f3d7c71db64b6dd0b53be8e0c4a1a56d9be3ff486",
+   0,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796577442,
+   "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333",
+   0,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
   ]
  ],
  "sides": {
@@ -9471,6 +9639,29 @@
    ],
    "0x01a243a8e34727aab190338cd7fb0e6543000000000000000000000000000000": [
     1
+   ],
+   "0x8a313c619273a5f562378f1417ce5c382b7d5dee2f89f69aca1e45371c0cf7fc": [
+    0
+   ],
+   "0x642a96e8cb0e4e98046c8f08e3028fdcab86395c8b03d0296d1561397e41cab9": [
+    0
+   ],
+   "0x5a7ab2ecef235c6ef25907e759958ccc28773cec6c3e9e285cae22ebad694042": [
+    0
+   ],
+   "0x30c69f12e336af39f4845055282f159d894419d17bc85dd22e45cc28f40796fd": [
+    0,
+    1
+   ],
+   "0x73837a31a2abc540a561e46f3d7c71db64b6dd0b53be8e0c4a1a56d9be3ff486": [
+    0,
+    1
+   ],
+   "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333": [
+    0
+   ],
+   "0x77830343bfc84debb00f4d6b7b05b9d8890a657aeba706cd2e8b268abe514a7c": [
+    1
    ]
   },
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": {
@@ -9490,6 +9681,9 @@
     0
    ],
    "0x015e3fb71e8aaa5f838147e84fd7d31780000000000000000000000000000000": [
+    0
+   ],
+   "0x826022a9c96a4cc0e53867937a8b825d7d9701e2a1cbe154232442eecde830d1": [
     0
    ]
   }

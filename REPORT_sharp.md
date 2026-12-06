@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T17:02:28+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T17:17:24+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$103.35** (+3.35; after Kalshi fees -1.99) · 21-19 · sold early 0 · 7 open ($26.60) · max drawdown 13.4%
+**$103.08** (+3.08; after Kalshi fees -2.62) · 21-19 · sold early 0 · 9 open ($36.94) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -23,12 +23,22 @@ Updated 2026-12-06T17:02:28+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
 | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 46c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 56c |
-| Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 58c |
+| Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 59c |
+| Packers vs. Saints: O/U 44.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 52c |
+| Commanders vs. Titans: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 46c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 17:17 | skip | Commanders vs. Titans: O/U 44.5 | Under | robloxgamblemaster-2008-10-18 | market didn't react |
+| 12-06 17:17 | skip | Blue Jackets vs. Lightning | Lightning | ic4cream | small bet for this wallet |
+| 12-06 17:17 | skip | Bengals vs. Browns | Bengals | robloxgamblemaster-2008-10-18 | already have a bet on this game |
+| 12-06 17:17 | skip | Commanders vs. Titans: O/U 40.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
+| 12-06 17:17 | buy | Commanders vs. Titans: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 at 48c |
+| 12-06 17:17 | skip | Packers vs. Saints: O/U 46.5 | Over | robloxgamblemaster-2008-10-18 | market didn't react |
+| 12-06 17:17 | skip | Packers vs. Saints: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
+| 12-06 17:17 | buy | Packers vs. Saints: O/U 44.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 at 54c |
 | 12-06 17:02 | skip | Spread: Bucks (-2.5) | Jazz | ic4cream | small bet for this wallet |
 | 12-06 17:02 | skip | Blue Jackets vs. Lightning | Lightning | ic4cream | small bet for this wallet |
 | 12-06 16:47 | skip | Aday Mara: Points O/U 9.5 | No | CUTJALENHURTS | small bet for this wallet |
@@ -61,14 +71,6 @@ Updated 2026-12-06T17:02:28+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-03 04:32 | buy | Jazz vs. Trail Blazers: O/U 226.5 | Under | ic4cream | $3.87 at 56c |
 | 12-03 01:02 | skip | Spread: Timberwolves (-5.5) | Clippers | ic4cream | small bet for this wallet |
 | 12-03 00:02 | skip | Spread: Knicks (-7.5) | Knicks | ic4cream | small bet for this wallet |
-| 12-03 00:02 | skip | Raptors vs. Spurs: O/U 214.5 | Under | ic4cream | small bet for this wallet |
-| 12-02 23:47 | skip | Timberwolves vs. Clippers: O/U 216.5 | Over | ic4cream | already have a bet on this game |
-| 12-02 23:02 | skip | Spread: Nebraska Cornhuskers (-7.5) | Ohio State Buckeyes | ic4cream | small bet for this wallet |
-| 12-02 21:02 | buy | Timberwolves vs. Clippers: O/U 214.5 | Under | ic4cream | $3.01 at 46c |
-| 12-02 20:02 | skip | Spread: Heat (-11.5) | Wizards | ic4cream | small bet for this wallet |
-| 12-02 20:02 | skip | Chargers vs. Buccaneers | Chargers | ic4cream | market didn't react |
-| 12-02 19:47 | skip | Commanders vs. Titans | Titans | CUTJALENHURTS | small bet for this wallet |
-| 12-02 19:47 | buy | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 at 58c |
 
 ## Walk-forward test (2026-11-24)
 
