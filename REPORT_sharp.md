@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T16:32:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T16:47:13+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$103.28** (+3.28; after Kalshi fees -2.06) · 21-19 · sold early 0 · 7 open ($26.60) · max drawdown 13.4%
+**$103.35** (+3.35; after Kalshi fees -1.99) · 21-19 · sold early 0 · 7 open ($26.60) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -23,12 +23,14 @@ Updated 2026-12-06T16:32:18+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
 | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 46c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 56c |
-| Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 60c |
+| Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 58c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 16:47 | skip | Aday Mara: Points O/U 9.5 | No | CUTJALENHURTS | small bet for this wallet |
+| 12-06 16:47 | skip | Spread: Bucks (-2.5) | Jazz | ic4cream | already have a bet on this game |
 | 12-06 15:47 | skip | Spread: Jazz (-2.5) | Jazz | ic4cream | already have a bet on this game |
 | 12-06 15:47 | buy | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 at 58c |
 | 12-06 15:32 | skip | Spread: Bucks (-2.5) | Jazz | CUTJALENHURTS | already have a bet on this game |
@@ -67,8 +69,6 @@ Updated 2026-12-06T16:32:18+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-02 19:47 | buy | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 at 58c |
 | 12-02 17:32 | skip | Fresno State Bulldogs vs. Santa Clara Broncos: O/U 161.5 | Under | ic4cream | small bet for this wallet |
 | 12-02 15:47 | skip | Spread: Timberwolves (-6.5) | Clippers | ic4cream | small bet for this wallet |
-| 12-02 15:32 | skip | Spread: Ohio Bobcats (-3.5) | Toledo Rockets | ic4cream | market didn't react |
-| 12-02 14:32 | skip | Hornets vs. Celtics: O/U 207.5 | Under | ic4cream | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 

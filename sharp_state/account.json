@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 6865.61,
    "edge": 0.0573,
-   "mark": 0.235
+   "mark": 0.245
   },
   "32462147512728448560860157552941907847451912814053764569825631773905882923004": {
    "cond": "0x91b8f92d4df5b1873de34c55b6440fde43f3d856261509d07677d3da6448bf0a",
@@ -90,7 +90,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 17882.93,
    "edge": 0.03,
-   "mark": 0.455
+   "mark": 0.46
   },
   "53315223304070751901558410301272334338888510170036197079720039523438259996897": {
    "cond": "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8",
@@ -124,7 +124,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 34284.04,
    "edge": 0.03,
-   "mark": 0.595
+   "mark": 0.585
   }
  },
  "leader_shares": {},
@@ -2297,6 +2297,30 @@
    "price": 0.505,
    "leader_price": 0.51,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-06T16:47:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Bucks (-2.5)",
+   "outcome": "Jazz",
+   "event_slug": "nba-mil-uta-2026-12-06",
+   "leader_usd": 2265.0,
+   "reason": "already have a bet on this game",
+   "price": 0.595,
+   "leader_price": 0.6,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-06T16:47:12+00:00",
+   "kind": "skip",
+   "title": "Aday Mara: Points O/U 9.5",
+   "outcome": "No",
+   "event_slug": "nba-lal-okc-2026-12-06",
+   "leader_usd": 248.05,
+   "reason": "small bet for this wallet",
+   "price": 0.74,
+   "leader_price": 0.51,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -7563,11 +7587,15 @@
   {
    "t": "2026-12-06T16:32:17+00:00",
    "equity": 103.28
+  },
+  {
+   "t": "2026-12-06T16:47:12+00:00",
+   "equity": 103.35
   }
  ],
  "kfees": 5.34,
  "copied": 47,
- "skipped": 89,
+ "skipped": 91,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7578,8 +7606,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796572581,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796574354,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796575374,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796575033,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796535928,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796566255
  },
@@ -7665,6 +7693,12 @@
    1796572033,
    "0xa3b218b2f3a7c41a9c7ec1107506d139af516492f239ea3d705e861e90893e0d",
    0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796575632,
+   "0x3639c09fa722fe8f47c7db8b1ec221edbba3a54dd0578d069500fa12f9988762",
+   1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
@@ -7830,34 +7864,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xb44baeecc0fa83f75ac0a97c56e6df8c680bbcc3ec1a38c27eafe0055c7f5184": [
-    1
-   ],
-   "0xf41a707a9fdb94ea8b760b3da9bd1b3ad3d82b16ba76de7bd50aaea3820c0189": [
-    1
-   ],
-   "0x2f221bc4af4f0dd3ccc238f73e6f16694d6ffe05da12c1ed77d62fd91e63a316": [
-    0
-   ],
-   "0x74a4b31accca0829b7ffc9ba766b2d8afb96c0e4c27c44bec2dfb98ba6c7419d": [
-    1
-   ],
-   "0x73b0351f3b6c9a4c9e132e7601481b0f6e6cd91c9869f5eeac90c4b4c08d04fa": [
-    0
-   ],
-   "0x609ffc0593238ca98eaec8b5bb4fcce9f4e6d1a323f5600a645f1b21109a165e": [
-    0
-   ],
-   "0x77ffe7faa7b1c920625b8761cbbadd14ecced3a9748db3a0f5e9c2608ae04b12": [
-    1,
-    0
-   ],
-   "0x662c9f2f0737d292741294581be9195d303a4bf18b9b585b055579cf6d505164": [
-    1
-   ],
-   "0xa6ae2694d289569a30752c5ee6b711da95c6e18361deeb238a7b48ddb199eba2": [
-    1
-   ],
    "0x41583799e63e961cf568b4200b59bfe0b25599695043fc4659d2b17e05b852b1": [
     0
    ],
@@ -8760,6 +8766,33 @@
    ],
    "0x5cd8b86468b26f4a6a2114733fea0516a098c8b1ca946506cee34ac5cb17d3cf": [
     0
+   ],
+   "0x00c88510f2af200bb696fa099d32c753350f94c1e457b8d74147b6df1086604c": [
+    0
+   ],
+   "0xff237062d02486020af8b5bf0817c2d0ae84364059bd21c4ee899496dae14802": [
+    0
+   ],
+   "0xb4ea131c9adc4a167e0686193e2367250992ceec0899818ac936dcd5dfe326f5": [
+    0
+   ],
+   "0xb1e07b72bc2cf43320fa6a5291dc738a0d874a073baa50b64b0001c526531180": [
+    1
+   ],
+   "0x0135f48e55822bd1fee0cb1193ca5e5041000000000000000000000000000000": [
+    1
+   ],
+   "0xd954144fa5d70b6acc7c4cf746d1c932db996de91579c711ed369bf1df08b9ae": [
+    0
+   ],
+   "0x005dd6dfd0c745a7fb1f5d2ffd2bf9c29d021ae74a313554eaf80e228ba02895": [
+    0
+   ],
+   "0x18ae9723885eb61001693241940f77adee6352d9f8341ed7651d5382949bcffa": [
+    0
+   ],
+   "0x4898747ed6b99e972d9a7ebeecbb2c04a45d50fdd532fc0694712ad2400b1582": [
+    0
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -9333,6 +9366,9 @@
    ],
    "0xa3b218b2f3a7c41a9c7ec1107506d139af516492f239ea3d705e861e90893e0d": [
     0
+   ],
+   "0x3639c09fa722fe8f47c7db8b1ec221edbba3a54dd0578d069500fa12f9988762": [
+    1
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
