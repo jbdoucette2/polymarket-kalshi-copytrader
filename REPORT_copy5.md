@@ -1,14 +1,14 @@
 # Copy-5 paper accounts
 
-Updated 2026-12-06T21:17:17+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-12-06T21:32:14+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $53.21 | -46.79 | -56.09 | 23-28 | 1 | 2 ($5.02) | 50.2% |
-| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $63.48 | -36.52 | -42.74 | 17-28 | 2 | 8 ($34.62) | 52.5% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $43.58 | -56.42 | -80.53 | 107-92 | 0 | 10 ($38.68) | 73.4% |
-| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $223.41 | +123.41 | +110.88 | 20-16 | 0 | 2 ($16.05) | 24.1% |
-| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $26.90 | -73.10 | -106.82 | 92-89 | 40 | 3 ($4.33) | 80.6% |
+| A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $51.45 | -48.55 | -57.88 | 24-28 | 1 | 2 ($5.11) | 51.9% |
+| B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $63.46 | -36.54 | -42.76 | 17-31 | 2 | 5 ($23.91) | 52.5% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $40.52 | -59.48 | -83.59 | 110-94 | 0 | 5 ($19.84) | 73.4% |
+| D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $226.24 | +126.24 | +113.71 | 20-16 | 0 | 2 ($16.05) | 24.1% |
+| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $26.90 | -73.10 | -106.82 | 92-90 | 40 | 2 ($2.86) | 80.6% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
 

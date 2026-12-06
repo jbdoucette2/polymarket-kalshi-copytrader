@@ -20,19 +20,6 @@
    "opened": "2026-12-06T15:00:51+00:00",
    "mark": 0.9995
   },
-  "710030659076241793725108472366015434449733993628772012861850209635576840192": {
-   "cond": "0x0191dcf4e0d32ed72450b6711218f04af4000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Yellow Submarine",
-   "title": "Dota 2: Yellow Submarine vs Team Lynx - Game 2 Winner",
-   "slug": "dota2-yes-lynx-2026-12-06-game2",
-   "event_slug": "dota2-yes-lynx-2026-12-06",
-   "shares": 1.9342105263157894,
-   "cost": 1.47,
-   "kfee": 0.03,
-   "opened": "2026-12-06T16:11:24+00:00",
-   "mark": 0.0005
-  },
   "865597960283569678255395999470505843847409063536712458916292535717873057792": {
    "cond": "0x01e9e93cc876d196257ec6ec66dbc8fdc0000000000000000000000000000000",
    "idx": 0,
@@ -2979,6 +2966,17 @@
    "kfee": 0.03,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-06T21:32:12+00:00",
+   "title": "Dota 2: Yellow Submarine vs Team Lynx - Game 2 Winner",
+   "outcome": "Yellow Submarine",
+   "event_slug": "dota2-yes-lynx-2026-12-06",
+   "cost": 1.47,
+   "pnl": -1.47,
+   "kfee": 0.03,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -12857,6 +12855,10 @@
   },
   {
    "t": "2026-12-06T21:17:13+00:00",
+   "equity": 26.9
+  },
+  {
+   "t": "2026-12-06T21:32:12+00:00",
    "equity": 26.9
   }
  ],
