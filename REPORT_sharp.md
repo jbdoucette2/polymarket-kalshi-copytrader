@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T22:32:31+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T22:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$117.98** (+17.98; after Kalshi fees +12.18) · 25-20 · sold early 0 · 6 open ($17.12) · max drawdown 14.6%
+**$116.95** (+16.95; after Kalshi fees +11.15) · 25-20 · sold early 0 · 6 open ($17.12) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,17 +17,18 @@ Updated 2026-12-06T22:32:31+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 44c |
-| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 28c |
+| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 42c |
+| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 0c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 58c |
 | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 62c |
-| Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 95c |
+| Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 97c |
 | Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 | 50c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 22:47 | skip | Wizards vs. Knicks | Knicks | CUTJALENHURTS | already have a bet on this game |
 | 12-06 22:17 | buy | Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 at 54c |
 | 12-06 21:47 | skip | Spread: Magic (-2.5) | Cavaliers | CUTJALENHURTS | already have a bet on this game |
 | 12-06 21:02 | skip | Panthers vs. Vikings: O/U 46.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
@@ -67,7 +68,6 @@ Updated 2026-12-06T22:32:31+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-05 04:02 | buy | Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 at 46c |
 | 12-05 01:47 | skip | Spurs vs. Mavericks: O/U 224.5 | Under | ic4cream | already have a bet on this game |
 | 12-05 00:17 | buy | Stephon Castle: Assists O/U 6.5 | No | CUTJALENHURTS | $1.90 at 58c |
-| 12-04 18:47 | skip | Lions vs. Falcons | Lions | ic4cream | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 

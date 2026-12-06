@@ -22,7 +22,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1618.0,
    "edge": 0.1052,
-   "mark": 0.445
+   "mark": 0.425
   },
   "82896233661606052800335316439315952066689170297085641230995000305282278597930": {
    "cond": "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843",
@@ -39,7 +39,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 17882.93,
    "edge": 0.03,
-   "mark": 0.275
+   "mark": 0.0005
   },
   "53315223304070751901558410301272334338888510170036197079720039523438259996897": {
    "cond": "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8",
@@ -90,7 +90,7 @@
    "leader_name": "robloxgamblemaster-2008-10-18",
    "leader_shares": 59000.0,
    "edge": 0.2235,
-   "mark": 0.9485
+   "mark": 0.9675
   },
   "2304225342196114826324801402398868142327615976285288383578567374073899471739": {
    "cond": "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8",
@@ -2617,6 +2617,18 @@
    "leader": "CUTJALENHURTS",
    "edge": 0.03,
    "agree": false
+  },
+  {
+   "ts": "2026-12-06T22:47:14+00:00",
+   "kind": "skip",
+   "title": "Wizards vs. Knicks",
+   "outcome": "Knicks",
+   "event_slug": "nba-was-nyk-2026-12-06",
+   "leader_usd": 14754.53,
+   "reason": "already have a bet on this game",
+   "price": 0.765,
+   "leader_price": 0.76,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -7979,11 +7991,15 @@
   {
    "t": "2026-12-06T22:32:30+00:00",
    "equity": 117.98
+  },
+  {
+   "t": "2026-12-06T22:47:14+00:00",
+   "equity": 116.95
   }
  ],
  "kfees": 5.8,
  "copied": 51,
- "skipped": 108,
+ "skipped": 109,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7994,9 +8010,9 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796595497,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796596408,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796577783,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796596208,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796596684,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796589074
  },
  "day": {
@@ -8139,6 +8155,12 @@
   [
    1796595433,
    "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796597234,
+   "0x96c106c985521bd4f506be3367049d6c6f0140539d14b21064b0cd8df47bfa52",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
@@ -8305,12 +8327,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xaa99191b026813e28eb48be8d3424045a7d1fac60f834790d6b52b2bb2170f55": [
-    1
-   ],
-   "0x98091ed3cae60a092cf401755a91e35c6b5629d4b2e5beba6250ad0273801d17": [
-    1
-   ],
    "0xc99ddf684e3f66c3c7225ac9c770b16fbc43c67de3dc7edefca17addd72f48bf": [
     1,
     0
@@ -9231,6 +9247,12 @@
    ],
    "0x8b9d547a90791459b725cb53e05fb92bf8918d57dfe099b175a664cd263c072e": [
     1
+   ],
+   "0xa477c991573b9112f54f17bc9e19de469310fe7f1b9e3accac9d065b2f792672": [
+    1
+   ],
+   "0xf94b64f2a180e6da1366ecb75f60751c65bd6f6bcc6ad45e8d30637d7448e965": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -9946,6 +9968,9 @@
    ],
    "0x96c106c985521bd4f506be3367049d6c6f0140539d14b21064b0cd8df47bfa52": [
     0
+   ],
+   "0xe8809fa2192ea79b51a738bf6fc4078231527e74dfbc26897fef2444f5b082cf": [
+    1
    ]
   },
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": {
