@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 104.052,
+ "cash": 102.052,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -22,7 +22,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1618.0,
    "edge": 0.1052,
-   "mark": 0.555
+   "mark": 0.545
   },
   "82896233661606052800335316439315952066689170297085641230995000305282278597930": {
    "cond": "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843",
@@ -39,7 +39,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 17882.93,
    "edge": 0.03,
-   "mark": 0.26
+   "mark": 0.25
   },
   "53315223304070751901558410301272334338888510170036197079720039523438259996897": {
    "cond": "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8",
@@ -90,7 +90,24 @@
    "leader_name": "robloxgamblemaster-2008-10-18",
    "leader_shares": 59000.0,
    "edge": 0.2235,
-   "mark": 0.895
+   "mark": 0.945
+  },
+  "2304225342196114826324801402398868142327615976285288383578567374073899471739": {
+   "cond": "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8",
+   "idx": 1,
+   "outcome": "Under",
+   "title": "Clippers vs. Timberwolves: O/U 217.5",
+   "slug": "nba-lac-min-2026-12-06-total-217pt5",
+   "event_slug": "nba-lac-min-2026-12-06",
+   "shares": 3.7383177570093458,
+   "cost": 2.0,
+   "kfee": 0.07,
+   "opened": "2026-12-06T22:17:13+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 13437.13,
+   "edge": 0.03,
+   "mark": 0.525
   }
  },
  "leader_shares": {},
@@ -2586,6 +2603,20 @@
    "price": 0.555,
    "leader_price": 0.54,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-06T22:17:13+00:00",
+   "kind": "buy",
+   "title": "Clippers vs. Timberwolves: O/U 217.5",
+   "outcome": "Under",
+   "event_slug": "nba-lac-min-2026-12-06",
+   "leader_usd": 6852.94,
+   "stake": 2.0,
+   "price": 0.535,
+   "leader_price": 0.51,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.03,
+   "agree": false
   }
  ],
  "history": [
@@ -7940,10 +7971,14 @@
   {
    "t": "2026-12-06T22:02:13+00:00",
    "equity": 118.81
+  },
+  {
+   "t": "2026-12-06T22:17:13+00:00",
+   "equity": 118.73
   }
  ],
- "kfees": 5.73,
- "copied": 50,
+ "kfees": 5.8,
+ "copied": 51,
  "skipped": 108,
  "lead": {},
  "seen": {
@@ -7955,7 +7990,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796594252,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796594699,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796577783,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796594476,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796589074
@@ -7964,7 +7999,7 @@
   "2026-12-03": 5.25,
   "2026-12-04": 5.09,
   "2026-12-05": 13.56,
-  "2026-12-06": 20.68
+  "2026-12-06": 22.68
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -8094,6 +8129,12 @@
   [
    1796593633,
    "0x21632034566b846ad642c3459856ab59f3ca1fe9b9b856316bea59a5d94dd84e",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796595433,
+   "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
@@ -8260,9 +8301,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xa5ac3849abd74e01d2afe1a357a4e193b1ca6b7b95437e07d8873dda120f862e": [
-    1
-   ],
    "0x93ced5581137ceb162576223eb02238dbf1d56b99ca299f7047f92050038f01e": [
     1
    ],
@@ -9185,6 +9223,9 @@
     1
    ],
    "0xa3b218b2f3a7c41a9c7ec1107506d139af516492f239ea3d705e861e90893e0d": [
+    1
+   ],
+   "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8": [
     1
    ]
   },
