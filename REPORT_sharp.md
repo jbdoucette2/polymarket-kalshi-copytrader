@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T16:47:13+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T17:02:28+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
 **$103.35** (+3.35; after Kalshi fees -1.99) · 21-19 · sold early 0 · 7 open ($26.60) · max drawdown 13.4%
 
@@ -29,6 +29,8 @@ Updated 2026-12-06T16:47:13+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 17:02 | skip | Spread: Bucks (-2.5) | Jazz | ic4cream | small bet for this wallet |
+| 12-06 17:02 | skip | Blue Jackets vs. Lightning | Lightning | ic4cream | small bet for this wallet |
 | 12-06 16:47 | skip | Aday Mara: Points O/U 9.5 | No | CUTJALENHURTS | small bet for this wallet |
 | 12-06 16:47 | skip | Spread: Bucks (-2.5) | Jazz | ic4cream | already have a bet on this game |
 | 12-06 15:47 | skip | Spread: Jazz (-2.5) | Jazz | ic4cream | already have a bet on this game |
@@ -67,8 +69,6 @@ Updated 2026-12-06T16:47:13+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-02 20:02 | skip | Chargers vs. Buccaneers | Chargers | ic4cream | market didn't react |
 | 12-02 19:47 | skip | Commanders vs. Titans | Titans | CUTJALENHURTS | small bet for this wallet |
 | 12-02 19:47 | buy | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 at 58c |
-| 12-02 17:32 | skip | Fresno State Bulldogs vs. Santa Clara Broncos: O/U 161.5 | Under | ic4cream | small bet for this wallet |
-| 12-02 15:47 | skip | Spread: Timberwolves (-6.5) | Clippers | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
