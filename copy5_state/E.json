@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 26.9245,
  "since": 1795198438,
- "last_ts": 1796560237,
+ "last_ts": 1796562388,
  "positions": {
   "527105218826663276505185753992683316714981417313663837230446718650205339648": {
    "cond": "0x012a54bb32831a9656bf4db40e0ac8b1de000000000000000000000000000000",
@@ -501,7 +501,9 @@
   "845005118735935678904804199429646013588599204737426808203751436950215589888": 26.31579,
   "756861047807426806857475318078780663930249361588184999904353117033946152960": 5.0,
   "751101299595461661011117602282464667397078656899623908677316518917026349056": 25.0,
-  "821672435392969671727493395253127989398521366520283854276715560179381305344": 25.0
+  "821672435392969671727493395253127989398521366520283854276715560179381305344": 25.0,
+  "846997220964913892933219321472761349024714590327207503338123285281915273216": 25.0,
+  "577140300458324760853388662572844651199721024604473021555904927168030834688": 27.777778
  },
  "median_usd": 11.25,
  "closed": [
@@ -2916,29 +2918,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T20:47:12+00:00",
-   "kind": "skip",
-   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-   "outcome": "MIR",
-   "event_slug": "val-mir-cgn-2026-12-03",
-   "leader_usd": 5.6,
-   "reason": "below $1 minimum",
-   "price": 0.095,
-   "leader_price": 0.14
-  },
-  {
-   "ts": "2026-12-03T20:47:12+00:00",
-   "kind": "sell",
-   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-   "outcome": "CGN Esports",
-   "event_slug": "val-mir-cgn-2026-12-03",
-   "leader_usd": 86.18,
-   "fraction": 1.0,
-   "price": 0.895,
-   "leader_price": 0.862,
-   "pnl": 0.24
-  },
   {
    "ts": "2026-12-03T21:17:13+00:00",
    "kind": "buy",
@@ -7453,6 +7432,28 @@
    "reason": "below $1 minimum",
    "price": 0.295,
    "leader_price": 0.25
+  },
+  {
+   "ts": "2026-12-06T13:17:11+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Team Liquid vs Team Yandex - Game 2 Winner",
+   "outcome": "Team Liquid",
+   "event_slug": "dota2-liquid-ty-2026-12-06",
+   "leader_usd": 3.0,
+   "reason": "price ran away (0.12 -> 0.27)",
+   "price": 0.265,
+   "leader_price": 0.12
+  },
+  {
+   "ts": "2026-12-06T13:17:11+00:00",
+   "kind": "skip",
+   "title": "Dota 2: RISE vs Team Tidebound - Game 2 Winner",
+   "outcome": "RISE",
+   "event_slug": "dota2-rise1-tt2-2026-12-06",
+   "leader_usd": 2.75,
+   "reason": "too late: outcome already decided",
+   "price": 0.001,
+   "leader_price": 0.099
   }
  ],
  "history": [
@@ -12667,10 +12668,14 @@
   {
    "t": "2026-12-06T13:02:13+00:00",
    "equity": 29.02
+  },
+  {
+   "t": "2026-12-06T13:17:11+00:00",
+   "equity": 29.02
   }
  ],
  "kfees": 33.61,
  "copied": 243,
- "skipped": 474,
+ "skipped": 476,
  "median_ts": 1796508134
 }
