@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T21:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T22:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$118.71** (+18.71; after Kalshi fees +12.98) · 25-20 · sold early 0 · 5 open ($15.12) · max drawdown 14.6%
+**$118.81** (+18.81; after Kalshi fees +13.08) · 25-20 · sold early 0 · 5 open ($15.12) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,11 +17,11 @@ Updated 2026-12-06T21:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
-| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 20c |
-| Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 60c |
+| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 56c |
+| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 26c |
+| Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 58c |
 | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 58c |
-| Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 78c |
+| Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 90c |
 
 ## Recent decisions
 

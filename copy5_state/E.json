@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 25.0586,
+ "cash": 26.901,
  "since": 1795198438,
- "last_ts": 1796588566,
+ "last_ts": 1796594078,
  "positions": {
-  "796771783770544446298588723929190673844598120580707178245842170728341831680": {
-   "cond": "0x01c2f4f402b3fd37731fb7377c167f6825000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Yellow Submarine",
-   "title": "Dota 2: Yellow Submarine vs Team Lynx - Game 1 Winner",
-   "slug": "dota2-yes-lynx-2026-12-06-game1",
-   "event_slug": "dota2-yes-lynx-2026-12-06",
-   "shares": 1.8424242424242425,
-   "cost": 1.52,
-   "kfee": 0.02,
-   "opened": "2026-12-06T15:00:51+00:00",
-   "mark": 0.9995
-  },
   "865597960283569678255395999470505843847409063536712458916292535717873057792": {
    "cond": "0x01e9e93cc876d196257ec6ec66dbc8fdc0000000000000000000000000000000",
    "idx": 0,
@@ -532,7 +519,10 @@
   "553906938702490355784802212400064753245955245862538650443037768152636194816": 25.352113,
   "788732353535005826316784088274116086868072180210543206702154661007959523328": 25.0,
   "865597960283569678255395999470505843847409063536712458916292535717873057792": 25.0,
-  "694483397592940772570288223909795144954489338440657892993813148379379662848": 25.0
+  "694483397592940772570288223909795144954489338440657892993813148379379662848": 25.0,
+  "748343263606051645188440129176845151015083629910769652438922505777890459648": 150.25,
+  "748343263606051645188440129176845151015083629910769652438922505777890459649": 101.2,
+  "741942685775228776086737779255799100925645421425668512158587696622642135040": 46.0
  },
  "median_usd": 11.25,
  "closed": [
@@ -2977,45 +2967,20 @@
    "kfee": 0.03,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-06T22:02:11+00:00",
+   "title": "Dota 2: Yellow Submarine vs Team Lynx - Game 1 Winner",
+   "outcome": "Yellow Submarine",
+   "event_slug": "dota2-yes-lynx-2026-12-06",
+   "cost": 1.52,
+   "pnl": 0.32,
+   "kfee": 0.02,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T22:32:24+00:00",
-   "kind": "buy",
-   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
-   "outcome": "ARG.MIX",
-   "event_slug": "val-ell-argmix-2026-12-03",
-   "leader_usd": 19.11,
-   "stake": 4.85,
-   "price": 0.395,
-   "leader_price": 0.386,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-03T22:32:24+00:00",
-   "kind": "sell",
-   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
-   "outcome": "ARG.MIX",
-   "event_slug": "val-ell-argmix-2026-12-03",
-   "leader_usd": 11.1,
-   "fraction": 0.61,
-   "price": 0.375,
-   "leader_price": 0.37,
-   "pnl": -0.15
-  },
-  {
-   "ts": "2026-12-03T22:47:12+00:00",
-   "kind": "buy",
-   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
-   "outcome": "ARG.MIX",
-   "event_slug": "val-ell-argmix-2026-12-03",
-   "leader_usd": 15.41,
-   "stake": 4.23,
-   "price": 0.305,
-   "leader_price": 0.298,
-   "mult": 1.75
-  },
   {
    "ts": "2026-12-03T22:47:12+00:00",
    "kind": "skip",
@@ -7510,6 +7475,39 @@
    "reason": "below $1 minimum",
    "price": 0.26,
    "leader_price": 0.37
+  },
+  {
+   "ts": "2026-12-06T22:02:11+00:00",
+   "kind": "skip",
+   "title": "Valorant: 9z Team vs EL LEGADO - Map 3 Winner",
+   "outcome": "9z Team",
+   "event_slug": "val-9z-ell-2026-12-06",
+   "leader_usd": 119.0,
+   "reason": "too late: outcome already decided",
+   "price": 1.0,
+   "leader_price": 0.792
+  },
+  {
+   "ts": "2026-12-06T22:02:11+00:00",
+   "kind": "skip",
+   "title": "Valorant: 9z Team vs EL LEGADO - Map 3 Winner",
+   "outcome": "EL LEGADO",
+   "event_slug": "val-9z-ell-2026-12-06",
+   "leader_usd": 50.0,
+   "reason": "too late: outcome already decided",
+   "price": 0.001,
+   "leader_price": 0.494
+  },
+  {
+   "ts": "2026-12-06T22:02:11+00:00",
+   "kind": "skip",
+   "title": "Valorant: 9z Team vs EL LEGADO (BO5) - VCT Americas Kickoff: LATAM South - Qualifier Playoffs",
+   "outcome": "9z Team",
+   "event_slug": "val-9z-ell-2026-12-06",
+   "leader_usd": 26.62,
+   "reason": "price ran away (0.58 -> 0.80)",
+   "price": 0.795,
+   "leader_price": 0.579
   }
  ],
  "history": [
@@ -12864,10 +12862,14 @@
   {
    "t": "2026-12-06T21:47:11+00:00",
    "equity": 26.9
+  },
+  {
+   "t": "2026-12-06T22:02:11+00:00",
+   "equity": 26.9
   }
  ],
  "kfees": 33.72,
  "copied": 247,
- "skipped": 488,
+ "skipped": 491,
  "median_ts": 1796508134
 }
