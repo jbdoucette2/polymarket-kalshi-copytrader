@@ -3,7 +3,7 @@
  "name": "Flipadelphia",
  "addr": "0x448861155279dbf833d041b963e3ac854599e319",
  "start": 100.0,
- "cash": 30.6873,
+ "cash": 39.2323,
  "since": 1795198438,
  "last_ts": 1796523894,
  "positions": {
@@ -58,19 +58,6 @@
    "kfee": 0.05,
    "opened": "2026-12-03T13:40:12+00:00",
    "mark": 0.885
-  },
-  "92494783113973760474728956111750597162875803249871661838009070955808224200654": {
-   "cond": "0x94c6c0a5067ec353e99460917ed62060ee4d06cc9549fd5e56ebf6a6e6dcbc68",
-   "idx": 0,
-   "outcome": "Indiana",
-   "title": "Indiana vs. UCLA",
-   "slug": "cfb-ind-ucla-2026-12-05",
-   "event_slug": "cfb-ind-ucla-2026-12-05",
-   "shares": 8.54502316122472,
-   "cost": 6.96,
-   "kfee": 0.1,
-   "opened": "2026-12-06T00:42:43+00:00",
-   "mark": 0.9995
   }
  },
  "leader_shares": {
@@ -677,6 +664,17 @@
    "kfee": 0.06,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-06T05:02:16+00:00",
+   "title": "Indiana vs. UCLA",
+   "outcome": "Indiana",
+   "event_slug": "cfb-ind-ucla-2026-12-05",
+   "cost": 6.96,
+   "pnl": 1.59,
+   "kfee": 0.1,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -7392,6 +7390,10 @@
   {
    "t": "2026-12-06T04:47:13+00:00",
    "equity": 59.92
+  },
+  {
+   "t": "2026-12-06T05:02:16+00:00",
+   "equity": 59.93
   }
  ],
  "kfees": 5.54,
