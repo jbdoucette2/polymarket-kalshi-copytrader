@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 26.9245,
  "since": 1795198438,
- "last_ts": 1796555723,
+ "last_ts": 1796557379,
  "positions": {
   "527105218826663276505185753992683316714981417313663837230446718650205339648": {
    "cond": "0x012a54bb32831a9656bf4db40e0ac8b1de000000000000000000000000000000",
@@ -18,7 +18,7 @@
    "cost": 1.5,
    "kfee": 0.03,
    "opened": "2026-12-06T11:15:23+00:00",
-   "mark": 0.9765
+   "mark": 0.9995
   }
  },
  "leader_shares": {
@@ -496,7 +496,10 @@
   "507432748089284924769881448530065779056736105838009980793064562738226790400": 25.0,
   "108484328660972195450944972438749401264737329765452327796267427284052605741125": 6.0,
   "4448432654386225603633059184678698669423783488653308552011349293460171158693": 14.595733,
-  "527105218826663276505185753992683316714981417313663837230446718650205339648": 25.0
+  "527105218826663276505185753992683316714981417313663837230446718650205339648": 25.0,
+  "846286181929670828052193415386402619964838653260757711192318866254152597504": 25.0,
+  "845005118735935678904804199429646013588599204737426808203751436950215589888": 26.31579,
+  "756861047807426806857475318078780663930249361588184999904353117033946152960": 5.0
  },
  "median_usd": 11.25,
  "closed": [
@@ -2911,42 +2914,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T20:32:21+00:00",
-   "kind": "sell",
-   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports - Map 2 Winner",
-   "outcome": "UCAM Esports Club",
-   "event_slug": "val-ucam-bar-2026-12-03",
-   "leader_usd": 33.25,
-   "fraction": 0.65,
-   "price": 0.295,
-   "leader_price": 0.35,
-   "pnl": -0.23
-  },
-  {
-   "ts": "2026-12-03T20:32:21+00:00",
-   "kind": "sell",
-   "title": "Valorant: UCAM Esports Club vs Bar\u00e7a eSports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group B",
-   "outcome": "Bar\u00e7a eSports",
-   "event_slug": "val-ucam-bar-2026-12-03",
-   "leader_usd": 68.07,
-   "fraction": 0.45,
-   "price": 0.855,
-   "leader_price": 0.825,
-   "pnl": -0.06
-  },
-  {
-   "ts": "2026-12-03T20:32:21+00:00",
-   "kind": "sell",
-   "title": "Valorant: MIR vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Group A",
-   "outcome": "CGN Esports",
-   "event_slug": "val-mir-cgn-2026-12-03",
-   "leader_usd": 5.32,
-   "fraction": 0.06,
-   "price": 0.835,
-   "leader_price": 0.87,
-   "pnl": -0.01
-  },
   {
    "ts": "2026-12-03T20:32:21+00:00",
    "kind": "buy",
@@ -7452,6 +7419,39 @@
    "price": 0.715,
    "leader_price": 0.79,
    "mult": 1.76
+  },
+  {
+   "ts": "2026-12-06T11:47:19+00:00",
+   "kind": "skip",
+   "title": "Dota 2: PlayTime vs Team Nemesis - Game 1 Winner",
+   "outcome": "PlayTime",
+   "event_slug": "dota2-playti-nem-2026-12-06",
+   "leader_usd": 19.25,
+   "reason": "too late: outcome already decided",
+   "price": 0.995,
+   "leader_price": 0.77
+  },
+  {
+   "ts": "2026-12-06T11:47:19+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Team Liquid vs Team Yandex - Game 1 Winner",
+   "outcome": "Team Liquid",
+   "event_slug": "dota2-liquid-ty-2026-12-06",
+   "leader_usd": 10.0,
+   "reason": "below $1 minimum",
+   "price": 0.155,
+   "leader_price": 0.38
+  },
+  {
+   "ts": "2026-12-06T11:47:19+00:00",
+   "kind": "skip",
+   "title": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
+   "outcome": "RISE",
+   "event_slug": "dota2-rise1-tt2-2026-12-06",
+   "leader_usd": 3.45,
+   "reason": "below $1 minimum",
+   "price": 0.725,
+   "leader_price": 0.69
   }
  ],
  "history": [
@@ -12642,10 +12642,14 @@
   {
    "t": "2026-12-06T11:32:12+00:00",
    "equity": 28.97
+  },
+  {
+   "t": "2026-12-06T11:47:19+00:00",
+   "equity": 29.02
   }
  ],
  "kfees": 33.61,
  "copied": 243,
- "skipped": 469,
+ "skipped": 472,
  "median_ts": 1796508134
 }
