@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T03:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T03:17:11+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$105.33** (+5.33; after Kalshi fees +0.05) · 21-17 · sold early 0 · 8 open ($28.30) · max drawdown 13.4%
+**$105.32** (+5.32; after Kalshi fees +0.04) · 21-17 · sold early 0 · 8 open ($28.30) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,11 +20,11 @@ Updated 2026-12-06T03:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 60c |
 | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 56c |
-| Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 | 8c |
+| Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 | 0c |
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
 | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 48c |
-| Grizzlies vs. Trail Blazers: O/U 220.5 | Over | CUTJALENHURTS | $1.88 | 52c |
-| Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 52c |
+| Grizzlies vs. Trail Blazers: O/U 220.5 | Over | CUTJALENHURTS | $1.88 | 56c |
+| Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 54c |
 
 ## Recent decisions
 
