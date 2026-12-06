@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T23:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T23:32:20+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$118.24** (+18.24; after Kalshi fees +12.44) · 25-21 · sold early 0 · 5 open ($15.62) · max drawdown 14.6%
+**$120.40** (+20.40; after Kalshi fees +14.60) · 25-21 · sold early 0 · 5 open ($15.62) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,16 +17,19 @@ Updated 2026-12-06T23:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 60c |
-| Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 52c |
-| Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 72c |
-| Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 97c |
+| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 76c |
+| Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 62c |
+| Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 66c |
+| Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 99c |
 | Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 | 52c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 23:32 | skip | Spread: Timberwolves (-8.5) | Timberwolves | CUTJALENHURTS | small bet for this wallet |
+| 12-06 23:32 | skip | Spread: Timberwolves (-6.5) | Timberwolves | CUTJALENHURTS | already have a bet on this game |
+| 12-06 23:32 | skip | Clippers vs. Timberwolves: O/U 218.5 | Under | CUTJALENHURTS | already have a bet on this game |
 | 12-06 22:47 | skip | Wizards vs. Knicks | Knicks | CUTJALENHURTS | already have a bet on this game |
 | 12-06 22:17 | buy | Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 at 54c |
 | 12-06 21:47 | skip | Spread: Magic (-2.5) | Cavaliers | CUTJALENHURTS | already have a bet on this game |
@@ -64,9 +67,6 @@ Updated 2026-12-06T23:17:18+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-05 20:32 | skip | Grizzlies vs. Trail Blazers: O/U 224.5 | Under | ic4cream | small bet for this wallet |
 | 12-05 19:47 | buy | Bucks vs. Jazz | Jazz | ic4cream | $5.16 at 60c |
 | 12-05 19:32 | buy | Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 at 55c |
-| 12-05 04:02 | buy | Blue Jackets vs. Predators | Blue Jackets | ic4cream | $3.23 at 46c |
-| 12-05 01:47 | skip | Spurs vs. Mavericks: O/U 224.5 | Under | ic4cream | already have a bet on this game |
-| 12-05 00:17 | buy | Stephon Castle: Assists O/U 6.5 | No | CUTJALENHURTS | $1.90 at 58c |
 
 ## Walk-forward test (2026-11-24)
 
