@@ -58,19 +58,6 @@
    "kfee": 0.05,
    "opened": "2026-12-03T13:40:12+00:00",
    "mark": 0.875
-  },
-  "110633970159844234786982000343555676642576749439569648097887322684608523444353": {
-   "cond": "0x53b44fd498b2fc4f07b1b3f11bece2c56942d99b8f95631ec9c5288c59162c9d",
-   "idx": 0,
-   "outcome": "Alabama A&M",
-   "title": "Alabama A&M vs. Prairie View A&M",
-   "slug": "cfb-alaam-pvam-2026-12-05",
-   "event_slug": "cfb-alaam-pvam-2026-12-05",
-   "shares": 3.0526315789473686,
-   "cost": 1.45,
-   "kfee": 0.06,
-   "opened": "2026-12-05T18:19:10+00:00",
-   "mark": 0.0005
   }
  },
  "leader_shares": {
@@ -663,6 +650,17 @@
    "cost": 1.5,
    "pnl": -1.5,
    "kfee": 0.05,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-06T00:02:13+00:00",
+   "title": "Alabama A&M vs. Prairie View A&M",
+   "outcome": "Alabama A&M",
+   "event_slug": "cfb-alaam-pvam-2026-12-05",
+   "cost": 1.45,
+   "pnl": -1.45,
+   "kfee": 0.06,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -7275,6 +7273,10 @@
   },
   {
    "t": "2026-12-05T23:47:13+00:00",
+   "equity": 58.26
+  },
+  {
+   "t": "2026-12-06T00:02:13+00:00",
    "equity": 58.26
   }
  ],
