@@ -22,7 +22,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1618.0,
    "edge": 0.1052,
-   "mark": 0.755
+   "mark": 0.925
   },
   "53315223304070751901558410301272334338888510170036197079720039523438259996897": {
    "cond": "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8",
@@ -39,7 +39,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 980.0,
    "edge": 0.1052,
-   "mark": 0.62
+   "mark": 0.645
   },
   "85773275649838528365450794362120919144309101947355434093501045826878249978521": {
    "cond": "0xfa4eb188e25bb1a111867ebb56c974856b38420eff3a4688b024b787a3959eb1",
@@ -56,7 +56,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 34284.04,
    "edge": 0.03,
-   "mark": 0.66
+   "mark": 0.565
   },
   "104300681607538135741049048146573085527500426863043533510090385653215153663949": {
    "cond": "0xdb67800572eb87e409a3aed6111625a7e5498be2517720d62e5cd6d33c9f9fd5",
@@ -73,7 +73,7 @@
    "leader_name": "robloxgamblemaster-2008-10-18",
    "leader_shares": 59000.0,
    "edge": 0.2235,
-   "mark": 0.9855
+   "mark": 0.9975
   },
   "2304225342196114826324801402398868142327615976285288383578567374073899471739": {
    "cond": "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8",
@@ -90,7 +90,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 13437.13,
    "edge": 0.03,
-   "mark": 0.525
+   "mark": 0.475
   }
  },
  "leader_shares": {},
@@ -2658,6 +2658,18 @@
    "reason": "small bet for this wallet",
    "price": 0.415,
    "leader_price": 0.4,
+   "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-06T23:47:14+00:00",
+   "kind": "skip",
+   "title": "Clippers vs. Timberwolves: O/U 216.5",
+   "outcome": "Over",
+   "event_slug": "nba-lac-min-2026-12-06",
+   "leader_usd": 255.91,
+   "reason": "small bet for this wallet",
+   "price": 0.565,
+   "leader_price": 0.52,
    "leader": "CUTJALENHURTS"
   }
  ],
@@ -8037,11 +8049,15 @@
   {
    "t": "2026-12-06T23:32:19+00:00",
    "equity": 120.4
+  },
+  {
+   "t": "2026-12-06T23:47:14+00:00",
+   "equity": 121.64
   }
  ],
  "kfees": 5.8,
  "copied": 51,
- "skipped": 112,
+ "skipped": 113,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -8052,9 +8068,9 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796599936,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796600275,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796598284,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796598685,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796600779,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796589074
  },
  "day": {
@@ -8381,9 +8397,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xf0167f53ab231e91728dbcc6bf8a868ca904f0ab5d7f2907def7fea59bff2f98": [
-    0
-   ],
    "0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1": [
     1
    ],
@@ -9306,6 +9319,9 @@
    ],
    "0xb1668c4bfc5c43ce299ba49282c37393d6a87d7f24f8bdc9867cf64e979cfdd7": [
     0
+   ],
+   "0x9b976d01a28d468c3cddc0b27da3808acf8c448cf3d3c3a786ab2730b3861f2d": [
+    0
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -10035,6 +10051,15 @@
     0
    ],
    "0xc41da4e09ba57f9e71988e0c5ae8bf3cb0a3b787066638cfe08c3bf9c74b5981": [
+    1
+   ],
+   "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8": [
+    1
+   ],
+   "0x57b16da4164a980877870161d6ca08e47ebf25493352bc39d582bd9299fc9105": [
+    1
+   ],
+   "0x0060f6ce2a1f3c20c9cf55f68c323732aa1ef5e305ed1c774e1391a5b1692862": [
     1
    ]
   },
