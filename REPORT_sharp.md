@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T20:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T20:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$115.28** (+15.28; after Kalshi fees +9.58) · 21-19 · sold early 0 · 9 open ($36.94) · max drawdown 14.6%
+**$118.05** (+18.05; after Kalshi fees +12.35) · 21-19 · sold early 0 · 9 open ($36.94) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,20 +17,21 @@ Updated 2026-12-06T20:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 80c |
-| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 64c |
-| Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 68c |
+| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 84c |
+| Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 42c |
+| Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 92c |
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
 | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 52c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 56c |
 | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 58c |
-| Packers vs. Saints: O/U 44.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 68c |
-| Commanders vs. Titans: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 82c |
+| Packers vs. Saints: O/U 44.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 100c |
+| Commanders vs. Titans: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 | 74c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 20:32 | skip | Kel'el Ware: Rebounds O/U 10.5 | No | CUTJALENHURTS | small bet for this wallet |
 | 12-06 17:32 | skip | Spread: Knicks (-10.5) | Knicks | ic4cream | already have a bet on this game |
 | 12-06 17:32 | skip | Lions vs. Falcons: O/U 52.5 | Over | robloxgamblemaster-2008-10-18 | small bet for this wallet |
 | 12-06 17:32 | skip | Lions vs. Falcons: O/U 56.5 | Over | robloxgamblemaster-2008-10-18 | small bet for this wallet |
@@ -70,7 +71,6 @@ Updated 2026-12-06T20:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-04 02:17 | skip | Commanders vs. Titans | Titans | CUTJALENHURTS | small bet for this wallet |
 | 12-04 01:02 | skip | Emmett Johnson: Anytime Touchdown | No | CUTJALENHURTS | small bet for this wallet |
 | 12-04 01:02 | skip | Spread: Chiefs (-7.5) | Rams | CUTJALENHURTS | small bet for this wallet |
-| 12-03 23:47 | skip | Spread: Chiefs (-7.5) | Rams | CUTJALENHURTS | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
