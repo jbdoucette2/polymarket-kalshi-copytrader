@@ -2242,6 +2242,18 @@
    "leader": "ic4cream",
    "edge": 0.105,
    "agree": false
+  },
+  {
+   "ts": "2026-12-06T15:32:14+00:00",
+   "kind": "skip",
+   "title": "Spread: Bucks (-2.5)",
+   "outcome": "Jazz",
+   "event_slug": "nba-mil-uta-2026-12-06",
+   "leader_usd": 42461.91,
+   "reason": "already have a bet on this game",
+   "price": 0.595,
+   "leader_price": 0.6,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -7488,11 +7500,15 @@
   {
    "t": "2026-12-06T15:17:12+00:00",
    "equity": 103.17
+  },
+  {
+   "t": "2026-12-06T15:32:14+00:00",
+   "equity": 103.17
   }
  ],
  "kfees": 5.28,
  "copied": 46,
- "skipped": 87,
+ "skipped": 88,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7503,7 +7519,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796533428,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796570704,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796567252,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796535928,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796566255
@@ -7573,6 +7589,12 @@
    "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796571134,
+   "0x3639c09fa722fe8f47c7db8b1ec221edbba3a54dd0578d069500fa12f9988762",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
  "sides": {
@@ -7737,9 +7759,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x3866fab55d2bd8f60d5da77077335f1084d046908e4ad27790825f63d8e6e7d9": [
-    1
-   ],
    "0xa0f1dd9295266d178e639d3be008f875c37f77864c17a248aef627b76207d93d": [
     1
    ],
@@ -8665,6 +8684,9 @@
     1
    ],
    "0xb7f5eb61f746f8e3138e5246a6cb944676a2f89015bcbcfd9045c429090c7557": [
+    1
+   ],
+   "0x3639c09fa722fe8f47c7db8b1ec221edbba3a54dd0578d069500fa12f9988762": [
     1
    ]
   },
