@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T15:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T15:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$103.17** (+3.17; after Kalshi fees -2.11) · 21-19 · sold early 0 · 6 open ($24.65) · max drawdown 13.4%
+**$103.22** (+3.22; after Kalshi fees -2.12) · 21-19 · sold early 0 · 7 open ($26.60) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -23,11 +23,14 @@ Updated 2026-12-06T15:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 56c |
 | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 46c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 56c |
+| Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 57c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 15:47 | skip | Spread: Jazz (-2.5) | Jazz | ic4cream | already have a bet on this game |
+| 12-06 15:47 | buy | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 at 58c |
 | 12-06 15:32 | skip | Spread: Bucks (-2.5) | Jazz | CUTJALENHURTS | already have a bet on this game |
 | 12-06 03:02 | buy | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 at 55c |
 | 12-06 01:47 | buy | Grizzlies vs. Trail Blazers: O/U 220.5 | Over | CUTJALENHURTS | $1.88 at 56c |
@@ -66,8 +69,6 @@ Updated 2026-12-06T15:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-02 15:47 | skip | Spread: Timberwolves (-6.5) | Clippers | ic4cream | small bet for this wallet |
 | 12-02 15:32 | skip | Spread: Ohio Bobcats (-3.5) | Toledo Rockets | ic4cream | market didn't react |
 | 12-02 14:32 | skip | Hornets vs. Celtics: O/U 207.5 | Under | ic4cream | already have a bet on this game |
-| 12-02 14:02 | buy | Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 at 55c |
-| 12-02 14:02 | skip | Pacers vs. Hawks: O/U 227.5 | Under | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 

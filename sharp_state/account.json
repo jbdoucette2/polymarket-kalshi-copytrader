@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 78.7684,
+ "cash": 76.8184,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -73,7 +73,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 1618.0,
    "edge": 0.1052,
-   "mark": 0.555
+   "mark": 0.565
   },
   "82896233661606052800335316439315952066689170297085641230995000305282278597930": {
    "cond": "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843",
@@ -108,6 +108,23 @@
    "leader_shares": 980.0,
    "edge": 0.1052,
    "mark": 0.555
+  },
+  "85773275649838528365450794362120919144309101947355434093501045826878249978521": {
+   "cond": "0xfa4eb188e25bb1a111867ebb56c974856b38420eff3a4688b024b787a3959eb1",
+   "idx": 1,
+   "outcome": "Cavaliers",
+   "title": "Spread: Magic (-3.5)",
+   "slug": "nba-orl-cle-2026-12-06-spread-away-3pt5",
+   "event_slug": "nba-orl-cle-2026-12-06",
+   "shares": 3.3333333333333335,
+   "cost": 1.95,
+   "kfee": 0.06,
+   "opened": "2026-12-06T15:47:13+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 34284.04,
+   "edge": 0.03,
+   "mark": 0.575
   }
  },
  "leader_shares": {},
@@ -2254,6 +2271,32 @@
    "price": 0.595,
    "leader_price": 0.6,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-06T15:47:13+00:00",
+   "kind": "buy",
+   "title": "Spread: Magic (-3.5)",
+   "outcome": "Cavaliers",
+   "event_slug": "nba-orl-cle-2026-12-06",
+   "leader_usd": 19884.74,
+   "stake": 1.95,
+   "price": 0.585,
+   "leader_price": 0.58,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.03,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-06T15:47:13+00:00",
+   "kind": "skip",
+   "title": "Spread: Jazz (-2.5)",
+   "outcome": "Jazz",
+   "event_slug": "nba-mil-uta-2026-12-06",
+   "leader_usd": 2043.57,
+   "reason": "already have a bet on this game",
+   "price": 0.505,
+   "leader_price": 0.51,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -7504,11 +7547,15 @@
   {
    "t": "2026-12-06T15:32:14+00:00",
    "equity": 103.17
+  },
+  {
+   "t": "2026-12-06T15:47:13+00:00",
+   "equity": 103.22
   }
  ],
- "kfees": 5.28,
- "copied": 46,
- "skipped": 88,
+ "kfees": 5.34,
+ "copied": 47,
+ "skipped": 89,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7519,8 +7566,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796570704,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796567252,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796572021,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796571903,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796535928,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796566255
  },
@@ -7528,7 +7575,7 @@
   "2026-12-03": 5.25,
   "2026-12-04": 5.09,
   "2026-12-05": 13.56,
-  "2026-12-06": 7.23
+  "2026-12-06": 9.18
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -7595,6 +7642,18 @@
    "0x3639c09fa722fe8f47c7db8b1ec221edbba3a54dd0578d069500fa12f9988762",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796572033,
+   "0xfa4eb188e25bb1a111867ebb56c974856b38420eff3a4688b024b787a3959eb1",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796572033,
+   "0xa3b218b2f3a7c41a9c7ec1107506d139af516492f239ea3d705e861e90893e0d",
+   0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
  "sides": {
@@ -7759,18 +7818,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xa0f1dd9295266d178e639d3be008f875c37f77864c17a248aef627b76207d93d": [
-    1
-   ],
-   "0x7a030bee953e55b46fde2219839be1343d677bfaf854e75170607d1247a161a7": [
-    1
-   ],
-   "0x649fa73611a8f7e63e893d364d94be3d3658d7bfc25bac8dfac68bc87734f6ab": [
-    1
-   ],
-   "0x4cb8026271b8b57226e29c7bc3c096309684033f8fb423396bdb706672d3ce04": [
-    1
-   ],
    "0xa73207488ccd8cf750fafd21a4430b6fa1186e58300008698c6e7ac51ec6cade": [
     1
    ],
@@ -8688,6 +8735,18 @@
    ],
    "0x3639c09fa722fe8f47c7db8b1ec221edbba3a54dd0578d069500fa12f9988762": [
     1
+   ],
+   "0xfa4eb188e25bb1a111867ebb56c974856b38420eff3a4688b024b787a3959eb1": [
+    1
+   ],
+   "0x7cd6d9e98cd65dcaa8acf5cca1ca0350ae1403b303188f5e6e0ef0c90e4ccd86": [
+    0
+   ],
+   "0xf8d9c6d3adf70a5c819fbd88a7716be8d3fb7b2b21aff1b8d37e7ba46224daa7": [
+    0
+   ],
+   "0x0ecf706aa71df0fa529fd9acf277bc33e0b187df0dd3b57bdd5c4efd9ceedb37": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -9257,6 +9316,9 @@
     0
    ],
    "0x577e5e737f3db0310b15f68bf417767bc23d5eb67342555e986104218d82cddf": [
+    0
+   ],
+   "0xa3b218b2f3a7c41a9c7ec1107506d139af516492f239ea3d705e861e90893e0d": [
     0
    ]
   },
