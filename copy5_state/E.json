@@ -3,24 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 26.5563,
+ "cash": 28.3341,
  "since": 1795198438,
  "last_ts": 1796500544,
- "positions": {
-  "507432748089284924769881448530065779056736105838009980793064562738226790400": {
-   "cond": "0x011f325eb3e61c6a3c1fb7b399cbe4f734000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "GamerLegion",
-   "title": "Dota 2: GamerLegion vs Froglings - Game 2 Winner",
-   "slug": "dota2-gl-frogli-2026-12-05-game2",
-   "event_slug": "dota2-gl-frogli-2026-12-05",
-   "shares": 1.777777777777778,
-   "cost": 1.52,
-   "kfee": 0.02,
-   "opened": "2026-12-05T19:55:44+00:00",
-   "mark": 0.9995
-  }
- },
+ "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
   "57719040965472522531956495398689865168713413938727998823243271399081423543218": 5.051547,
@@ -2881,6 +2867,17 @@
    "cost": 1.41,
    "pnl": 0.36,
    "kfee": 0.03,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-06T01:02:13+00:00",
+   "title": "Dota 2: GamerLegion vs Froglings - Game 2 Winner",
+   "outcome": "GamerLegion",
+   "event_slug": "dota2-gl-frogli-2026-12-05",
+   "cost": 1.52,
+   "pnl": 0.26,
+   "kfee": 0.02,
    "how": "won",
    "exit_price": 1.0
   }
@@ -12445,6 +12442,10 @@
   },
   {
    "t": "2026-12-06T00:47:11+00:00",
+   "equity": 28.33
+  },
+  {
+   "t": "2026-12-06T01:02:13+00:00",
    "equity": 28.33
   }
  ],
