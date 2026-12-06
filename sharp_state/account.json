@@ -3,27 +3,10 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 95.5614,
+ "cash": 104.052,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
-  "98232299183185237184407605892264387940882973943729207270621048407924386520619": {
-   "cond": "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333",
-   "idx": 1,
-   "outcome": "Browns",
-   "title": "Bengals vs. Browns",
-   "slug": "nfl-cin-cle-2026-12-06",
-   "event_slug": "nfl-cin-cle-2026-12-06",
-   "shares": 8.49056603773585,
-   "cost": 2.25,
-   "kfee": 0.12,
-   "opened": "2026-12-02T00:32:18+00:00",
-   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
-   "leader_name": "CUTJALENHURTS",
-   "leader_shares": 6865.61,
-   "edge": 0.0573,
-   "mark": 0.9995
-  },
   "10128731752230532618205145231665429680997365102183852935685848237735394868683": {
    "cond": "0xf43f0629802a134c0163367568f09d39410a6e507368750c50f3c1e77a1545ad",
    "idx": 1,
@@ -56,7 +39,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 17882.93,
    "edge": 0.03,
-   "mark": 0.535
+   "mark": 0.205
   },
   "53315223304070751901558410301272334338888510170036197079720039523438259996897": {
    "cond": "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8",
@@ -594,6 +577,17 @@
    "cost": 5.09,
    "pnl": 4.61,
    "kfee": 0.17,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-06T21:47:13+00:00",
+   "title": "Bengals vs. Browns",
+   "outcome": "Browns",
+   "event_slug": "nfl-cin-cle-2026-12-06",
+   "cost": 2.25,
+   "pnl": 6.24,
+   "kfee": 0.12,
    "how": "won",
    "exit_price": 1.0
   }
@@ -2580,6 +2574,18 @@
    "price": 0.445,
    "leader_price": 0.45,
    "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T21:47:13+00:00",
+   "kind": "skip",
+   "title": "Spread: Magic (-2.5)",
+   "outcome": "Cavaliers",
+   "event_slug": "nba-orl-cle-2026-12-06",
+   "leader_usd": 7114.18,
+   "reason": "already have a bet on this game",
+   "price": 0.555,
+   "leader_price": 0.54,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -7926,11 +7932,15 @@
   {
    "t": "2026-12-06T21:32:14+00:00",
    "equity": 119.77
+  },
+  {
+   "t": "2026-12-06T21:47:13+00:00",
+   "equity": 118.71
   }
  ],
  "kfees": 5.73,
  "copied": 50,
- "skipped": 107,
+ "skipped": 108,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7941,7 +7951,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796592578,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796593490,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796577783,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796590081,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796589074
@@ -7969,9 +7979,9 @@
    "cost": 105.61
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "n": 5,
-   "net": -6.96,
-   "cost": 9.85
+   "n": 6,
+   "net": -0.84,
+   "cost": 12.1
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
    "n": 2,
@@ -7981,18 +7991,6 @@
  },
  "bench": [],
  "recent": [
-  [
-   1796506343,
-   "0x61f8d4e185bf22a3f60ede3f428ebad3736857203a0cafb16fbca6b45298cc75",
-   1,
-   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
-  ],
-  [
-   1796507232,
-   "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843",
-   1,
-   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
-  ],
   [
    1796521635,
    "0xee7c55f33fb9aae9809b238ada4d2f87fa4c52fc9425c93026db57b862749508",
@@ -8088,6 +8086,12 @@
    "0x057655c203368e9e20924badb80f32e4e0ba6eff5b7bc8bfcfb0be7a92a3843e",
    0,
    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796593633,
+   "0x21632034566b846ad642c3459856ab59f3ca1fe9b9b856316bea59a5d94dd84e",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
  "sides": {
@@ -8252,19 +8256,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x125d0cb51670dc27fa6991421e80292c624e1502553cd653fb4a08f9014b2c60": [
-    0
-   ],
-   "0x0d42591b9fc2316113e1529fca92d6d15ab6aaa9390217158afdb96e9e802f09": [
-    1
-   ],
-   "0xb0e1fb9de9e602d6a783535a9e218b60cd9a240fd5d64baf89cea8353343fd45": [
-    1
-   ],
-   "0x51bc9dea0b00c0556e75e51f0113a3eb9a68546e71f7e5130579c6ffd3b34266": [
-    1,
-    0
-   ],
    "0x461c1b6d81b895d14eeee746bad6f647f4cd43923837348335d8696021abda23": [
     1
    ],
@@ -9174,9 +9165,22 @@
     1
    ],
    "0x09c878c4fabe924033a5fbcc3eb9b45c1a0c60454f8965da236c7b7732bdea9a": [
-    0
+    0,
+    1
    ],
    "0xdb67800572eb87e409a3aed6111625a7e5498be2517720d62e5cd6d33c9f9fd5": [
+    1
+   ],
+   "0x21632034566b846ad642c3459856ab59f3ca1fe9b9b856316bea59a5d94dd84e": [
+    1
+   ],
+   "0x2f212197714493ee37cfb28091020bb5e8ab1aa7f6d69ed71ee7c66b9f0d8399": [
+    0
+   ],
+   "0x84b97aeae530206923863a68bd171a9c170272bd021e82d1ff921a8a4c3d45c7": [
+    1
+   ],
+   "0xf96174e21de7d299aa98a3a1c856ed1891cb32f3df9c2c6b333a9a2ed84be3e0": [
     1
    ]
   },

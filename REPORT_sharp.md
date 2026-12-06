@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T21:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T21:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$119.77** (+19.77; after Kalshi fees +14.04) · 24-20 · sold early 0 · 6 open ($17.37) · max drawdown 14.6%
+**$118.71** (+18.71; after Kalshi fees +12.98) · 25-20 · sold early 0 · 5 open ($15.12) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,9 +17,8 @@ Updated 2026-12-06T21:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 100c |
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
-| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 54c |
+| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 20c |
 | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 60c |
 | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 58c |
 | Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 78c |
@@ -28,6 +27,7 @@ Updated 2026-12-06T21:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 21:47 | skip | Spread: Magic (-2.5) | Cavaliers | CUTJALENHURTS | already have a bet on this game |
 | 12-06 21:02 | skip | Panthers vs. Vikings: O/U 46.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
 | 12-06 21:02 | skip | Eagles vs. Cardinals: O/U 40.5 | Over | robloxgamblemaster-2008-10-18 | daily limit or cash |
 | 12-06 20:47 | buy | Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 at 74c |
@@ -67,7 +67,6 @@ Updated 2026-12-06T21:32:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-05 00:17 | buy | Stephon Castle: Assists O/U 6.5 | No | CUTJALENHURTS | $1.90 at 58c |
 | 12-04 18:47 | skip | Lions vs. Falcons | Lions | ic4cream | already have a bet on this game |
 | 12-04 17:47 | buy | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 at 52c |
-| 12-04 03:32 | skip | Kansas State Wildcats vs. Seton Hall Pirates | Seton Hall Pirates | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
