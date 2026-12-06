@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 85.9984,
+ "cash": 84.1184,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -73,7 +73,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 4995.0,
    "edge": 0.03,
-   "mark": 0.345
+   "mark": 0.195
   },
   "10128731752230532618205145231665429680997365102183852935685848237735394868683": {
    "cond": "0xf43f0629802a134c0163367568f09d39410a6e507368750c50f3c1e77a1545ad",
@@ -107,7 +107,24 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 17882.93,
    "edge": 0.03,
-   "mark": 0.465
+   "mark": 0.475
+  },
+  "73961609083179872642404878710735145766944120095471709384483159287687171346717": {
+   "cond": "0xee7c55f33fb9aae9809b238ada4d2f87fa4c52fc9425c93026db57b862749508",
+   "idx": 0,
+   "outcome": "Over",
+   "title": "Grizzlies vs. Trail Blazers: O/U 220.5",
+   "slug": "nba-mem-por-2026-12-05-total-220pt5",
+   "event_slug": "nba-mem-por-2026-12-05",
+   "shares": 3.387387387387387,
+   "cost": 1.88,
+   "kfee": 0.06,
+   "opened": "2026-12-06T01:47:15+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 32427.11,
+   "edge": 0.03,
+   "mark": 0.545
   }
  },
  "leader_shares": {},
@@ -2192,6 +2209,20 @@
    "price": 0.465,
    "leader_price": 0.46,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-06T01:47:15+00:00",
+   "kind": "buy",
+   "title": "Grizzlies vs. Trail Blazers: O/U 220.5",
+   "outcome": "Over",
+   "event_slug": "nba-mem-por-2026-12-05",
+   "leader_usd": 17510.64,
+   "stake": 1.88,
+   "price": 0.555,
+   "leader_price": 0.54,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.03,
+   "agree": false
   }
  ],
  "history": [
@@ -7218,10 +7249,14 @@
   {
    "t": "2026-12-06T01:32:13+00:00",
    "equity": 106.46
+  },
+  {
+   "t": "2026-12-06T01:47:15+00:00",
+   "equity": 105.97
   }
  ],
- "kfees": 5.04,
- "copied": 44,
+ "kfees": 5.1,
+ "copied": 45,
  "skipped": 87,
  "lead": {},
  "seen": {
@@ -7233,7 +7268,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796520358,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796521551,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796518951,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796517192,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796501539
@@ -7241,7 +7276,8 @@
  "day": {
   "2026-12-03": 5.25,
   "2026-12-04": 5.09,
-  "2026-12-05": 13.56
+  "2026-12-05": 13.56,
+  "2026-12-06": 1.88
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -7267,12 +7303,6 @@
  },
  "bench": [],
  "recent": [
-  [
-   1796435232,
-   "0x4533f5c167d288b6899f89e0dbfc4974ae040a1058a4de05fc2e0466543a1c56",
-   1,
-   "0x27f738fe203827445690339104aae35b20bc44b0"
-  ],
   [
    1796443343,
    "0xeef85a277572bef45841990c3b555a61f218f7b4d013b0bc8a1f9036f5c9becf",
@@ -7301,6 +7331,12 @@
    1796507232,
    "0xfe8cf19dbdfb63fb97b2b2f372ebba765d4d97e67cb6e2301f638e5f2d3e7843",
    1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796521635,
+   "0xee7c55f33fb9aae9809b238ada4d2f87fa4c52fc9425c93026db57b862749508",
+   0,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
@@ -7466,19 +7502,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xcbcfe9def1f13b21e6919c117c17c9fc6088f2ad12d1cb1bd5de1fcede4f9205": [
-    1
-   ],
-   "0x9bcdb4f4505247c12cf31289bb7756c604f68ed1c7e267fc81a8ab72bcae7a61": [
-    1,
-    0
-   ],
-   "0x7fcfc58dc1381dc38123b2e7c01c6ea62b10f826fbe3ed65e0a420ce4bc4d43e": [
-    0
-   ],
-   "0xd86d8c4d2d43c796623a841d7daa70f0e85250a8a609da56993923fde782181b": [
-    1
-   ],
    "0xe9f841c9104ab31201b6a254e1d0411f2846021165f013c3174086c84eeef826": [
     0
    ],
@@ -8394,6 +8417,18 @@
    ],
    "0xfea6e3f990b78f720d98822cf8cca489358364fcd60e965f0c36ac5f89d56b58": [
     0
+   ],
+   "0xee7c55f33fb9aae9809b238ada4d2f87fa4c52fc9425c93026db57b862749508": [
+    0
+   ],
+   "0x8170745530f27103ddeff354975549d576719bf69e6a547cea231984f01d1234": [
+    1
+   ],
+   "0x7289afefbedc7404bc2eab458f3c74f1fa00624d9dfaaafb16127938180bc840": [
+    1
+   ],
+   "0x7d5d8e1d181882f953c8c0012d5a95fea53c3eca489aab0b210a23be085453b9": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {

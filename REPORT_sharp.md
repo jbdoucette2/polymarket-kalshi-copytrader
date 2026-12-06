@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T01:32:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T01:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$106.46** (+6.46; after Kalshi fees +1.42) · 21-17 · sold early 0 · 6 open ($21.07) · max drawdown 13.4%
+**$105.97** (+5.97; after Kalshi fees +0.87) · 21-17 · sold early 0 · 7 open ($22.95) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,14 +20,16 @@ Updated 2026-12-06T01:32:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Bengals vs. Browns | Browns | CUTJALENHURTS | $2.25 | 24c |
 | Spread: Buccaneers (-7.5) | Chargers | ic4cream | $5.30 | 60c |
 | Spread: Lions (-5.5) | Lions | ic4cream | $5.09 | 56c |
-| Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 | 34c |
+| Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 | 20c |
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
-| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 46c |
+| Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 48c |
+| Grizzlies vs. Trail Blazers: O/U 220.5 | Over | CUTJALENHURTS | $1.88 | 55c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 01:47 | buy | Grizzlies vs. Trail Blazers: O/U 220.5 | Over | CUTJALENHURTS | $1.88 at 56c |
 | 12-06 01:17 | skip | Wizards vs. Knicks: O/U 216.5 | Under | CUTJALENHURTS | small bet for this wallet |
 | 12-05 23:02 | skip | Wizards vs. Knicks | Knicks | CUTJALENHURTS | small bet for this wallet |
 | 12-05 21:47 | buy | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 at 46c |
@@ -67,7 +69,6 @@ Updated 2026-12-06T01:32:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-02 14:02 | skip | Pacers vs. Hawks: O/U 227.5 | Under | ic4cream | small bet for this wallet |
 | 12-02 04:47 | buy | Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 at 56c |
 | 12-02 02:32 | buy | Spread: Trail Blazers (-2.5) | Trail Blazers | ic4cream | $4.18 at 58c |
-| 12-02 01:47 | skip | Timberwolves vs. Trail Blazers: O/U 216.5 | Over | ic4cream | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
