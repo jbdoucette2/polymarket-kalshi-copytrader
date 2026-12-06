@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 6865.61,
    "edge": 0.0573,
-   "mark": 0.235
+   "mark": 0.245
   },
   "32462147512728448560860157552941907847451912814053764569825631773905882923004": {
    "cond": "0x91b8f92d4df5b1873de34c55b6440fde43f3d856261509d07677d3da6448bf0a",
@@ -124,7 +124,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 34284.04,
    "edge": 0.03,
-   "mark": 0.59
+   "mark": 0.585
   },
   "84378073854102261611796948893378798434010366880666063851924900905425534632037": {
    "cond": "0x8a313c619273a5f562378f1417ce5c382b7d5dee2f89f69aca1e45371c0cf7fc",
@@ -2479,6 +2479,66 @@
    "price": 0.615,
    "leader_price": 0.61,
    "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T17:32:17+00:00",
+   "kind": "skip",
+   "title": "Bengals vs. Browns: O/U 40.5",
+   "outcome": "Under",
+   "event_slug": "nfl-cin-cle-2026-12-06",
+   "leader_usd": 19388.36,
+   "reason": "already have a bet on this game",
+   "price": 0.575,
+   "leader_price": 0.57,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T17:32:17+00:00",
+   "kind": "skip",
+   "title": "Lions vs. Falcons: O/U 54.5",
+   "outcome": "Over",
+   "event_slug": "nfl-det-atl-2026-12-06",
+   "leader_usd": 2149.64,
+   "reason": "small bet for this wallet",
+   "price": 0.515,
+   "leader_price": 0.51,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T17:32:17+00:00",
+   "kind": "skip",
+   "title": "Lions vs. Falcons: O/U 56.5",
+   "outcome": "Over",
+   "event_slug": "nfl-det-atl-2026-12-06",
+   "leader_usd": 3589.67,
+   "reason": "small bet for this wallet",
+   "price": 0.455,
+   "leader_price": 0.45,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T17:32:17+00:00",
+   "kind": "skip",
+   "title": "Lions vs. Falcons: O/U 52.5",
+   "outcome": "Over",
+   "event_slug": "nfl-det-atl-2026-12-06",
+   "leader_usd": 44.46,
+   "reason": "small bet for this wallet",
+   "price": 0.575,
+   "leader_price": 0.57,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-06T17:32:17+00:00",
+   "kind": "skip",
+   "title": "Spread: Knicks (-10.5)",
+   "outcome": "Knicks",
+   "event_slug": "nba-was-nyk-2026-12-06",
+   "leader_usd": 840.0,
+   "reason": "already have a bet on this game",
+   "price": 0.475,
+   "leader_price": 0.48,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -7757,11 +7817,15 @@
   {
    "t": "2026-12-06T17:17:22+00:00",
    "equity": 103.08
+  },
+  {
+   "t": "2026-12-06T17:32:17+00:00",
+   "equity": 103.15
   }
  ],
  "kfees": 5.7,
  "copied": 49,
- "skipped": 99,
+ "skipped": 104,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -7773,8 +7837,8 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796575744,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796577072,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796577241,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796577783,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796577378,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796576817
  },
  "day": {
@@ -7896,6 +7960,18 @@
    "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333",
    0,
    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796578337,
+   "0xe3e0c10467ad2d2ec8b74ed4bd9ab4589e5b0469f3bf9904dc062a4fb4245cf8",
+   1,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796578337,
+   "0x63de360b40ec8e1ba510d2a6d0b4ad53a6988e3c8c87b0a8075dc5c20eb52a21",
+   0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
  "sides": {
@@ -9568,6 +9644,9 @@
    ],
    "0xfeebe25f2d3e06d87d4e9f88231a4c2105902ebea7b2d80045fe18c76b56b7c9": [
     1
+   ],
+   "0x63de360b40ec8e1ba510d2a6d0b4ad53a6988e3c8c87b0a8075dc5c20eb52a21": [
+    0
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
@@ -9662,6 +9741,18 @@
    ],
    "0x77830343bfc84debb00f4d6b7b05b9d8890a657aeba706cd2e8b268abe514a7c": [
     1
+   ],
+   "0xe3e0c10467ad2d2ec8b74ed4bd9ab4589e5b0469f3bf9904dc062a4fb4245cf8": [
+    1
+   ],
+   "0x27544aef68fb697882ecbbe096295f7d38aa3fe8a149571e296f434b3a206a70": [
+    0
+   ],
+   "0x86b854d9c5aa9305d672fc4300ccefa4d7a4b53fc8552be32ccef98ef9ae0171": [
+    0
+   ],
+   "0x7a174e05f23bafb35af5a8303f27d7930e3c676f22953c8a1c492d9772b3b668": [
+    0
    ]
   },
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": {
