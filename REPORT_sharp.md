@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-06T02:47:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-06T03:02:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$105.58** (+5.58; after Kalshi fees +0.48) · 21-17 · sold early 0 · 7 open ($22.95) · max drawdown 13.4%
+**$105.33** (+5.33; after Kalshi fees +0.05) · 21-17 · sold early 0 · 8 open ($28.30) · max drawdown 13.4%
 
 ## Wallets it copies (and in which sports)
 
@@ -23,12 +23,14 @@ Updated 2026-12-06T02:47:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Isaiah Joe: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | $1.77 | 8c |
 | Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 57c |
 | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 | 48c |
-| Grizzlies vs. Trail Blazers: O/U 220.5 | Over | CUTJALENHURTS | $1.88 | 54c |
+| Grizzlies vs. Trail Blazers: O/U 220.5 | Over | CUTJALENHURTS | $1.88 | 52c |
+| Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 52c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-06 03:02 | buy | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 at 55c |
 | 12-06 01:47 | buy | Grizzlies vs. Trail Blazers: O/U 220.5 | Over | CUTJALENHURTS | $1.88 at 56c |
 | 12-06 01:17 | skip | Wizards vs. Knicks: O/U 216.5 | Under | CUTJALENHURTS | small bet for this wallet |
 | 12-05 23:02 | skip | Wizards vs. Knicks | Knicks | CUTJALENHURTS | small bet for this wallet |
@@ -68,7 +70,6 @@ Updated 2026-12-06T02:47:14+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-02 14:02 | buy | Spread: IU Indy Jaguars (-3.5) | Robert Morris Colonials | ic4cream | $1.29 at 55c |
 | 12-02 14:02 | skip | Pacers vs. Hawks: O/U 227.5 | Under | ic4cream | small bet for this wallet |
 | 12-02 04:47 | buy | Spread: Celtics (-13.5) | Hornets | ic4cream | $3.90 at 56c |
-| 12-02 02:32 | buy | Spread: Trail Blazers (-2.5) | Trail Blazers | ic4cream | $4.18 at 58c |
 
 ## Walk-forward test (2026-11-24)
 

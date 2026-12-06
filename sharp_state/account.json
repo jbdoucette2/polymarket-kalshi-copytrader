@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 84.1184,
+ "cash": 78.7684,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -73,7 +73,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 4995.0,
    "edge": 0.03,
-   "mark": 0.085
+   "mark": 0.08
   },
   "10128731752230532618205145231665429680997365102183852935685848237735394868683": {
    "cond": "0xf43f0629802a134c0163367568f09d39410a6e507368750c50f3c1e77a1545ad",
@@ -124,7 +124,24 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 32427.11,
    "edge": 0.03,
-   "mark": 0.535
+   "mark": 0.525
+  },
+  "53315223304070751901558410301272334338888510170036197079720039523438259996897": {
+   "cond": "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8",
+   "idx": 1,
+   "outcome": "Wizards",
+   "title": "Spread: Knicks (-11.5)",
+   "slug": "nba-was-nyk-2026-12-06-spread-home-11pt5",
+   "event_slug": "nba-was-nyk-2026-12-06",
+   "shares": 9.816513761467888,
+   "cost": 5.35,
+   "kfee": 0.18,
+   "opened": "2026-12-06T03:02:15+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 980.0,
+   "edge": 0.1052,
+   "mark": 0.525
   }
  },
  "leader_shares": {},
@@ -2222,6 +2239,20 @@
    "leader_price": 0.54,
    "leader": "CUTJALENHURTS",
    "edge": 0.03,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-06T03:02:15+00:00",
+   "kind": "buy",
+   "title": "Spread: Knicks (-11.5)",
+   "outcome": "Wizards",
+   "event_slug": "nba-was-nyk-2026-12-06",
+   "leader_usd": 490.0,
+   "stake": 5.35,
+   "price": 0.545,
+   "leader_price": 0.5,
+   "leader": "ic4cream",
+   "edge": 0.105,
    "agree": false
   }
  ],
@@ -7269,10 +7300,14 @@
   {
    "t": "2026-12-06T02:47:13+00:00",
    "equity": 105.58
+  },
+  {
+   "t": "2026-12-06T03:02:15+00:00",
+   "equity": 105.33
   }
  ],
- "kfees": 5.1,
- "copied": 45,
+ "kfees": 5.28,
+ "copied": 46,
  "skipped": 87,
  "lead": {},
  "seen": {
@@ -7285,15 +7320,15 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796524467,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796524240,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796524312,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796525626,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796525985,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796501539
  },
  "day": {
   "2026-12-03": 5.25,
   "2026-12-04": 5.09,
   "2026-12-05": 13.56,
-  "2026-12-06": 1.88
+  "2026-12-06": 7.23
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -7354,6 +7389,12 @@
    "0xee7c55f33fb9aae9809b238ada4d2f87fa4c52fc9425c93026db57b862749508",
    0,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796526135,
+   "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
  "sides": {
@@ -8990,6 +9031,9 @@
     0
    ],
    "0x79926a8901463486c5a3b13c54bd0ad7a8dbc19bbc243ee153962958aefd00d3": [
+    1
+   ],
+   "0xd4c99ec6921a195269838bfe8c7bb702181a42fe4685250dd437f55009542da8": [
     1
    ]
   },
