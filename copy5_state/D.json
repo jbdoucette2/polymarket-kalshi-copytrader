@@ -7,19 +7,6 @@
  "since": 1795198438,
  "last_ts": 1796576817,
  "positions": {
-  "618836219578934845740824341147605406101834289416431181036230873754011435008": {
-   "cond": "0x015e3fb71e8aaa5f838147e84fd7d31780000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Over",
-   "title": "CD Universidad de Concepci\u00f3n vs. CD Universidad Cat\u00f3lica: O/U 3.5",
-   "slug": "chi1-cu1-cuc-2026-12-06-total-3pt5",
-   "event_slug": "chi1-cu1-cuc-2026-12-06-more-markets",
-   "shares": 3.4455445544554455,
-   "cost": 1.74,
-   "kfee": 0.07,
-   "opened": "2026-12-06T14:10:55+00:00",
-   "mark": 0.0005
-  },
   "2206419762092916534713327447004159678554771647634968919484466661725952273656": {
    "cond": "0x826022a9c96a4cc0e53867937a8b825d7d9701e2a1cbe154232442eecde830d1",
    "idx": 0,
@@ -458,6 +445,17 @@
    "cost": 4.86,
    "pnl": -4.86,
    "kfee": 0.16,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-06T18:02:21+00:00",
+   "title": "CD Universidad de Concepci\u00f3n vs. CD Universidad Cat\u00f3lica: O/U 3.5",
+   "outcome": "Over",
+   "event_slug": "chi1-cu1-cuc-2026-12-06-more-markets",
+   "cost": 1.74,
+   "pnl": -1.74,
+   "kfee": 0.07,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -6433,6 +6431,10 @@
   },
   {
    "t": "2026-12-06T17:47:10+00:00",
+   "equity": 230.23
+  },
+  {
+   "t": "2026-12-06T18:02:21+00:00",
    "equity": 230.23
   }
  ],
