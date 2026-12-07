@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-07T23:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-07T23:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$138.74** (+38.74; after Kalshi fees +32.34) · 31-22 · sold early 0 · 2 open ($6.54) · max drawdown 14.6%
+**$138.86** (+38.86; after Kalshi fees +32.46) · 31-22 · sold early 0 · 2 open ($6.54) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -18,12 +18,15 @@ Updated 2026-12-07T23:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 68c |
-| Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | $3.07 | 64c |
+| Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | $3.07 | 66c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-07 23:32 | skip | Hornets vs. Raptors: O/U 211.5 | Under | CUTJALENHURTS | market didn't react |
+| 12-07 23:32 | skip | Davion Mitchell: 3-Pointers Made O/U 1.5 | No | CUTJALENHURTS | price ran away |
+| 12-07 23:32 | skip | Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | already have a bet on this game |
 | 12-07 23:02 | skip | Davion Mitchell: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | already have a bet on this game |
 | 12-07 23:02 | buy | Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | $3.07 at 64c |
 | 12-07 22:47 | skip | Spread: Pacers (-2.5) | Pacers | ic4cream | small bet for this wallet |
@@ -61,9 +64,6 @@ Updated 2026-12-07T23:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 16:47 | skip | Aday Mara: Points O/U 9.5 | No | CUTJALENHURTS | small bet for this wallet |
 | 12-06 16:47 | skip | Spread: Bucks (-2.5) | Jazz | ic4cream | already have a bet on this game |
 | 12-06 15:47 | skip | Spread: Jazz (-2.5) | Jazz | ic4cream | already have a bet on this game |
-| 12-06 15:47 | buy | Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 at 58c |
-| 12-06 15:32 | skip | Spread: Bucks (-2.5) | Jazz | CUTJALENHURTS | already have a bet on this game |
-| 12-06 03:02 | buy | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 at 55c |
 
 ## Walk-forward test (2026-11-24)
 
