@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-07T22:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-07T22:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
 **$138.76** (+38.76; after Kalshi fees +32.44) · 31-22 · sold early 0 · 1 open ($3.47) · max drawdown 14.6%
 
@@ -23,6 +23,8 @@ Updated 2026-12-07T22:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-07 22:47 | skip | Spread: Pacers (-2.5) | Pacers | ic4cream | small bet for this wallet |
+| 12-07 22:47 | skip | Heat vs. Pacers | Pacers | CUTJALENHURTS | small bet for this wallet |
 | 12-07 20:47 | buy | Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 at 68c |
 | 12-07 01:32 | skip | Kings vs. Nuggets: 1H O/U 116.5 | Over | CUTJALENHURTS | already have a bet on this game |
 | 12-07 01:02 | buy | Kings vs. Nuggets: O/U 230.5 | Under | ic4cream | $6.06 at 50c |
@@ -61,8 +63,6 @@ Updated 2026-12-07T22:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 03:02 | buy | Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 at 55c |
 | 12-06 01:47 | buy | Grizzlies vs. Trail Blazers: O/U 220.5 | Over | CUTJALENHURTS | $1.88 at 56c |
 | 12-06 01:17 | skip | Wizards vs. Knicks: O/U 216.5 | Under | CUTJALENHURTS | small bet for this wallet |
-| 12-05 23:02 | skip | Wizards vs. Knicks | Knicks | CUTJALENHURTS | small bet for this wallet |
-| 12-05 21:47 | buy | Suns vs. Rockets: O/U 219.5 | Under | CUTJALENHURTS | $1.50 at 46c |
 
 ## Walk-forward test (2026-11-24)
 

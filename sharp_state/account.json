@@ -2734,6 +2734,30 @@
    "leader": "CUTJALENHURTS",
    "edge": 0.03,
    "agree": false
+  },
+  {
+   "ts": "2026-12-07T22:47:14+00:00",
+   "kind": "skip",
+   "title": "Heat vs. Pacers",
+   "outcome": "Pacers",
+   "event_slug": "nba-mia-ind-2026-12-07",
+   "leader_usd": 1291.37,
+   "reason": "small bet for this wallet",
+   "price": 0.605,
+   "leader_price": 0.61,
+   "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-07T22:47:14+00:00",
+   "kind": "skip",
+   "title": "Spread: Pacers (-2.5)",
+   "outcome": "Pacers",
+   "event_slug": "nba-mia-ind-2026-12-07",
+   "leader_usd": 115.56,
+   "reason": "small bet for this wallet",
+   "price": 0.535,
+   "leader_price": 0.54,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -8476,11 +8500,15 @@
   {
    "t": "2026-12-07T22:32:15+00:00",
    "equity": 138.76
+  },
+  {
+   "t": "2026-12-07T22:47:14+00:00",
+   "equity": 138.76
   }
  ],
  "kfees": 6.32,
  "copied": 54,
- "skipped": 114,
+ "skipped": 116,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -8491,8 +8519,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796682216,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796672100,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796682657,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796683349,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796607526,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796670912
  },
@@ -8531,12 +8559,6 @@
  },
  "bench": [],
  "recent": [
-  [
-   1796597234,
-   "0x96c106c985521bd4f506be3367049d6c6f0140539d14b21064b0cd8df47bfa52",
-   1,
-   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
-  ],
   [
    1796599939,
    "0x0060f6ce2a1f3c20c9cf55f68c323732aa1ef5e305ed1c774e1391a5b1692862",
@@ -8736,9 +8758,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x304d86f4d90397515e6e56088a44266e540d1bbefaa33bc82e774d33b61acea6": [
-    1
-   ],
    "0xa2a932d3144410d686b47ee99bf0da07685d547e017d22de83d75e232c000ca1": [
     1
    ],
@@ -9663,6 +9682,9 @@
    ],
    "0x8637586e1b2517a87b1e5dae6ac8082b986fb9c026380d48f42b499fc12764ea": [
     1
+   ],
+   "0xa628ba058d24ce78575a196e8c37fd4525f614b581678428bf89f2d3d6b5d81e": [
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -10275,6 +10297,9 @@
    ],
    "0x814452950305ac812b4dd2b6423e3cac898a0317b3be0ac7b6f7d92b3870afaf": [
     1
+   ],
+   "0xcb86554550866ac9873ff0d6cbd220896459c0d26c90e0091f9a9a177e69463c": [
+    0
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {

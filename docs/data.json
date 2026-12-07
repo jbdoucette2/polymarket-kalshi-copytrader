@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:32:15+00:00",
+ "updated": "2026-12-07T22:47:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1207,7 +1207,7 @@
      "equity": 51.55
     },
     {
-     "t": "2026-12-07T22:32:13+00:00",
+     "t": "2026-12-07T22:47:12+00:00",
      "equity": 51.55
     }
    ],
@@ -3778,7 +3778,7 @@
      "equity": 62.12
     },
     {
-     "t": "2026-12-07T22:32:13+00:00",
+     "t": "2026-12-07T22:47:12+00:00",
      "equity": 62.12
     }
    ],
@@ -5108,7 +5108,7 @@
    "open": 2,
    "at_risk": 3.85,
    "copied": 239,
-   "skipped": 196,
+   "skipped": 197,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -6320,7 +6320,7 @@
      "equity": 45.06
     },
     {
-     "t": "2026-12-07T22:32:13+00:00",
+     "t": "2026-12-07T22:47:12+00:00",
      "equity": 45.07
     }
    ],
@@ -7010,6 +7010,17 @@
    ],
    "log": [
     {
+     "ts": "2026-12-07T22:47:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Pacers (-2.5)",
+     "outcome": "Pacers",
+     "event_slug": "nba-mia-ind-2026-12-07",
+     "leader_usd": 115.56,
+     "reason": "below $1 minimum",
+     "price": 0.535,
+     "leader_price": 0.54
+    },
+    {
      "ts": "2026-12-07T19:47:11+00:00",
      "kind": "skip",
      "title": "Spread: Iowa Hawkeyes (-9.5)",
@@ -7683,18 +7694,6 @@
      "reason": "below $1 minimum",
      "price": 0.445,
      "leader_price": 0.44
-    },
-    {
-     "ts": "2026-12-05T13:32:12+00:00",
-     "kind": "buy",
-     "title": "Spread: Wyoming Cowboys (-9.5)",
-     "outcome": "San Diego Toreros",
-     "event_slug": "cbb-sd-wyom-2026-12-05",
-     "leader_usd": 287.79,
-     "stake": 1.54,
-     "price": 0.575,
-     "leader_price": 0.521,
-     "mult": 0.83
     }
    ]
   },
@@ -8785,7 +8784,7 @@
      "equity": 209.48
     },
     {
-     "t": "2026-12-07T22:32:13+00:00",
+     "t": "2026-12-07T22:47:12+00:00",
      "equity": 209.48
     }
    ],
@@ -11195,7 +11194,7 @@
      "equity": 26.9
     },
     {
-     "t": "2026-12-07T22:32:13+00:00",
+     "t": "2026-12-07T22:47:12+00:00",
      "equity": 26.9
     }
    ],

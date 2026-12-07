@@ -17,7 +17,7 @@
  "open": 1,
  "at_risk": 3.47,
  "copied": 54,
- "skipped": 114,
+ "skipped": 116,
  "max_drawdown_pct": 14.6,
  "history": [
   {
@@ -1217,7 +1217,7 @@
    "equity": 138.74
   },
   {
-   "t": "2026-12-07T22:32:15+00:00",
+   "t": "2026-12-07T22:47:14+00:00",
    "equity": 138.76
   }
  ],
@@ -1897,6 +1897,30 @@
   }
  ],
  "log": [
+  {
+   "ts": "2026-12-07T22:47:14+00:00",
+   "kind": "skip",
+   "title": "Spread: Pacers (-2.5)",
+   "outcome": "Pacers",
+   "event_slug": "nba-mia-ind-2026-12-07",
+   "leader_usd": 115.56,
+   "reason": "small bet for this wallet",
+   "price": 0.535,
+   "leader_price": 0.54,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-07T22:47:14+00:00",
+   "kind": "skip",
+   "title": "Heat vs. Pacers",
+   "outcome": "Pacers",
+   "event_slug": "nba-mia-ind-2026-12-07",
+   "leader_usd": 1291.37,
+   "reason": "small bet for this wallet",
+   "price": 0.605,
+   "leader_price": 0.61,
+   "leader": "CUTJALENHURTS"
+  },
   {
    "ts": "2026-12-07T20:47:16+00:00",
    "kind": "buy",
@@ -2626,32 +2650,8 @@
    "leader": "ic4cream",
    "edge": 0.059,
    "agree": false
-  },
-  {
-   "ts": "2026-12-03T01:02:16+00:00",
-   "kind": "skip",
-   "title": "Spread: Timberwolves (-5.5)",
-   "outcome": "Clippers",
-   "event_slug": "nba-min-lac-2026-12-02",
-   "leader_usd": 151.58,
-   "reason": "small bet for this wallet",
-   "price": 0.525,
-   "leader_price": 0.53,
-   "leader": "ic4cream"
-  },
-  {
-   "ts": "2026-12-03T00:02:14+00:00",
-   "kind": "skip",
-   "title": "Spread: Knicks (-7.5)",
-   "outcome": "Knicks",
-   "event_slug": "nba-nyk-mil-2026-12-02",
-   "leader_usd": 20.7,
-   "reason": "small bet for this wallet",
-   "price": 0.425,
-   "leader_price": 0.45,
-   "leader": "ic4cream"
   }
  ],
- "updated": "2026-12-07T22:32:16+00:00",
+ "updated": "2026-12-07T22:47:15+00:00",
  "start": 100.0
 }
