@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 135.3704,
+ "cash": 132.3004,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -23,6 +23,23 @@
    "leader_shares": 2504.19,
    "edge": 0.03,
    "mark": 0.67
+  },
+  "5497866809001117483283034139811840592822287426041936187995245570123895545569": {
+   "cond": "0x5fd5b91db27937ff3f887f13f0bf4a3df516880a8ad793d8c2b22ad932f78f7d",
+   "idx": 1,
+   "outcome": "No",
+   "title": "Davion Mitchell: 3-Pointers Made O/U 2.5",
+   "slug": "nba-mia-ind-2026-12-07-threes-davion-mitchell-2pt5",
+   "event_slug": "nba-mia-ind-2026-12-07",
+   "shares": 4.75968992248062,
+   "cost": 3.07,
+   "kfee": 0.08,
+   "opened": "2026-12-07T23:02:18+00:00",
+   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
+   "leader_name": "CUTJALENHURTS",
+   "leader_shares": 6300.38,
+   "edge": 0.03,
+   "mark": 0.815
   }
  },
  "leader_shares": {},
@@ -2758,6 +2775,32 @@
    "price": 0.535,
    "leader_price": 0.54,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-07T23:02:18+00:00",
+   "kind": "buy",
+   "title": "Davion Mitchell: 3-Pointers Made O/U 2.5",
+   "outcome": "No",
+   "event_slug": "nba-mia-ind-2026-12-07",
+   "leader_usd": 3969.24,
+   "stake": 3.07,
+   "price": 0.645,
+   "leader_price": 0.63,
+   "leader": "CUTJALENHURTS",
+   "edge": 0.03,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-07T23:02:18+00:00",
+   "kind": "skip",
+   "title": "Davion Mitchell: 3-Pointers Made O/U 3.5",
+   "outcome": "No",
+   "event_slug": "nba-mia-ind-2026-12-07",
+   "leader_usd": 3532.43,
+   "reason": "already have a bet on this game",
+   "price": 0.91,
+   "leader_price": 0.82,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -8504,11 +8547,15 @@
   {
    "t": "2026-12-07T22:47:14+00:00",
    "equity": 138.76
+  },
+  {
+   "t": "2026-12-07T23:02:18+00:00",
+   "equity": 139.57
   }
  ],
- "kfees": 6.32,
- "copied": 54,
- "skipped": 116,
+ "kfees": 6.4,
+ "copied": 55,
+ "skipped": 117,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -8519,7 +8566,7 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796682657,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796684412,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796683349,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796607526,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796670912
@@ -8528,7 +8575,7 @@
   "2026-12-04": 5.09,
   "2026-12-05": 13.56,
   "2026-12-06": 22.68,
-  "2026-12-07": 15.41
+  "2026-12-07": 18.48
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -8592,6 +8639,18 @@
   [
    1796676436,
    "0x0149e6e70a847eb6dd5ea891a05b8c8f3d000000000000000000000000000000",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796684538,
+   "0x5fd5b91db27937ff3f887f13f0bf4a3df516880a8ad793d8c2b22ad932f78f7d",
+   1,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796684538,
+   "0xa7d293a3478196ee1da5233b1f6764f59bad91d408d6b9e0b8a8c9c563322e4b",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
@@ -8758,13 +8817,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xa2a932d3144410d686b47ee99bf0da07685d547e017d22de83d75e232c000ca1": [
-    1
-   ],
-   "0x87b60a7824e787b3b82604a720a90a77226917f6dddd40ec84138022a7fc195c": [
-    1,
-    0
-   ],
    "0xa9d0f4f8a5853c7d7b37fdc57df9ff0ec6c25ab519aeb4c011b6ef0507de4cdb": [
     0
    ],
@@ -9684,6 +9736,12 @@
     1
    ],
    "0xa628ba058d24ce78575a196e8c37fd4525f614b581678428bf89f2d3d6b5d81e": [
+    1
+   ],
+   "0x5fd5b91db27937ff3f887f13f0bf4a3df516880a8ad793d8c2b22ad932f78f7d": [
+    1
+   ],
+   "0xa7d293a3478196ee1da5233b1f6764f59bad91d408d6b9e0b8a8c9c563322e4b": [
     1
    ]
   },
