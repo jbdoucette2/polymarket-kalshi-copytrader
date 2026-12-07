@@ -22,7 +22,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 980.0,
    "edge": 0.1052,
-   "mark": 0.995
+   "mark": 0.9905
   },
   "85773275649838528365450794362120919144309101947355434093501045826878249978521": {
    "cond": "0xfa4eb188e25bb1a111867ebb56c974856b38420eff3a4688b024b787a3959eb1",
@@ -39,7 +39,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 34284.04,
    "edge": 0.03,
-   "mark": 0.025
+   "mark": 0.0005
   },
   "2304225342196114826324801402398868142327615976285288383578567374073899471739": {
    "cond": "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8",
@@ -56,7 +56,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 13437.13,
    "edge": 0.03,
-   "mark": 0.835
+   "mark": 0.855
   },
   "38074033703613632079843409260058227170602270551682698156651237539437544734938": {
    "cond": "0xbde098bef97e0a338da88f7e85c1b0ccb49a20c7dd8c6a493ed8fcdd5e6d1779",
@@ -73,7 +73,7 @@
    "leader_name": "robloxgamblemaster-2008-10-18",
    "leader_shares": 44500.0,
    "edge": 0.2235,
-   "mark": 0.445
+   "mark": 0.495
   },
   "46626964499337288975512218484861203136540981621702379260356072562693151315375": {
    "cond": "0x946a3b56ae2bde1b3c597438edd4a86a3646592d46ff6954ba71bc6d01963cc8",
@@ -90,7 +90,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 4964.0,
    "edge": 0.1052,
-   "mark": 0.485
+   "mark": 0.475
   }
  },
  "leader_shares": {},
@@ -2721,6 +2721,18 @@
    "leader": "ic4cream",
    "edge": 0.105,
    "agree": false
+  },
+  {
+   "ts": "2026-12-07T01:32:17+00:00",
+   "kind": "skip",
+   "title": "Kings vs. Nuggets: 1H O/U 116.5",
+   "outcome": "Over",
+   "event_slug": "nba-sac-den-2026-12-06",
+   "leader_usd": 6151.06,
+   "reason": "already have a bet on this game",
+   "price": 0.47,
+   "leader_price": 0.46,
+   "leader": "CUTJALENHURTS"
   }
  ],
  "history": [
@@ -8127,11 +8139,15 @@
   {
    "t": "2026-12-07T01:17:12+00:00",
    "equity": 124.91
+  },
+  {
+   "t": "2026-12-07T01:32:17+00:00",
+   "equity": 125.38
   }
  ],
  "kfees": 6.24,
  "copied": 53,
- "skipped": 113,
+ "skipped": 114,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -8142,9 +8158,9 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796602400,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796606267,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796604973,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796605799,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796606788,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796589074
  },
  "day": {
@@ -8319,6 +8335,12 @@
    "0x946a3b56ae2bde1b3c597438edd4a86a3646592d46ff6954ba71bc6d01963cc8",
    1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796607137,
+   "0xae73316f50097e7562a209b04709347bd45fe1fb9bd5099afa62ae3012b543e5",
+   0,
+   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
   ]
  ],
  "sides": {
@@ -8483,10 +8505,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xf01d6e0f5405a63c2d36c84fa7605e0e480dcd4fb6fd23a110c42ab7317bbc8c": [
-    0,
-    1
-   ],
    "0x3e6ef7c401d08acc6eaee786f2f93a4db48023bce0bf16c5e8cf334c20a67333": [
     1
    ],
@@ -9409,6 +9427,9 @@
     0
    ],
    "0xcc2acb79b50c03170fa6e8382c7a0505628b7b64bf977ace4c19db636a76a66a": [
+    0
+   ],
+   "0xae73316f50097e7562a209b04709347bd45fe1fb9bd5099afa62ae3012b543e5": [
     0
    ]
   },
