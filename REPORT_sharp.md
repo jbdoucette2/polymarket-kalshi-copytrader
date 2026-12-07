@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-07T23:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-07T23:47:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$138.86** (+38.86; after Kalshi fees +32.46) · 31-22 · sold early 0 · 2 open ($6.54) · max drawdown 14.6%
+**$138.96** (+38.96; after Kalshi fees +32.56) · 31-22 · sold early 0 · 2 open ($6.54) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -18,12 +18,13 @@ Updated 2026-12-07T23:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 68c |
-| Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | $3.07 | 66c |
+| Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | $3.07 | 68c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-07 23:47 | skip | Spread: Pacers (-3.5) | Heat | ic4cream | market didn't react |
 | 12-07 23:32 | skip | Hornets vs. Raptors: O/U 211.5 | Under | CUTJALENHURTS | market didn't react |
 | 12-07 23:32 | skip | Davion Mitchell: 3-Pointers Made O/U 1.5 | No | CUTJALENHURTS | price ran away |
 | 12-07 23:32 | skip | Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | already have a bet on this game |
@@ -63,7 +64,6 @@ Updated 2026-12-07T23:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 17:02 | skip | Blue Jackets vs. Lightning | Lightning | ic4cream | small bet for this wallet |
 | 12-06 16:47 | skip | Aday Mara: Points O/U 9.5 | No | CUTJALENHURTS | small bet for this wallet |
 | 12-06 16:47 | skip | Spread: Bucks (-2.5) | Jazz | ic4cream | already have a bet on this game |
-| 12-06 15:47 | skip | Spread: Jazz (-2.5) | Jazz | ic4cream | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 

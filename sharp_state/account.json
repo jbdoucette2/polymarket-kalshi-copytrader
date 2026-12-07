@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 2504.19,
    "edge": 0.03,
-   "mark": 0.68
+   "mark": 0.675
   },
   "5497866809001117483283034139811840592822287426041936187995245570123895545569": {
    "cond": "0x5fd5b91db27937ff3f887f13f0bf4a3df516880a8ad793d8c2b22ad932f78f7d",
@@ -39,7 +39,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 6300.38,
    "edge": 0.03,
-   "mark": 0.655
+   "mark": 0.68
   }
  },
  "leader_shares": {},
@@ -2837,6 +2837,18 @@
    "price": 0.565,
    "leader_price": 0.56,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-07T23:47:13+00:00",
+   "kind": "skip",
+   "title": "Spread: Pacers (-3.5)",
+   "outcome": "Heat",
+   "event_slug": "nba-mia-ind-2026-12-07",
+   "leader_usd": 657.6,
+   "reason": "market didn't react",
+   "price": 0.485,
+   "leader_price": 0.48,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -8595,11 +8607,15 @@
   {
    "t": "2026-12-07T23:32:15+00:00",
    "equity": 138.86
+  },
+  {
+   "t": "2026-12-07T23:47:13+00:00",
+   "equity": 138.96
   }
  ],
  "kfees": 6.4,
  "copied": 55,
- "skipped": 120,
+ "skipped": 121,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -8611,8 +8627,8 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796686245,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796683349,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796607526,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796686533,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796687022,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796670912
  },
  "day": {
@@ -8650,18 +8666,6 @@
  },
  "bench": [],
  "recent": [
-  [
-   1796599939,
-   "0x0060f6ce2a1f3c20c9cf55f68c323732aa1ef5e305ed1c774e1391a5b1692862",
-   1,
-   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
-  ],
-  [
-   1796599939,
-   "0x71abad91a5129c062c3fa7341b7fbc3a4222a672238ae9e9387a75276abb1a90",
-   0,
-   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
-  ],
   [
    1796604436,
    "0xbde098bef97e0a338da88f7e85c1b0ccb49a20c7dd8c6a493ed8fcdd5e6d1779",
@@ -10408,6 +10412,9 @@
    ],
    "0xcb86554550866ac9873ff0d6cbd220896459c0d26c90e0091f9a9a177e69463c": [
     0
+   ],
+   "0x65a4c50461523a58dd17ad083f008f8c41c6a43cfe55b66cc26897bb3e735ed5": [
+    1
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
@@ -10591,6 +10598,9 @@
     0
    ],
    "0x946a3b56ae2bde1b3c597438edd4a86a3646592d46ff6954ba71bc6d01963cc8": [
+    0
+   ],
+   "0x6b02b0c7312cff03b52393b0222ec2b23302692f7e16b98e9b14766286f73447": [
     0
    ]
   },
