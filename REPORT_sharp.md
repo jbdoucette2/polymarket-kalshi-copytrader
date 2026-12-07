@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-07T02:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-07T02:17:24+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$128.43** (+28.43; after Kalshi fees +22.19) · 28-22 · sold early 0 · 3 open ($13.94) · max drawdown 14.6%
+**$129.48** (+29.48; after Kalshi fees +23.24) · 28-22 · sold early 0 · 3 open ($13.94) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,9 +17,9 @@ Updated 2026-12-07T02:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 | 72c |
-| Texans vs. Steelers: O/U 34.5 | Under | robloxgamblemaster-2008-10-18 | $5.88 | 76c |
-| Kings vs. Nuggets: O/U 230.5 | Under | ic4cream | $6.06 | 48c |
+| Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 | 69c |
+| Texans vs. Steelers: O/U 34.5 | Under | robloxgamblemaster-2008-10-18 | $5.88 | 83c |
+| Kings vs. Nuggets: O/U 230.5 | Under | ic4cream | $6.06 | 50c |
 
 ## Recent decisions
 
