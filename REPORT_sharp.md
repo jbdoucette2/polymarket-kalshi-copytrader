@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-07T00:32:22+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-07T00:47:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$122.98** (+22.98; after Kalshi fees +17.18) · 25-21 · sold early 0 · 5 open ($15.62) · max drawdown 14.6%
+**$125.34** (+25.34; after Kalshi fees +19.31) · 26-21 · sold early 0 · 5 open ($16.34) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,16 +17,17 @@ Updated 2026-12-07T00:32:22+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Bucks vs. Jazz | Jazz | ic4cream | $5.16 | 100c |
-| Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 66c |
-| Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 72c |
+| Spread: Knicks (-11.5) | Wizards | ic4cream | $5.35 | 90c |
+| Spread: Magic (-3.5) | Cavaliers | CUTJALENHURTS | $1.95 | 49c |
 | Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 | 100c |
-| Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 | 46c |
+| Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 | 74c |
+| Texans vs. Steelers: O/U 34.5 | Under | robloxgamblemaster-2008-10-18 | $5.88 | 44c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-07 00:47 | buy | Texans vs. Steelers: O/U 34.5 | Under | robloxgamblemaster-2008-10-18 | $5.88 at 46c |
 | 12-06 23:47 | skip | Clippers vs. Timberwolves: O/U 216.5 | Over | CUTJALENHURTS | small bet for this wallet |
 | 12-06 23:32 | skip | Spread: Timberwolves (-8.5) | Timberwolves | CUTJALENHURTS | small bet for this wallet |
 | 12-06 23:32 | skip | Spread: Timberwolves (-6.5) | Timberwolves | CUTJALENHURTS | already have a bet on this game |
@@ -66,7 +67,6 @@ Updated 2026-12-07T00:32:22+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-05 21:47 | skip | Suns vs. Rockets: O/U 219.5 | Under | ic4cream | small bet for this wallet |
 | 12-05 21:32 | skip | Paul George: Points O/U 17.5 | No | CUTJALENHURTS | already have a bet on this game |
 | 12-05 20:32 | skip | Grizzlies vs. Trail Blazers: O/U 224.5 | Under | ic4cream | small bet for this wallet |
-| 12-05 19:47 | buy | Bucks vs. Jazz | Jazz | ic4cream | $5.16 at 60c |
 
 ## Walk-forward test (2026-11-24)
 
