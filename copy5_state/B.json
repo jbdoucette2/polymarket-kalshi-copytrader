@@ -58,19 +58,6 @@
    "kfee": 0.05,
    "opened": "2026-12-03T13:40:12+00:00",
    "mark": 0.885
-  },
-  "64132857712946765516027419158977019420861300838421844064520214283984226050257": {
-   "cond": "0xaf31affaf21cb14b694ee1e064821b4013ca1cca0f1f7dc50e399a6924a5fa0d",
-   "idx": 0,
-   "outcome": "Texans",
-   "title": "Spread: Texans (-2.5)",
-   "slug": "nfl-hou-pit-2026-12-07-spread-away-2pt5",
-   "event_slug": "nfl-hou-pit-2026-12-07",
-   "shares": 2.618556701030928,
-   "cost": 1.27,
-   "kfee": 0.05,
-   "opened": "2026-12-07T00:58:43+00:00",
-   "mark": 0.0005
   }
  },
  "leader_shares": {
@@ -751,6 +738,17 @@
    "kfee": 0.19,
    "how": "won",
    "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-07T04:32:13+00:00",
+   "title": "Spread: Texans (-2.5)",
+   "outcome": "Texans",
+   "event_slug": "nfl-hou-pit-2026-12-07",
+   "cost": 1.27,
+   "pnl": -1.27,
+   "kfee": 0.05,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -7946,6 +7944,10 @@
   },
   {
    "t": "2026-12-07T04:17:16+00:00",
+   "equity": 62.18
+  },
+  {
+   "t": "2026-12-07T04:32:13+00:00",
    "equity": 62.18
   }
  ],
