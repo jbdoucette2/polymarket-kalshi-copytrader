@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 104.8443,
+ "cash": 100.3625,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -22,7 +22,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 980.0,
    "edge": 0.1052,
-   "mark": 0.895
+   "mark": 0.985
   },
   "85773275649838528365450794362120919144309101947355434093501045826878249978521": {
    "cond": "0xfa4eb188e25bb1a111867ebb56c974856b38420eff3a4688b024b787a3959eb1",
@@ -39,24 +39,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 34284.04,
    "edge": 0.03,
-   "mark": 0.49
-  },
-  "104300681607538135741049048146573085527500426863043533510090385653215153663949": {
-   "cond": "0xdb67800572eb87e409a3aed6111625a7e5498be2517720d62e5cd6d33c9f9fd5",
-   "idx": 1,
-   "outcome": "Vikings",
-   "title": "Panthers vs. Vikings",
-   "slug": "nfl-car-min-2026-12-06",
-   "event_slug": "nfl-car-min-2026-12-06",
-   "shares": 1.5782312925170068,
-   "cost": 1.16,
-   "kfee": 0.03,
-   "opened": "2026-12-06T20:47:14+00:00",
-   "leader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-   "leader_name": "robloxgamblemaster-2008-10-18",
-   "leader_shares": 59000.0,
-   "edge": 0.2235,
-   "mark": 0.9995
+   "mark": 0.275
   },
   "2304225342196114826324801402398868142327615976285288383578567374073899471739": {
    "cond": "0xd2112c79d4caeee4be571a5fcb6842e94148da678b62f6d033b6a3f30941b8f8",
@@ -73,7 +56,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 13437.13,
    "edge": 0.03,
-   "mark": 0.735
+   "mark": 0.835
   },
   "38074033703613632079843409260058227170602270551682698156651237539437544734938": {
    "cond": "0xbde098bef97e0a338da88f7e85c1b0ccb49a20c7dd8c6a493ed8fcdd5e6d1779",
@@ -91,6 +74,23 @@
    "leader_shares": 44500.0,
    "edge": 0.2235,
    "mark": 0.445
+  },
+  "46626964499337288975512218484861203136540981621702379260356072562693151315375": {
+   "cond": "0x946a3b56ae2bde1b3c597438edd4a86a3646592d46ff6954ba71bc6d01963cc8",
+   "idx": 1,
+   "outcome": "Under",
+   "title": "Kings vs. Nuggets: O/U 230.5",
+   "slug": "nba-sac-den-2026-12-06-total-230pt5",
+   "event_slug": "nba-sac-den-2026-12-06",
+   "shares": 12.0,
+   "cost": 6.06,
+   "kfee": 0.21,
+   "opened": "2026-12-07T01:02:13+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 4964.0,
+   "edge": 0.1052,
+   "mark": 0.495
   }
  },
  "leader_shares": {},
@@ -610,6 +610,17 @@
    "cost": 5.16,
    "pnl": 3.51,
    "kfee": 0.15,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-07T01:02:13+00:00",
+   "title": "Panthers vs. Vikings",
+   "outcome": "Vikings",
+   "event_slug": "nfl-car-min-2026-12-06",
+   "cost": 1.16,
+   "pnl": 0.42,
+   "kfee": 0.03,
    "how": "won",
    "exit_price": 1.0
   }
@@ -2695,6 +2706,20 @@
    "leader_price": 0.45,
    "leader": "robloxgamblemaster-2008-10-18",
    "edge": 0.224,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-07T01:02:13+00:00",
+   "kind": "buy",
+   "title": "Kings vs. Nuggets: O/U 230.5",
+   "outcome": "Under",
+   "event_slug": "nba-sac-den-2026-12-06",
+   "leader_usd": 2382.72,
+   "stake": 6.06,
+   "price": 0.505,
+   "leader_price": 0.48,
+   "leader": "ic4cream",
+   "edge": 0.105,
    "agree": false
   }
  ],
@@ -8094,10 +8119,14 @@
   {
    "t": "2026-12-07T00:47:16+00:00",
    "equity": 125.34
+  },
+  {
+   "t": "2026-12-07T01:02:13+00:00",
+   "equity": 125.76
   }
  ],
- "kfees": 6.03,
- "copied": 52,
+ "kfees": 6.24,
+ "copied": 53,
  "skipped": 113,
  "lead": {},
  "seen": {
@@ -8110,15 +8139,15 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796602400,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796602256,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796604379,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796604973,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796604887,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796589074
  },
  "day": {
   "2026-12-04": 5.09,
   "2026-12-05": 13.56,
   "2026-12-06": 22.68,
-  "2026-12-07": 5.88
+  "2026-12-07": 11.94
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -8142,9 +8171,9 @@
    "cost": 13.6
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
-   "n": 2,
-   "net": 9.84,
-   "cost": 10.34
+   "n": 3,
+   "net": 10.23,
+   "cost": 11.5
   }
  },
  "bench": [],
@@ -8280,6 +8309,12 @@
    "0xbde098bef97e0a338da88f7e85c1b0ccb49a20c7dd8c6a493ed8fcdd5e6d1779",
    1,
    "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  [
+   1796605333,
+   "0x946a3b56ae2bde1b3c597438edd4a86a3646592d46ff6954ba71bc6d01963cc8",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
  "sides": {
@@ -9964,6 +9999,12 @@
     1
    ],
    "0xcc2acb79b50c03170fa6e8382c7a0505628b7b64bf977ace4c19db636a76a66a": [
+    0
+   ],
+   "0x946a3b56ae2bde1b3c597438edd4a86a3646592d46ff6954ba71bc6d01963cc8": [
+    1
+   ],
+   "0x6ecb47b288ef2acb807f2a3b774cc7319c80f097593332ac4684ea315f64eb88": [
     0
    ]
   },
