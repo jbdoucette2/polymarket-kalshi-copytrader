@@ -3,28 +3,10 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 126.8404,
+ "cash": 138.8404,
  "since": 1795200975,
  "last_ts": 1795200975,
- "positions": {
-  "46626964499337288975512218484861203136540981621702379260356072562693151315375": {
-   "cond": "0x946a3b56ae2bde1b3c597438edd4a86a3646592d46ff6954ba71bc6d01963cc8",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "Kings vs. Nuggets: O/U 230.5",
-   "slug": "nba-sac-den-2026-12-06-total-230pt5",
-   "event_slug": "nba-sac-den-2026-12-06",
-   "shares": 12.0,
-   "cost": 6.06,
-   "kfee": 0.21,
-   "opened": "2026-12-07T01:02:13+00:00",
-   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
-   "leader_name": "ic4cream",
-   "leader_shares": 4964.0,
-   "edge": 0.1052,
-   "mark": 0.9995
-  }
- },
+ "positions": {},
  "leader_shares": {},
  "median_usd": null,
  "closed": [
@@ -597,6 +579,17 @@
    "cost": 5.88,
    "pnl": 7.04,
    "kfee": 0.23,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-07T04:47:13+00:00",
+   "title": "Kings vs. Nuggets: O/U 230.5",
+   "outcome": "Under",
+   "event_slug": "nba-sac-den-2026-12-06",
+   "cost": 6.06,
+   "pnl": 5.94,
+   "kfee": 0.21,
    "how": "won",
    "exit_price": 1.0
   }
@@ -8167,6 +8160,10 @@
   {
    "t": "2026-12-07T04:32:15+00:00",
    "equity": 138.83
+  },
+  {
+   "t": "2026-12-07T04:47:13+00:00",
+   "equity": 138.84
   }
  ],
  "kfees": 6.24,
@@ -8205,9 +8202,9 @@
    "cost": 21.3
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
-   "n": 34,
-   "net": 0.27,
-   "cost": 116.12
+   "n": 35,
+   "net": 6.0,
+   "cost": 122.18
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
    "n": 9,
