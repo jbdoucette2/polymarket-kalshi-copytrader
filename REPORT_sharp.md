@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-08T22:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-08T22:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
 **$145.44** (+45.44; after Kalshi fees +38.56) · 34-22 · sold early 0 · 3 open ($14.00) · max drawdown 14.6%
 
@@ -25,6 +25,7 @@ Updated 2026-12-08T22:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-08 22:32 | skip | Jayson Tatum: 3-Pointers Made O/U 2.5 | Yes | CUTJALENHURTS | already have a bet on this game |
 | 12-08 22:17 | buy | Spurs vs. Grizzlies | Spurs | ic4cream | $7.30 at 78c |
 | 12-08 20:47 | skip | Nickeil Alexander-Walker: Points O/U 19.5 | No | CUTJALENHURTS | small bet for this wallet |
 | 12-08 19:47 | skip | Corey Kispert: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | already have a bet on this game |
@@ -64,7 +65,6 @@ Updated 2026-12-08T22:17:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 17:17 | skip | Commanders vs. Titans: O/U 44.5 | Under | robloxgamblemaster-2008-10-18 | market didn't react |
 | 12-06 17:17 | skip | Blue Jackets vs. Lightning | Lightning | ic4cream | small bet for this wallet |
 | 12-06 17:17 | skip | Bengals vs. Browns | Bengals | robloxgamblemaster-2008-10-18 | already have a bet on this game |
-| 12-06 17:17 | skip | Commanders vs. Titans: O/U 40.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 
