@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 23.681,
+ "cash": 26.6625,
  "since": 1795198438,
  "last_ts": 1796700478,
  "positions": {
-  "47188535032865497338323322499471475977749873110059066785088987780080978534600": {
-   "cond": "0x8124c342eadbea3aeab2aa832d4f3e271ef6fb27921d12f3745ee1793278ba0b",
-   "idx": 0,
-   "outcome": "Yes",
-   "title": "Mikel Brown Jr.: Points O/U 9.5",
-   "slug": "nba-bkn-chi-2026-12-07-points-mikel-brown-jr-9pt5",
-   "event_slug": "nba-bkn-chi-2026-12-07",
-   "shares": 2.9814814814814814,
-   "cost": 1.61,
-   "kfee": 0.06,
-   "opened": "2026-12-08T02:34:13+00:00",
-   "mark": 0.9995
-  },
   "112920269549763474722183264202015635332187641299434744528797180282032035742303": {
    "cond": "0xd4ac93fd34e16a1974c00db97c5bbca6428817b172f70bb1979e6793dcd0026e",
    "idx": 0,
@@ -31,7 +18,7 @@
    "cost": 1.61,
    "kfee": 0.08,
    "opened": "2026-12-08T03:27:58+00:00",
-   "mark": 0.3
+   "mark": 0.9995
   }
  },
  "leader_shares": {
@@ -3007,6 +2994,17 @@
    "kfee": 0.03,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-08T03:47:12+00:00",
+   "title": "Mikel Brown Jr.: Points O/U 9.5",
+   "outcome": "Yes",
+   "event_slug": "nba-bkn-chi-2026-12-07",
+   "cost": 1.61,
+   "pnl": 1.37,
+   "kfee": 0.06,
+   "how": "won",
+   "exit_price": 1.0
   }
  ],
  "log": [
@@ -13363,6 +13361,10 @@
   {
    "t": "2026-12-08T03:32:12+00:00",
    "equity": 28.02
+  },
+  {
+   "t": "2026-12-08T03:47:12+00:00",
+   "equity": 31.2
   }
  ],
  "kfees": 33.86,
