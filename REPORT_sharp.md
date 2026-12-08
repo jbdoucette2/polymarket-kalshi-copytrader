@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-08T19:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-08T19:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$145.53** (+45.53; after Kalshi fees +38.76) · 34-22 · sold early 0 · 2 open ($6.70) · max drawdown 14.6%
+**$145.46** (+45.46; after Kalshi fees +38.69) · 34-22 · sold early 0 · 2 open ($6.70) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,13 +17,14 @@ Updated 2026-12-08T19:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 62c |
+| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 60c |
 | Celtics vs. Hawks | Celtics | CUTJALENHURTS | $3.23 | 64c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-08 19:47 | skip | Corey Kispert: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | already have a bet on this game |
 | 12-08 18:02 | skip | Celtics vs. Hawks: O/U 214.5 | Under | ic4cream | small bet for this wallet |
 | 12-08 17:47 | buy | Celtics vs. Hawks | Celtics | CUTJALENHURTS | $3.23 at 64c |
 | 12-08 01:47 | buy | Capitals vs. Canucks | Capitals | ic4cream | $6.94 at 74c |
@@ -63,7 +64,6 @@ Updated 2026-12-08T19:32:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 17:17 | skip | Commanders vs. Titans: O/U 40.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
 | 12-06 17:17 | buy | Commanders vs. Titans: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 at 48c |
 | 12-06 17:17 | skip | Packers vs. Saints: O/U 46.5 | Over | robloxgamblemaster-2008-10-18 | market didn't react |
-| 12-06 17:17 | skip | Packers vs. Saints: O/U 42.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 
