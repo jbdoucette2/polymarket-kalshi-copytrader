@@ -39,7 +39,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 6300.38,
    "edge": 0.03,
-   "mark": 0.745
+   "mark": 0.555
   }
  },
  "leader_shares": {},
@@ -2848,6 +2848,18 @@
    "reason": "market didn't react",
    "price": 0.485,
    "leader_price": 0.48,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-08T00:32:14+00:00",
+   "kind": "skip",
+   "title": "Spread: Warriors (-3.5)",
+   "outcome": "Warriors",
+   "event_slug": "nba-gsw-nop-2026-12-07",
+   "leader_usd": 2.3,
+   "reason": "small bet for this wallet",
+   "price": 0.455,
+   "leader_price": 0.46,
    "leader": "ic4cream"
   }
  ],
@@ -8619,11 +8631,15 @@
   {
    "t": "2026-12-08T00:17:12+00:00",
    "equity": 139.16
+  },
+  {
+   "t": "2026-12-08T00:32:14+00:00",
+   "equity": 138.26
   }
  ],
  "kfees": 6.4,
  "copied": 55,
- "skipped": 121,
+ "skipped": 122,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -8634,9 +8650,9 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796688750,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796686533,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796688945,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796689484,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796688951,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796689881,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796670912
  },
  "day": {
@@ -8878,12 +8894,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xe49efbe83b12047fbf989bde9404e103b72d77eceb3b42049c04f2699173ffef": [
-    0
-   ],
-   "0x716756983ec6cf467450d4469423100959eec999ae4c7b73aff31fb9e5bc0a06": [
-    1
-   ],
    "0x8156b340be04f4c0817ffe3094cd968310a71501b9e1ff45a6d3624822c41811": [
     1
    ],
@@ -9803,6 +9813,13 @@
    ],
    "0xcd0db60e9dc4596fccd49762d5fabb70543135fbfea9566874f1ae7e02c7f394": [
     0
+   ],
+   "0xfeebe25f2d3e06d87d4e9f88231a4c2105902ebea7b2d80045fe18c76b56b7c9": [
+    0
+   ],
+   "0xed7b277a2e78697833290d6976df711364992cfe3bc56602c8920065873b8b51": [
+    0,
+    1
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -10421,6 +10438,9 @@
    ],
    "0x65a4c50461523a58dd17ad083f008f8c41c6a43cfe55b66cc26897bb3e735ed5": [
     1
+   ],
+   "0x95d1d251c809787b4ce88607a1bf8d8d7976e5ec1058dd40aa956e08500ce823": [
+    0
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
@@ -10625,6 +10645,21 @@
     0
    ],
    "0x4ed8f4de4709986540e3f6cf028ac39f3f71a9ecab4b467118eaf7873f71744f": [
+    1
+   ],
+   "0x575afe19a6af632ccc1e6fff71d30813783ffbda9c3b0fd185893dddefd17dd1": [
+    1
+   ],
+   "0xde0d2a5fc37eada9a08760897c047179c3f048d41b013ab5bb7bdade5103c481": [
+    0
+   ],
+   "0x2ebf2c58ca21696e60ba864e091bdb8b483d098959889578e32a19c9aff65c7d": [
+    0
+   ],
+   "0x09293991237fded9e05015a2b18f9c92ff5efedf1bc402728b9ec705374994f9": [
+    1
+   ],
+   "0xbce2c107f306cc214662f226a623fb996e9840c1992219f5745f38843501c908": [
     1
    ]
   },
