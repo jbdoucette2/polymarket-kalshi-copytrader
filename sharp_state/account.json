@@ -2936,6 +2936,18 @@
    "leader": "CUTJALENHURTS",
    "edge": 0.03,
    "agree": false
+  },
+  {
+   "ts": "2026-12-08T18:02:16+00:00",
+   "kind": "skip",
+   "title": "Celtics vs. Hawks: O/U 214.5",
+   "outcome": "Under",
+   "event_slug": "nba-bos-atl-2026-12-08",
+   "leader_usd": 11.76,
+   "reason": "small bet for this wallet",
+   "price": 0.415,
+   "leader_price": 0.42,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -8986,11 +8998,15 @@
   {
    "t": "2026-12-08T17:47:18+00:00",
    "equity": 145.53
+  },
+  {
+   "t": "2026-12-08T18:02:16+00:00",
+   "equity": 145.53
   }
  ],
  "kfees": 6.77,
  "copied": 58,
- "skipped": 122,
+ "skipped": 123,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -9001,8 +9017,8 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796751742,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796738777,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796752738,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796752754,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796693267,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796670912
  },
@@ -9246,12 +9262,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0xedb65e18380de1cf85c8bce6b62ca198deea4f9d50dfc616d70ec0bf2ceb49c5": [
-    0
-   ],
-   "0xf5f259ae429616485cf0ac6d1cd04fc99e17c9421d6cd9802d2b40ef8c4d0e18": [
-    0
-   ],
    "0x859aadffdcfe4f3caf33216e648501fe14633ea8a9ef4c1c9b81dccad9912881": [
     1
    ],
@@ -10167,6 +10177,12 @@
    ],
    "0x747a8492eac1d9b56e9ce0e43eaad03e87568a4b46fb217e6ad6e6f4c88843be": [
     1
+   ],
+   "0xa0996a2e100ea502040335bf116a5ce635fa214d25b8ecd6e8eeb0d1541575de": [
+    0
+   ],
+   "0x9a8334049d6ad8b243c54a396c3fbaa85cb4e45ea304c4c446333533b3ed3a22": [
+    0
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -10805,6 +10821,12 @@
     0
    ],
    "0x3e4d20cb627ab0bcfab0e7fb48753765b3436dd121999befd2596572a6d2dc36": [
+    1
+   ],
+   "0x01898188e86e63d63d03ead0fc518c9d40000000000000000000000000000000": [
+    0
+   ],
+   "0x013d7001e673ebf7cbbc369115e72d1bcf000000000000000000000000000000": [
     1
    ]
   },
