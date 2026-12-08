@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-08T19:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-08T20:02:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$145.46** (+45.46; after Kalshi fees +38.69) · 34-22 · sold early 0 · 2 open ($6.70) · max drawdown 14.6%
+**$145.40** (+45.40; after Kalshi fees +38.63) · 34-22 · sold early 0 · 2 open ($6.70) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,7 +17,7 @@ Updated 2026-12-08T19:47:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 60c |
+| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 59c |
 | Celtics vs. Hawks | Celtics | CUTJALENHURTS | $3.23 | 64c |
 
 ## Recent decisions
