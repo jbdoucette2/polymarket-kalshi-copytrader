@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 2504.19,
    "edge": 0.03,
-   "mark": 0.59
+   "mark": 0.575
   }
  },
  "leader_shares": {},
@@ -8879,6 +8879,10 @@
   {
    "t": "2026-12-08T13:02:16+00:00",
    "equity": 145.46
+  },
+  {
+   "t": "2026-12-08T13:17:17+00:00",
+   "equity": 145.38
   }
  ],
  "kfees": 6.68,
