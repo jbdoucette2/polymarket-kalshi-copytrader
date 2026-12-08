@@ -3,9 +3,9 @@
  "name": "ic4cream",
  "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
  "start": 100.0,
- "cash": 35.7934,
+ "cash": 27.7434,
  "since": 1795198438,
- "last_ts": 1796694110,
+ "last_ts": 1796694989,
  "positions": {
   "63380640481351416755033388377972109610476180777051367696610040160339651593082": {
    "cond": "0x7c9867567261ab48fd261d3536008328d88350945b920a614bc1d13eac3e8104",
@@ -44,7 +44,7 @@
    "cost": 2.7,
    "kfee": 0.1,
    "opened": "2026-12-07T23:35:33+00:00",
-   "mark": 0.215
+   "mark": 0.055
   },
   "11105542004642465654601747900955746564795952142426901519259049321802909438774": {
    "cond": "0x452875f3744210f9f98e33004738076ce4acb5df4b54135df8e5958619a42c8c",
@@ -58,6 +58,45 @@
    "kfee": 0.06,
    "opened": "2026-12-08T01:41:50+00:00",
    "mark": 0.725
+  },
+  "43216464029021479877100832927790984545538886562414330602291773605161946209717": {
+   "cond": "0xa1990943fc4ece35496b9f352647e7832dfa02e39f9e818b3a77dd10873d7251",
+   "idx": 0,
+   "outcome": "Over",
+   "title": "Villarreal CF vs. Sabah FK: O/U 3.5",
+   "slug": "ucl-vil-sf-2026-12-08-total-3pt5",
+   "event_slug": "ucl-vil-sf-2026-12-08-more-markets",
+   "shares": 4.390243902439025,
+   "cost": 2.7,
+   "kfee": 0.08,
+   "opened": "2026-12-08T01:45:05+00:00",
+   "mark": 0.605
+  },
+  "90141719651305795175572519971393118731196955833679586530123584727056204513421": {
+   "cond": "0x781c953aebd36043c8800d428f90b3303d8305c0564cb67d81641e36a465c516",
+   "idx": 0,
+   "outcome": "Over",
+   "title": "SSC Napoli vs. Club Brugge KV: O/U 2.5",
+   "slug": "ucl-nap-bru-2026-12-08-total-2pt5",
+   "event_slug": "ucl-nap-bru-2026-12-08-more-markets",
+   "shares": 3.884892086330936,
+   "cost": 2.7,
+   "kfee": 0.06,
+   "opened": "2026-12-08T01:46:19+00:00",
+   "mark": 0.685
+  },
+  "38192505797968784529762061916862934405064766124769817255131046419172023483645": {
+   "cond": "0xd0bd93bd65755f259eb9eea79e4b3acd9ba3a66ef860b339e54fcb3d43f8fe79",
+   "idx": 0,
+   "outcome": "Over",
+   "title": "FC Bayern M\u00fcnchen vs. SK Slavia Praha: O/U 3.5",
+   "slug": "ucl-bay-slp-2026-12-08-total-3pt5",
+   "event_slug": "ucl-bay-slp-2026-12-08-more-markets",
+   "shares": 4.24,
+   "cost": 2.65,
+   "kfee": 0.07,
+   "opened": "2026-12-08T01:56:29+00:00",
+   "mark": 0.615
   }
  },
  "leader_shares": {
@@ -443,7 +482,10 @@
   "2109764389157695579332738837917663398036408820891688345414322247679496987580": 214.0,
   "7160794739163735532459695903203385121487082236142207798667935180646484348406": 1370.0,
   "17434223424437485251706886857605421624364057809504410520605801881945106685775": 5.0,
-  "11105542004642465654601747900955746564795952142426901519259049321802909438774": 4276.0
+  "11105542004642465654601747900955746564795952142426901519259049321802909438774": 4276.0,
+  "43216464029021479877100832927790984545538886562414330602291773605161946209717": 3991.0,
+  "38192505797968784529762061916862934405064766124769817255131046419172023483645": 976.0,
+  "90141719651305795175572519971393118731196955833679586530123584727056204513421": 954.0
  },
  "median_usd": 304.658900022402,
  "closed": [
@@ -2792,52 +2834,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-21T21:20:47+00:00",
-   "kind": "skip",
-   "title": "UFC Fight Night: Jir\u00ed Proch\u00e1zka vs. Navajo Stirling (Light Heavyweight, Main Card)",
-   "outcome": "Jir\u00ed Proch\u00e1zka",
-   "event_slug": "ufc-jproch-nav-2026-11-21",
-   "leader_usd": 94.52,
-   "reason": "too late: outcome already decided",
-   "price": 0.001,
-   "leader_price": 0.34
-  },
-  {
-   "ts": "2026-11-21T21:20:47+00:00",
-   "kind": "skip",
-   "title": "Thunder vs. Heat",
-   "outcome": "Thunder",
-   "event_slug": "nba-okc-mia-2026-11-22",
-   "leader_usd": 100.8,
-   "reason": "below $1 minimum",
-   "price": 0.515,
-   "leader_price": 0.48
-  },
-  {
-   "ts": "2026-11-21T21:20:47+00:00",
-   "kind": "buy",
-   "title": "Spread: Georgia Southern (-9.5)",
-   "outcome": "Troy",
-   "event_slug": "cfb-gas-troy-2026-11-21",
-   "leader_usd": 843.76,
-   "stake": 4.43,
-   "price": 0.345,
-   "leader_price": 0.53,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-11-21T21:20:47+00:00",
-   "kind": "buy",
-   "title": "Spread: Georgia Southern (-7.5)",
-   "outcome": "Troy",
-   "event_slug": "cfb-gas-troy-2026-11-21",
-   "leader_usd": 287.64,
-   "stake": 1.77,
-   "price": 0.275,
-   "leader_price": 0.51,
-   "mult": 1.09
-  },
   {
    "ts": "2026-11-21T21:20:47+00:00",
    "kind": "skip",
@@ -7409,6 +7405,53 @@
    "price": 0.735,
    "leader_price": 0.72,
    "mult": 2.0
+  },
+  {
+   "ts": "2026-12-08T02:02:13+00:00",
+   "kind": "buy",
+   "title": "Villarreal CF vs. Sabah FK: O/U 3.5",
+   "outcome": "Over",
+   "event_slug": "ucl-vil-sf-2026-12-08-more-markets",
+   "leader_usd": 2396.27,
+   "stake": 2.7,
+   "price": 0.615,
+   "leader_price": 0.6,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-08T02:02:13+00:00",
+   "kind": "skip",
+   "title": "FC Bayern M\u00fcnchen vs. SK Slavia Praha: O/U 3.5",
+   "outcome": "Over",
+   "event_slug": "ucl-bay-slp-2026-12-08-more-markets",
+   "leader_usd": 8.68,
+   "reason": "below $1 minimum",
+   "price": 0.615,
+   "leader_price": 0.62
+  },
+  {
+   "ts": "2026-12-08T02:02:13+00:00",
+   "kind": "buy",
+   "title": "SSC Napoli vs. Club Brugge KV: O/U 2.5",
+   "outcome": "Over",
+   "event_slug": "ucl-nap-bru-2026-12-08-more-markets",
+   "leader_usd": 648.72,
+   "stake": 2.7,
+   "price": 0.695,
+   "leader_price": 0.68,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-08T02:02:13+00:00",
+   "kind": "buy",
+   "title": "FC Bayern M\u00fcnchen vs. SK Slavia Praha: O/U 3.5",
+   "outcome": "Over",
+   "event_slug": "ucl-bay-slp-2026-12-08-more-markets",
+   "leader_usd": 596.44,
+   "stake": 2.65,
+   "price": 0.625,
+   "leader_price": 0.62,
+   "mult": 1.96
   }
  ],
  "history": [
@@ -13207,10 +13250,14 @@
   {
    "t": "2026-12-08T01:47:10+00:00",
    "equity": 43.51
+  },
+  {
+   "t": "2026-12-08T02:02:13+00:00",
+   "equity": 42.51
   }
  ],
- "kfees": 24.78,
- "copied": 241,
- "skipped": 198,
+ "kfees": 24.99,
+ "copied": 244,
+ "skipped": 199,
  "median_ts": 1796682733
 }
