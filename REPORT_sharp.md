@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-08T02:47:25+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-08T03:02:14+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$142.68** (+42.68; after Kalshi fees +36.00) · 31-22 · sold early 0 · 4 open ($20.42) · max drawdown 14.6%
+**$142.74** (+42.74; after Kalshi fees +36.06) · 32-22 · sold early 0 · 3 open ($17.35) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -18,9 +18,8 @@ Updated 2026-12-08T02:47:25+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 66c |
-| Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | $3.07 | 96c |
 | Cowboys vs. Seahawks | Seahawks | robloxgamblemaster-2008-10-18 | $6.94 | 97c |
-| Capitals vs. Canucks | Capitals | ic4cream | $6.94 | 72c |
+| Capitals vs. Canucks | Capitals | ic4cream | $6.94 | 70c |
 
 ## Recent decisions
 

@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 118.4204,
+ "cash": 123.1801,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -24,23 +24,6 @@
    "edge": 0.03,
    "mark": 0.655
   },
-  "5497866809001117483283034139811840592822287426041936187995245570123895545569": {
-   "cond": "0x5fd5b91db27937ff3f887f13f0bf4a3df516880a8ad793d8c2b22ad932f78f7d",
-   "idx": 1,
-   "outcome": "No",
-   "title": "Davion Mitchell: 3-Pointers Made O/U 2.5",
-   "slug": "nba-mia-ind-2026-12-07-threes-davion-mitchell-2pt5",
-   "event_slug": "nba-mia-ind-2026-12-07",
-   "shares": 4.75968992248062,
-   "cost": 3.07,
-   "kfee": 0.08,
-   "opened": "2026-12-07T23:02:18+00:00",
-   "leader": "0xf68a281980f8c13828e84e147e3822381d6e5b1b",
-   "leader_name": "CUTJALENHURTS",
-   "leader_shares": 6300.38,
-   "edge": 0.03,
-   "mark": 0.965
-  },
   "44801127002519969586981109807767723126752503606228017905964116264443728569076": {
    "cond": "0xfbdf3e33a83f55cb4051f360263a5eeb2f54f8c08b2494edf96dd159cb633823",
    "idx": 1,
@@ -56,7 +39,7 @@
    "leader_name": "robloxgamblemaster-2008-10-18",
    "leader_shares": 107000.0,
    "edge": 0.2235,
-   "mark": 0.9745
+   "mark": 0.9735
   },
   "11105542004642465654601747900955746564795952142426901519259049321802909438774": {
    "cond": "0x452875f3744210f9f98e33004738076ce4acb5df4b54135df8e5958619a42c8c",
@@ -73,7 +56,7 @@
    "leader_name": "ic4cream",
    "leader_shares": 4276.0,
    "edge": 0.067,
-   "mark": 0.715
+   "mark": 0.705
   }
  },
  "leader_shares": {},
@@ -659,6 +642,17 @@
    "cost": 6.06,
    "pnl": 5.94,
    "kfee": 0.21,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-08T03:02:13+00:00",
+   "title": "Davion Mitchell: 3-Pointers Made O/U 2.5",
+   "outcome": "No",
+   "event_slug": "nba-mia-ind-2026-12-07",
+   "cost": 3.07,
+   "pnl": 1.69,
+   "kfee": 0.08,
    "how": "won",
    "exit_price": 1.0
   }
@@ -8733,6 +8727,10 @@
   {
    "t": "2026-12-08T02:47:24+00:00",
    "equity": 142.68
+  },
+  {
+   "t": "2026-12-08T03:02:13+00:00",
+   "equity": 142.74
   }
  ],
  "kfees": 6.68,
@@ -8776,9 +8774,9 @@
    "cost": 122.18
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "n": 9,
-   "net": -2.74,
-   "cost": 17.55
+   "n": 10,
+   "net": -1.13,
+   "cost": 20.62
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
    "n": 4,
