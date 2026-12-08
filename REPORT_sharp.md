@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-08T00:47:22+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-08T01:02:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$138.52** (+38.52; after Kalshi fees +32.12) · 31-22 · sold early 0 · 2 open ($6.54) · max drawdown 14.6%
+**$138.95** (+38.95; after Kalshi fees +32.40) · 31-22 · sold early 0 · 3 open ($13.48) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -18,12 +18,14 @@ Updated 2026-12-08T00:47:22+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
 | Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 66c |
-| Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | $3.07 | 61c |
+| Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | $3.07 | 72c |
+| Cowboys vs. Seahawks | Seahawks | robloxgamblemaster-2008-10-18 | $6.94 | 70c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-08 01:02 | buy | Cowboys vs. Seahawks | Seahawks | robloxgamblemaster-2008-10-18 | $6.94 at 70c |
 | 12-08 00:32 | skip | Spread: Warriors (-3.5) | Warriors | ic4cream | small bet for this wallet |
 | 12-07 23:47 | skip | Spread: Pacers (-3.5) | Heat | ic4cream | market didn't react |
 | 12-07 23:32 | skip | Hornets vs. Raptors: O/U 211.5 | Under | CUTJALENHURTS | market didn't react |
@@ -63,7 +65,6 @@ Updated 2026-12-08T00:47:22+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 17:17 | buy | Packers vs. Saints: O/U 44.5 | Over | robloxgamblemaster-2008-10-18 | $5.17 at 54c |
 | 12-06 17:02 | skip | Spread: Bucks (-2.5) | Jazz | ic4cream | small bet for this wallet |
 | 12-06 17:02 | skip | Blue Jackets vs. Lightning | Lightning | ic4cream | small bet for this wallet |
-| 12-06 16:47 | skip | Aday Mara: Points O/U 9.5 | No | CUTJALENHURTS | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 

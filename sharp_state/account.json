@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 132.3004,
+ "cash": 125.3604,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -39,7 +39,24 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 6300.38,
    "edge": 0.03,
-   "mark": 0.61
+   "mark": 0.72
+  },
+  "44801127002519969586981109807767723126752503606228017905964116264443728569076": {
+   "cond": "0xfbdf3e33a83f55cb4051f360263a5eeb2f54f8c08b2494edf96dd159cb633823",
+   "idx": 1,
+   "outcome": "Seahawks",
+   "title": "Cowboys vs. Seahawks",
+   "slug": "nfl-dal-sea-2026-12-08",
+   "event_slug": "nfl-dal-sea-2026-12-08",
+   "shares": 9.843971631205674,
+   "cost": 6.94,
+   "kfee": 0.15,
+   "opened": "2026-12-08T01:02:15+00:00",
+   "leader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+   "leader_name": "robloxgamblemaster-2008-10-18",
+   "leader_shares": 107000.0,
+   "edge": 0.2235,
+   "mark": 0.695
   }
  },
  "leader_shares": {},
@@ -2861,6 +2878,20 @@
    "price": 0.455,
    "leader_price": 0.46,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-08T01:02:15+00:00",
+   "kind": "buy",
+   "title": "Cowboys vs. Seahawks",
+   "outcome": "Seahawks",
+   "event_slug": "nfl-dal-sea-2026-12-08",
+   "leader_usd": 74900.0,
+   "stake": 6.94,
+   "price": 0.705,
+   "leader_price": 0.7,
+   "leader": "robloxgamblemaster-2008-10-18",
+   "edge": 0.224,
+   "agree": false
   }
  ],
  "history": [
@@ -8639,10 +8670,14 @@
   {
    "t": "2026-12-08T00:47:22+00:00",
    "equity": 138.52
+  },
+  {
+   "t": "2026-12-08T01:02:15+00:00",
+   "equity": 138.95
   }
  ],
- "kfees": 6.4,
- "copied": 55,
+ "kfees": 6.55,
+ "copied": 56,
  "skipped": 122,
  "lead": {},
  "seen": {
@@ -8656,13 +8691,14 @@
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796689484,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796688951,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796690373,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796691239,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796670912
  },
  "day": {
   "2026-12-05": 13.56,
   "2026-12-06": 22.68,
-  "2026-12-07": 18.48
+  "2026-12-07": 18.48,
+  "2026-12-08": 6.94
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -8694,12 +8730,6 @@
  "bench": [],
  "recent": [
   [
-   1796605333,
-   "0x946a3b56ae2bde1b3c597438edd4a86a3646592d46ff6954ba71bc6d01963cc8",
-   1,
-   "0x27f738fe203827445690339104aae35b20bc44b0"
-  ],
-  [
    1796607137,
    "0xae73316f50097e7562a209b04709347bd45fe1fb9bd5099afa62ae3012b543e5",
    0,
@@ -8728,6 +8758,12 @@
    "0x5fd5b91db27937ff3f887f13f0bf4a3df516880a8ad793d8c2b22ad932f78f7d",
    1,
    "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
+  ],
+  [
+   1796691735,
+   "0xfbdf3e33a83f55cb4051f360263a5eeb2f54f8c08b2494edf96dd159cb633823",
+   1,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
   ]
  ],
  "sides": {
@@ -10662,6 +10698,15 @@
    ],
    "0xc46e44e2b8da617fff230517a52dec26b3531d41e8f73538597415a89dd63e54": [
     0
+   ],
+   "0x8ab6b2b677fd2370d0110aa326d02abb27d30962dd344ff2004f058d2219f827": [
+    1
+   ],
+   "0x0bd0ad3cb27a9364bb0031976854921917fa9f19a80a0ccf45c93d8bd3e50cfe": [
+    0
+   ],
+   "0xfbdf3e33a83f55cb4051f360263a5eeb2f54f8c08b2494edf96dd159cb633823": [
+    1
    ]
   },
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": {
