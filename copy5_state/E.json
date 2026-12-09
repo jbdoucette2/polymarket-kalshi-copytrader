@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 20.7725,
+ "cash": 18.9125,
  "since": 1795198438,
- "last_ts": 1796814966,
+ "last_ts": 1796815758,
  "positions": {
   "543788381560465312984950227478032223600828809623311991419286692678185517056": {
    "cond": "0x0133c5f81876e7f5afebf36a2b522e77bb000000000000000000000000000000",
@@ -18,7 +18,7 @@
    "cost": 5.174760981814392,
    "kfee": 0.18851588276190862,
    "opened": "2026-12-09T10:31:24+00:00",
-   "mark": 0.665
+   "mark": 0.995
   },
   "543788381560465312984950227478032223600828809623311991419286692678185517057": {
    "cond": "0x0133c5f81876e7f5afebf36a2b522e77bb000000000000000000000000000000",
@@ -31,7 +31,20 @@
    "cost": 5.1048491645240395,
    "kfee": 0.19109061043672876,
    "opened": "2026-12-09T10:41:51+00:00",
-   "mark": 0.335
+   "mark": 0.005
+  },
+  "644541156926475143310416300108407169428222929160089255889037918147685908481": {
+   "cond": "0x016ccc203c86970ba4752e8cc0292ddae7000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "Xtreme Gaming",
+   "title": "Dota 2: 1win vs Xtreme Gaming - Game 1 Winner",
+   "slug": "dota2-1win-xtreme-2026-12-09-game1",
+   "event_slug": "dota2-1win-xtreme-2026-12-09",
+   "shares": 19.578947368421055,
+   "cost": 1.86,
+   "kfee": 0.12,
+   "opened": "2026-12-09T11:18:34+00:00",
+   "mark": 0.085
   }
  },
  "leader_shares": {
@@ -544,10 +557,10 @@
   "803955044865952155833461973681738681510778398468416105882424568098831990784": 2.67,
   "831673312891057977088133664251182238772717692996520962004107748317625057280": 5.0,
   "736948570252067853262302832407018637904962405091360937053273184205392576512": 15.0,
-  "543788381560465312984950227478032223600828809623311991419286692678185517056": 398.04892500000005,
-  "543788381560465312984950227478032223600828809623311991419286692678185517057": 255.36835599999998,
-  "644541156926475143310416300108407169428222929160089255889037918147685908481": 15.0,
-  "644541156926475143310416300108407169428222929160089255889037918147685908480": 15.0
+  "543788381560465312984950227478032223600828809623311991419286692678185517056": 413.04892500000005,
+  "543788381560465312984950227478032223600828809623311991419286692678185517057": 321.654071,
+  "644541156926475143310416300108407169428222929160089255889037918147685908481": 90.3125,
+  "644541156926475143310416300108407169428222929160089255889037918147685908480": 70.810811
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3061,51 +3074,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T23:02:13+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: ALKA vs BARCA - Map 2 Winner",
-   "outcome": "ALKA",
-   "event_slug": "cs2-alkaa-bar2-2026-12-03",
-   "leader_usd": 5.0,
-   "stake": 1.36,
-   "price": 0.095,
-   "leader_price": 0.19,
-   "mult": 0.57
-  },
-  {
-   "ts": "2026-12-03T23:02:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: paiN vs RED Canids Academy - Map 2 Winner",
-   "outcome": "RED Canids Academy",
-   "event_slug": "cs2-pain-reda-2026-12-03",
-   "leader_usd": 5.25,
-   "reason": "out of cash",
-   "price": 0.155,
-   "leader_price": 0.21
-  },
-  {
-   "ts": "2026-12-03T23:17:16+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 1 Winner",
-   "outcome": "Procyon Gaming",
-   "event_slug": "cs2-axorfy-pcy-2026-12-03",
-   "leader_usd": 13.25,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.518
-  },
-  {
-   "ts": "2026-12-03T23:17:16+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 1 Winner",
-   "outcome": "Axorfy Gaming",
-   "event_slug": "cs2-axorfy-pcy-2026-12-03",
-   "leader_usd": 11.75,
-   "reason": "too late: outcome already decided",
-   "price": 0.001,
-   "leader_price": 0.434
-  },
   {
    "ts": "2026-12-03T23:17:16+00:00",
    "kind": "buy",
@@ -7587,6 +7555,51 @@
    "reason": "below $1 minimum",
    "price": 0.585,
    "leader_price": 0.61
+  },
+  {
+   "ts": "2026-12-09T11:32:13+00:00",
+   "kind": "buy",
+   "title": "Dota 2: 1win vs Xtreme Gaming - Game 1 Winner",
+   "outcome": "Xtreme Gaming",
+   "event_slug": "dota2-1win-xtreme-2026-12-09",
+   "leader_usd": 31.05,
+   "stake": 1.86,
+   "price": 0.095,
+   "leader_price": 0.412,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T11:32:13+00:00",
+   "kind": "skip",
+   "title": "Dota 2: 1win vs Xtreme Gaming - Game 1 Winner",
+   "outcome": "1win",
+   "event_slug": "dota2-1win-xtreme-2026-12-09",
+   "leader_usd": 38.55,
+   "reason": "price ran away (0.69 -> 0.96)",
+   "price": 0.965,
+   "leader_price": 0.691
+  },
+  {
+   "ts": "2026-12-09T11:32:13+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
+   "outcome": "InterActive Philippines",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "leader_usd": 18.05,
+   "reason": "too late: outcome already decided",
+   "price": 0.005,
+   "leader_price": 0.272
+  },
+  {
+   "ts": "2026-12-09T11:32:13+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
+   "outcome": "Kalmychata",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "leader_usd": 13.2,
+   "reason": "too late: outcome already decided",
+   "price": 0.995,
+   "leader_price": 0.88
   }
  ],
  "history": [
@@ -13921,10 +13934,14 @@
   {
    "t": "2026-12-09T11:17:12+00:00",
    "equity": 31.63
+  },
+  {
+   "t": "2026-12-09T11:32:13+00:00",
+   "equity": 31.76
   }
  ],
- "kfees": 34.31,
- "copied": 255,
- "skipped": 500,
+ "kfees": 34.43,
+ "copied": 256,
+ "skipped": 503,
  "median_ts": 1796769135
 }
