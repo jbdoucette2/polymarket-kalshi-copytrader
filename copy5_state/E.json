@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 16.6997,
+ "cash": 13.2922,
  "since": 1795198438,
- "last_ts": 1796838207,
+ "last_ts": 1796839075,
  "positions": {
   "554190357690342120765158375313523150235718778164064326424298147326296326145": {
    "cond": "0x0139a91ed57ed8fd050bad9e2d961210bc000000000000000000000000000000",
@@ -79,11 +79,24 @@
    "title": "Dota 2: PuckChamp vs Team Lynx - Game 1 Winner",
    "slug": "dota2-pckcp-lynx-2026-12-09-game1",
    "event_slug": "dota2-pckcp-lynx-2026-12-09",
-   "shares": 4.571428571428571,
-   "cost": 1.76,
-   "kfee": 0.08,
+   "shares": 26.43478260869565,
+   "cost": 3.52,
+   "kfee": 0.2,
    "opened": "2026-12-09T17:36:37+00:00",
-   "mark": 0.375
+   "mark": 0.069
+  },
+  "878583666328485490532653992045356293661306479347571576753538694406532497409": {
+   "cond": "0x01f142bf63f0ae1319f588e7b77c9bd4dd000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "Team Lynx",
+   "title": "Dota 2: PuckChamp vs Team Lynx - Game 1 Winner",
+   "slug": "dota2-pckcp-lynx-2026-12-09-game1",
+   "event_slug": "dota2-pckcp-lynx-2026-12-09",
+   "shares": 1.7426621403932545,
+   "cost": 1.645073060531232,
+   "kfee": 0.009347006025745636,
+   "opened": "2026-12-09T17:49:21+00:00",
+   "mark": 0.931
   }
  },
  "leader_shares": {
@@ -612,8 +625,8 @@
   "459183714523254993967584653425976434891269406109414357133734263545581797376": 120.404737,
   "799741912463344043053041654704564419329097268430687463348947484169639821313": 75.0,
   "799741912463344043053041654704564419329097268430687463348947484169639821312": 45.542164,
-  "878583666328485490532653992045356293661306479347571576753538694406532497409": 45.0,
-  "878583666328485490532653992045356293661306479347571576753538694406532497408": 115.086043
+  "878583666328485490532653992045356293661306479347571576753538694406532497409": 329.796334,
+  "878583666328485490532653992045356293661306479347571576753538694406532497408": 525.839733
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3201,43 +3214,20 @@
    "kfee": 0.12,
    "how": "lost",
    "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-09T18:02:16+00:00",
+   "title": "Dota 2: PuckChamp vs Team Lynx - Game 1 Winner",
+   "outcome": "Team Lynx",
+   "event_slug": "dota2-pckcp-lynx-2026-12-09",
+   "cost": 0.11,
+   "pnl": -0.0,
+   "kfee": 0.01,
+   "how": "sold with leader",
+   "exit_price": 0.924
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T02:32:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "outcome": "Villainous",
-   "event_slug": "cs2-ot2-vil1-2026-12-03",
-   "leader_usd": 13.75,
-   "reason": "price ran away (0.55 -> 0.67)",
-   "price": 0.67,
-   "leader_price": 0.55
-  },
-  {
-   "ts": "2026-12-04T02:32:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: FarmVille vs Marsborne - Map 1 Winner",
-   "outcome": "FarmVille",
-   "event_slug": "cs2-farmvi-mars-2026-12-03",
-   "leader_usd": 3.0,
-   "reason": "too late: outcome already decided",
-   "price": 0.003,
-   "leader_price": 0.117
-  },
-  {
-   "ts": "2026-12-04T02:32:13+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Desi Boyz vs EMPIRE - Map 1 Winner",
-   "outcome": "EMPIRE",
-   "event_slug": "cs2-db-emp2-2026-12-03",
-   "leader_usd": 9.2,
-   "stake": 2.8,
-   "price": 0.405,
-   "leader_price": 0.46,
-   "mult": 1.04
-  },
   {
    "ts": "2026-12-04T02:32:13+00:00",
    "kind": "buy",
@@ -7733,6 +7723,42 @@
    "price": 0.385,
    "leader_price": 0.465,
    "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T18:02:16+00:00",
+   "kind": "buy",
+   "title": "Dota 2: PuckChamp vs Team Lynx - Game 1 Winner",
+   "outcome": "Team Lynx",
+   "event_slug": "dota2-pckcp-lynx-2026-12-09",
+   "leader_usd": 265.25,
+   "stake": 1.76,
+   "price": 0.944,
+   "leader_price": 0.862,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T18:02:16+00:00",
+   "kind": "buy",
+   "title": "Dota 2: PuckChamp vs Team Lynx - Game 1 Winner",
+   "outcome": "PuckChamp",
+   "event_slug": "dota2-pckcp-lynx-2026-12-09",
+   "leader_usd": 139.34,
+   "stake": 1.76,
+   "price": 0.081,
+   "leader_price": 0.339,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T18:02:16+00:00",
+   "kind": "sell",
+   "title": "Dota 2: PuckChamp vs Team Lynx - Game 1 Winner",
+   "outcome": "Team Lynx",
+   "event_slug": "dota2-pckcp-lynx-2026-12-09",
+   "leader_usd": 19.7,
+   "fraction": 0.07,
+   "price": 0.924,
+   "leader_price": 0.855,
+   "pnl": -0.0
   }
  ],
  "history": [
@@ -14171,10 +14197,14 @@
   {
    "t": "2026-12-09T17:47:12+00:00",
    "equity": 28.28
+  },
+  {
+   "t": "2026-12-09T18:02:16+00:00",
+   "equity": 26.6
   }
  ],
- "kfees": 35.1,
- "copied": 266,
+ "kfees": 35.24,
+ "copied": 268,
  "skipped": 526,
  "median_ts": 1796769135
 }
