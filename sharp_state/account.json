@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 2504.19,
    "edge": 0.03,
-   "mark": 0.62
+   "mark": 0.625
   }
  },
  "leader_shares": {},
@@ -3038,6 +3038,18 @@
    "reason": "small bet for this wallet",
    "price": 0.595,
    "leader_price": 0.59,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-09T22:32:17+00:00",
+   "kind": "skip",
+   "title": "Jazz vs. Lakers",
+   "outcome": "Lakers",
+   "event_slug": "nba-uta-lal-2026-12-10",
+   "leader_usd": 11.4,
+   "reason": "small bet for this wallet",
+   "price": 0.755,
+   "leader_price": 0.76,
    "leader": "ic4cream"
   }
  ],
@@ -9545,11 +9557,15 @@
   {
    "t": "2026-12-09T22:17:15+00:00",
    "equity": 149.38
+  },
+  {
+   "t": "2026-12-09T22:32:17+00:00",
+   "equity": 149.41
   }
  ],
  "kfees": 6.88,
  "copied": 59,
- "skipped": 129,
+ "skipped": 130,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -9561,7 +9577,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796849470,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796854489,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796855417,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796783629,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796778205
  },
@@ -9599,18 +9615,6 @@
  },
  "bench": [],
  "recent": [
-  [
-   1796768236,
-   "0x01b41fe77b27479c250814d7bf4020a3d8000000000000000000000000000000",
-   0,
-   "0x27f738fe203827445690339104aae35b20bc44b0"
-  ],
-  [
-   1796769137,
-   "0x012268e503c98b33de29a22a1f38317de7000000000000000000000000000000",
-   0,
-   "0xf68a281980f8c13828e84e147e3822381d6e5b1b"
-  ],
   [
    1796781737,
    "0x01f4ccb4e6da6fc02b293f83cd226ee1b7000000000000000000000000000000",
@@ -11375,6 +11379,9 @@
     1
    ],
    "0x01858b65510fc378516870ef3110908206000000000000000000000000000000": [
+    1
+   ],
+   "0x1475b3de8098cb5d7c2ba889465cde091e32bbbdafa80b75896ab9635a1ab235": [
     1
    ]
   },
