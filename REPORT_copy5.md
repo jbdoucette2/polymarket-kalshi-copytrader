@@ -1,14 +1,14 @@
 # Copy-5 paper accounts
 
-Updated 2026-12-09T18:02:18+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
+Updated 2026-12-09T18:17:21+00:00 UTC. Each account started with $100 and mirrors one Polymarket wallet. Paper only.
 
 | Acct | Leader | Risk | Equity | P&L | After Kalshi fees | W-L | Sold early | Open | Max drawdown |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | [BreakTheBank](https://polymarket.com/profile/0xf0318c32136c2db7fec88b84869aee6a1106c80c) | High | $64.35 | -35.65 | -46.15 | 29-33 | 1 | 0 ($0.00) | 66.6% |
 | B | [Flipadelphia](https://polymarket.com/profile/0x448861155279dbf833d041b963e3ac854599e319) | Medium | $64.18 | -35.82 | -42.65 | 20-33 | 2 | 6 ($31.67) | 52.5% |
-| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $45.35 | -54.65 | -80.15 | 121-99 | 0 | 6 ($15.59) | 73.4% |
+| C | [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | Medium | $45.33 | -54.67 | -80.17 | 121-99 | 0 | 6 ($15.59) | 73.4% |
 | D | [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | Medium-high: few, large bets | $222.62 | +122.62 | +108.14 | 24-20 | 0 | 0 ($0.00) | 24.1% |
-| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $26.60 | -73.40 | -108.64 | 97-94 | 45 | 7 ($16.06) | 80.6% |
+| E | [dabossrealman](https://polymarket.com/profile/0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38) | Control: in-game bettor | $24.91 | -75.09 | -110.33 | 97-94 | 45 | 7 ($16.06) | 81.3% |
 
 ## Backtest: 30 days, instant copy (leader's own price)
 
