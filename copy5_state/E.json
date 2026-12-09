@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 11.0021,
  "since": 1795198438,
- "last_ts": 1796850202,
+ "last_ts": 1796852584,
  "positions": {
   "878583666328485490532653992045356293661306479347571576753538694406532497408": {
    "cond": "0x01f142bf63f0ae1319f588e7b77c9bd4dd000000000000000000000000000000",
@@ -621,7 +621,9 @@
   "484963115364115156812764866308879410205820207004474667087302150423545118721": 1035.4955889999999,
   "484963115364115156812764866308879410205820207004474667087302150423545118720": 1354.497918,
   "589999913508152993805058289229385149345658955651380978766290173517864370176": 634.6366720000001,
-  "589999913508152993805058289229385149345658955651380978766290173517864370177": 92.048329
+  "589999913508152993805058289229385149345658955651380978766290173517864370177": 92.048329,
+  "504169316075085957938415947173507929395371597451811881927322995227466137601": 15.0,
+  "504169316075085957938415947173507929395371597451811881927322995227466137600": 45.0
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3333,28 +3335,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T03:47:10+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Detonate vs Iowa Stormboar (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "outcome": "Iowa Stormboar",
-   "event_slug": "cs2-dtn1-iowast-2026-12-03",
-   "leader_usd": 0.95,
-   "reason": "out of cash",
-   "price": 0.124,
-   "leader_price": 0.036
-  },
-  {
-   "ts": "2026-12-04T03:47:10+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Club 333 vs Without a Roof - Map 2 Winner",
-   "outcome": "Without a Roof",
-   "event_slug": "cs2-club33-withou-2026-12-03",
-   "leader_usd": 20.5,
-   "reason": "out of cash",
-   "price": 0.905,
-   "leader_price": 0.816
-  },
   {
    "ts": "2026-12-04T04:17:14+00:00",
    "kind": "skip",
@@ -7863,6 +7843,28 @@
    "reason": "too late: outcome already decided",
    "price": 0.001,
    "leader_price": 0.127
+  },
+  {
+   "ts": "2026-12-09T21:47:14+00:00",
+   "kind": "skip",
+   "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
+   "outcome": "Team Synapse",
+   "event_slug": "dota2-modus-synaps-2026-12-09",
+   "leader_usd": 7.5,
+   "reason": "below $1 minimum",
+   "price": 0.385,
+   "leader_price": 0.5
+  },
+  {
+   "ts": "2026-12-09T21:47:14+00:00",
+   "kind": "skip",
+   "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
+   "outcome": "MODUS",
+   "event_slug": "dota2-modus-synaps-2026-12-09",
+   "leader_usd": 20.25,
+   "reason": "price ran away (0.45 -> 0.62)",
+   "price": 0.62,
+   "leader_price": 0.45
   }
  ],
  "history": [
@@ -14361,10 +14363,14 @@
   {
    "t": "2026-12-09T21:32:14+00:00",
    "equity": 20.62
+  },
+  {
+   "t": "2026-12-09T21:47:14+00:00",
+   "equity": 20.62
   }
  ],
  "kfees": 35.99,
  "copied": 277,
- "skipped": 541,
+ "skipped": 543,
  "median_ts": 1796769135
 }
