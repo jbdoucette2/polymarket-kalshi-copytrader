@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 11.5322,
  "since": 1795198438,
- "last_ts": 1796842838,
+ "last_ts": 1796844731,
  "positions": {
   "554190357690342120765158375313523150235718778164064326424298147326296326145": {
    "cond": "0x0139a91ed57ed8fd050bad9e2d961210bc000000000000000000000000000000",
@@ -643,7 +643,9 @@
   "700003396441540408512158116801988858870249935976127840161630166398267293696": 510.0,
   "700003396441540408512158116801988858870249935976127840161630166398267293697": 180.288462,
   "887176915731068122688719347969506831335059787393069500886445456512633536513": 30.0,
-  "887176915731068122688719347969506831335059787393069500886445456512633536512": 49.0
+  "887176915731068122688719347969506831335059787393069500886445456512633536512": 49.0,
+  "484963115364115156812764866308879410205820207004474667087302150423545118721": 15.0,
+  "484963115364115156812764866308879410205820207004474667087302150423545118720": 15.0
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3245,28 +3247,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T02:47:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Desi Boyz vs EMPIRE (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "outcome": "EMPIRE",
-   "event_slug": "cs2-db-emp2-2026-12-03",
-   "leader_usd": 5.0,
-   "reason": "out of cash",
-   "price": 0.245,
-   "leader_price": 0.37
-  },
-  {
-   "ts": "2026-12-04T03:02:14+00:00",
-   "kind": "skip",
-   "title": "Bam Adebayo: Assists O/U 7.5",
-   "outcome": "Yes",
-   "event_slug": "nba-was-mia-2026-12-03",
-   "leader_usd": 33.12,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.974
-  },
   {
    "ts": "2026-12-04T03:02:14+00:00",
    "kind": "skip",
@@ -7773,6 +7753,28 @@
    "reason": "below $1 minimum",
    "price": 0.04,
    "leader_price": 0.088
+  },
+  {
+   "ts": "2026-12-09T19:32:18+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+   "outcome": "Team Spirit",
+   "event_slug": "dota2-navi-ts8-2026-12-09",
+   "leader_usd": 11.1,
+   "reason": "below $1 minimum",
+   "price": 0.735,
+   "leader_price": 0.74
+  },
+  {
+   "ts": "2026-12-09T19:32:18+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+   "outcome": "Natus Vincere",
+   "event_slug": "dota2-navi-ts8-2026-12-09",
+   "leader_usd": 4.05,
+   "reason": "below $1 minimum",
+   "price": 0.265,
+   "leader_price": 0.27
   }
  ],
  "history": [
@@ -14235,10 +14237,14 @@
   {
    "t": "2026-12-09T19:17:19+00:00",
    "equity": 23.16
+  },
+  {
+   "t": "2026-12-09T19:32:18+00:00",
+   "equity": 23.16
   }
  ],
  "kfees": 35.35,
  "copied": 269,
- "skipped": 530,
+ "skipped": 532,
  "median_ts": 1796769135
 }
