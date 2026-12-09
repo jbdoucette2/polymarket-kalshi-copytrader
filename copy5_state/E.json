@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 15.9725,
+ "cash": 12.9425,
  "since": 1795198438,
- "last_ts": 1796819925,
+ "last_ts": 1796823757,
  "positions": {
   "543788381560465312984950227478032223600828809623311991419286692678185517056": {
    "cond": "0x0133c5f81876e7f5afebf36a2b522e77bb000000000000000000000000000000",
@@ -71,6 +71,32 @@
    "kfee": 0.07,
    "opened": "2026-12-09T12:21:21+00:00",
    "mark": 0.0005
+  },
+  "554190357690342120765158375313523150235718778164064326424298147326296326145": {
+   "cond": "0x0139a91ed57ed8fd050bad9e2d961210bc000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "Spirit Academy",
+   "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 1 Winner",
+   "slug": "dota2-legend1-spirit1-2026-12-09-game1",
+   "event_slug": "dota2-legend1-spirit1-2026-12-09",
+   "shares": 3.1794871794871797,
+   "cost": 1.86,
+   "kfee": 0.06,
+   "opened": "2026-12-09T13:36:51+00:00",
+   "mark": 0.575
+  },
+  "554190357690342120765158375313523150235718778164064326424298147326296326144": {
+   "cond": "0x0139a91ed57ed8fd050bad9e2d961210bc000000000000000000000000000000",
+   "idx": 0,
+   "outcome": "Legends Gaming",
+   "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 1 Winner",
+   "slug": "dota2-legend1-spirit1-2026-12-09-game1",
+   "event_slug": "dota2-legend1-spirit1-2026-12-09",
+   "shares": 2.689655172413793,
+   "cost": 1.17,
+   "kfee": 0.05,
+   "opened": "2026-12-09T13:38:51+00:00",
+   "mark": 0.425
   }
  },
  "leader_shares": {
@@ -590,7 +616,9 @@
   "849994563788895435526204428181774470735837269777852704946459964729322373120": 192.694316,
   "507654190607972976112984550891141509966447093977946516516848859330419621888": 90.030968,
   "849994563788895435526204428181774470735837269777852704946459964729322373121": 80.70676399999999,
-  "507654190607972976112984550891141509966447093977946516516848859330419621889": 15.0
+  "507654190607972976112984550891141509966447093977946516516848859330419621889": 15.0,
+  "554190357690342120765158375313523150235718778164064326424298147326296326145": 60.181817,
+  "554190357690342120765158375313523150235718778164064326424298147326296326144": 30.0
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3104,28 +3132,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T23:47:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 2 Winner",
-   "outcome": "Procyon Gaming",
-   "event_slug": "cs2-axorfy-pcy-2026-12-03",
-   "leader_usd": 11.0,
-   "reason": "out of cash",
-   "price": 0.45,
-   "leader_price": 0.55
-  },
-  {
-   "ts": "2026-12-04T00:02:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Isurus vs Galorys (BO3) - ESL Challenger League South America Cup #4 Playoffs",
-   "outcome": "Galorys",
-   "event_slug": "cs2-isg-gls1-2026-12-03",
-   "leader_usd": 18.25,
-   "reason": "out of cash",
-   "price": 0.705,
-   "leader_price": 0.72
-  },
   {
    "ts": "2026-12-04T00:02:13+00:00",
    "kind": "skip",
@@ -7631,6 +7637,30 @@
    "reason": "too late: outcome already decided",
    "price": 1.0,
    "leader_price": 0.968
+  },
+  {
+   "ts": "2026-12-09T13:47:20+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 1 Winner",
+   "outcome": "Spirit Academy",
+   "event_slug": "dota2-legend1-spirit1-2026-12-09",
+   "leader_usd": 34.35,
+   "stake": 1.86,
+   "price": 0.585,
+   "leader_price": 0.571,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T13:47:20+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 1 Winner",
+   "outcome": "Legends Gaming",
+   "event_slug": "dota2-legend1-spirit1-2026-12-09",
+   "leader_usd": 14.1,
+   "stake": 1.17,
+   "price": 0.435,
+   "leader_price": 0.47,
+   "mult": 1.25
   }
  ],
  "history": [
@@ -14001,10 +14031,14 @@
   {
    "t": "2026-12-09T13:32:13+00:00",
    "equity": 29.68
+  },
+  {
+   "t": "2026-12-09T13:47:20+00:00",
+   "equity": 29.62
   }
  ],
- "kfees": 34.54,
- "copied": 258,
+ "kfees": 34.65,
+ "copied": 260,
  "skipped": 511,
  "median_ts": 1796769135
 }
