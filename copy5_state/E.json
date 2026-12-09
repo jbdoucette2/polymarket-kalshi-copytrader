@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 29.4477,
+ "cash": 25.7077,
  "since": 1795198438,
- "last_ts": 1796812285,
+ "last_ts": 1796812911,
  "positions": {
   "543788381560465312984950227478032223600828809623311991419286692678185517056": {
    "cond": "0x0133c5f81876e7f5afebf36a2b522e77bb000000000000000000000000000000",
@@ -14,11 +14,24 @@
    "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
    "slug": "dota2-kalmy-iac-2026-12-09-game1",
    "event_slug": "dota2-kalmy-iac-2026-12-09",
-   "shares": 2.348993288590604,
-   "cost": 1.75,
-   "kfee": 0.04,
+   "shares": 8.01565995525727,
+   "cost": 3.62,
+   "kfee": 0.13,
    "opened": "2026-12-09T10:31:24+00:00",
-   "mark": 0.85
+   "mark": 0.275
+  },
+  "543788381560465312984950227478032223600828809623311991419286692678185517057": {
+   "cond": "0x0133c5f81876e7f5afebf36a2b522e77bb000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "InterActive Philippines",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
+   "slug": "dota2-kalmy-iac-2026-12-09-game1",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "shares": 2.7101449275362324,
+   "cost": 1.87,
+   "kfee": 0.05,
+   "opened": "2026-12-09T10:41:51+00:00",
+   "mark": 0.725
   }
  },
  "leader_shares": {
@@ -531,7 +544,8 @@
   "803955044865952155833461973681738681510778398468416105882424568098831990784": 2.67,
   "831673312891057977088133664251182238772717692996520962004107748317625057280": 5.0,
   "736948570252067853262302832407018637904962405091360937053273184205392576512": 15.0,
-  "543788381560465312984950227478032223600828809623311991419286692678185517056": 25.807617999999998
+  "543788381560465312984950227478032223600828809623311991419286692678185517056": 121.84866400000001,
+  "543788381560465312984950227478032223600828809623311991419286692678185517057": 93.0
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3023,29 +3037,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T22:47:12+00:00",
-   "kind": "skip",
-   "title": "Valorant: EL LEGADO vs ARG.MIX - Map 2 Winner",
-   "outcome": "EL LEGADO",
-   "event_slug": "val-ell-argmix-2026-12-03",
-   "leader_usd": 32.2,
-   "reason": "price ran away (0.81 -> 0.93)",
-   "price": 0.925,
-   "leader_price": 0.805
-  },
-  {
-   "ts": "2026-12-03T22:47:12+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 1 Winner",
-   "outcome": "Procyon Gaming",
-   "event_slug": "cs2-axorfy-pcy-2026-12-03",
-   "leader_usd": 8.75,
-   "stake": 2.38,
-   "price": 0.34,
-   "leader_price": 0.337,
-   "mult": 0.99
-  },
   {
    "ts": "2026-12-03T22:47:12+00:00",
    "kind": "buy",
@@ -7547,6 +7538,30 @@
    "price": 0.745,
    "leader_price": 0.814,
    "mult": 1.87
+  },
+  {
+   "ts": "2026-12-09T10:47:12+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
+   "outcome": "Kalmychata",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "leader_usd": 64.19,
+   "stake": 1.87,
+   "price": 0.33,
+   "leader_price": 0.668,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T10:47:12+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
+   "outcome": "InterActive Philippines",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "leader_usd": 66.96,
+   "stake": 1.87,
+   "price": 0.69,
+   "leader_price": 0.72,
+   "mult": 2.0
   }
  ],
  "history": [
@@ -13869,10 +13884,14 @@
   {
    "t": "2026-12-09T10:32:19+00:00",
    "equity": 31.44
+  },
+  {
+   "t": "2026-12-09T10:47:12+00:00",
+   "equity": 29.88
   }
  ],
- "kfees": 33.9,
- "copied": 250,
+ "kfees": 34.04,
+ "copied": 252,
  "skipped": 497,
  "median_ts": 1796769135
 }
