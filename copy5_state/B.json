@@ -71,19 +71,6 @@
    "kfee": 0.16,
    "opened": "2026-12-08T23:00:57+00:00",
    "mark": 0.415
-  },
-  "58501422313527189175082744507798724297661269013998437598333237992152229630674": {
-   "cond": "0x5cdeb7ae90cfbbbda200786ef4e44ef81228ee1750dd91118af7eed1a88e393b",
-   "idx": 0,
-   "outcome": "Yes",
-   "title": "Will FK Bod\u00f8/Glimt win on 2026-12-09?",
-   "slug": "ucl-rcl-bog-2026-12-09-bog",
-   "event_slug": "ucl-rcl-bog-2026-12-09",
-   "shares": 10.133333333333333,
-   "cost": 3.8,
-   "kfee": 0.17,
-   "opened": "2026-12-09T11:09:00+00:00",
-   "mark": 0.0005
   }
  },
  "leader_shares": {
@@ -814,6 +801,17 @@
    "cost": 1.97,
    "pnl": -1.97,
    "kfee": 0.07,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-09T22:17:13+00:00",
+   "title": "Will FK Bod\u00f8/Glimt win on 2026-12-09?",
+   "outcome": "Yes",
+   "event_slug": "ucl-rcl-bog-2026-12-09",
+   "cost": 3.8,
+   "pnl": -3.8,
+   "kfee": 0.17,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -9175,6 +9173,10 @@
   },
   {
    "t": "2026-12-09T22:02:16+00:00",
+   "equity": 60.53
+  },
+  {
+   "t": "2026-12-09T22:17:13+00:00",
    "equity": 60.53
   }
  ],

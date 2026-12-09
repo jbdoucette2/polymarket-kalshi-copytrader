@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 7.8204,
+ "cash": 7.8256,
  "since": 1795198438,
- "last_ts": 1796853643,
+ "last_ts": 1796854030,
  "positions": {
   "878583666328485490532653992045356293661306479347571576753538694406532497408": {
    "cond": "0x01f142bf63f0ae1319f588e7b77c9bd4dd000000000000000000000000000000",
@@ -92,11 +92,11 @@
    "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
    "slug": "dota2-modus-synaps-2026-12-09-game2",
    "event_slug": "dota2-modus-synaps-2026-12-09",
-   "shares": 2.928571428571428,
-   "cost": 1.64,
-   "kfee": 0.06,
+   "shares": 2.4121455049095846,
+   "cost": 1.3508014827493677,
+   "kfee": 0.049419566442050034,
    "opened": "2026-12-09T21:50:01+00:00",
-   "mark": 0.535
+   "mark": 0.005
   },
   "504169316075085957938415947173507929395371597451811881927322995227466137601": {
    "cond": "0x011d5987481fd64836e06567e4948f2d2e000000000000000000000000000000",
@@ -109,7 +109,7 @@
    "cost": 1.5371652044879358,
    "kfee": 0.0656107099476558,
    "opened": "2026-12-09T22:00:41+00:00",
-   "mark": 0.465
+   "mark": 0.995
   }
  },
  "leader_shares": {
@@ -649,7 +649,7 @@
   "589999913508152993805058289229385149345658955651380978766290173517864370176": 634.6366720000001,
   "589999913508152993805058289229385149345658955651380978766290173517864370177": 92.048329,
   "504169316075085957938415947173507929395371597451811881927322995227466137601": 333.03942100000006,
-  "504169316075085957938415947173507929395371597451811881927322995227466137600": 366.306664
+  "504169316075085957938415947173507929395371597451811881927322995227466137600": 478.481374
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3369,33 +3369,20 @@
    "kfee": 0.01,
    "how": "sold with leader",
    "exit_price": 0.435
+  },
+  {
+   "ts": "2026-12-09T22:17:13+00:00",
+   "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
+   "outcome": "MODUS",
+   "event_slug": "dota2-modus-synaps-2026-12-09",
+   "cost": 0.29,
+   "pnl": -0.28,
+   "kfee": 0.02,
+   "how": "sold with leader",
+   "exit_price": 0.01
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T04:32:23+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "outcome": "LAG Gaming",
-   "event_slug": "cs2-lag-nt-2026-12-03",
-   "leader_usd": 16.75,
-   "stake": 1.44,
-   "price": 0.585,
-   "leader_price": 0.67,
-   "mult": 1.9
-  },
-  {
-   "ts": "2026-12-04T04:47:11+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: LAG Gaming vs NuTorious (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "outcome": "NuTorious",
-   "event_slug": "cs2-lag-nt-2026-12-03",
-   "leader_usd": 12.25,
-   "stake": 3.66,
-   "price": 0.47,
-   "leader_price": 0.49,
-   "mult": 1.39
-  },
   {
    "ts": "2026-12-04T04:47:11+00:00",
    "kind": "buy",
@@ -7904,6 +7891,29 @@
    "price": 0.435,
    "leader_price": 0.43,
    "pnl": -0.0
+  },
+  {
+   "ts": "2026-12-09T22:17:13+00:00",
+   "kind": "skip",
+   "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
+   "outcome": "MODUS",
+   "event_slug": "dota2-modus-synaps-2026-12-09",
+   "leader_usd": 127.72,
+   "reason": "too late: outcome already decided",
+   "price": 0.005,
+   "leader_price": 0.595
+  },
+  {
+   "ts": "2026-12-09T22:17:13+00:00",
+   "kind": "sell",
+   "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
+   "outcome": "MODUS",
+   "event_slug": "dota2-modus-synaps-2026-12-09",
+   "leader_usd": 44.85,
+   "fraction": 0.18,
+   "price": 0.01,
+   "leader_price": 0.438,
+   "pnl": -0.28
   }
  ],
  "history": [
@@ -14410,10 +14420,14 @@
   {
    "t": "2026-12-09T22:02:16+00:00",
    "equity": 20.58
+  },
+  {
+   "t": "2026-12-09T22:17:13+00:00",
+   "equity": 20.82
   }
  ],
- "kfees": 36.13,
+ "kfees": 36.14,
  "copied": 279,
- "skipped": 544,
+ "skipped": 545,
  "median_ts": 1796769135
 }

@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 2504.19,
    "edge": 0.03,
-   "mark": 0.68
+   "mark": 0.62
   }
  },
  "leader_shares": {},
@@ -3027,6 +3027,18 @@
    "price": 0.215,
    "leader_price": 0.21,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-09T22:17:15+00:00",
+   "kind": "skip",
+   "title": "Spread: Stars (-1.5)",
+   "outcome": "Maple Leafs",
+   "event_slug": "nhl-tor-dal-2026-12-09",
+   "leader_usd": 83.34,
+   "reason": "small bet for this wallet",
+   "price": 0.595,
+   "leader_price": 0.59,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -9529,11 +9541,15 @@
   {
    "t": "2026-12-09T22:02:18+00:00",
    "equity": 149.69
+  },
+  {
+   "t": "2026-12-09T22:17:15+00:00",
+   "equity": 149.38
   }
  ],
  "kfees": 6.88,
  "copied": 59,
- "skipped": 128,
+ "skipped": 129,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -9545,7 +9561,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796849470,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796830522,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796854489,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796783629,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796778205
  },
@@ -11356,6 +11372,9 @@
     1
    ],
    "0x489707b32ea6c41fc33356e9eb755cd2b79569e5c853f6c5cfe358fe7a40c886": [
+    1
+   ],
+   "0x01858b65510fc378516870ef3110908206000000000000000000000000000000": [
     1
    ]
   },

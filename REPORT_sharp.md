@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-09T22:02:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-09T22:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$149.69** (+49.69; after Kalshi fees +42.81) · 36-22 · sold early 0 · 1 open ($3.47) · max drawdown 14.6%
+**$149.38** (+49.38; after Kalshi fees +42.50) · 36-22 · sold early 0 · 1 open ($3.47) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,12 +17,13 @@ Updated 2026-12-09T22:02:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 68c |
+| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 62c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-09 22:17 | skip | Spread: Stars (-1.5) | Maple Leafs | ic4cream | small bet for this wallet |
 | 12-09 02:17 | skip | Spurs vs. Grizzlies | Grizzlies | CUTJALENHURTS | another sharp wallet is on the other side |
 | 12-09 02:02 | skip | Isaiah Stewart: 3-Pointers Made O/U 1.5 | No | CUTJALENHURTS | already have a bet on this game |
 | 12-08 22:32 | skip | Jayson Tatum: 3-Pointers Made O/U 2.5 | Yes | CUTJALENHURTS | already have a bet on this game |
@@ -62,7 +63,6 @@ Updated 2026-12-09T22:02:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 17:32 | skip | Lions vs. Falcons: O/U 56.5 | Over | robloxgamblemaster-2008-10-18 | small bet for this wallet |
 | 12-06 17:32 | skip | Lions vs. Falcons: O/U 54.5 | Over | robloxgamblemaster-2008-10-18 | small bet for this wallet |
 | 12-06 17:32 | skip | Bengals vs. Browns: O/U 40.5 | Under | robloxgamblemaster-2008-10-18 | already have a bet on this game |
-| 12-06 17:17 | skip | Commanders vs. Titans: O/U 44.5 | Under | robloxgamblemaster-2008-10-18 | market didn't react |
 
 ## Walk-forward test (2026-11-24)
 
