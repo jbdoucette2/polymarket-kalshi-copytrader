@@ -3,36 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 4.7663,
+ "cash": 18.4597,
  "since": 1795198438,
  "last_ts": 1796833084,
  "positions": {
-  "543788381560465312984950227478032223600828809623311991419286692678185517056": {
-   "cond": "0x0133c5f81876e7f5afebf36a2b522e77bb000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Kalmychata",
-   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
-   "slug": "dota2-kalmy-iac-2026-12-09-game1",
-   "event_slug": "dota2-kalmy-iac-2026-12-09",
-   "shares": 11.189671327539202,
-   "cost": 5.174760981814392,
-   "kfee": 0.18851588276190862,
-   "opened": "2026-12-09T10:31:24+00:00",
-   "mark": 0.9995
-  },
-  "543788381560465312984950227478032223600828809623311991419286692678185517057": {
-   "cond": "0x0133c5f81876e7f5afebf36a2b522e77bb000000000000000000000000000000",
-   "idx": 1,
-   "outcome": "InterActive Philippines",
-   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
-   "slug": "dota2-kalmy-iac-2026-12-09-game1",
-   "event_slug": "dota2-kalmy-iac-2026-12-09",
-   "shares": 10.184345789064439,
-   "cost": 5.1048491645240395,
-   "kfee": 0.19109061043672876,
-   "opened": "2026-12-09T10:41:51+00:00",
-   "mark": 0.0005
-  },
   "644541156926475143310416300108407169428222929160089255889037918147685908481": {
    "cond": "0x016ccc203c86970ba4752e8cc0292ddae7000000000000000000000000000000",
    "idx": 1,
@@ -44,32 +18,6 @@
    "cost": 1.86,
    "kfee": 0.12,
    "opened": "2026-12-09T11:18:34+00:00",
-   "mark": 0.0005
-  },
-  "849994563788895435526204428181774470735837269777852704946459964729322373120": {
-   "cond": "0x01e11472a3fc294e8a2de4219c10cc3076000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Kalmychata",
-   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 2 Winner",
-   "slug": "dota2-kalmy-iac-2026-12-09-game2",
-   "event_slug": "dota2-kalmy-iac-2026-12-09",
-   "shares": 2.5037037037037035,
-   "cost": 1.69,
-   "kfee": 0.04,
-   "opened": "2026-12-09T12:05:46+00:00",
-   "mark": 0.9995
-  },
-  "849994563788895435526204428181774470735837269777852704946459964729322373121": {
-   "cond": "0x01e11472a3fc294e8a2de4219c10cc3076000000000000000000000000000000",
-   "idx": 1,
-   "outcome": "InterActive Philippines",
-   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 2 Winner",
-   "slug": "dota2-kalmy-iac-2026-12-09-game2",
-   "event_slug": "dota2-kalmy-iac-2026-12-09",
-   "shares": 4.385964912280702,
-   "cost": 1.25,
-   "kfee": 0.07,
-   "opened": "2026-12-09T12:21:21+00:00",
    "mark": 0.0005
   },
   "554190357690342120765158375313523150235718778164064326424298147326296326145": {
@@ -3196,6 +3144,50 @@
    "kfee": 0.03,
    "how": "sold with leader",
    "exit_price": 0.095
+  },
+  {
+   "ts": "2026-12-09T17:17:26+00:00",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
+   "outcome": "Kalmychata",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "cost": 5.17,
+   "pnl": 6.01,
+   "kfee": 0.19,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-09T17:17:26+00:00",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 1 Winner",
+   "outcome": "InterActive Philippines",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "cost": 5.1,
+   "pnl": -5.1,
+   "kfee": 0.19,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-09T17:17:26+00:00",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 2 Winner",
+   "outcome": "Kalmychata",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "cost": 1.69,
+   "pnl": 0.81,
+   "kfee": 0.04,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-09T17:17:26+00:00",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 2 Winner",
+   "outcome": "InterActive Philippines",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "cost": 1.25,
+   "pnl": -1.25,
+   "kfee": 0.07,
+   "how": "lost",
+   "exit_price": 0.0
   }
  ],
  "log": [
@@ -14153,6 +14145,10 @@
   },
   {
    "t": "2026-12-09T17:02:13+00:00",
+   "equity": 28.33
+  },
+  {
+   "t": "2026-12-09T17:17:26+00:00",
    "equity": 28.33
   }
  ],
