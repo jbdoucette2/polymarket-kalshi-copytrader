@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 11.5322,
+ "cash": 6.873,
  "since": 1795198438,
- "last_ts": 1796844731,
+ "last_ts": 1796845628,
  "positions": {
   "554190357690342120765158375313523150235718778164064326424298147326296326145": {
    "cond": "0x0139a91ed57ed8fd050bad9e2d961210bc000000000000000000000000000000",
@@ -110,6 +110,32 @@
    "kfee": 0.11,
    "opened": "2026-12-09T18:20:23+00:00",
    "mark": 0.0005
+  },
+  "484963115364115156812764866308879410205820207004474667087302150423545118721": {
+   "cond": "0x01127ab9b4227a667d55d4232192b4477c000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "Team Spirit",
+   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+   "slug": "dota2-navi-ts8-2026-12-09-game2",
+   "event_slug": "dota2-navi-ts8-2026-12-09",
+   "shares": 4.936507936507937,
+   "cost": 3.11,
+   "kfee": 0.09,
+   "opened": "2026-12-09T19:34:02+00:00",
+   "mark": 0.485
+  },
+  "484963115364115156812764866308879410205820207004474667087302150423545118720": {
+   "cond": "0x01127ab9b4227a667d55d4232192b4477c000000000000000000000000000000",
+   "idx": 0,
+   "outcome": "Natus Vincere",
+   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+   "slug": "dota2-navi-ts8-2026-12-09-game2",
+   "event_slug": "dota2-navi-ts8-2026-12-09",
+   "shares": 3.9432063238512023,
+   "cost": 1.537850466301969,
+   "kfee": 0.06990229392281677,
+   "opened": "2026-12-09T19:38:41+00:00",
+   "mark": 0.515
   }
  },
  "leader_shares": {
@@ -644,8 +670,8 @@
   "700003396441540408512158116801988858870249935976127840161630166398267293697": 180.288462,
   "887176915731068122688719347969506831335059787393069500886445456512633536513": 30.0,
   "887176915731068122688719347969506831335059787393069500886445456512633536512": 49.0,
-  "484963115364115156812764866308879410205820207004474667087302150423545118721": 15.0,
-  "484963115364115156812764866308879410205820207004474667087302150423545118720": 15.0
+  "484963115364115156812764866308879410205820207004474667087302150423545118721": 75.079364,
+  "484963115364115156812764866308879410205820207004474667087302150423545118720": 311.516616
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3244,53 +3270,20 @@
    "kfee": 0.01,
    "how": "sold with leader",
    "exit_price": 0.924
+  },
+  {
+   "ts": "2026-12-09T19:47:23+00:00",
+   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+   "outcome": "Natus Vincere",
+   "event_slug": "dota2-navi-ts8-2026-12-09",
+   "cost": 0.22,
+   "pnl": -0.01,
+   "kfee": 0.02,
+   "how": "sold with leader",
+   "exit_price": 0.37
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T03:02:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Overtake vs Villainous (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "outcome": "Overtake",
-   "event_slug": "cs2-ot2-vil1-2026-12-03",
-   "leader_usd": 1.2,
-   "reason": "out of cash",
-   "price": 0.325,
-   "leader_price": 0.24
-  },
-  {
-   "ts": "2026-12-04T03:02:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: LAG Gaming vs NuTorious - Map 1 Winner",
-   "outcome": "LAG Gaming",
-   "event_slug": "cs2-lag-nt-2026-12-03",
-   "leader_usd": 3.5,
-   "reason": "too late: outcome already decided",
-   "price": 0.001,
-   "leader_price": 0.14
-  },
-  {
-   "ts": "2026-12-04T03:02:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Overtake vs Villainous - Map 2 Winner",
-   "outcome": "Overtake",
-   "event_slug": "cs2-ot2-vil1-2026-12-03",
-   "leader_usd": 9.8,
-   "reason": "price ran away (0.49 -> 0.61)",
-   "price": 0.615,
-   "leader_price": 0.49
-  },
-  {
-   "ts": "2026-12-04T03:02:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Club 333 vs Without a Roof - Map 2 Winner",
-   "outcome": "Club 333",
-   "event_slug": "cs2-club33-withou-2026-12-03",
-   "leader_usd": 3.6,
-   "reason": "out of cash",
-   "price": 0.115,
-   "leader_price": 0.18
-  },
   {
    "ts": "2026-12-04T03:02:14+00:00",
    "kind": "skip",
@@ -7775,6 +7768,54 @@
    "reason": "below $1 minimum",
    "price": 0.265,
    "leader_price": 0.27
+  },
+  {
+   "ts": "2026-12-09T19:47:23+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+   "outcome": "Team Spirit",
+   "event_slug": "dota2-navi-ts8-2026-12-09",
+   "leader_usd": 22.8,
+   "stake": 1.76,
+   "price": 0.63,
+   "leader_price": 0.76,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T19:47:23+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+   "outcome": "Natus Vincere",
+   "event_slug": "dota2-navi-ts8-2026-12-09",
+   "leader_usd": 186.1,
+   "stake": 1.76,
+   "price": 0.39,
+   "leader_price": 0.545,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T19:47:23+00:00",
+   "kind": "sell",
+   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+   "outcome": "Natus Vincere",
+   "event_slug": "dota2-navi-ts8-2026-12-09",
+   "leader_usd": 19.75,
+   "fraction": 0.13,
+   "price": 0.37,
+   "leader_price": 0.439,
+   "pnl": -0.01
+  },
+  {
+   "ts": "2026-12-09T19:47:23+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
+   "outcome": "Team Spirit",
+   "event_slug": "dota2-navi-ts8-2026-12-09",
+   "leader_usd": 17.25,
+   "stake": 1.35,
+   "price": 0.63,
+   "leader_price": 0.573,
+   "mult": 1.53
   }
  ],
  "history": [
@@ -14241,10 +14282,14 @@
   {
    "t": "2026-12-09T19:32:18+00:00",
    "equity": 23.16
+  },
+  {
+   "t": "2026-12-09T19:47:23+00:00",
+   "equity": 22.92
   }
  ],
- "kfees": 35.35,
- "copied": 269,
+ "kfees": 35.53,
+ "copied": 272,
  "skipped": 532,
  "median_ts": 1796769135
 }
