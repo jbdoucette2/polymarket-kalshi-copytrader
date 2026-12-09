@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 17.2225,
+ "cash": 15.9725,
  "since": 1795198438,
- "last_ts": 1796818503,
+ "last_ts": 1796819304,
  "positions": {
   "543788381560465312984950227478032223600828809623311991419286692678185517056": {
    "cond": "0x0133c5f81876e7f5afebf36a2b522e77bb000000000000000000000000000000",
@@ -57,7 +57,20 @@
    "cost": 1.69,
    "kfee": 0.04,
    "opened": "2026-12-09T12:05:46+00:00",
-   "mark": 0.685
+   "mark": 0.645
+  },
+  "849994563788895435526204428181774470735837269777852704946459964729322373121": {
+   "cond": "0x01e11472a3fc294e8a2de4219c10cc3076000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "InterActive Philippines",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 2 Winner",
+   "slug": "dota2-kalmy-iac-2026-12-09-game2",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "shares": 4.385964912280702,
+   "cost": 1.25,
+   "kfee": 0.07,
+   "opened": "2026-12-09T12:21:21+00:00",
+   "mark": 0.355
   }
  },
  "leader_shares": {
@@ -574,9 +587,10 @@
   "543788381560465312984950227478032223600828809623311991419286692678185517057": 321.654071,
   "644541156926475143310416300108407169428222929160089255889037918147685908481": 90.3125,
   "644541156926475143310416300108407169428222929160089255889037918147685908480": 70.810811,
-  "849994563788895435526204428181774470735837269777852704946459964729322373120": 30.0,
-  "507654190607972976112984550891141509966447093977946516516848859330419621888": 15.0,
-  "849994563788895435526204428181774470735837269777852704946459964729322373121": 15.0
+  "849994563788895435526204428181774470735837269777852704946459964729322373120": 45.0,
+  "507654190607972976112984550891141509966447093977946516516848859330419621888": 75.0,
+  "849994563788895435526204428181774470735837269777852704946459964729322373121": 50.706764,
+  "507654190607972976112984550891141509966447093977946516516848859330419621889": 15.0
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3090,50 +3104,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-03T23:17:16+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Isurus vs Galorys (BO3) - ESL Challenger League South America Cup #4 Playoffs",
-   "outcome": "Galorys",
-   "event_slug": "cs2-isg-gls1-2026-12-03",
-   "leader_usd": 16.8,
-   "reason": "out of cash",
-   "price": 0.725,
-   "leader_price": 0.84
-  },
-  {
-   "ts": "2026-12-03T23:32:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 2 Winner",
-   "outcome": "Low Cortisol",
-   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
-   "leader_usd": 9.0,
-   "reason": "out of cash",
-   "price": 0.475,
-   "leader_price": 0.45
-  },
-  {
-   "ts": "2026-12-03T23:32:13+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 2 Winner",
-   "outcome": "Turma do Pagode",
-   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
-   "leader_usd": 10.75,
-   "reason": "price ran away (0.43 -> 0.53)",
-   "price": 0.525,
-   "leader_price": 0.43
-  },
-  {
-   "ts": "2026-12-03T23:47:14+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 2 Winner",
-   "outcome": "Low Cortisol",
-   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
-   "leader_usd": 10.0,
-   "reason": "too late: outcome already decided",
-   "price": 0.001,
-   "leader_price": 0.38
-  },
   {
    "ts": "2026-12-03T23:47:14+00:00",
    "kind": "skip",
@@ -7616,6 +7586,51 @@
    "reason": "below $1 minimum",
    "price": 0.335,
    "leader_price": 0.36
+  },
+  {
+   "ts": "2026-12-09T12:32:13+00:00",
+   "kind": "skip",
+   "title": "Dota 2: 1win vs Xtreme Gaming - Game 2 Winner",
+   "outcome": "Xtreme Gaming",
+   "event_slug": "dota2-1win-xtreme-2026-12-09",
+   "leader_usd": 6.6,
+   "reason": "below $1 minimum",
+   "price": 0.135,
+   "leader_price": 0.44
+  },
+  {
+   "ts": "2026-12-09T12:32:13+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 2 Winner",
+   "outcome": "InterActive Philippines",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "leader_usd": 15.1,
+   "stake": 1.25,
+   "price": 0.285,
+   "leader_price": 0.423,
+   "mult": 1.34
+  },
+  {
+   "ts": "2026-12-09T12:32:13+00:00",
+   "kind": "skip",
+   "title": "Dota 2: 1win vs Xtreme Gaming - Game 2 Winner",
+   "outcome": "1win",
+   "event_slug": "dota2-1win-xtreme-2026-12-09",
+   "leader_usd": 42.75,
+   "reason": "price ran away (0.71 -> 0.86)",
+   "price": 0.865,
+   "leader_price": 0.712
+  },
+  {
+   "ts": "2026-12-09T12:32:13+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Kalmychata vs InterActive Philippines - Game 2 Winner",
+   "outcome": "Kalmychata",
+   "event_slug": "dota2-kalmy-iac-2026-12-09",
+   "leader_usd": 10.5,
+   "reason": "below $1 minimum",
+   "price": 0.725,
+   "leader_price": 0.7
   }
  ],
  "history": [
@@ -13966,10 +13981,14 @@
   {
    "t": "2026-12-09T12:17:14+00:00",
    "equity": 30.14
+  },
+  {
+   "t": "2026-12-09T12:32:13+00:00",
+   "equity": 30.34
   }
  ],
- "kfees": 34.47,
- "copied": 257,
- "skipped": 505,
+ "kfees": 34.54,
+ "copied": 258,
+ "skipped": 508,
  "median_ts": 1796769135
 }
