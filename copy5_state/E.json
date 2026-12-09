@@ -3,9 +3,9 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 10.116,
+ "cash": 6.6063,
  "since": 1795198438,
- "last_ts": 1796828418,
+ "last_ts": 1796829409,
  "positions": {
   "543788381560465312984950227478032223600828809623311991419286692678185517056": {
    "cond": "0x0133c5f81876e7f5afebf36a2b522e77bb000000000000000000000000000000",
@@ -105,11 +105,24 @@
    "title": "Dota 2: Team Yandex vs DO KONCA - Game 1 Winner",
    "slug": "dota2-ty-konca-2026-12-09-game1",
    "event_slug": "dota2-ty-konca-2026-12-09",
-   "shares": 2.0903954802259888,
-   "cost": 1.85,
-   "kfee": 0.02,
+   "shares": 5.199639177704981,
+   "cost": 3.7,
+   "kfee": 0.08,
    "opened": "2026-12-09T14:52:21+00:00",
-   "mark": 0.87
+   "mark": 0.59
+  },
+  "459183714523254993967584653425976434891269406109414357133734263545581797376": {
+   "cond": "0x0103e3869501547c1596a24760a966ac91000000000000000000000000000000",
+   "idx": 0,
+   "outcome": "Legends Gaming",
+   "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 2 Winner",
+   "slug": "dota2-legend1-spirit1-2026-12-09-game2",
+   "event_slug": "dota2-legend1-spirit1-2026-12-09",
+   "shares": 14.084016158483305,
+   "cost": 1.6196618582255802,
+   "kfee": 0.10505914756057817,
+   "opened": "2026-12-09T15:06:27+00:00",
+   "mark": 0.115
   }
  },
  "leader_shares": {
@@ -632,10 +645,10 @@
   "507654190607972976112984550891141509966447093977946516516848859330419621889": 15.0,
   "554190357690342120765158375313523150235718778164064326424298147326296326145": 229.451817,
   "554190357690342120765158375313523150235718778164064326424298147326296326144": 694.2737659999998,
-  "721443649959512622048619016730157062104732662588217384504862776142831026176": 75.0,
+  "721443649959512622048619016730157062104732662588217384504862776142831026176": 401.034653,
   "721443649959512622048619016730157062104732662588217384504862776142831026177": 45.0,
-  "459183714523254993967584653425976434891269406109414357133734263545581797377": 15.194804,
-  "459183714523254993967584653425976434891269406109414357133734263545581797376": 15.0
+  "459183714523254993967584653425976434891269406109414357133734263545581797377": 70.194804,
+  "459183714523254993967584653425976434891269406109414357133734263545581797376": 105.404737
  },
  "median_usd": 11.249999999993848,
  "closed": [
@@ -3157,55 +3170,20 @@
    "kfee": 0.1,
    "how": "sold with leader",
    "exit_price": 0.34
+  },
+  {
+   "ts": "2026-12-09T15:17:13+00:00",
+   "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 2 Winner",
+   "outcome": "Legends Gaming",
+   "event_slug": "dota2-legend1-spirit1-2026-12-09",
+   "cost": 0.23,
+   "pnl": -0.04,
+   "kfee": 0.03,
+   "how": "sold with leader",
+   "exit_price": 0.095
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T00:32:27+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: paiN vs RED Canids Academy (BO3) - ESL Challenger League South America Cup #4 Playoffs",
-   "outcome": "RED Canids Academy",
-   "event_slug": "cs2-pain-reda-2026-12-03",
-   "leader_usd": 4.25,
-   "stake": 1.15,
-   "price": 0.025,
-   "leader_price": 0.17,
-   "mult": 0.48
-  },
-  {
-   "ts": "2026-12-04T00:32:27+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Turma do Pagode vs Low Cortisol (BO3) - ESL Challenger League South America Cup #4 Playoffs",
-   "outcome": "Turma do Pagode",
-   "event_slug": "cs2-tdp-lowcor1-2026-12-03",
-   "leader_usd": 12.0,
-   "reason": "price ran away (0.48 -> 0.61)",
-   "price": 0.615,
-   "leader_price": 0.48
-  },
-  {
-   "ts": "2026-12-04T01:17:11+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Axorfy Gaming vs Procyon Gaming (BO3) - ESL Challenger League South America Cup #4 Playoffs",
-   "outcome": "Axorfy Gaming",
-   "event_slug": "cs2-axorfy-pcy-2026-12-03",
-   "leader_usd": 11.25,
-   "reason": "too late: outcome already decided",
-   "price": 0.001,
-   "leader_price": 0.446
-  },
-  {
-   "ts": "2026-12-04T01:32:11+00:00",
-   "kind": "buy",
-   "title": "Tre Johnson: 3-Pointers Made O/U 1.5",
-   "outcome": "Yes",
-   "event_slug": "nba-was-mia-2026-12-03",
-   "leader_usd": 73.5,
-   "stake": 4.75,
-   "price": 0.445,
-   "leader_price": 0.98,
-   "mult": 2.0
-  },
   {
    "ts": "2026-12-04T01:47:11+00:00",
    "kind": "skip",
@@ -7690,6 +7668,53 @@
    "reason": "below $1 minimum",
    "price": 0.35,
    "leader_price": 0.4
+  },
+  {
+   "ts": "2026-12-09T15:17:13+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Team Yandex vs DO KONCA - Game 1 Winner",
+   "outcome": "Team Yandex",
+   "event_slug": "dota2-ty-konca-2026-12-09",
+   "leader_usd": 208.8,
+   "stake": 1.85,
+   "price": 0.595,
+   "leader_price": 0.64,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T15:17:13+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 2 Winner",
+   "outcome": "Spirit Academy",
+   "event_slug": "dota2-legend1-spirit1-2026-12-09",
+   "leader_usd": 42.65,
+   "reason": "price ran away (0.78 -> 0.90)",
+   "price": 0.895,
+   "leader_price": 0.775
+  },
+  {
+   "ts": "2026-12-09T15:17:13+00:00",
+   "kind": "buy",
+   "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 2 Winner",
+   "outcome": "Legends Gaming",
+   "event_slug": "dota2-legend1-spirit1-2026-12-09",
+   "leader_usd": 33.0,
+   "stake": 1.85,
+   "price": 0.115,
+   "leader_price": 0.313,
+   "mult": 2.0
+  },
+  {
+   "ts": "2026-12-09T15:17:13+00:00",
+   "kind": "sell",
+   "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 2 Winner",
+   "outcome": "Legends Gaming",
+   "event_slug": "dota2-legend1-spirit1-2026-12-09",
+   "leader_usd": 5.1,
+   "fraction": 0.12,
+   "price": 0.095,
+   "leader_price": 0.34,
+   "pnl": -0.04
   }
  ],
  "history": [
@@ -14084,10 +14109,14 @@
   {
    "t": "2026-12-09T15:02:16+00:00",
    "equity": 28.33
+  },
+  {
+   "t": "2026-12-09T15:17:13+00:00",
+   "equity": 27.69
   }
  ],
- "kfees": 34.81,
- "copied": 262,
- "skipped": 517,
+ "kfees": 35.01,
+ "copied": 264,
+ "skipped": 518,
  "median_ts": 1796769135
 }
