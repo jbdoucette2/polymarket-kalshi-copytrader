@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 18.481,
+ "cash": 21.3343,
  "since": 1795198438,
  "last_ts": 1796920662,
  "positions": {
-  "657281797974785056953662586045792034095701110229228562512846211868736356352": {
-   "cond": "0x01740220e0b970c8b2e43c53bb60190fa3000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "InterActive Philippines",
-   "title": "Dota 2: InterActive Philippines vs V - Game 2 Winner",
-   "slug": "dota2-iac-v2-2026-12-10-game2",
-   "event_slug": "dota2-iac-v2-2026-12-10",
-   "shares": 2.8533333333333335,
-   "cost": 1.07,
-   "kfee": 0.05,
-   "opened": "2026-12-10T11:39:55+00:00",
-   "mark": 0.9995
-  },
   "815894508217197104405616654587781629814246358816414208237909320210004836352": {
    "cond": "0x01cdc7a9482b760a5ae0dd728086457463000000000000000000000000000000",
    "idx": 0,
@@ -3396,6 +3383,17 @@
    "cost": 1.54,
    "pnl": 1.84,
    "kfee": 0.07,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-10T17:02:14+00:00",
+   "title": "Dota 2: InterActive Philippines vs V - Game 2 Winner",
+   "outcome": "InterActive Philippines",
+   "event_slug": "dota2-iac-v2-2026-12-10",
+   "cost": 1.07,
+   "pnl": 1.78,
+   "kfee": 0.05,
    "how": "won",
    "exit_price": 1.0
   }
@@ -14733,6 +14731,10 @@
   },
   {
    "t": "2026-12-10T16:47:13+00:00",
+   "equity": 22.63
+  },
+  {
+   "t": "2026-12-10T17:02:14+00:00",
    "equity": 22.63
   }
  ],
