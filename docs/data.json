@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:17:28+00:00",
+ "updated": "2026-12-10T10:32:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-10T10:17:25+00:00",
+     "t": "2026-12-10T10:32:12+00:00",
      "equity": 63.1
     }
    ],
@@ -3826,7 +3826,7 @@
      "equity": 60.66
     },
     {
-     "t": "2026-12-10T10:17:25+00:00",
+     "t": "2026-12-10T10:32:12+00:00",
      "equity": 60.65
     }
    ],
@@ -6425,7 +6425,7 @@
      "equity": 45.32
     },
     {
-     "t": "2026-12-10T10:17:25+00:00",
+     "t": "2026-12-10T10:32:12+00:00",
      "equity": 45.32
     }
    ],
@@ -9021,7 +9021,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-10T10:17:25+00:00",
+     "t": "2026-12-10T10:32:12+00:00",
      "equity": 222.62
     }
    ],
@@ -10252,7 +10252,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 279,
-   "skipped": 545,
+   "skipped": 546,
    "max_drawdown_pct": 84.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -11464,7 +11464,7 @@
      "equity": 20.8
     },
     {
-     "t": "2026-12-10T10:17:25+00:00",
+     "t": "2026-12-10T10:32:12+00:00",
      "equity": 20.8
     }
    ],
@@ -12132,6 +12132,17 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-10T10:32:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: InterActive Philippines vs V - Game 1 Winner",
+     "outcome": "InterActive Philippines",
+     "event_slug": "dota2-iac-v2-2026-12-10",
+     "leader_usd": 8.75,
+     "reason": "below $1 minimum",
+     "price": 0.375,
+     "leader_price": 0.35
+    },
     {
      "ts": "2026-12-09T22:17:13+00:00",
      "kind": "sell",
@@ -12807,18 +12818,6 @@
      "reason": "below $1 minimum",
      "price": 0.765,
      "leader_price": 0.8
-    },
-    {
-     "ts": "2026-12-09T14:17:12+00:00",
-     "kind": "sell",
-     "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 1 Winner",
-     "outcome": "Spirit Academy",
-     "event_slug": "dota2-legend1-spirit1-2026-12-09",
-     "leader_usd": 76.32,
-     "fraction": 0.31,
-     "price": 0.34,
-     "leader_price": 0.736,
-     "pnl": -0.27
     }
    ]
   }
