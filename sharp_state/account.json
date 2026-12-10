@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 138.7535,
+ "cash": 131.2635,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -40,6 +40,23 @@
    "leader_shares": 1217.047817,
    "edge": 0.1052,
    "mark": 0.545
+  },
+  "96577198317843361573227209963136887887243806604031829216072676311730408190337": {
+   "cond": "0x473ab42a1e801b1eafec0fccdd118835e0b39c172a403bc6f50652f264f3dec3",
+   "idx": 0,
+   "outcome": "Thunder",
+   "title": "Thunder vs. Suns",
+   "slug": "nba-okc-phx-2026-12-10",
+   "event_slug": "nba-okc-phx-2026-12-10",
+   "shares": 12.3801652892562,
+   "cost": 7.49,
+   "kfee": 0.21,
+   "opened": "2026-12-10T16:17:14+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 8959.0,
+   "edge": 0.1052,
+   "mark": 0.595
   }
  },
  "leader_shares": {},
@@ -3094,6 +3111,20 @@
    "price": 0.465,
    "leader_price": 0.47,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-10T16:17:14+00:00",
+   "kind": "buy",
+   "title": "Thunder vs. Suns",
+   "outcome": "Thunder",
+   "event_slug": "nba-okc-phx-2026-12-10",
+   "leader_usd": 5285.81,
+   "stake": 7.49,
+   "price": 0.605,
+   "leader_price": 0.59,
+   "leader": "ic4cream",
+   "edge": 0.105,
+   "agree": false
   }
  ],
  "history": [
@@ -9884,10 +9915,14 @@
   {
    "t": "2026-12-10T16:02:17+00:00",
    "equity": 149.2
+  },
+  {
+   "t": "2026-12-10T16:17:14+00:00",
+   "equity": 149.07
   }
  ],
- "kfees": 7.11,
- "copied": 60,
+ "kfees": 7.32,
+ "copied": 61,
  "skipped": 131,
  "lead": {},
  "seen": {
@@ -9900,14 +9935,14 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796885931,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796911023,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796918409,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796893263,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796778205
  },
  "day": {
   "2026-12-07": 18.48,
   "2026-12-08": 24.41,
-  "2026-12-10": 7.49
+  "2026-12-10": 14.98
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -9941,6 +9976,12 @@
   [
    1796870836,
    "0x017c6867ab9d660852b42640ed2e49bcba000000000000000000000000000000",
+   0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796919434,
+   "0x473ab42a1e801b1eafec0fccdd118835e0b39c172a403bc6f50652f264f3dec3",
    0,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
@@ -11718,6 +11759,9 @@
    ],
    "0x9552c0d2d7e426f5c28d66584aef361613af134d28b828b8f9a411c60a0bafa1": [
     1
+   ],
+   "0x473ab42a1e801b1eafec0fccdd118835e0b39c172a403bc6f50652f264f3dec3": [
+    0
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
