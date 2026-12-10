@@ -57,20 +57,7 @@
    "cost": 2.26,
    "kfee": 0.06,
    "opened": "2026-12-08T23:20:42+00:00",
-   "mark": 0.745
-  },
-  "6295660597538831357534202682116162118664792663925562194866342827479054036182": {
-   "cond": "0x8f1f3aaca399b515c2aac4b3a655f305b7b18a07abaa95306c4b86a02e36f85a",
-   "idx": 1,
-   "outcome": "Under",
-   "title": "West Virginia Mountaineers vs. Pittsburgh Panthers: O/U 136.5",
-   "slug": "cbb-wvir-pitt-2026-12-09-total-136pt5",
-   "event_slug": "cbb-wvir-pitt-2026-12-09",
-   "shares": 3.3928571428571423,
-   "cost": 1.9,
-   "kfee": 0.06,
-   "opened": "2026-12-09T03:42:15+00:00",
-   "mark": 0.0005
+   "mark": 0.765
   },
   "48187203353728631921741988474158957603629899511124464985155065788747904401697": {
    "cond": "0x489707b32ea6c41fc33356e9eb755cd2b79569e5c853f6c5cfe358fe7a40c886",
@@ -83,7 +70,7 @@
    "cost": 2.74,
    "kfee": 0.1,
    "opened": "2026-12-09T15:35:22+00:00",
-   "mark": 0.42
+   "mark": 0.5
   },
   "83128265203725407459721959812064089919518427040816541041678086989952233439387": {
    "cond": "0x4830bf40a3bc0f788ee95b873d7a9ec1287605bb295b5c0544e4a2b1aa995edf",
@@ -2935,6 +2922,17 @@
    "cost": 2.87,
    "pnl": -2.87,
    "kfee": 0.1,
+   "how": "lost",
+   "exit_price": 0.0
+  },
+  {
+   "ts": "2026-12-10T03:17:11+00:00",
+   "title": "West Virginia Mountaineers vs. Pittsburgh Panthers: O/U 136.5",
+   "outcome": "Under",
+   "event_slug": "cbb-wvir-pitt-2026-12-09",
+   "cost": 1.9,
+   "pnl": -1.9,
+   "kfee": 0.06,
    "how": "lost",
    "exit_price": 0.0
   }
@@ -14145,6 +14143,10 @@
   {
    "t": "2026-12-10T03:02:23+00:00",
    "equity": 46.6
+  },
+  {
+   "t": "2026-12-10T03:17:11+00:00",
+   "equity": 47.09
   }
  ],
  "kfees": 25.68,
