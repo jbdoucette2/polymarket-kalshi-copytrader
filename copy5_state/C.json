@@ -3,7 +3,7 @@
  "name": "ic4cream",
  "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
  "start": 100.0,
- "cash": 32.6891,
+ "cash": 36.2204,
  "since": 1795198438,
  "last_ts": 1796870617,
  "positions": {
@@ -32,19 +32,6 @@
    "kfee": 0.15000000000000002,
    "opened": "2026-12-07T16:02:49+00:00",
    "mark": 0.415
-  },
-  "84242293278276070832306922831358935310489275401215648373867163788898029879326": {
-   "cond": "0xc3cacaeb8241781b4ec240e46877ee535322c777e46a51e8c77a2d80599ddcbc",
-   "idx": 0,
-   "outcome": "Michigan State Spartans",
-   "title": "Michigan State Spartans vs. Maryland Terrapins",
-   "slug": "cbb-mst-mary-2026-12-09",
-   "event_slug": "cbb-mst-mary-2026-12-09",
-   "shares": 3.5312499999999996,
-   "cost": 2.26,
-   "kfee": 0.06,
-   "opened": "2026-12-08T23:20:42+00:00",
-   "mark": 0.9995
   },
   "48187203353728631921741988474158957603629899511124464985155065788747904401697": {
    "cond": "0x489707b32ea6c41fc33356e9eb755cd2b79569e5c853f6c5cfe358fe7a40c886",
@@ -2929,6 +2916,17 @@
    "cost": 2.74,
    "pnl": 2.2,
    "kfee": 0.09,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-10T06:17:14+00:00",
+   "title": "Michigan State Spartans vs. Maryland Terrapins",
+   "outcome": "Michigan State Spartans",
+   "event_slug": "cbb-mst-mary-2026-12-09",
+   "cost": 2.26,
+   "pnl": 1.27,
+   "kfee": 0.06,
    "how": "won",
    "exit_price": 1.0
   }
@@ -14186,6 +14184,10 @@
   },
   {
    "t": "2026-12-10T06:02:13+00:00",
+   "equity": 45.32
+  },
+  {
+   "t": "2026-12-10T06:17:14+00:00",
    "equity": 45.32
   }
  ],

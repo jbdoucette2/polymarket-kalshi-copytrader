@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:02:14+00:00",
+ "updated": "2026-12-10T06:17:15+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-10T06:02:13+00:00",
+     "t": "2026-12-10T06:17:14+00:00",
      "equity": 63.1
     }
    ],
@@ -3826,7 +3826,7 @@
      "equity": 60.64
     },
     {
-     "t": "2026-12-10T06:02:13+00:00",
+     "t": "2026-12-10T06:17:14+00:00",
      "equity": 60.64
     }
    ],
@@ -5200,18 +5200,18 @@
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
    "equity": 45.32,
-   "cash": 32.69,
+   "cash": 36.22,
    "pnl": -54.68,
    "pnl_after_kalshi_fees": -80.36,
    "return_pct": -54.7,
-   "realized": -53.54,
+   "realized": -52.27,
    "kalshi_fees": 25.68,
-   "settled": 223,
-   "won": 123,
+   "settled": 224,
+   "won": 124,
    "lost": 100,
    "sold_early": 0,
-   "open": 5,
-   "at_risk": 13.83,
+   "open": 4,
+   "at_risk": 11.57,
    "copied": 253,
    "skipped": 207,
    "max_drawdown_pct": 73.4,
@@ -6425,7 +6425,7 @@
      "equity": 45.84
     },
     {
-     "t": "2026-12-10T06:02:13+00:00",
+     "t": "2026-12-10T06:17:14+00:00",
      "equity": 45.32
     }
    ],
@@ -6451,16 +6451,6 @@
      "opened": "2026-12-07T16:02:49+00:00"
     },
     {
-     "title": "Michigan State Spartans vs. Maryland Terrapins",
-     "outcome": "Michigan State Spartans",
-     "event_slug": "cbb-mst-mary-2026-12-09",
-     "cost": 2.26,
-     "shares": 3.53,
-     "avg": 0.64,
-     "mark": 0.9995,
-     "opened": "2026-12-08T23:20:42+00:00"
-    },
-    {
      "title": "Utah State Aggies vs. BYU Cougars: O/U 164.5",
      "outcome": "Under",
      "event_slug": "cbb-utahst-byu-2026-12-09",
@@ -6482,6 +6472,17 @@
     }
    ],
    "closed": [
+    {
+     "ts": "2026-12-10T06:17:14+00:00",
+     "title": "Michigan State Spartans vs. Maryland Terrapins",
+     "outcome": "Michigan State Spartans",
+     "event_slug": "cbb-mst-mary-2026-12-09",
+     "cost": 2.26,
+     "pnl": 1.27,
+     "kfee": 0.06,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-12-10T04:02:20+00:00",
      "title": "Eastern Michigan Eagles vs. Toledo Rockets: O/U 144.5",
@@ -7130,17 +7131,6 @@
      "kfee": 0.05,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-12-03T04:17:13+00:00",
-     "title": "Spread: Ohio Bobcats (-3.5)",
-     "outcome": "Toledo Rockets",
-     "event_slug": "cbb-toledo-ohio-2026-12-02",
-     "cost": 1.29,
-     "pnl": 1.08,
-     "kfee": 0.05,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
@@ -9041,7 +9031,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-10T06:02:13+00:00",
+     "t": "2026-12-10T06:17:14+00:00",
      "equity": 222.62
     }
    ],
@@ -11484,7 +11474,7 @@
      "equity": 20.8
     },
     {
-     "t": "2026-12-10T06:02:13+00:00",
+     "t": "2026-12-10T06:17:14+00:00",
      "equity": 20.8
     }
    ],
