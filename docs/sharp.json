@@ -17,7 +17,7 @@
  "open": 4,
  "at_risk": 25.94,
  "copied": 62,
- "skipped": 134,
+ "skipped": 135,
  "max_drawdown_pct": 14.6,
  "history": [
   {
@@ -1217,7 +1217,7 @@
    "equity": 148.18
   },
   {
-   "t": "2026-12-10T22:32:15+00:00",
+   "t": "2026-12-10T22:47:29+00:00",
    "equity": 148.31
   }
  ],
@@ -1977,6 +1977,18 @@
  ],
  "log": [
   {
+   "ts": "2026-12-10T22:47:29+00:00",
+   "kind": "skip",
+   "title": "Cavaliers vs. Heat",
+   "outcome": "Cavaliers",
+   "event_slug": "nba-cle-mia-2026-12-10",
+   "leader_usd": 19.12,
+   "reason": "small bet for this wallet",
+   "price": null,
+   "leader_price": 0.51,
+   "leader": "ic4cream"
+  },
+  {
    "ts": "2026-12-10T22:32:15+00:00",
    "kind": "skip",
    "title": "Trey Murphy III: Points O/U 17.5",
@@ -2711,20 +2723,8 @@
    "price": 0.74,
    "leader_price": 0.51,
    "leader": "CUTJALENHURTS"
-  },
-  {
-   "ts": "2026-12-06T16:47:12+00:00",
-   "kind": "skip",
-   "title": "Spread: Bucks (-2.5)",
-   "outcome": "Jazz",
-   "event_slug": "nba-mil-uta-2026-12-06",
-   "leader_usd": 2265.0,
-   "reason": "already have a bet on this game",
-   "price": 0.595,
-   "leader_price": 0.6,
-   "leader": "ic4cream"
   }
  ],
- "updated": "2026-12-10T22:32:27+00:00",
+ "updated": "2026-12-10T22:47:42+00:00",
  "start": 100.0
 }

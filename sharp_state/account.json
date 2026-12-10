@@ -3192,6 +3192,18 @@
    "price": null,
    "leader_price": 0.48,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-10T22:47:29+00:00",
+   "kind": "skip",
+   "title": "Cavaliers vs. Heat",
+   "outcome": "Cavaliers",
+   "event_slug": "nba-cle-mia-2026-12-10",
+   "leader_usd": 19.12,
+   "reason": "small bet for this wallet",
+   "price": null,
+   "leader_price": 0.51,
+   "leader": "ic4cream"
   }
  ],
  "history": [
@@ -10086,11 +10098,15 @@
   {
    "t": "2026-12-10T22:32:15+00:00",
    "equity": 148.31
+  },
+  {
+   "t": "2026-12-10T22:47:29+00:00",
+   "equity": 148.31
   }
  ],
  "kfees": 7.58,
  "copied": 62,
- "skipped": 134,
+ "skipped": 135,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -10102,7 +10118,7 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796941691,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796934230,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796942464,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796893263,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796778205
  },
@@ -11951,6 +11967,9 @@
    ],
    "0x0177584dec61260e7e259f98481712378c000000000000000000000000000000": [
     1
+   ],
+   "0xe5452abb2ff3d4a8b7c867d46c3dcc577f46c5de67e105b8062189d2d7186718": [
+    0
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
