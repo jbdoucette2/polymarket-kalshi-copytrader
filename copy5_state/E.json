@@ -3,23 +3,10 @@
  "name": "dabossrealman",
  "addr": "0xc0e4f49b80a2162aa8c1c1ad1bd0867574e3dd38",
  "start": 100.0,
- "cash": 20.2743,
+ "cash": 21.5696,
  "since": 1795198438,
  "last_ts": 1796927178,
  "positions": {
-  "815894508217197104405616654587781629814246358816414208237909320210004836352": {
-   "cond": "0x01cdc7a9482b760a5ae0dd728086457463000000000000000000000000000000",
-   "idx": 0,
-   "outcome": "Team Yandex",
-   "title": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
-   "slug": "dota2-ty-1win-2026-12-10",
-   "event_slug": "dota2-ty-1win-2026-12-10",
-   "shares": 1.2953367875647668,
-   "cost": 1.25,
-   "kfee": 0.01,
-   "opened": "2026-12-10T16:10:38+00:00",
-   "mark": 0.9995
-  },
   "513626540242679798049491381345473338123641610128500808750133283538186797056": {
    "cond": "0x0122b3cb38e503b0cda779848589438c6c000000000000000000000000000000",
    "idx": 0,
@@ -3409,6 +3396,17 @@
    "cost": 1.07,
    "pnl": 1.78,
    "kfee": 0.05,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-10T19:17:11+00:00",
+   "title": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
+   "outcome": "Team Yandex",
+   "event_slug": "dota2-ty-1win-2026-12-10",
+   "cost": 1.25,
+   "pnl": 0.05,
+   "kfee": 0.01,
    "how": "won",
    "exit_price": 1.0
   }
@@ -14783,6 +14781,10 @@
   },
   {
    "t": "2026-12-10T19:02:24+00:00",
+   "equity": 21.57
+  },
+  {
+   "t": "2026-12-10T19:17:11+00:00",
    "equity": 21.57
   }
  ],
