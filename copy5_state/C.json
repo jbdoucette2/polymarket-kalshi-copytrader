@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 24.1104,
  "since": 1795198438,
- "last_ts": 1796933016,
+ "last_ts": 1796934230,
  "positions": {
   "63380640481351416755033388377972109610476180777051367696610040160339651593082": {
    "cond": "0x7c9867567261ab48fd261d3536008328d88350945b920a614bc1d13eac3e8104",
@@ -3003,18 +3003,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-22T20:21:14+00:00",
-   "kind": "buy",
-   "title": "Getafe CF vs. Club Atl\u00e9tico de Madrid: O/U 3.5",
-   "outcome": "Under",
-   "event_slug": "lal-get-mad-2026-11-22-more-markets",
-   "leader_usd": 828.52,
-   "stake": 2.01,
-   "price": 0.645,
-   "leader_price": 0.77,
-   "mult": 2.0
-  },
   {
    "ts": "2026-11-22T22:20:44+00:00",
    "kind": "skip",
@@ -7617,6 +7605,15 @@
    "outcome": "Over",
    "event_slug": "nba-min-sac-2026-12-10",
    "leader_usd": 258.75,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-10T20:32:12+00:00",
+   "kind": "skip",
+   "title": "SSC Napoli vs. AC Milan: O/U 2.5",
+   "outcome": "Under",
+   "event_slug": "sea-nap-mil-2026-12-13-more-markets",
+   "leader_usd": 404.48,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14480,10 +14477,14 @@
   {
    "t": "2026-12-10T20:17:13+00:00",
    "equity": 44.74
+  },
+  {
+   "t": "2026-12-10T20:32:12+00:00",
+   "equity": 44.74
   }
  ],
  "kfees": 26.06,
  "copied": 258,
- "skipped": 211,
+ "skipped": 212,
  "median_ts": 1796856432
 }
