@@ -17,7 +17,7 @@
  "open": 4,
  "at_risk": 25.94,
  "copied": 62,
- "skipped": 133,
+ "skipped": 134,
  "max_drawdown_pct": 14.6,
  "history": [
   {
@@ -1217,7 +1217,7 @@
    "equity": 148.18
   },
   {
-   "t": "2026-12-10T22:17:15+00:00",
+   "t": "2026-12-10T22:32:15+00:00",
    "equity": 148.31
   }
  ],
@@ -1977,6 +1977,18 @@
  ],
  "log": [
   {
+   "ts": "2026-12-10T22:32:15+00:00",
+   "kind": "skip",
+   "title": "Trey Murphy III: Points O/U 17.5",
+   "outcome": "No",
+   "event_slug": "nba-nop-bkn-2026-12-10",
+   "leader_usd": 1276.47,
+   "reason": "small bet for this wallet",
+   "price": null,
+   "leader_price": 0.48,
+   "leader": "CUTJALENHURTS"
+  },
+  {
    "ts": "2026-12-10T20:17:28+00:00",
    "kind": "skip",
    "title": "Timberwolves vs. Kings: O/U 217.5",
@@ -2711,20 +2723,8 @@
    "price": 0.595,
    "leader_price": 0.6,
    "leader": "ic4cream"
-  },
-  {
-   "ts": "2026-12-06T15:47:13+00:00",
-   "kind": "skip",
-   "title": "Spread: Jazz (-2.5)",
-   "outcome": "Jazz",
-   "event_slug": "nba-mil-uta-2026-12-06",
-   "leader_usd": 2043.57,
-   "reason": "already have a bet on this game",
-   "price": 0.505,
-   "leader_price": 0.51,
-   "leader": "ic4cream"
   }
  ],
- "updated": "2026-12-10T22:17:16+00:00",
+ "updated": "2026-12-10T22:32:27+00:00",
  "start": 100.0
 }

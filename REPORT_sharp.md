@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-10T22:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-10T22:32:27+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
 **$148.31** (+48.31; after Kalshi fees +40.73) · 36-22 · sold early 0 · 4 open ($25.94) · max drawdown 14.6%
 
@@ -26,6 +26,7 @@ Updated 2026-12-10T22:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-10 22:32 | skip | Trey Murphy III: Points O/U 17.5 | No | CUTJALENHURTS | small bet for this wallet |
 | 12-10 20:17 | skip | Timberwolves vs. Kings: O/U 217.5 | Over | ic4cream | no price |
 | 12-10 17:17 | buy | Spurs vs. Celtics | Celtics | ic4cream | $7.49 at 50c |
 | 12-10 17:17 | skip | Bulls vs. Magic | Magic | ic4cream | small bet for this wallet |
@@ -65,7 +66,6 @@ Updated 2026-12-10T22:17:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 22:17 | buy | Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 at 54c |
 | 12-06 21:47 | skip | Spread: Magic (-2.5) | Cavaliers | CUTJALENHURTS | already have a bet on this game |
 | 12-06 21:02 | skip | Panthers vs. Vikings: O/U 46.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
-| 12-06 21:02 | skip | Eagles vs. Cardinals: O/U 40.5 | Over | robloxgamblemaster-2008-10-18 | daily limit or cash |
 
 ## Walk-forward test (2026-11-24)
 
