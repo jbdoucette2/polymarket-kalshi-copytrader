@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:47:23+00:00",
+ "updated": "2026-12-10T13:02:14+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-10T12:47:21+00:00",
+     "t": "2026-12-10T13:02:13+00:00",
      "equity": 63.1
     }
    ],
@@ -3826,7 +3826,7 @@
      "equity": 60.66
     },
     {
-     "t": "2026-12-10T12:47:21+00:00",
+     "t": "2026-12-10T13:02:13+00:00",
      "equity": 60.65
     }
    ],
@@ -3858,7 +3858,7 @@
      "cost": 8.38,
      "shares": 8.52,
      "avg": 0.983,
-     "mark": 0.9675,
+     "mark": 0.967,
      "opened": "2026-11-30T17:44:56+00:00"
     },
     {
@@ -6425,7 +6425,7 @@
      "equity": 45.32
     },
     {
-     "t": "2026-12-10T12:47:21+00:00",
+     "t": "2026-12-10T13:02:13+00:00",
      "equity": 45.32
     }
    ],
@@ -9021,7 +9021,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-10T12:47:21+00:00",
+     "t": "2026-12-10T13:02:13+00:00",
      "equity": 222.62
     }
    ],
@@ -10252,7 +10252,7 @@
    "open": 1,
    "at_risk": 1.07,
    "copied": 280,
-   "skipped": 548,
+   "skipped": 549,
    "max_drawdown_pct": 84.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -11464,7 +11464,7 @@
      "equity": 22.58
     },
     {
-     "t": "2026-12-10T12:47:21+00:00",
+     "t": "2026-12-10T13:02:13+00:00",
      "equity": 22.58
     }
    ],
@@ -12144,6 +12144,17 @@
    ],
    "log": [
     {
+     "ts": "2026-12-10T13:02:13+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Liquid vs LGD Gaming - Game 2 Winner",
+     "outcome": "Team Liquid",
+     "event_slug": "dota2-liquid-lgd-2026-12-10",
+     "leader_usd": 21.0,
+     "reason": "too late: outcome already decided",
+     "price": 0.994,
+     "leader_price": 0.84
+    },
+    {
      "ts": "2026-12-10T12:47:21+00:00",
      "kind": "skip",
      "title": "Dota 2: InterActive Philippines vs V (BO3) - EPL Masters Play-In Group B",
@@ -12818,17 +12829,6 @@
      "reason": "below $1 minimum",
      "price": 0.35,
      "leader_price": 0.4
-    },
-    {
-     "ts": "2026-12-09T15:02:16+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Legends Gaming vs Spirit Academy - Game 2 Winner",
-     "outcome": "Spirit Academy",
-     "event_slug": "dota2-legend1-spirit1-2026-12-09",
-     "leader_usd": 11.7,
-     "reason": "below $1 minimum",
-     "price": 0.65,
-     "leader_price": 0.77
     }
    ]
   }
