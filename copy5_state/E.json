@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1796930301,
+ "last_ts": 1796932092,
  "positions": {
   "513626540242679798049491381345473338123641610128500808750133283538186797056": {
    "cond": "0x0122b3cb38e503b0cda779848589438c6c000000000000000000000000000000",
@@ -3413,17 +3413,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T10:02:22+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Acend vs XMETA - Map 1 Winner",
-   "outcome": "XMETA",
-   "event_slug": "cs2-ace1-xmeta-2026-12-04",
-   "leader_usd": 15.4,
-   "reason": "too late: outcome already decided",
-   "price": 1.0,
-   "leader_price": 0.77
-  },
   {
    "ts": "2026-12-04T10:02:22+00:00",
    "kind": "buy",
@@ -7940,6 +7929,15 @@
    "reason": "price ran away (0.48 -> 0.66)",
    "price": 0.655,
    "leader_price": 0.48
+  },
+  {
+   "ts": "2026-12-10T20:02:12+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Red John vs Kalmychata (BO3) - EPL Masters Play-In Group B",
+   "outcome": "Red John",
+   "event_slug": "dota2-redjoh-kalmy-2026-12-10",
+   "leader_usd": 3.67,
+   "reason": "no current price (market closed?)"
   }
  ],
  "history": [
@@ -14794,10 +14792,14 @@
   {
    "t": "2026-12-10T19:47:14+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-10T20:02:12+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 553,
+ "skipped": 554,
  "median_ts": 1796856432
 }
