@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-10T17:17:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-10T17:32:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$149.27** (+49.27; after Kalshi fees +41.69) · 36-22 · sold early 0 · 4 open ($25.94) · max drawdown 14.6%
+**$148.48** (+48.48; after Kalshi fees +40.90) · 36-22 · sold early 0 · 4 open ($25.94) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,7 +20,7 @@ Updated 2026-12-10T17:17:19+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 64c |
 | Trail Blazers vs. Mavericks: O/U 224.5 | Over | ic4cream | $7.49 | 55c |
 | Thunder vs. Suns | Thunder | ic4cream | $7.49 | 60c |
-| Spurs vs. Celtics | Celtics | ic4cream | $7.49 | 52c |
+| Spurs vs. Celtics | Celtics | ic4cream | $7.49 | 46c |
 
 ## Recent decisions
 
