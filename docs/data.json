@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:17:18+00:00",
+ "updated": "2026-12-10T21:32:20+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-10T21:17:16+00:00",
+     "t": "2026-12-10T21:32:19+00:00",
      "equity": 63.1
     }
    ],
@@ -3826,7 +3826,7 @@
      "equity": 60.61
     },
     {
-     "t": "2026-12-10T21:17:16+00:00",
+     "t": "2026-12-10T21:32:19+00:00",
      "equity": 60.56
     }
    ],
@@ -6425,7 +6425,7 @@
      "equity": 44.75
     },
     {
-     "t": "2026-12-10T21:17:16+00:00",
+     "t": "2026-12-10T21:32:19+00:00",
      "equity": 44.74
     }
    ],
@@ -9064,7 +9064,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-10T21:17:16+00:00",
+     "t": "2026-12-10T21:32:19+00:00",
      "equity": 222.62
     }
    ],
@@ -10286,14 +10286,14 @@
    "pnl": -78.43,
    "pnl_after_kalshi_fees": -114.67,
    "return_pct": -78.4,
-   "realized": -77.35,
+   "realized": -78.41,
    "kalshi_fees": 36.24,
-   "settled": 206,
+   "settled": 207,
    "won": 105,
-   "lost": 101,
+   "lost": 102,
    "sold_early": 52,
-   "open": 1,
-   "at_risk": 1.06,
+   "open": 0,
+   "at_risk": 0,
    "copied": 282,
    "skipped": 554,
    "max_drawdown_pct": 84.6,
@@ -11507,23 +11507,23 @@
      "equity": 21.57
     },
     {
-     "t": "2026-12-10T21:17:16+00:00",
+     "t": "2026-12-10T21:32:19+00:00",
      "equity": 21.57
     }
    ],
-   "positions": [
+   "positions": [],
+   "closed": [
     {
+     "ts": "2026-12-10T21:32:19+00:00",
      "title": "Dota 2: Spirit Academy vs Team Lynx - Game 2 Winner",
      "outcome": "Spirit Academy",
      "event_slug": "dota2-spirit1-lynx-2026-12-10",
      "cost": 1.06,
-     "shares": 1.81,
-     "avg": 0.585,
-     "mark": 0.0005,
-     "opened": "2026-12-10T17:29:42+00:00"
-    }
-   ],
-   "closed": [
+     "pnl": -1.06,
+     "kfee": 0.04,
+     "how": "lost",
+     "exit_price": 0.0
+    },
     {
      "ts": "2026-12-10T19:17:11+00:00",
      "title": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
@@ -12172,17 +12172,6 @@
      "kfee": 0.07,
      "how": "lost",
      "exit_price": 0.0
-    },
-    {
-     "ts": "2026-12-05T03:32:12+00:00",
-     "title": "Counter-Strike: DENDELE CS vs Procyon Gaming - Map 1 Winner",
-     "outcome": "DENDELE CS",
-     "event_slug": "cs2-dendel-pcy-2026-12-04",
-     "cost": 1.17,
-     "pnl": 1.72,
-     "kfee": 0.05,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
