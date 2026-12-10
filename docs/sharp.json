@@ -17,7 +17,7 @@
  "open": 2,
  "at_risk": 10.96,
  "copied": 60,
- "skipped": 130,
+ "skipped": 131,
  "max_drawdown_pct": 14.6,
  "history": [
   {
@@ -1217,7 +1217,7 @@
    "equity": 149.38
   },
   {
-   "t": "2026-12-10T13:32:16+00:00",
+   "t": "2026-12-10T13:47:17+00:00",
    "equity": 149.33
   }
  ],
@@ -1961,6 +1961,18 @@
  ],
  "log": [
   {
+   "ts": "2026-12-10T13:47:17+00:00",
+   "kind": "skip",
+   "title": "Spread: 76ers (-4.5)",
+   "outcome": "Pistons",
+   "event_slug": "nba-det-phi-2026-12-10",
+   "leader_usd": 417.83,
+   "reason": "market didn't react",
+   "price": 0.465,
+   "leader_price": 0.47,
+   "leader": "ic4cream"
+  },
+  {
    "ts": "2026-12-10T02:47:16+00:00",
    "kind": "buy",
    "title": "Trail Blazers vs. Mavericks: O/U 224.5",
@@ -2697,20 +2709,8 @@
    "leader": "CUTJALENHURTS",
    "edge": 0.03,
    "agree": false
-  },
-  {
-   "ts": "2026-12-06T01:17:12+00:00",
-   "kind": "skip",
-   "title": "Wizards vs. Knicks: O/U 216.5",
-   "outcome": "Under",
-   "event_slug": "nba-was-nyk-2026-12-06",
-   "leader_usd": 34.42,
-   "reason": "small bet for this wallet",
-   "price": 0.465,
-   "leader_price": 0.46,
-   "leader": "CUTJALENHURTS"
   }
  ],
- "updated": "2026-12-10T13:32:16+00:00",
+ "updated": "2026-12-10T13:47:18+00:00",
  "start": 100.0
 }

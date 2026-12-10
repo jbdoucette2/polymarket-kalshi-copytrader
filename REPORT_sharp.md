@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-10T13:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-10T13:47:18+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
 **$149.33** (+49.33; after Kalshi fees +42.22) · 36-22 · sold early 0 · 2 open ($10.96) · max drawdown 14.6%
 
@@ -24,6 +24,7 @@ Updated 2026-12-10T13:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-10 13:47 | skip | Spread: 76ers (-4.5) | Pistons | ic4cream | market didn't react |
 | 12-10 02:47 | buy | Trail Blazers vs. Mavericks: O/U 224.5 | Over | ic4cream | $7.49 at 56c |
 | 12-09 22:32 | skip | Jazz vs. Lakers | Lakers | ic4cream | small bet for this wallet |
 | 12-09 22:17 | skip | Spread: Stars (-1.5) | Maple Leafs | ic4cream | small bet for this wallet |
@@ -63,7 +64,6 @@ Updated 2026-12-10T13:32:16+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 20:32 | skip | Kel'el Ware: Rebounds O/U 10.5 | No | CUTJALENHURTS | small bet for this wallet |
 | 12-06 17:32 | skip | Spread: Knicks (-10.5) | Knicks | ic4cream | already have a bet on this game |
 | 12-06 17:32 | skip | Lions vs. Falcons: O/U 52.5 | Over | robloxgamblemaster-2008-10-18 | small bet for this wallet |
-| 12-06 17:32 | skip | Lions vs. Falcons: O/U 56.5 | Over | robloxgamblemaster-2008-10-18 | small bet for this wallet |
 
 ## Walk-forward test (2026-11-24)
 
