@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:32:18+00:00",
+ "updated": "2026-12-10T12:47:23+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-10T12:32:17+00:00",
+     "t": "2026-12-10T12:47:21+00:00",
      "equity": 63.1
     }
    ],
@@ -3826,7 +3826,7 @@
      "equity": 60.66
     },
     {
-     "t": "2026-12-10T12:32:17+00:00",
+     "t": "2026-12-10T12:47:21+00:00",
      "equity": 60.65
     }
    ],
@@ -6425,7 +6425,7 @@
      "equity": 45.32
     },
     {
-     "t": "2026-12-10T12:32:17+00:00",
+     "t": "2026-12-10T12:47:21+00:00",
      "equity": 45.32
     }
    ],
@@ -9021,7 +9021,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-10T12:32:17+00:00",
+     "t": "2026-12-10T12:47:21+00:00",
      "equity": 222.62
     }
    ],
@@ -10252,7 +10252,7 @@
    "open": 1,
    "at_risk": 1.07,
    "copied": 280,
-   "skipped": 547,
+   "skipped": 548,
    "max_drawdown_pct": 84.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -11464,7 +11464,7 @@
      "equity": 22.58
     },
     {
-     "t": "2026-12-10T12:32:17+00:00",
+     "t": "2026-12-10T12:47:21+00:00",
      "equity": 22.58
     }
    ],
@@ -12144,6 +12144,17 @@
    ],
    "log": [
     {
+     "ts": "2026-12-10T12:47:21+00:00",
+     "kind": "skip",
+     "title": "Dota 2: InterActive Philippines vs V (BO3) - EPL Masters Play-In Group B",
+     "outcome": "InterActive Philippines",
+     "event_slug": "dota2-iac-v2-2026-12-10",
+     "leader_usd": 8.25,
+     "reason": "price ran away (0.33 -> 0.47)",
+     "price": 0.465,
+     "leader_price": 0.33
+    },
+    {
      "ts": "2026-12-10T11:47:14+00:00",
      "kind": "buy",
      "title": "Dota 2: InterActive Philippines vs V - Game 2 Winner",
@@ -12818,18 +12829,6 @@
      "reason": "below $1 minimum",
      "price": 0.65,
      "leader_price": 0.77
-    },
-    {
-     "ts": "2026-12-09T15:02:16+00:00",
-     "kind": "buy",
-     "title": "Dota 2: Team Yandex vs DO KONCA - Game 1 Winner",
-     "outcome": "Team Yandex",
-     "event_slug": "dota2-ty-konca-2026-12-09",
-     "leader_usd": 50.55,
-     "stake": 1.85,
-     "price": 0.885,
-     "leader_price": 0.842,
-     "mult": 2.0
     }
    ]
   }
