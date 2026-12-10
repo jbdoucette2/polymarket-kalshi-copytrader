@@ -3,7 +3,7 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 131.2635,
+ "cash": 123.7735,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
@@ -57,6 +57,23 @@
    "leader_shares": 8959.0,
    "edge": 0.1052,
    "mark": 0.595
+  },
+  "697698877645980839688543441283969136008751713719430680351219554467008479233": {
+   "cond": "0x018ae231aed3f7043d461c9971412bc5d4000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "Celtics",
+   "title": "Spurs vs. Celtics",
+   "slug": "nba-sas-bos-2026-12-11",
+   "event_slug": "nba-sas-bos-2026-12-11",
+   "shares": 14.831683168316832,
+   "cost": 7.49,
+   "kfee": 0.26,
+   "opened": "2026-12-10T17:17:18+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 988.0,
+   "edge": 0.1052,
+   "mark": 0.515
   }
  },
  "leader_shares": {},
@@ -3122,6 +3139,32 @@
    "stake": 7.49,
    "price": 0.605,
    "leader_price": 0.59,
+   "leader": "ic4cream",
+   "edge": 0.105,
+   "agree": false
+  },
+  {
+   "ts": "2026-12-10T17:17:18+00:00",
+   "kind": "skip",
+   "title": "Bulls vs. Magic",
+   "outcome": "Magic",
+   "event_slug": "nba-chi-orl-2026-12-10",
+   "leader_usd": 3.7,
+   "reason": "small bet for this wallet",
+   "price": 0.745,
+   "leader_price": 0.74,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-10T17:17:18+00:00",
+   "kind": "buy",
+   "title": "Spurs vs. Celtics",
+   "outcome": "Celtics",
+   "event_slug": "nba-sas-bos-2026-12-11",
+   "leader_usd": 414.96,
+   "stake": 7.49,
+   "price": 0.505,
+   "leader_price": 0.42,
    "leader": "ic4cream",
    "edge": 0.105,
    "agree": false
@@ -9931,11 +9974,15 @@
   {
    "t": "2026-12-10T17:02:16+00:00",
    "equity": 149.12
+  },
+  {
+   "t": "2026-12-10T17:17:18+00:00",
+   "equity": 149.27
   }
  ],
- "kfees": 7.32,
- "copied": 61,
- "skipped": 131,
+ "kfees": 7.58,
+ "copied": 62,
+ "skipped": 132,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -9947,14 +9994,14 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796885931,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796918409,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796922905,
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796893263,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796778205
  },
  "day": {
   "2026-12-07": 18.48,
   "2026-12-08": 24.41,
-  "2026-12-10": 14.98
+  "2026-12-10": 22.47
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -9995,6 +10042,12 @@
    1796919434,
    "0x473ab42a1e801b1eafec0fccdd118835e0b39c172a403bc6f50652f264f3dec3",
    0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1796923038,
+   "0x018ae231aed3f7043d461c9971412bc5d4000000000000000000000000000000",
+   1,
    "0x27f738fe203827445690339104aae35b20bc44b0"
   ]
  ],
@@ -11774,6 +11827,15 @@
    ],
    "0x473ab42a1e801b1eafec0fccdd118835e0b39c172a403bc6f50652f264f3dec3": [
     0
+   ],
+   "0x0175c9052216b4bbd75be0c4499f23361e000000000000000000000000000000": [
+    0
+   ],
+   "0x422aea37a7efc981706dc8fa0393c84cb33840375db4cbede7d4d6051882e307": [
+    1
+   ],
+   "0x018ae231aed3f7043d461c9971412bc5d4000000000000000000000000000000": [
+    1
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {

@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-10T17:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-10T17:17:19+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$149.12** (+49.12; after Kalshi fees +41.80) · 36-22 · sold early 0 · 3 open ($18.45) · max drawdown 14.6%
+**$149.27** (+49.27; after Kalshi fees +41.69) · 36-22 · sold early 0 · 4 open ($25.94) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -20,11 +20,14 @@ Updated 2026-12-10T17:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 64c |
 | Trail Blazers vs. Mavericks: O/U 224.5 | Over | ic4cream | $7.49 | 55c |
 | Thunder vs. Suns | Thunder | ic4cream | $7.49 | 60c |
+| Spurs vs. Celtics | Celtics | ic4cream | $7.49 | 52c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-10 17:17 | buy | Spurs vs. Celtics | Celtics | ic4cream | $7.49 at 50c |
+| 12-10 17:17 | skip | Bulls vs. Magic | Magic | ic4cream | small bet for this wallet |
 | 12-10 16:17 | buy | Thunder vs. Suns | Thunder | ic4cream | $7.49 at 60c |
 | 12-10 13:47 | skip | Spread: 76ers (-4.5) | Pistons | ic4cream | market didn't react |
 | 12-10 02:47 | buy | Trail Blazers vs. Mavericks: O/U 224.5 | Over | ic4cream | $7.49 at 56c |
@@ -63,8 +66,6 @@ Updated 2026-12-10T17:02:17+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 21:02 | skip | Panthers vs. Vikings: O/U 46.5 | Over | robloxgamblemaster-2008-10-18 | already have a bet on this game |
 | 12-06 21:02 | skip | Eagles vs. Cardinals: O/U 40.5 | Over | robloxgamblemaster-2008-10-18 | daily limit or cash |
 | 12-06 20:47 | buy | Panthers vs. Vikings | Vikings | robloxgamblemaster-2008-10-18 | $1.16 at 74c |
-| 12-06 20:32 | skip | Kel'el Ware: Rebounds O/U 10.5 | No | CUTJALENHURTS | small bet for this wallet |
-| 12-06 17:32 | skip | Spread: Knicks (-10.5) | Knicks | ic4cream | already have a bet on this game |
 
 ## Walk-forward test (2026-11-24)
 
