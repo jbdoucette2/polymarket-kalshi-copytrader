@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 24.1104,
  "since": 1795198438,
- "last_ts": 1796925267,
+ "last_ts": 1796933016,
  "positions": {
   "63380640481351416755033388377972109610476180777051367696610040160339651593082": {
    "cond": "0x7c9867567261ab48fd261d3536008328d88350945b920a614bc1d13eac3e8104",
@@ -70,7 +70,7 @@
    "cost": 2.7,
    "kfee": 0.1,
    "opened": "2026-12-10T13:57:03+00:00",
-   "mark": 0.465
+   "mark": 0.455
   },
   "96577198317843361573227209963136887887243806604031829216072676311730408190337": {
    "cond": "0x473ab42a1e801b1eafec0fccdd118835e0b39c172a403bc6f50652f264f3dec3",
@@ -3003,17 +3003,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-22T18:21:08+00:00",
-   "kind": "skip",
-   "title": "CA Paranaense vs. Clube do Remo: O/U 2.5",
-   "outcome": "Under",
-   "event_slug": "bra-cap-cre-2026-11-22-more-markets",
-   "leader_usd": 199.95,
-   "reason": "below $1 minimum",
-   "price": 0.475,
-   "leader_price": 0.43
-  },
   {
    "ts": "2026-11-22T20:21:14+00:00",
    "kind": "buy",
@@ -7620,6 +7609,15 @@
    "price": 0.745,
    "leader_price": 0.7,
    "mult": 2.0
+  },
+  {
+   "ts": "2026-12-10T20:17:13+00:00",
+   "kind": "skip",
+   "title": "Timberwolves vs. Kings: O/U 217.5",
+   "outcome": "Over",
+   "event_slug": "nba-min-sac-2026-12-10",
+   "leader_usd": 258.75,
+   "reason": "no current price (market closed?)"
   }
  ],
  "history": [
@@ -14478,10 +14476,14 @@
   {
    "t": "2026-12-10T20:02:12+00:00",
    "equity": 44.79
+  },
+  {
+   "t": "2026-12-10T20:17:13+00:00",
+   "equity": 44.74
   }
  ],
  "kfees": 26.06,
  "copied": 258,
- "skipped": 210,
+ "skipped": 211,
  "median_ts": 1796856432
 }
