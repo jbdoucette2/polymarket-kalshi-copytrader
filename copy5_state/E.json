@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1796958753,
+ "last_ts": 1796962146,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,18 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T10:17:11+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
-   "outcome": "Lilmix",
-   "event_slug": "cs2-lilmix-minken-2026-12-04",
-   "leader_usd": 19.75,
-   "stake": 4.71,
-   "price": 0.775,
-   "leader_price": 0.79,
-   "mult": 2.0
-  },
   {
    "ts": "2026-12-04T10:17:11+00:00",
    "kind": "buy",
@@ -7926,6 +7914,15 @@
    "outcome": "Over",
    "event_slug": "nba-okc-phx-2026-12-10",
    "leader_usd": 245.0,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T04:17:12+00:00",
+   "kind": "skip",
+   "title": "Yaxel Lendeborg: Rebounds O/U 3.5",
+   "outcome": "Yes",
+   "event_slug": "nba-den-gsw-2026-12-10",
+   "leader_usd": 9.7,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14913,10 +14910,14 @@
   {
    "t": "2026-12-11T04:02:16+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T04:17:12+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 557,
+ "skipped": 558,
  "median_ts": 1796942834
 }
