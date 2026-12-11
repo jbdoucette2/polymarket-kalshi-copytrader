@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-11T01:47:26+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-11T02:02:40+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$150.00** (+50.00; after Kalshi fees +42.42) · 36-22 · sold early 0 · 4 open ($25.94) · max drawdown 14.6%
+**$149.16** (+49.16; after Kalshi fees +41.58) · 36-22 · sold early 0 · 4 open ($25.94) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,8 +17,8 @@ Updated 2026-12-11T01:47:26+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 2c |
-| Trail Blazers vs. Mavericks: O/U 224.5 | Over | ic4cream | $7.49 | 92c |
+| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 0c |
+| Trail Blazers vs. Mavericks: O/U 224.5 | Over | ic4cream | $7.49 | 87c |
 | Thunder vs. Suns | Thunder | ic4cream | $7.49 | 58c |
 | Spurs vs. Celtics | Celtics | ic4cream | $7.49 | 44c |
 
@@ -26,6 +26,7 @@ Updated 2026-12-11T01:47:26+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-11 02:02 | skip | Spread: Kraken (-1.5) | Capitals | ic4cream | small bet for this wallet |
 | 12-11 00:47 | skip | Spread: Vikings (-5.5) | Vikings | robloxgamblemaster-2008-10-18 | no price |
 | 12-11 00:47 | skip | Spread: Vikings (-4.5) | Vikings | robloxgamblemaster-2008-10-18 | no price |
 | 12-11 00:47 | skip | Spread: Vikings (-3.5) | Vikings | robloxgamblemaster-2008-10-18 | no price |
@@ -65,7 +66,6 @@ Updated 2026-12-11T01:47:26+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-07 20:47 | buy | Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 at 68c |
 | 12-07 01:32 | skip | Kings vs. Nuggets: 1H O/U 116.5 | Over | CUTJALENHURTS | already have a bet on this game |
 | 12-07 01:02 | buy | Kings vs. Nuggets: O/U 230.5 | Under | ic4cream | $6.06 at 50c |
-| 12-07 00:47 | buy | Texans vs. Steelers: O/U 34.5 | Under | robloxgamblemaster-2008-10-18 | $5.88 at 46c |
 
 ## Walk-forward test (2026-11-24)
 
