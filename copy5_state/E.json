@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1797001071,
+ "last_ts": 1797006043,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,17 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T12:17:25+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: 33 vs Hype Tech - Map 1 Winner",
-   "outcome": "33",
-   "event_slug": "cs2-331-ht1-2026-12-04",
-   "leader_usd": 34.5,
-   "reason": "out of cash",
-   "price": 0.755,
-   "leader_price": 0.675
-  },
   {
    "ts": "2026-12-04T12:17:25+00:00",
    "kind": "skip",
@@ -7852,6 +7841,15 @@
    "outcome": "Inner Circle",
    "event_slug": "dota2-ic-kalmy-2026-12-11",
    "leader_usd": 6.84,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T16:32:12+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Inner Circle vs Kalmychata (BO3) - EPL Masters Play-In Group B",
+   "outcome": "Inner Circle",
+   "event_slug": "dota2-ic-kalmy-2026-12-11",
+   "leader_usd": 7.25,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -15035,10 +15033,14 @@
   {
    "t": "2026-12-11T16:17:14+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T16:32:12+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 584,
+ "skipped": 585,
  "median_ts": 1796942834
 }
