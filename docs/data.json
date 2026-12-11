@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:32:26+00:00",
+ "updated": "2026-12-11T16:47:29+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-11T16:32:12+00:00",
+     "t": "2026-12-11T16:47:15+00:00",
      "equity": 63.1
     }
    ],
@@ -3809,7 +3809,7 @@
      "equity": 60.59
     },
     {
-     "t": "2026-12-11T16:32:12+00:00",
+     "t": "2026-12-11T16:47:15+00:00",
      "equity": 60.61
     }
    ],
@@ -6392,7 +6392,7 @@
      "equity": 48.88
     },
     {
-     "t": "2026-12-11T16:32:12+00:00",
+     "t": "2026-12-11T16:47:15+00:00",
      "equity": 48.88
     }
    ],
@@ -8979,7 +8979,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-11T16:32:12+00:00",
+     "t": "2026-12-11T16:47:15+00:00",
      "equity": 222.62
     }
    ],
@@ -10210,7 +10210,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 282,
-   "skipped": 585,
+   "skipped": 586,
    "max_drawdown_pct": 84.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -11422,7 +11422,7 @@
      "equity": 21.57
     },
     {
-     "t": "2026-12-11T16:32:12+00:00",
+     "t": "2026-12-11T16:47:15+00:00",
      "equity": 21.57
     }
    ],
@@ -12091,6 +12091,15 @@
    ],
    "log": [
     {
+     "ts": "2026-12-11T16:47:15+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Spirit vs LGD Gaming - Game 2 Winner",
+     "outcome": "Team Spirit",
+     "event_slug": "dota2-ts8-lgd-2026-12-11",
+     "leader_usd": 17.0,
+     "reason": "no current price (market closed?)"
+    },
+    {
      "ts": "2026-12-11T16:32:12+00:00",
      "kind": "skip",
      "title": "Dota 2: Inner Circle vs Kalmychata (BO3) - EPL Masters Play-In Group B",
@@ -12684,17 +12693,6 @@
      "reason": "price ran away (0.67 -> 0.94)",
      "price": 0.945,
      "leader_price": 0.67
-    },
-    {
-     "ts": "2026-12-09T20:32:12+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
-     "outcome": "Natus Vincere",
-     "event_slug": "dota2-navi-ts8-2026-12-09",
-     "leader_usd": 514.2,
-     "reason": "too late: outcome already decided",
-     "price": 0.995,
-     "leader_price": 0.868
     }
    ]
   }
