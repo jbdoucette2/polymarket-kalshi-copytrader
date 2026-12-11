@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:32:19+00:00",
+ "updated": "2026-12-11T10:47:25+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-11T10:32:18+00:00",
+     "t": "2026-12-11T10:47:11+00:00",
      "equity": 63.1
     }
    ],
@@ -3809,7 +3809,7 @@
      "equity": 60.46
     },
     {
-     "t": "2026-12-11T10:32:18+00:00",
+     "t": "2026-12-11T10:47:11+00:00",
      "equity": 60.53
     }
    ],
@@ -6392,7 +6392,7 @@
      "equity": 48.86
     },
     {
-     "t": "2026-12-11T10:32:18+00:00",
+     "t": "2026-12-11T10:47:11+00:00",
      "equity": 48.96
     }
    ],
@@ -8979,7 +8979,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-11T10:32:18+00:00",
+     "t": "2026-12-11T10:47:11+00:00",
      "equity": 222.62
     }
    ],
@@ -10210,7 +10210,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 282,
-   "skipped": 577,
+   "skipped": 578,
    "max_drawdown_pct": 84.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -11422,7 +11422,7 @@
      "equity": 21.57
     },
     {
-     "t": "2026-12-11T10:32:18+00:00",
+     "t": "2026-12-11T10:47:11+00:00",
      "equity": 21.57
     }
    ],
@@ -12091,6 +12091,15 @@
    ],
    "log": [
     {
+     "ts": "2026-12-11T10:47:11+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Lynx vs MODUS - Game 1 Winner",
+     "outcome": "Team Lynx",
+     "event_slug": "dota2-lynx-modus-2026-12-11",
+     "leader_usd": 9.4,
+     "reason": "no current price (market closed?)"
+    },
+    {
      "ts": "2026-12-11T06:02:12+00:00",
      "kind": "skip",
      "title": "Kevin Durant: Assists O/U 7.5",
@@ -12704,18 +12713,6 @@
      "price": 0.55,
      "leader_price": 0.433,
      "pnl": -0.24
-    },
-    {
-     "ts": "2026-12-09T20:02:14+00:00",
-     "kind": "buy",
-     "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
-     "outcome": "Team Spirit",
-     "event_slug": "dota2-navi-ts8-2026-12-09",
-     "leader_usd": 615.0,
-     "stake": 1.76,
-     "price": 0.57,
-     "leader_price": 0.709,
-     "mult": 2.0
     }
    ]
   }

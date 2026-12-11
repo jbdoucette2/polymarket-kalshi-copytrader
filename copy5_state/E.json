@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1796968687,
+ "last_ts": 1796985243,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,18 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T11:47:14+00:00",
-   "kind": "buy",
-   "title": "Dota 2: RISE vs Aurora (BO3) - DreamLeague Group Stage",
-   "outcome": "RISE",
-   "event_slug": "dota2-rise1-aur1-2026-12-04",
-   "leader_usd": 11.75,
-   "stake": 3.14,
-   "price": 0.545,
-   "leader_price": 0.47,
-   "mult": 1.33
-  },
   {
    "ts": "2026-12-04T11:47:14+00:00",
    "kind": "buy",
@@ -7870,6 +7858,15 @@
    "outcome": "Yes",
    "event_slug": "nba-hou-lac-2026-12-10",
    "leader_usd": 14.7,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T10:47:11+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Team Lynx vs MODUS - Game 1 Winner",
+   "outcome": "Team Lynx",
+   "event_slug": "dota2-lynx-modus-2026-12-11",
+   "leader_usd": 9.4,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14961,10 +14958,14 @@
   {
    "t": "2026-12-11T10:32:18+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T10:47:11+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 577,
+ "skipped": 578,
  "median_ts": 1796942834
 }
