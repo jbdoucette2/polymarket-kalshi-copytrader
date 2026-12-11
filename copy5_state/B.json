@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 32.0773,
  "since": 1795198438,
- "last_ts": 1796947786,
+ "last_ts": 1796951710,
  "positions": {
   "35291645172588917457521605652032084946130296187859859151580316412122619317107": {
    "cond": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -2685,6 +2685,33 @@
    "outcome": "Knicks",
    "event_slug": "nba-nyk-cha-2026-12-10",
    "leader_usd": 2033.13,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T01:17:19+00:00",
+   "kind": "skip",
+   "title": "Vikings vs. Patriots",
+   "outcome": "Vikings",
+   "event_slug": "nfl-min-ne-2026-12-11",
+   "leader_usd": 3832.95,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T01:17:19+00:00",
+   "kind": "skip",
+   "title": "Spread: Vikings (-1.5)",
+   "outcome": "Vikings",
+   "event_slug": "nfl-min-ne-2026-12-11",
+   "leader_usd": 291.72,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T01:17:19+00:00",
+   "kind": "skip",
+   "title": "Cal State Fullerton Titans vs. Idaho State Bengals",
+   "outcome": "Idaho State Bengals",
+   "event_slug": "cbb-csufl-idhst-2026-12-10",
+   "leader_usd": 945.88,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -9624,10 +9651,14 @@
   {
    "t": "2026-12-11T01:02:11+00:00",
    "equity": 60.6
+  },
+  {
+   "t": "2026-12-11T01:17:19+00:00",
+   "equity": 60.6
   }
  ],
  "kfees": 6.83,
  "copied": 79,
- "skipped": 82,
+ "skipped": 85,
  "median_ts": 1796942834
 }
