@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1796987637,
+ "last_ts": 1796989249,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,18 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T11:47:14+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
-   "outcome": "MARKandLARRY",
-   "event_slug": "cs2-mandl-5dad-2026-12-04",
-   "leader_usd": 19.11,
-   "stake": 4.71,
-   "price": 0.525,
-   "leader_price": 0.88,
-   "mult": 2.0
-  },
   {
    "ts": "2026-12-04T11:47:14+00:00",
    "kind": "buy",
@@ -7864,6 +7852,15 @@
    "outcome": "DO KONCA",
    "event_slug": "dota2-konca-xtreme-2026-12-11",
    "leader_usd": 16.75,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T11:47:21+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Team Lynx vs MODUS - Game 2 Winner",
+   "outcome": "Team Lynx",
+   "event_slug": "dota2-lynx-modus-2026-12-11",
+   "leader_usd": 16.0,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14971,10 +14968,14 @@
   {
    "t": "2026-12-11T11:32:14+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T11:47:21+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 579,
+ "skipped": 580,
  "median_ts": 1796942834
 }
