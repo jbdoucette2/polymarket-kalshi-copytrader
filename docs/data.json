@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:32:15+00:00",
+ "updated": "2026-12-11T12:47:26+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-11T12:32:13+00:00",
+     "t": "2026-12-11T12:47:12+00:00",
      "equity": 63.1
     }
    ],
@@ -3809,7 +3809,7 @@
      "equity": 60.6
     },
     {
-     "t": "2026-12-11T12:32:13+00:00",
+     "t": "2026-12-11T12:47:12+00:00",
      "equity": 60.6
     }
    ],
@@ -6392,7 +6392,7 @@
      "equity": 48.88
     },
     {
-     "t": "2026-12-11T12:32:13+00:00",
+     "t": "2026-12-11T12:47:12+00:00",
      "equity": 48.94
     }
    ],
@@ -8979,7 +8979,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-11T12:32:13+00:00",
+     "t": "2026-12-11T12:47:12+00:00",
      "equity": 222.62
     }
    ],
@@ -10210,7 +10210,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 282,
-   "skipped": 580,
+   "skipped": 581,
    "max_drawdown_pct": 84.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -11422,7 +11422,7 @@
      "equity": 21.57
     },
     {
-     "t": "2026-12-11T12:32:13+00:00",
+     "t": "2026-12-11T12:47:12+00:00",
      "equity": 21.57
     }
    ],
@@ -12091,6 +12091,15 @@
    ],
    "log": [
     {
+     "ts": "2026-12-11T12:47:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Lynx vs MODUS (BO3) - EPL Masters Play-In Group A",
+     "outcome": "Team Lynx",
+     "event_slug": "dota2-lynx-modus-2026-12-11",
+     "leader_usd": 15.25,
+     "reason": "no current price (market closed?)"
+    },
+    {
      "ts": "2026-12-11T11:47:21+00:00",
      "kind": "skip",
      "title": "Dota 2: Team Lynx vs MODUS - Game 2 Winner",
@@ -12695,18 +12704,6 @@
      "reason": "below $1 minimum",
      "price": 0.725,
      "leader_price": 0.777
-    },
-    {
-     "ts": "2026-12-09T20:17:12+00:00",
-     "kind": "buy",
-     "title": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
-     "outcome": "Team Spirit",
-     "event_slug": "dota2-navi-ts8-2026-12-09",
-     "leader_usd": 371.85,
-     "stake": 1.75,
-     "price": 0.365,
-     "leader_price": 0.588,
-     "mult": 2.0
     }
    ]
   }
