@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1797006934,
+ "last_ts": 1797011236,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,17 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T12:17:25+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: 33 vs Hype Tech - Map 1 Winner",
-   "outcome": "Hype Tech",
-   "event_slug": "cs2-331-ht1-2026-12-04",
-   "leader_usd": 7.75,
-   "reason": "out of cash",
-   "price": 0.24,
-   "leader_price": 0.3
-  },
   {
    "ts": "2026-12-04T12:17:25+00:00",
    "kind": "skip",
@@ -7848,6 +7837,15 @@
    "outcome": "Team Spirit",
    "event_slug": "dota2-ts8-lgd-2026-12-11",
    "leader_usd": 17.0,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T18:02:15+00:00",
+   "kind": "skip",
+   "title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
+   "outcome": "Team Spirit",
+   "event_slug": "dota2-ts8-lgd-2026-12-11",
+   "leader_usd": 22.0,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -15055,10 +15053,14 @@
   {
    "t": "2026-12-11T17:47:15+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T18:02:15+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 586,
+ "skipped": 587,
  "median_ts": 1796942834
 }
