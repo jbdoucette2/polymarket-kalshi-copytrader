@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 63.1018,
  "since": 1795198438,
- "last_ts": 1796947857,
+ "last_ts": 1796948904,
  "positions": {},
  "leader_shares": {
   "11376846649846397637629515718287737992489767404893188768280033139373736291692": 139143.03,
@@ -2510,6 +2510,24 @@
    "outcome": "Nets",
    "event_slug": "nba-nop-bkn-2026-12-10",
    "leader_usd": 38908.07,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T00:32:23+00:00",
+   "kind": "skip",
+   "title": "Pelicans vs. Nets",
+   "outcome": "Nets",
+   "event_slug": "nba-nop-bkn-2026-12-10",
+   "leader_usd": 41634.3,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T00:32:23+00:00",
+   "kind": "skip",
+   "title": "Spread: Pelicans (-1.5)",
+   "outcome": "Nets",
+   "event_slug": "nba-nop-bkn-2026-12-10",
+   "leader_usd": 81028.98,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -9437,10 +9455,14 @@
   {
    "t": "2026-12-11T00:17:23+00:00",
    "equity": 63.1
+  },
+  {
+   "t": "2026-12-11T00:32:23+00:00",
+   "equity": 63.1
   }
  ],
  "kfees": 10.55,
  "copied": 77,
- "skipped": 68,
+ "skipped": 70,
  "median_ts": 1796942834
 }

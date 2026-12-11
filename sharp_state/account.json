@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 2504.19,
    "edge": 0.03,
-   "mark": 0.605
+   "mark": 0.545
   },
   "672122461183510869514798715023539721231846835786863749875824470897348050944": {
    "cond": "0x017c6867ab9d660852b42640ed2e49bcba000000000000000000000000000000",
@@ -3240,6 +3240,18 @@
    "price": null,
    "leader_price": 0.51,
    "leader": "CUTJALENHURTS"
+  },
+  {
+   "ts": "2026-12-11T00:33:01+00:00",
+   "kind": "skip",
+   "title": "Vikings vs. Patriots",
+   "outcome": "Vikings",
+   "event_slug": "nfl-min-ne-2026-12-11",
+   "leader_usd": 109020.0,
+   "reason": "no price",
+   "price": null,
+   "leader_price": 0.69,
+   "leader": "robloxgamblemaster-2008-10-18"
   }
  ],
  "history": [
@@ -10162,11 +10174,15 @@
   {
    "t": "2026-12-11T00:18:01+00:00",
    "equity": 148.43
+  },
+  {
+   "t": "2026-12-11T00:33:01+00:00",
+   "equity": 148.12
   }
  ],
  "kfees": 7.58,
  "copied": 62,
- "skipped": 138,
+ "skipped": 139,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -10178,8 +10194,8 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796948203,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1796946820,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796947795,
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1796948452,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796949145,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796778205
  },
  "day": {
@@ -12031,6 +12047,9 @@
    ],
    "0xff1bbddf6807287ca57fa8c87f004e1c9afa6e3a2206c1a9707414f5fa4fc8be": [
     0
+   ],
+   "0x1270a4b70d9dbed8217fa95c7d9f7e29b82ba26a22a81690ddcd26670fecc4c0": [
+    1
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
@@ -12389,6 +12408,18 @@
    ],
    "0x8a27d3542e2c104338b89c236d537f3ca37f3e1d2ab21aa31c9767efca35815b": [
     1
+   ],
+   "0xe5452abb2ff3d4a8b7c867d46c3dcc577f46c5de67e105b8062189d2d7186718": [
+    1
+   ],
+   "0xa5317e4506555246c892cdf995017f54f257231ca0c8bd95256cade0f6ef12db": [
+    1
+   ],
+   "0xa5d5601c02893afbc451942baf5fe5d52270cf400e4f6534f953ff51d5af5d10": [
+    1
+   ],
+   "0xe629dd80d1b1dec48977193342f18153290d5e65994a4091c3dcc8e08e0c811e": [
+    0
    ]
   },
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": {
