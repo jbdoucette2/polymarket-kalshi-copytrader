@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:47:26+00:00",
+ "updated": "2026-12-11T13:02:26+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-11T12:47:12+00:00",
+     "t": "2026-12-11T13:02:12+00:00",
      "equity": 63.1
     }
    ],
@@ -3809,7 +3809,7 @@
      "equity": 60.6
     },
     {
-     "t": "2026-12-11T12:47:12+00:00",
+     "t": "2026-12-11T13:02:12+00:00",
      "equity": 60.6
     }
    ],
@@ -6392,7 +6392,7 @@
      "equity": 48.88
     },
     {
-     "t": "2026-12-11T12:47:12+00:00",
+     "t": "2026-12-11T13:02:12+00:00",
      "equity": 48.94
     }
    ],
@@ -8979,7 +8979,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-11T12:47:12+00:00",
+     "t": "2026-12-11T13:02:12+00:00",
      "equity": 222.62
     }
    ],
@@ -10210,7 +10210,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 282,
-   "skipped": 581,
+   "skipped": 582,
    "max_drawdown_pct": 84.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -11422,7 +11422,7 @@
      "equity": 21.57
     },
     {
-     "t": "2026-12-11T12:47:12+00:00",
+     "t": "2026-12-11T13:02:12+00:00",
      "equity": 21.57
     }
    ],
@@ -12091,6 +12091,15 @@
    ],
    "log": [
     {
+     "ts": "2026-12-11T13:02:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+     "outcome": "DO KONCA",
+     "event_slug": "dota2-konca-xtreme-2026-12-11",
+     "leader_usd": 3.4,
+     "reason": "no current price (market closed?)"
+    },
+    {
      "ts": "2026-12-11T12:47:12+00:00",
      "kind": "skip",
      "title": "Dota 2: Team Lynx vs MODUS (BO3) - EPL Masters Play-In Group A",
@@ -12693,17 +12702,6 @@
      "reason": "price ran away (0.54 -> 0.65)",
      "price": 0.645,
      "leader_price": 0.545
-    },
-    {
-     "ts": "2026-12-09T20:17:12+00:00",
-     "kind": "skip",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 1 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 11.65,
-     "reason": "below $1 minimum",
-     "price": 0.725,
-     "leader_price": 0.777
     }
    ]
   }
