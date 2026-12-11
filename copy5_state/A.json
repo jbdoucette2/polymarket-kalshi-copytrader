@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 63.1018,
  "since": 1795198438,
- "last_ts": 1796844375,
+ "last_ts": 1796947857,
  "positions": {},
  "leader_shares": {
   "11376846649846397637629515718287737992489767404893188768280033139373736291692": 139143.03,
@@ -2502,6 +2502,15 @@
    "price": 0.455,
    "leader_price": 0.44,
    "mult": 0.65
+  },
+  {
+   "ts": "2026-12-11T00:17:23+00:00",
+   "kind": "skip",
+   "title": "Spread: Pelicans (-1.5)",
+   "outcome": "Nets",
+   "event_slug": "nba-nop-bkn-2026-12-10",
+   "leader_usd": 38908.07,
+   "reason": "no current price (market closed?)"
   }
  ],
  "history": [
@@ -9424,10 +9433,14 @@
   {
    "t": "2026-12-11T00:02:13+00:00",
    "equity": 63.1
+  },
+  {
+   "t": "2026-12-11T00:17:23+00:00",
+   "equity": 63.1
   }
  ],
  "kfees": 10.55,
  "copied": 77,
- "skipped": 67,
+ "skipped": 68,
  "median_ts": 1796942834
 }

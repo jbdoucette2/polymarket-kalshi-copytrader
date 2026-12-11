@@ -1,8 +1,8 @@
 # Sharp Filter paper account
 
-Updated 2026-12-11T00:02:39+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-11T00:18:26+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
 
-**$148.58** (+48.58; after Kalshi fees +41.00) · 36-22 · sold early 0 · 4 open ($25.94) · max drawdown 14.6%
+**$148.43** (+48.43; after Kalshi fees +40.85) · 36-22 · sold early 0 · 4 open ($25.94) · max drawdown 14.6%
 
 ## Wallets it copies (and in which sports)
 
@@ -17,7 +17,7 @@ Updated 2026-12-11T00:02:39+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 64c |
+| Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 | 60c |
 | Trail Blazers vs. Mavericks: O/U 224.5 | Over | ic4cream | $7.49 | 57c |
 | Thunder vs. Suns | Thunder | ic4cream | $7.49 | 60c |
 | Spurs vs. Celtics | Celtics | ic4cream | $7.49 | 44c |
@@ -26,6 +26,8 @@ Updated 2026-12-11T00:02:39+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-11 00:18 | skip | Pelicans vs. Nets | Pelicans | CUTJALENHURTS | no price |
+| 12-11 00:18 | skip | Donovan Mitchell: Points O/U 25.5 | No | CUTJALENHURTS | no price |
 | 12-11 00:02 | skip | Nuggets vs. Warriors: O/U 233.5 | Over | ic4cream | no price |
 | 12-10 22:47 | skip | Cavaliers vs. Heat | Cavaliers | ic4cream | small bet for this wallet |
 | 12-10 22:32 | skip | Trey Murphy III: Points O/U 17.5 | No | CUTJALENHURTS | small bet for this wallet |
@@ -64,8 +66,6 @@ Updated 2026-12-11T00:02:39+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-06 23:32 | skip | Spread: Timberwolves (-8.5) | Timberwolves | CUTJALENHURTS | small bet for this wallet |
 | 12-06 23:32 | skip | Spread: Timberwolves (-6.5) | Timberwolves | CUTJALENHURTS | already have a bet on this game |
 | 12-06 23:32 | skip | Clippers vs. Timberwolves: O/U 218.5 | Under | CUTJALENHURTS | already have a bet on this game |
-| 12-06 22:47 | skip | Wizards vs. Knicks | Knicks | CUTJALENHURTS | already have a bet on this game |
-| 12-06 22:17 | buy | Clippers vs. Timberwolves: O/U 217.5 | Under | CUTJALENHURTS | $2.00 at 54c |
 
 ## Walk-forward test (2026-11-24)
 
