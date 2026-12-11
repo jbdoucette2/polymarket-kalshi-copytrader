@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1796967997,
+ "last_ts": 1796968687,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,78 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T11:02:12+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Acend vs XMETA - Map 2 Winner",
-   "outcome": "XMETA",
-   "event_slug": "cs2-ace1-xmeta-2026-12-04",
-   "leader_usd": 21.5,
-   "stake": 4.71,
-   "price": 0.885,
-   "leader_price": 0.86,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-04T11:02:12+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: MARKandLARRY vs 5dads - Map 2 Winner",
-   "outcome": "5dads",
-   "event_slug": "cs2-mandl-5dad-2026-12-04",
-   "leader_usd": 6.75,
-   "stake": 1.8,
-   "price": 0.29,
-   "leader_price": 0.268,
-   "mult": 0.77
-  },
-  {
-   "ts": "2026-12-04T11:17:11+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Rooster vs Staqued - Map 2 Winner",
-   "outcome": "Staqued",
-   "event_slug": "cs2-rstr-staque-2026-12-04",
-   "leader_usd": 5.0,
-   "stake": 1.33,
-   "price": 0.155,
-   "leader_price": 0.2,
-   "mult": 0.57
-  },
-  {
-   "ts": "2026-12-04T11:17:11+00:00",
-   "kind": "buy",
-   "title": "Dota 2: Natus Vincere vs Team Spirit - Game 1 Winner",
-   "outcome": "Natus Vincere",
-   "event_slug": "dota2-navi-ts8-2026-12-04",
-   "leader_usd": 5.7,
-   "stake": 1.52,
-   "price": 0.325,
-   "leader_price": 0.38,
-   "mult": 0.65
-  },
-  {
-   "ts": "2026-12-04T11:32:25+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
-   "outcome": "MARKandLARRY",
-   "event_slug": "cs2-mandl-5dad-2026-12-04",
-   "leader_usd": 16.25,
-   "stake": 4.34,
-   "price": 0.72,
-   "leader_price": 0.65,
-   "mult": 1.84
-  },
-  {
-   "ts": "2026-12-04T11:32:25+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: MARKandLARRY vs 5dads (BO3) - ESL Challenger League Oceania Cup#4 Playoffs",
-   "outcome": "5dads",
-   "event_slug": "cs2-mandl-5dad-2026-12-04",
-   "leader_usd": 8.25,
-   "stake": 2.2,
-   "price": 0.255,
-   "leader_price": 0.33,
-   "mult": 0.94
-  },
   {
    "ts": "2026-12-04T11:47:14+00:00",
    "kind": "buy",
@@ -7888,6 +7816,60 @@
    "outcome": "Yes",
    "event_slug": "nba-hou-lac-2026-12-10",
    "leader_usd": 16.66,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T06:02:12+00:00",
+   "kind": "skip",
+   "title": "Darius Garland: 3-Pointers Made O/U 3.5",
+   "outcome": "Yes",
+   "event_slug": "nba-hou-lac-2026-12-10",
+   "leader_usd": 3.95,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T06:02:12+00:00",
+   "kind": "skip",
+   "title": "Darius Garland: Points O/U 19.5",
+   "outcome": "Yes",
+   "event_slug": "nba-hou-lac-2026-12-10",
+   "leader_usd": 8.82,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T06:02:12+00:00",
+   "kind": "skip",
+   "title": "Derrick Jones Jr.: Rebounds O/U 5.5",
+   "outcome": "Yes",
+   "event_slug": "nba-hou-lac-2026-12-10",
+   "leader_usd": 4.5,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T06:02:12+00:00",
+   "kind": "skip",
+   "title": "Kevin Durant: Points O/U 29.5",
+   "outcome": "Yes",
+   "event_slug": "nba-hou-lac-2026-12-10",
+   "leader_usd": 16.66,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T06:02:12+00:00",
+   "kind": "skip",
+   "title": "Jabari Smith Jr.: Points O/U 14.5",
+   "outcome": "Yes",
+   "event_slug": "nba-hou-lac-2026-12-10",
+   "leader_usd": 16.66,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T06:02:12+00:00",
+   "kind": "skip",
+   "title": "Kevin Durant: Assists O/U 7.5",
+   "outcome": "Yes",
+   "event_slug": "nba-hou-lac-2026-12-10",
+   "leader_usd": 14.7,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14903,10 +14885,14 @@
   {
    "t": "2026-12-11T05:47:13+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T06:02:12+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 571,
+ "skipped": 577,
  "median_ts": 1796942834
 }
