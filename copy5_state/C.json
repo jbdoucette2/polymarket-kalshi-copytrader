@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 24.1104,
  "since": 1795198438,
- "last_ts": 1796942464,
+ "last_ts": 1796946820,
  "positions": {
   "63380640481351416755033388377972109610476180777051367696610040160339651593082": {
    "cond": "0x7c9867567261ab48fd261d3536008328d88350945b920a614bc1d13eac3e8104",
@@ -44,7 +44,7 @@
    "cost": 2.74,
    "kfee": 0.09,
    "opened": "2026-12-10T02:43:37+00:00",
-   "mark": 0.565
+   "mark": 0.575
   },
   "729939784555647974816901893487231777615719894712738554710999656219828813825": {
    "cond": "0x019d219b6292cec275d44809fb042288b8000000000000000000000000000000",
@@ -3003,17 +3003,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-22T22:20:44+00:00",
-   "kind": "skip",
-   "title": "Thunder vs. Heat",
-   "outcome": "Heat",
-   "event_slug": "nba-okc-mia-2026-11-22",
-   "leader_usd": 66.93,
-   "reason": "below $1 minimum",
-   "price": 0.635,
-   "leader_price": 0.69
-  },
   {
    "ts": "2026-11-22T22:20:44+00:00",
    "kind": "buy",
@@ -7612,6 +7601,15 @@
    "outcome": "Cavaliers",
    "event_slug": "nba-cle-mia-2026-12-10",
    "leader_usd": 19.12,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T00:02:13+00:00",
+   "kind": "skip",
+   "title": "Nuggets vs. Warriors: O/U 233.5",
+   "outcome": "Over",
+   "event_slug": "nba-den-gsw-2026-12-10",
+   "leader_usd": 10371.34,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14531,10 +14529,14 @@
   {
    "t": "2026-12-10T23:47:11+00:00",
    "equity": 44.75
+  },
+  {
+   "t": "2026-12-11T00:02:13+00:00",
+   "equity": 44.8
   }
  ],
  "kfees": 26.06,
  "copied": 258,
- "skipped": 213,
+ "skipped": 214,
  "median_ts": 1796942834
 }
