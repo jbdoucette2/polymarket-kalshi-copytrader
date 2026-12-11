@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 32.0773,
  "since": 1795198438,
- "last_ts": 1796951710,
+ "last_ts": 1796966668,
  "positions": {
   "35291645172588917457521605652032084946130296187859859151580316412122619317107": {
    "cond": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
@@ -2712,6 +2712,33 @@
    "outcome": "Idaho State Bengals",
    "event_slug": "cbb-csufl-idhst-2026-12-10",
    "leader_usd": 945.88,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T05:32:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Warriors (-12.5)",
+   "outcome": "Warriors",
+   "event_slug": "nba-den-gsw-2026-12-10",
+   "leader_usd": 98.0,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T05:32:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Warriors (-1.5)",
+   "outcome": "Warriors",
+   "event_slug": "nba-den-gsw-2026-12-10",
+   "leader_usd": 12.0,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T05:32:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Warriors (-4.5)",
+   "outcome": "Warriors",
+   "event_slug": "nba-den-gsw-2026-12-10",
+   "leader_usd": 1.99,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -9719,10 +9746,14 @@
   {
    "t": "2026-12-11T05:17:11+00:00",
    "equity": 60.68
+  },
+  {
+   "t": "2026-12-11T05:32:12+00:00",
+   "equity": 60.68
   }
  ],
  "kfees": 6.83,
  "copied": 79,
- "skipped": 85,
+ "skipped": 88,
  "median_ts": 1796942834
 }

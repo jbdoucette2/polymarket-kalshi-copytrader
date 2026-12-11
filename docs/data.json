@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:17:50+00:00",
+ "updated": "2026-12-11T05:33:38+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-11T05:17:11+00:00",
+     "t": "2026-12-11T05:32:12+00:00",
      "equity": 63.1
     }
    ],
@@ -2605,7 +2605,7 @@
    "open": 5,
    "at_risk": 27.87,
    "copied": 79,
-   "skipped": 85,
+   "skipped": 88,
    "max_drawdown_pct": 52.5,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -3817,7 +3817,7 @@
      "equity": 60.64
     },
     {
-     "t": "2026-12-11T05:17:11+00:00",
+     "t": "2026-12-11T05:32:12+00:00",
      "equity": 60.68
     }
    ],
@@ -4493,6 +4493,33 @@
    ],
    "log": [
     {
+     "ts": "2026-12-11T05:32:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Warriors (-4.5)",
+     "outcome": "Warriors",
+     "event_slug": "nba-den-gsw-2026-12-10",
+     "leader_usd": 1.99,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-11T05:32:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Warriors (-1.5)",
+     "outcome": "Warriors",
+     "event_slug": "nba-den-gsw-2026-12-10",
+     "leader_usd": 12.0,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-11T05:32:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Warriors (-12.5)",
+     "outcome": "Warriors",
+     "event_slug": "nba-den-gsw-2026-12-10",
+     "leader_usd": 98.0,
+     "reason": "no current price (market closed?)"
+    },
+    {
      "ts": "2026-12-11T01:17:19+00:00",
      "kind": "skip",
      "title": "Cal State Fullerton Titans vs. Idaho State Bengals",
@@ -5139,39 +5166,6 @@
      "price": 0.988,
      "leader_price": 0.977,
      "mult": 2.0
-    },
-    {
-     "ts": "2026-11-30T14:17:14+00:00",
-     "kind": "skip",
-     "title": "Will the Left Party (V) be in the next Swedish government?",
-     "outcome": "No",
-     "event_slug": "which-parties-will-be-in-next-swedish-government",
-     "leader_usd": 19.92,
-     "reason": "too late: outcome already decided",
-     "price": 0.998,
-     "leader_price": 0.996
-    },
-    {
-     "ts": "2026-11-30T13:17:13+00:00",
-     "kind": "skip",
-     "title": "Will Ulf Kristersson be the next Prime Minister of Sweden?",
-     "outcome": "Yes",
-     "event_slug": "next-prime-minister-of-sweden",
-     "leader_usd": 28531.54,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-11-30T13:17:13+00:00",
-     "kind": "skip",
-     "title": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
-     "outcome": "No",
-     "event_slug": "next-prime-minister-of-sweden",
-     "leader_usd": 27416.78,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
     }
    ]
   },
@@ -6406,7 +6400,7 @@
      "equity": 48.83
     },
     {
-     "t": "2026-12-11T05:17:11+00:00",
+     "t": "2026-12-11T05:32:12+00:00",
      "equity": 48.91
     }
    ],
@@ -8993,7 +8987,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-11T05:17:11+00:00",
+     "t": "2026-12-11T05:32:12+00:00",
      "equity": 222.62
     }
    ],
@@ -10224,7 +10218,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 282,
-   "skipped": 563,
+   "skipped": 567,
    "max_drawdown_pct": 84.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -11436,7 +11430,7 @@
      "equity": 21.57
     },
     {
-     "t": "2026-12-11T05:17:11+00:00",
+     "t": "2026-12-11T05:32:12+00:00",
      "equity": 21.57
     }
    ],
@@ -12105,6 +12099,42 @@
    ],
    "log": [
     {
+     "ts": "2026-12-11T05:32:12+00:00",
+     "kind": "skip",
+     "title": "Julian Strawther: Points O/U 14.5",
+     "outcome": "Yes",
+     "event_slug": "nba-den-gsw-2026-12-10",
+     "leader_usd": 14.7,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-11T05:32:12+00:00",
+     "kind": "skip",
+     "title": "Rudy Gobert: Points O/U 9.5",
+     "outcome": "Yes",
+     "event_slug": "nba-min-sac-2026-12-10",
+     "leader_usd": 17.64,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-11T05:32:12+00:00",
+     "kind": "skip",
+     "title": "Keegan Murray: Points O/U 14.5",
+     "outcome": "Yes",
+     "event_slug": "nba-min-sac-2026-12-10",
+     "leader_usd": 18.62,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-11T05:32:12+00:00",
+     "kind": "skip",
+     "title": "Gui Santos: Assists O/U 5.5",
+     "outcome": "Yes",
+     "event_slug": "nba-den-gsw-2026-12-10",
+     "leader_usd": 26.46,
+     "reason": "no current price (market closed?)"
+    },
+    {
      "ts": "2026-12-11T05:17:11+00:00",
      "kind": "skip",
      "title": "Darius Acuff Jr.: Points O/U 14.5",
@@ -12719,52 +12749,6 @@
      "stake": 1.76,
      "price": 0.115,
      "leader_price": 0.516,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-09T18:32:13+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Natus Vincere vs Team Spirit - Game 1 Winner",
-     "outcome": "Natus Vincere",
-     "event_slug": "dota2-navi-ts8-2026-12-09",
-     "leader_usd": 330.45,
-     "reason": "price ran away (0.65 -> 0.90)",
-     "price": 0.895,
-     "leader_price": 0.648
-    },
-    {
-     "ts": "2026-12-09T18:17:19+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Natus Vincere vs Team Spirit - Game 1 Winner",
-     "outcome": "Natus Vincere",
-     "event_slug": "dota2-navi-ts8-2026-12-09",
-     "leader_usd": 8.25,
-     "reason": "below $1 minimum",
-     "price": 0.605,
-     "leader_price": 0.55
-    },
-    {
-     "ts": "2026-12-09T18:02:16+00:00",
-     "kind": "sell",
-     "title": "Dota 2: PuckChamp vs Team Lynx - Game 1 Winner",
-     "outcome": "Team Lynx",
-     "event_slug": "dota2-pckcp-lynx-2026-12-09",
-     "leader_usd": 19.7,
-     "fraction": 0.07,
-     "price": 0.924,
-     "leader_price": 0.855,
-     "pnl": -0.0
-    },
-    {
-     "ts": "2026-12-09T18:02:16+00:00",
-     "kind": "buy",
-     "title": "Dota 2: PuckChamp vs Team Lynx - Game 1 Winner",
-     "outcome": "PuckChamp",
-     "event_slug": "dota2-pckcp-lynx-2026-12-09",
-     "leader_usd": 139.34,
-     "stake": 1.76,
-     "price": 0.081,
-     "leader_price": 0.339,
      "mult": 2.0
     }
    ]

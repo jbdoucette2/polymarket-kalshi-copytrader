@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1796965902,
+ "last_ts": 1796966490,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,52 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T10:32:12+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: MARKandLARRY vs 5dads - Map 1 Winner",
-   "outcome": "MARKandLARRY",
-   "event_slug": "cs2-mandl-5dad-2026-12-04",
-   "leader_usd": 1.25,
-   "reason": "below $1 minimum",
-   "price": 0.049,
-   "leader_price": 0.048
-  },
-  {
-   "ts": "2026-12-04T10:47:11+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: GLITCH vs MASONIC - Map 2 Winner",
-   "outcome": "GLITCH",
-   "event_slug": "cs2-glt-msc-2026-12-04",
-   "leader_usd": 42.75,
-   "stake": 4.71,
-   "price": 0.93,
-   "leader_price": 0.845,
-   "mult": 2.0
-  },
-  {
-   "ts": "2026-12-04T10:47:11+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: GLITCH vs MASONIC - Map 2 Winner",
-   "outcome": "MASONIC",
-   "event_slug": "cs2-glt-msc-2026-12-04",
-   "leader_usd": 4.5,
-   "stake": 1.2,
-   "price": 0.09,
-   "leader_price": 0.17,
-   "mult": 0.51
-  },
-  {
-   "ts": "2026-12-04T10:47:11+00:00",
-   "kind": "skip",
-   "title": "Counter-Strike: Acend vs XMETA - Map 2 Winner",
-   "outcome": "XMETA",
-   "event_slug": "cs2-ace1-xmeta-2026-12-04",
-   "leader_usd": 8.75,
-   "reason": "price ran away (0.35 -> 0.50)",
-   "price": 0.5,
-   "leader_price": 0.35
-  },
   {
    "ts": "2026-12-04T10:47:11+00:00",
    "kind": "buy",
@@ -7909,6 +7863,42 @@
    "outcome": "Yes",
    "event_slug": "nba-min-sac-2026-12-10",
    "leader_usd": 60.76,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T05:32:12+00:00",
+   "kind": "skip",
+   "title": "Gui Santos: Assists O/U 5.5",
+   "outcome": "Yes",
+   "event_slug": "nba-den-gsw-2026-12-10",
+   "leader_usd": 26.46,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T05:32:12+00:00",
+   "kind": "skip",
+   "title": "Keegan Murray: Points O/U 14.5",
+   "outcome": "Yes",
+   "event_slug": "nba-min-sac-2026-12-10",
+   "leader_usd": 18.62,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T05:32:12+00:00",
+   "kind": "skip",
+   "title": "Rudy Gobert: Points O/U 9.5",
+   "outcome": "Yes",
+   "event_slug": "nba-min-sac-2026-12-10",
+   "leader_usd": 17.64,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T05:32:12+00:00",
+   "kind": "skip",
+   "title": "Julian Strawther: Points O/U 14.5",
+   "outcome": "Yes",
+   "event_slug": "nba-den-gsw-2026-12-10",
+   "leader_usd": 14.7,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14916,10 +14906,14 @@
   {
    "t": "2026-12-11T05:17:11+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T05:32:12+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 563,
+ "skipped": 567,
  "median_ts": 1796942834
 }
