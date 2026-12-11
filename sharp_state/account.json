@@ -22,7 +22,7 @@
    "leader_name": "CUTJALENHURTS",
    "leader_shares": 2504.19,
    "edge": 0.03,
-   "mark": 0.545
+   "mark": 0.425
   },
   "672122461183510869514798715023539721231846835786863749875824470897348050944": {
    "cond": "0x017c6867ab9d660852b42640ed2e49bcba000000000000000000000000000000",
@@ -3251,6 +3251,42 @@
    "reason": "no price",
    "price": null,
    "leader_price": 0.69,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-11T00:47:16+00:00",
+   "kind": "skip",
+   "title": "Spread: Vikings (-3.5)",
+   "outcome": "Vikings",
+   "event_slug": "nfl-min-ne-2026-12-11",
+   "leader_usd": 14560.0,
+   "reason": "no price",
+   "price": null,
+   "leader_price": 0.56,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-11T00:47:16+00:00",
+   "kind": "skip",
+   "title": "Spread: Vikings (-4.5)",
+   "outcome": "Vikings",
+   "event_slug": "nfl-min-ne-2026-12-11",
+   "leader_usd": 13520.0,
+   "reason": "no price",
+   "price": null,
+   "leader_price": 0.52,
+   "leader": "robloxgamblemaster-2008-10-18"
+  },
+  {
+   "ts": "2026-12-11T00:47:16+00:00",
+   "kind": "skip",
+   "title": "Spread: Vikings (-5.5)",
+   "outcome": "Vikings",
+   "event_slug": "nfl-min-ne-2026-12-11",
+   "leader_usd": 12740.0,
+   "reason": "no price",
+   "price": null,
+   "leader_price": 0.49,
    "leader": "robloxgamblemaster-2008-10-18"
   }
  ],
@@ -10178,11 +10214,15 @@
   {
    "t": "2026-12-11T00:33:01+00:00",
    "equity": 148.12
+  },
+  {
+   "t": "2026-12-11T00:47:16+00:00",
+   "equity": 147.52
   }
  ],
  "kfees": 7.58,
  "copied": 62,
- "skipped": 139,
+ "skipped": 142,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -10193,9 +10233,9 @@
   "0x84dbb7103982e3617704a2ed7d5b39691952aeeb": 1795197375,
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
-  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796948203,
+  "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1796949874,
   "0x27f738fe203827445690339104aae35b20bc44b0": 1796948452,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796949145,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796949862,
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796778205
  },
  "day": {
@@ -10412,12 +10452,6 @@
    ]
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
-   "0x30f6f4867831420db436561a37d31b620b9a86096b992779b487741801d39106": [
-    1
-   ],
-   "0x1e5de98c459a3be3231e76c9974baf6cfd62aed43b54f288e8ae63367fb78b73": [
-    0
-   ],
    "0xee9cc0bde4e4131f79b14575c43d72c6c22ec5afa92ce3d797931dec7b5f3505": [
     1
    ],
@@ -11330,6 +11364,12 @@
    ],
    "0x0118363545c81b39369cd1283c17af67f4000000000000000000000000000000": [
     1
+   ],
+   "0x728bd5f63ccb07de55fab03e76f9617dd2f0f7884f2743f9a1f6b056600eca41": [
+    1
+   ],
+   "0x92582afaa5eb63ee092e6bce78305688ec5555f3248658eb2cb397f157efcac4": [
+    0
    ]
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
@@ -12419,6 +12459,24 @@
     1
    ],
    "0xe629dd80d1b1dec48977193342f18153290d5e65994a4091c3dcc8e08e0c811e": [
+    0
+   ],
+   "0x9552c0d2d7e426f5c28d66584aef361613af134d28b828b8f9a411c60a0bafa1": [
+    0
+   ],
+   "0x715f66199c91b6be83c328efc77c0fa0fe89f4e19c4f11657f6c5774a8e5eb85": [
+    0
+   ],
+   "0x3ccf02f65ae65e3eee54517e5b642007e229c328a3ee7c658df45be83ccb84ca": [
+    0
+   ],
+   "0x99920ffc34ec07e5e2e3d13fc8851b449819c1d6a5ae635680dc901047ed9ea3": [
+    1
+   ],
+   "0x013ed675fb2d2c31a70bdf2aa75550ff5b000000000000000000000000000000": [
+    0
+   ],
+   "0x019dee3f64713a941b161ab2fa2a00def9000000000000000000000000000000": [
     0
    ]
   },
