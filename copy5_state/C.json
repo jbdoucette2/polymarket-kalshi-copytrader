@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 38.3718,
  "since": 1795198438,
- "last_ts": 1796953692,
+ "last_ts": 1797014667,
  "positions": {
   "63380640481351416755033388377972109610476180777051367696610040160339651593082": {
    "cond": "0x7c9867567261ab48fd261d3536008328d88350945b920a614bc1d13eac3e8104",
@@ -44,7 +44,7 @@
    "cost": 2.0,
    "kfee": 0.07,
    "opened": "2026-12-10T17:15:05+00:00",
-   "mark": 0.435
+   "mark": 0.445
   },
   "16039780820562830809938466394239689138691571808788325973937193854265375613899": {
    "cond": "0x3cde7865d919d907270fc37dc0073b930b70439482a98211d564869f64458bf8",
@@ -2995,17 +2995,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-11-23T02:20:56+00:00",
-   "kind": "skip",
-   "title": "Vikings vs. 49ers: O/U 44.5",
-   "outcome": "Over",
-   "event_slug": "nfl-min-sf-2026-11-23",
-   "leader_usd": 24.91,
-   "reason": "price ran away (0.53 -> 0.81)",
-   "price": 0.805,
-   "leader_price": 0.53
-  },
   {
    "ts": "2026-11-23T02:20:56+00:00",
    "kind": "skip",
@@ -7594,6 +7583,15 @@
    "outcome": "Capitals",
    "event_slug": "nhl-wsh-sea-2026-12-10",
    "leader_usd": 4.1,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T18:47:12+00:00",
+   "kind": "skip",
+   "title": "Tennessee Volunteers vs. Purdue Boilermakers: O/U 136.5",
+   "outcome": "Over",
+   "event_slug": "cbb-tenn-pur-2026-12-11",
+   "leader_usd": 101.92,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14813,10 +14811,14 @@
   {
    "t": "2026-12-11T18:32:13+00:00",
    "equity": 48.76
+  },
+  {
+   "t": "2026-12-11T18:47:12+00:00",
+   "equity": 48.8
   }
  ],
  "kfees": 26.06,
  "copied": 258,
- "skipped": 217,
+ "skipped": 218,
  "median_ts": 1796942834
 }
