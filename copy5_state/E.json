@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1796985243,
+ "last_ts": 1796987637,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,18 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T11:47:14+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: WRAITH PCIFIC vs ex-Copenhagen Wolves - Map 1 Winner",
-   "outcome": "ex-Copenhagen Wolves",
-   "event_slug": "cs2-wraith-copenh1-2026-12-04",
-   "leader_usd": 8.25,
-   "stake": 2.2,
-   "price": 0.325,
-   "leader_price": 0.31,
-   "mult": 0.94
-  },
   {
    "ts": "2026-12-04T11:47:14+00:00",
    "kind": "buy",
@@ -7867,6 +7855,15 @@
    "outcome": "Team Lynx",
    "event_slug": "dota2-lynx-modus-2026-12-11",
    "leader_usd": 9.4,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T11:17:13+00:00",
+   "kind": "skip",
+   "title": "Dota 2: DO KONCA vs Xtreme Gaming - Game 1 Winner",
+   "outcome": "DO KONCA",
+   "event_slug": "dota2-konca-xtreme-2026-12-11",
+   "leader_usd": 16.75,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14966,10 +14963,14 @@
   {
    "t": "2026-12-11T11:02:12+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T11:17:13+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 578,
+ "skipped": 579,
  "median_ts": 1796942834
 }
