@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1796955301,
+ "last_ts": 1796955511,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,18 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T10:02:22+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
-   "outcome": "Minkens finest",
-   "event_slug": "cs2-lilmix-minken-2026-12-04",
-   "leader_usd": 10.2,
-   "stake": 2.72,
-   "price": 0.235,
-   "leader_price": 0.227,
-   "mult": 1.16
-  },
   {
    "ts": "2026-12-04T10:02:22+00:00",
    "kind": "skip",
@@ -7931,6 +7919,15 @@
    "outcome": "Over",
    "event_slug": "nba-det-phi-2026-12-10",
    "leader_usd": 443.94,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T02:32:13+00:00",
+   "kind": "skip",
+   "title": "Trae Young: Points O/U 24.5",
+   "outcome": "Yes",
+   "event_slug": "nba-ind-was-2026-12-10",
+   "leader_usd": 58.8,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14890,10 +14887,14 @@
   {
    "t": "2026-12-11T02:17:14+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T02:32:13+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 555,
+ "skipped": 556,
  "median_ts": 1796942834
 }
