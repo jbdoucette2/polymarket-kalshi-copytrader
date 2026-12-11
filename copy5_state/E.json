@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 21.5696,
  "since": 1795198438,
- "last_ts": 1796962146,
+ "last_ts": 1796963265,
  "positions": {},
  "leader_shares": {
   "78083652215768741610079485956636484885308002887261692793586503341662806323474": 38.989242,
@@ -3410,18 +3410,6 @@
   }
  ],
  "log": [
-  {
-   "ts": "2026-12-04T10:17:11+00:00",
-   "kind": "buy",
-   "title": "Counter-Strike: Rooster vs Staqued - Map 1 Winner",
-   "outcome": "Staqued",
-   "event_slug": "cs2-rstr-staque-2026-12-04",
-   "leader_usd": 6.75,
-   "stake": 1.8,
-   "price": 0.065,
-   "leader_price": 0.27,
-   "mult": 0.77
-  },
   {
    "ts": "2026-12-04T10:17:11+00:00",
    "kind": "skip",
@@ -7923,6 +7911,15 @@
    "outcome": "Yes",
    "event_slug": "nba-den-gsw-2026-12-10",
    "leader_usd": 9.7,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-11T04:32:12+00:00",
+   "kind": "skip",
+   "title": "Thunder vs. Suns: O/U 226.5",
+   "outcome": "Over",
+   "event_slug": "nba-okc-phx-2026-12-10",
+   "leader_usd": 424.34,
    "reason": "no current price (market closed?)"
   }
  ],
@@ -14914,10 +14911,14 @@
   {
    "t": "2026-12-11T04:17:12+00:00",
    "equity": 21.57
+  },
+  {
+   "t": "2026-12-11T04:32:12+00:00",
+   "equity": 21.57
   }
  ],
  "kfees": 36.24,
  "copied": 282,
- "skipped": 558,
+ "skipped": 559,
  "median_ts": 1796942834
 }
