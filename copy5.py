@@ -104,7 +104,9 @@ def price_history(token, start, end, buckets=(60, 300)):
     recent days and 5-minute points for older ones, so try each bucket size until one has data."""
     for b in buckets:
         d = get(PRICES, tokenId=token, start=int(start), end=int(end), bucketSeconds=b)
-        h = (d or {}).get("data") or []
+        # The API also appends one point carrying the LATEST price, stamped 'end' when 'end' is in the past:
+        # for a finished game that's the settled 0 or 1, not the price at 'end'. Keep only points before 'end'.
+        h = [x for x in (d or {}).get("data") or [] if int(x["timestamp"]) < int(end)]
         if h:
             return [{"t": int(x["timestamp"]), "p": float(x["price"])} for x in h]
     return []
