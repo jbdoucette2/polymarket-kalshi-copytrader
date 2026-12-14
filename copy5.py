@@ -64,6 +64,9 @@ def get(url, **params):
                 return None
             if r.status_code == 429:
                 time.sleep(3 * 2 ** attempt); continue
+            if 400 <= r.status_code < 500:   # our request is wrong or the endpoint is gone: retrying won't help
+                log(f"request refused {url}: {r.status_code} {r.text[:200]}")
+                return None
             r.raise_for_status()
             return r.json()
         except Exception as e:
@@ -93,11 +96,24 @@ def leader_trades(addr, since, max_pages=MAX_PAGES):
     return sorted(out, key=lambda r: int(r["timestamp"]))
 
 
+PRICES = "https://data-api.polymarket.com/v2/prices-history"  # CLOB's /prices-history was retired in Dec 2026
+
+
+def price_history(token, start, end, buckets=(60, 300)):
+    """[{"t", "p"}] for 'token' between start and end, oldest first. Polymarket keeps 1-minute points for
+    recent days and 5-minute points for older ones, so try each bucket size until one has data."""
+    for b in buckets:
+        d = get(PRICES, tokenId=token, start=int(start), end=int(end), bucketSeconds=b)
+        h = (d or {}).get("data") or []
+        if h:
+            return [{"t": int(x["timestamp"]), "p": float(x["price"])} for x in h]
+    return []
+
+
 def price_at(token, ts, window=1800):
     """Polymarket's price for `token` at the first recorded point at/after `ts` (else the last before it).
     For a live run `ts` is now, so this is the latest price."""
-    d = get(f"{CLOB}/prices-history", market=token, startTs=ts - window, endTs=ts + window, fidelity=1)
-    h = (d or {}).get("history") or []
+    h = price_history(token, ts - window, ts + window)
     after = [x for x in h if x["t"] >= ts]
     before = [x for x in h if x["t"] < ts]
     pt = after[0] if after else (before[-1] if before else None)
