@@ -3,26 +3,77 @@
  "name": "Sharp Filter",
  "addr": "-",
  "start": 100.0,
- "cash": 136.1537,
+ "cash": 126.3454,
  "since": 1795200975,
  "last_ts": 1795200975,
  "positions": {
-  "697698877645980839688543441283969136008751713719430680351219554467008479233": {
-   "cond": "0x018ae231aed3f7043d461c9971412bc5d4000000000000000000000000000000",
-   "idx": 1,
-   "outcome": "Celtics",
-   "title": "Spurs vs. Celtics",
-   "slug": "nba-sas-bos-2026-12-11",
-   "event_slug": "nba-sas-bos-2026-12-11",
-   "shares": 14.831683168316832,
-   "cost": 7.49,
-   "kfee": 0.26,
-   "opened": "2026-12-10T17:17:18+00:00",
+  "39209206112919698479719317924745182568506212334009151681281461071825573881660": {
+   "cond": "0x3f3db8a9ecb6443de9aa10f91573b19badeccb3d8f286e82b3f4720633c6226d",
+   "idx": 0,
+   "outcome": "Bucks",
+   "title": "Bucks vs. Mavericks",
+   "slug": "nba-mil-dal-2026-12-14",
+   "event_slug": "nba-mil-dal-2026-12-14",
+   "shares": 16.436363636363634,
+   "cost": 4.52,
+   "kfee": 0.23,
+   "opened": "2026-12-14T18:16:24+00:00",
    "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
    "leader_name": "ic4cream",
-   "leader_shares": 988.0,
-   "edge": 0.1052,
-   "mark": 0.455
+   "leader_shares": 1222.655173,
+   "edge": 0.0894,
+   "mark": 0.265
+  },
+  "785901598920228807779196602146303256457518131455328416234291780552541339649": {
+   "cond": "0x01bccdf6720c48526c8a2d61cb70e0f79a000000000000000000000000000000",
+   "idx": 1,
+   "outcome": "Devils",
+   "title": "Rangers vs. Devils",
+   "slug": "nhl-nyr-nj-2026-12-15",
+   "event_slug": "nhl-nyr-nj-2026-12-15",
+   "shares": 8.40875912408759,
+   "cost": 5.76,
+   "kfee": 0.13,
+   "opened": "2026-12-14T18:16:24+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 1773.0,
+   "edge": 0.0481,
+   "mark": 0.675
+  },
+  "86081852777967056086523235258103298016822322358657862694808838809772875668882": {
+   "cond": "0xe1ee6ce5990b21a804fac4cb5af747c7ba3d1c1180eed0352fa16523ffa0c187",
+   "idx": 1,
+   "outcome": "Celtics",
+   "title": "Wizards vs. Celtics",
+   "slug": "nba-was-bos-2026-12-14",
+   "event_slug": "nba-was-bos-2026-12-14",
+   "shares": 9.903448275862068,
+   "cost": 7.18,
+   "kfee": 0.14,
+   "opened": "2026-12-14T18:16:24+00:00",
+   "leader": "0x27f738fe203827445690339104aae35b20bc44b0",
+   "leader_name": "ic4cream",
+   "leader_shares": 740.0,
+   "edge": 0.0894,
+   "mark": 0.715
+  },
+  "578038734485345778457290073387584560665882687777091928392460974263724146688": {
+   "cond": "0x014728884afa96ad6ddea19a846d43d9a2000000000000000000000000000000",
+   "idx": 0,
+   "outcome": "Sabres",
+   "title": "Sabres vs. Senators",
+   "slug": "nhl-buf-ott-2026-12-14",
+   "event_slug": "nhl-buf-ott-2026-12-14",
+   "shares": 16.50574712643678,
+   "cost": 7.18,
+   "kfee": 0.29,
+   "opened": "2026-12-14T18:16:24+00:00",
+   "leader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+   "leader_name": "Robloxlegend2008",
+   "leader_shares": 57175.271427,
+   "edge": 0.1551,
+   "mark": 0.425
   }
  },
  "leader_shares": {},
@@ -696,6 +747,17 @@
    "cost": 7.49,
    "pnl": 4.89,
    "kfee": 0.21,
+   "how": "won",
+   "exit_price": 1.0
+  },
+  {
+   "ts": "2026-12-14T18:16:24+00:00",
+   "title": "Spurs vs. Celtics",
+   "outcome": "Celtics",
+   "event_slug": "nba-sas-bos-2026-12-11",
+   "cost": 7.49,
+   "pnl": 7.34,
+   "kfee": 0.26,
    "how": "won",
    "exit_price": 1.0
   }
@@ -3282,6 +3344,114 @@
    "price": null,
    "leader_price": 0.82,
    "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-14T18:16:24+00:00",
+   "kind": "buy",
+   "title": "Bucks vs. Mavericks",
+   "outcome": "Bucks",
+   "event_slug": "nba-mil-dal-2026-12-14",
+   "leader_usd": 356.43,
+   "stake": 4.52,
+   "price": 0.275,
+   "leader_price": 0.292,
+   "leader": "ic4cream",
+   "edge": 0.089,
+   "agree": false,
+   "maker": false
+  },
+  {
+   "ts": "2026-12-14T18:16:24+00:00",
+   "kind": "skip",
+   "title": "Hawks vs. Suns",
+   "outcome": "Suns",
+   "event_slug": "nba-atl-phx-2026-12-14",
+   "leader_usd": 3.54,
+   "reason": "small bet for this wallet",
+   "price": 0.525,
+   "leader_price": 0.59,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-14T18:16:24+00:00",
+   "kind": "skip",
+   "title": "Rangers vs. Devils",
+   "outcome": "Devils",
+   "event_slug": "nhl-nyr-nj-2026-12-15",
+   "leader_usd": 3.3,
+   "reason": "small bet for this wallet",
+   "price": 0.675,
+   "leader_price": 0.66,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-14T18:16:24+00:00",
+   "kind": "skip",
+   "title": "Rangers vs. Devils",
+   "outcome": "Devils",
+   "event_slug": "nhl-nyr-nj-2026-12-15",
+   "leader_usd": 3.3,
+   "reason": "small bet for this wallet",
+   "price": 0.675,
+   "leader_price": 0.66,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-14T18:16:24+00:00",
+   "kind": "buy",
+   "title": "Rangers vs. Devils",
+   "outcome": "Devils",
+   "event_slug": "nhl-nyr-nj-2026-12-15",
+   "leader_usd": 1170.18,
+   "stake": 5.76,
+   "price": 0.685,
+   "leader_price": 0.66,
+   "leader": "ic4cream",
+   "edge": 0.048,
+   "agree": false,
+   "maker": false
+  },
+  {
+   "ts": "2026-12-14T18:16:24+00:00",
+   "kind": "skip",
+   "title": "Spread: 49ers (-7.5)",
+   "outcome": "Chargers",
+   "event_slug": "nfl-sf-lac-2026-12-18",
+   "leader_usd": 2.05,
+   "reason": "small bet for this wallet",
+   "price": 0.39,
+   "leader_price": 0.39,
+   "leader": "ic4cream"
+  },
+  {
+   "ts": "2026-12-14T18:16:24+00:00",
+   "kind": "buy",
+   "title": "Wizards vs. Celtics",
+   "outcome": "Celtics",
+   "event_slug": "nba-was-bos-2026-12-14",
+   "leader_usd": 525.4,
+   "stake": 7.18,
+   "price": 0.725,
+   "leader_price": 0.71,
+   "leader": "ic4cream",
+   "edge": 0.089,
+   "agree": false,
+   "maker": false
+  },
+  {
+   "ts": "2026-12-14T18:16:24+00:00",
+   "kind": "buy",
+   "title": "Sabres vs. Senators",
+   "outcome": "Sabres",
+   "event_slug": "nhl-buf-ott-2026-12-14",
+   "leader_usd": 24013.61,
+   "stake": 7.18,
+   "price": 0.435,
+   "leader_price": 0.42,
+   "leader": "Robloxlegend2008",
+   "edge": 0.155,
+   "agree": false,
+   "maker": false
   }
  ],
  "history": [
@@ -10508,11 +10678,15 @@
   {
    "t": "2026-12-11T19:17:14+00:00",
    "equity": 142.9
+  },
+  {
+   "t": "2026-12-14T18:16:24+00:00",
+   "equity": 150.47
   }
  ],
- "kfees": 7.58,
- "copied": 62,
- "skipped": 143,
+ "kfees": 8.37,
+ "copied": 66,
+ "skipped": 147,
  "lead": {},
  "seen": {
   "0xfe787d2da716d60e8acff57fb87eb13cd4d10319": 1795197375,
@@ -10524,13 +10698,15 @@
   "0x2a69660046d7acc4ab204d7cc5ba78b0776cd2f7": 1795197375,
   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": 1795801403,
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": 1797016239,
-  "0x27f738fe203827445690339104aae35b20bc44b0": 1797014667,
-  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1796989264,
-  "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1796778205
+  "0x27f738fe203827445690339104aae35b20bc44b0": 1797269434,
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": 1797271548,
+  "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": 1797180281,
+  "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563": 1797269524,
+  "0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029": 1797268584,
+  "0x684baa57c338c2549aec0aa3f034f695d72a8409": 1797269163
  },
  "day": {
-  "2026-12-08": 24.41,
-  "2026-12-10": 22.47
+  "2026-12-14": 24.64
  },
  "live": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
@@ -10544,9 +10720,9 @@
    "cost": 21.3
   },
   "0x27f738fe203827445690339104aae35b20bc44b0": {
-   "n": 39,
-   "net": 7.22,
-   "cost": 151.4
+   "n": 40,
+   "net": 14.3,
+   "cost": 158.89
   },
   "0xf68a281980f8c13828e84e147e3822381d6e5b1b": {
    "n": 12,
@@ -10560,7 +10736,32 @@
   }
  },
  "bench": [],
- "recent": [],
+ "recent": [
+  [
+   1797272184,
+   "0x3f3db8a9ecb6443de9aa10f91573b19badeccb3d8f286e82b3f4720633c6226d",
+   0,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1797272184,
+   "0x01bccdf6720c48526c8a2d61cb70e0f79a000000000000000000000000000000",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1797272184,
+   "0xe1ee6ce5990b21a804fac4cb5af747c7ba3d1c1180eed0352fa16523ffa0c187",
+   1,
+   "0x27f738fe203827445690339104aae35b20bc44b0"
+  ],
+  [
+   1797272184,
+   "0x014728884afa96ad6ddea19a846d43d9a2000000000000000000000000000000",
+   0,
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ]
+ ],
  "sides": {
   "0x076daa87c4fe1a85402a9b6b8e0a866224388d4c": {
    "0x5501fc55c35ccc9c714880095f601794e8c60ecbb13765400378793c9ce2cbd3": [
@@ -12367,6 +12568,180 @@
    ],
    "0x1b708dd761061766d8173f4193a14dbdc51b5393ded00ac451349eccf2430170": [
     0
+   ],
+   "0x01ca635eff686aeabbc934060524c42c20000000000000000000000000000000": [
+    0
+   ],
+   "0x01039333b976b8f5c0ce6dcaefdfdf0183000000000000000000000000000000": [
+    1
+   ],
+   "0x3ff7b60021b7721a88b5ac247515e48412603e03ecf15b62492a844fdb33d659": [
+    0
+   ],
+   "0xb17f4c1673e9dd04fa39134c8dc133ea37f378feb6ff750c76abedd2c70ab7ca": [
+    0
+   ],
+   "0x648337c86fea6e17cda5239c3dbe1a5f19e47ee1a0b64140a29d2a1902289a73": [
+    1
+   ],
+   "0xcbcde16e8b6d6cf9ba83766f5b029f84a9d9f5a0fb4579d2e7d5533b4ae39d4b": [
+    0
+   ],
+   "0x0253af92a0f30161e37f419a982e46b220f2ce49980bce647ca386281e3c5b83": [
+    1
+   ],
+   "0x386907d0a3f0cfe4d7ba817a0307ba62b38fac6747fac4110946cc16584d8959": [
+    1
+   ],
+   "0x8efa97d05275713ac1eced0c557149e6d48e6cb3ceb658eeb6083a0095f03fdd": [
+    1
+   ],
+   "0x8c50a0f4a38149bb304553bdd1df15ded2be134fb99da5191e42cacffc08e3b0": [
+    1
+   ],
+   "0xb6cba92b5a61309425870c439e9f9d691bff3a09d63277320da90bd7e7ab5a2b": [
+    0
+   ],
+   "0xf5858ad99228331967181c34d0a7f8a28ac378f581494b46a2ebdc64b9d2adf3": [
+    0
+   ],
+   "0xf4ba71076064e63dcdca0e89394a232dfbfb2e96b58c84d96583c1beb6f603c0": [
+    0
+   ],
+   "0x75d4c9bc0084fdb8015d1381cd548ded4477d9816fa94e02203ce99d8c2b725b": [
+    1
+   ],
+   "0xd301880e53a5f2a044112129d46a92425572c8e365189916790fbf479a8c0f3e": [
+    0
+   ],
+   "0x9ea2d9d1483916e5cbe901036a386566a10b67f5f2f44778a59e0d399df82bca": [
+    0
+   ],
+   "0x014ff6d0a715916ae87c30b8cd2015c503000000000000000000000000000000": [
+    1
+   ],
+   "0xc330b21527d5463fc8a8981538949922b61bbcb1d32b1896fc95c1b7580c4ebc": [
+    0
+   ],
+   "0xabef677d0be1eae80fcf6aacd7e281c55f7f91fb7a180240c366bf81bd99728b": [
+    1
+   ],
+   "0xa59f21c9e8af2407c388cd368734048c45c22e5cc8c9a4caa65c505fcea7f83f": [
+    0
+   ],
+   "0x1cd45bd90d531f12a35139557a6a60ea4099a8e8d4658bcc98a0181f171bf985": [
+    0
+   ],
+   "0xfc0632d956ecd8b58c2e4a7b6062fecb7d35d1f0056590af4eff0ea06a9306b3": [
+    0
+   ],
+   "0xf9ba28077b4d210263d0fb0ff74de4600742e03112af38e7b0f89fe4f4d76ab7": [
+    0
+   ],
+   "0x24a9931e45daf7f4bae3d7c3e830b8d000476e45bfaf7a6c322db7e40609a107": [
+    1
+   ],
+   "0x28e8f6a6870e3d1fb0545babf645fe183c38fae70ad09df27b60a89c3fc5dce6": [
+    1
+   ],
+   "0xf31469bc4a94b43808552da63130144458698acde7905d1b19abd2e032c115e7": [
+    1
+   ],
+   "0xb01555b7cde6c2c54834958edd98c8e39f84383f2ade3243cb78a64f7adce91b": [
+    0
+   ],
+   "0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000": [
+    1
+   ],
+   "0x3e4a0f6333383038cb5af589270768a8b3e3f72d45d02aafa0f9f02ed762823f": [
+    0
+   ],
+   "0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15": [
+    1
+   ],
+   "0x4334286862dbdf7d3de97b7fe0870cf6b1eabc6dec5d3be507a4788406301584": [
+    1
+   ],
+   "0xa828c713dcf98151684e3f13ca659b7b1417ec1a6cdbbce1d0f64a1008ed063a": [
+    1
+   ],
+   "0x54e77f688b5a279641b7b0abc9599dfb649156dd5cb35f59a45eec3fb12f8673": [
+    1
+   ],
+   "0xb0c4a182536178c972887cf18b11a4197441ee7482579ac3efe8c3038a9d2b57": [
+    1
+   ],
+   "0x01fc6929846f21647206bb212d350983b3000000000000000000000000000000": [
+    1
+   ],
+   "0x019462c0fc2eaf03e146fbef7c0a954815000000000000000000000000000000": [
+    1
+   ],
+   "0xf58cf3f3097f66943dcef185b99f635dd5e9220a4b7b9e07feea416e46763a35": [
+    0
+   ],
+   "0xd216c57a2dac9752d39cd37dcc67c80d1b9aa053cf71a19f4bb68554babb0560": [
+    0
+   ],
+   "0xd9563fb7f5ca15864d931b872ec1992eefe3017a6426bbb06e7e92b4f16b828d": [
+    0
+   ],
+   "0x0112efc68a1ccd45015688128f93e87880000000000000000000000000000000": [
+    1
+   ],
+   "0x016014a452c0cf17981f51534604fb12a0000000000000000000000000000000": [
+    1
+   ],
+   "0xf5a7f7e9dac9100491ce5a9a964fbefe8a94a4bad629585d8caf71cc143a2be8": [
+    1
+   ],
+   "0xb693310e25b6c5492a8f18d0ba7c8ba1b3140c871658863ec06edd5432282df8": [
+    1
+   ],
+   "0x01dd5c4aaef47c1910a2538748fd9a871a000000000000000000000000000000": [
+    0
+   ],
+   "0xddb95737e232f88fc57ac2447dc28ac110433861cf0a53333841c18b07acdc31": [
+    0
+   ],
+   "0x7be0d55288d53a11780ba29c1e7ca583734b203e024036ee554bd4b5dd0539b2": [
+    1
+   ],
+   "0xe45c0a2d8a556b12f5be489d50aaaef340538b0eb8f0813492a3f0e02e75b3ac": [
+    0
+   ],
+   "0x2ee3cb53a8f1486feea7e9967ec1a688516f07111482d056ceccab6f7b34bc42": [
+    1
+   ],
+   "0x7ff63ca7eef8aa69df6ad07527e070b427ae704639faef7cb68584cb2c0ffd38": [
+    0
+   ],
+   "0x34d46eda3627402cfaed3a9ebee8107b7bc02ab227938d7361c7c26288f0d6a9": [
+    0
+   ],
+   "0x11a8dfd24235ed4ba49a39b69980123855c7d18e9bc2faf367a62be92ebc5fec": [
+    0
+   ],
+   "0x3f3db8a9ecb6443de9aa10f91573b19badeccb3d8f286e82b3f4720633c6226d": [
+    0
+   ],
+   "0x5ab7e0e8a2aa8f71466746620342ac9ea7117b4430b7edcb97214b8c585849fe": [
+    0
+   ],
+   "0x40d297935a7458cb8c0517e9c50436a1ccf09e3a7f7fa56b73077fc15a6e642b": [
+    1
+   ],
+   "0x01bccdf6720c48526c8a2d61cb70e0f79a000000000000000000000000000000": [
+    1
+   ],
+   "0xe52b3c326c588fb810985b12b6cce93d278ea3c3b66535ddfa36790a3db5a487": [
+    1
+   ],
+   "0x017c693f972712a56440e5f4741dd1b7b7000000000000000000000000000000": [
+    1
+   ],
+   "0xe1ee6ce5990b21a804fac4cb5af747c7ba3d1c1180eed0352fa16523ffa0c187": [
+    1
    ]
   },
   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
@@ -12794,6 +13169,252 @@
    ],
    "0x01a74ef4ea8ad51c3f614669868d0b5b1c000000000000000000000000000000": [
     0
+   ],
+   "0x01ffa2b6f7c58876049b251f4194619f74000000000000000000000000000000": [
+    1
+   ],
+   "0x01a7f7248a7d9fbbe4c6128036fdad53ec000000000000000000000000000000": [
+    1
+   ],
+   "0x01c64201ec107f832f06a44eb4d4610b01000000000000000000000000000000": [
+    1
+   ],
+   "0x0121a6dc98d859695f78c3a5ff051d992d000000000000000000000000000000": [
+    0
+   ],
+   "0x019f224b8d50b3c5a7cfc3408740f4024f000000000000000000000000000000": [
+    1
+   ],
+   "0x015966167bf33c5eaf5c8118c2ea29b31d000000000000000000000000000000": [
+    1
+   ],
+   "0x01e931244a90e0470ff15b6f1941820129000000000000000000000000000000": [
+    1
+   ],
+   "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb": [
+    1
+   ],
+   "0x01039333b976b8f5c0ce6dcaefdfdf0183000000000000000000000000000000": [
+    1
+   ],
+   "0x01540f3598712ea2eee45e75f9614e701d000000000000000000000000000000": [
+    1
+   ],
+   "0x0130698e8eb361de80123efd7227974c4e000000000000000000000000000000": [
+    1
+   ],
+   "0x01ae5bc3f8e10af4a95f4667e73bce4e50000000000000000000000000000000": [
+    0
+   ],
+   "0x01a738ac6761746a3d4123c92b8858aaba000000000000000000000000000000": [
+    1
+   ],
+   "0xf5858ad99228331967181c34d0a7f8a28ac378f581494b46a2ebdc64b9d2adf3": [
+    1
+   ],
+   "0x4a01684203cf189a8cb869c01a6d4bcdbb6e0b4cdaef4316765047874c242bcf": [
+    1
+   ],
+   "0xfb8580a266b42a08a08a62d33a62fcb38e4dabf8fb730b379f0d7b8f6fec7400": [
+    1
+   ],
+   "0x34d01c0aed6f40ff09b01d44ab67c16abf39a5959f0b8b1cdc8818ce1bcd17cb": [
+    1
+   ],
+   "0x0114402d1f2c8cf2e5416d08b90412687d000000000000000000000000000000": [
+    0
+   ],
+   "0x01b115000282b8cbdf79aeeb04f4a19d1e000000000000000000000000000000": [
+    1
+   ],
+   "0x01c8714bdff14fff181db2cb97170988fe000000000000000000000000000000": [
+    1
+   ],
+   "0x01fcb06ae72b0c54044ac4501eba588f2f000000000000000000000000000000": [
+    0
+   ],
+   "0xd24692cb6219370fa8b4985ccae99dd8c069adb69047d61decaf067b34206229": [
+    1
+   ],
+   "0x9b154ff256b201c85697867f16221b027e132e3baeb2b1d7e1a7284fc99ff9b0": [
+    1
+   ],
+   "0x8e285df6d9693f2e0b18601cdd49ec5542f78f96047043c0b4639b1b746d901a": [
+    1
+   ],
+   "0x52fd5c2cdbee53d74df802f7916eacc1c9ddd60b34b00b17ba6032abdd66c8cd": [
+    1
+   ],
+   "0xa241491b7355d93c672182085b18b0cfc2bd6a53fed775f46d762ffaafa73ecc": [
+    1
+   ],
+   "0xa251be071de8f3b1c79fb5858a738fe58c5c5b7ceac28f313d78b938a5b61940": [
+    0
+   ],
+   "0x0105f8763618db892a8eaad490d24f1f92000000000000000000000000000000": [
+    1
+   ],
+   "0x01521804b0d20e8304ee8261eead7f9a28000000000000000000000000000000": [
+    0
+   ],
+   "0x0112efc68a1ccd45015688128f93e87880000000000000000000000000000000": [
+    0
+   ],
+   "0xd64a839f8d1ce4e5948275722125bfebca61eaeb815133842a859faf93d21751": [
+    0
+   ],
+   "0x9db4afc4644943df18ff03c0b36f3c8f992861691921930db6c63a9c7a5eadcc": [
+    0
+   ],
+   "0xe7b466bf6ecce6d9c54037ceb801e863ec17be1635e044ae397bb075ac4dfede": [
+    0
+   ],
+   "0x4747c94a4a97c771522f4dab57d60f21c20077a9fa57077b17086caacefdfc93": [
+    1
+   ],
+   "0xb17f4c1673e9dd04fa39134c8dc133ea37f378feb6ff750c76abedd2c70ab7ca": [
+    1
+   ],
+   "0x918d485dd26943ff75a9f1771f3f8e4d04992c2292a0ff141312453d21bc1641": [
+    1
+   ],
+   "0x01c420ce97b36292b6855af2ce21035268000000000000000000000000000000": [
+    1
+   ],
+   "0xf5a7f7e9dac9100491ce5a9a964fbefe8a94a4bad629585d8caf71cc143a2be8": [
+    0
+   ],
+   "0xf18cfdee694546f8e951a2a4c905a8d15479a7b9f056154ca9cd6ef786b25295": [
+    0
+   ],
+   "0xcff92a6442b6710d3b59b6facfae8ef79101b838f7158eda542b7134f8ad401c": [
+    1
+   ],
+   "0x9bc4fd543f1b28d7772473a4e38cb25fd08c9ecc9d6915139365a489ed36d7b2": [
+    0
+   ],
+   "0x02c742036960c8e05403881b6b931df138c72cf3efa1f9d18b9e9386786d3fc1": [
+    0
+   ],
+   "0x0105a082282cdc570dd979f8ac168e2239000000000000000000000000000000": [
+    0
+   ],
+   "0x0143fa67d55e944a39df9d6a6d1275ae86000000000000000000000000000000": [
+    0
+   ],
+   "0xd8991e82b388780704d1eff04a670f7a6d60a09253bd3b993fe20b85079d2562": [
+    0
+   ],
+   "0x233867f0b2568dc76092456ae47ca25f2be04931a18f9f46e232097a28a33e4a": [
+    0
+   ],
+   "0x411390b4fdce0b074375d977ab60f457b12c7e1b72f21ffddc35d34a83dfeb73": [
+    0
+   ],
+   "0x577f5c547a480e05f14cd3a899b68bf6ad8b639de9b72fb6db8d2ef697f6fc63": [
+    0
+   ],
+   "0x7dbb36193b4991c742fb808fb8a90a3fde7fd4163214824289c5aee79c0edb9a": [
+    1
+   ],
+   "0x453c9c460718c2b5bbcf3ea5fb8b743c30ce7628047f98b6963faf31f97c647a": [
+    1
+   ],
+   "0x6d78e0d39799d9cc835e28e9d626b4414b5ed910befb4272e4c94095e256be27": [
+    0
+   ],
+   "0x77cba057b89501494cad646a0eca9a06f917839e88208e48275ac0f13ad5f1a9": [
+    0
+   ],
+   "0xcbcde16e8b6d6cf9ba83766f5b029f84a9d9f5a0fb4579d2e7d5533b4ae39d4b": [
+    1
+   ],
+   "0xf1c998ba6c6ca60fb911b771dcc99670684758078b1ec724d6a01aab87ea00b0": [
+    1
+   ],
+   "0xacf777b9f6af76dc1a6a6e74824a4878ebeba81333bbbae13a944795715ed666": [
+    1
+   ],
+   "0x9ab5e3c9652b97ea1092dae381b1e92920f91d89bb8dfef4f4a2f72a43a86cd4": [
+    0
+   ],
+   "0x01c5637c9401bfa049d8bf6d3f9ba3db05398d5c9875d92b990973c3ba1e8b5b": [
+    0
+   ],
+   "0x5d96d601834091627c93eea49150d083647eef6e8584fe4d9babe913f18871c5": [
+    1
+   ],
+   "0x96248bd1588b6be9a3f6a97ad9a946a4d566b2fc11b5184e92244353d12a9e5d": [
+    1
+   ],
+   "0x72612d99261785491db735ea64b28be0e2f824796347db62dd13b45305ff3d1b": [
+    1
+   ],
+   "0xfec97237d990417ef78fe2f8c048ec2c23e36020fc8c6ba3d81ece502142a46c": [
+    0
+   ],
+   "0xb41280d55371d786c6303442f58c2ba020d94fcab360b31434510dc092510c2d": [
+    0
+   ],
+   "0xd71a2ba91627eb41eb04cc16a07ef252982ef466cf8884e79520e0ec46e097ee": [
+    0
+   ],
+   "0x01109d8edea834cca22682bb7eeb522883000000000000000000000000000000": [
+    1
+   ],
+   "0x54e77f688b5a279641b7b0abc9599dfb649156dd5cb35f59a45eec3fb12f8673": [
+    0
+   ],
+   "0x01a81d79c0d0df8dadc7b4c4539cad54c2000000000000000000000000000000": [
+    1
+   ],
+   "0x65b47864e9bec1676544d248bb150ade3ee04886ab57c19f5555a2210e42a50b": [
+    0
+   ],
+   "0x7fdac51f6fe44fd5970de14a00b3af0a333ebb875cfc6d7d76cc9e36cd074769": [
+    1
+   ],
+   "0xf131604b7e3ad7504178d36ef9b2b5d80d549e8fe121f08134cc9331507b431a": [
+    1
+   ],
+   "0x59720793e0cd35353ca537bb0fbdcb0ac3b5e272aab26b4c5ee97bceed5430e9": [
+    0
+   ],
+   "0xf6bd0ca896bb5843e2b372eff5e30f0589e1feb1a589ab664e201c7b29ba13b5": [
+    0
+   ],
+   "0x17f7ce8987e7df5c96d052b899aecdfe99e80af4dd0caf507f35b9371a16ebe0": [
+    0
+   ],
+   "0x39e228d73da5b24e48ca2d3530ec946924e84343519f984beae53cbdffc20752": [
+    0
+   ],
+   "0x019c590834522dfcac51d06d44396d38c0000000000000000000000000000000": [
+    0
+   ],
+   "0x39801c351648b08ba814d709d6651212b174520f8f3a2bb6d379ddf1e281ae15": [
+    1
+   ],
+   "0x01e1a889e0f49d5dbfaf7b197077a4249f000000000000000000000000000000": [
+    0
+   ],
+   "0x3e85b88a0014f2215cd8c197752ecc0f212d0e9a6c66aaa107602db54e0a3d77": [
+    0
+   ],
+   "0x85015058137177e4b9574ae938cbeb71753daa81faa65f4e750828aa63dfac5a": [
+    0
+   ],
+   "0x974e4f0c88c05de572ec086fc04355892558b92a640f05d427066abeedc5e520": [
+    0
+   ],
+   "0x336be35ef8c6357c192416f13b626065af8af848386ce6242e5e719c3c2a7344": [
+    0
+   ],
+   "0x83b027b6ef94f3b05ee5967fbc06a633607e122c10f765068eb00a1121864630": [
+    0
+   ],
+   "0x014728884afa96ad6ddea19a846d43d9a2000000000000000000000000000000": [
+    0
    ]
   },
   "0x018d6c652ca2f1d428a1186faafcf03b537eac8a": {
@@ -12838,7 +13459,72 @@
    ],
    "0x02ccdf1f476e641d85c8431556e299b808000300000000000000000000000000": [
     0
+   ],
+   "0x0141563a3ca57d4d5582e83a97104f755b000000000000000000000000000000": [
+    0
+   ],
+   "0x0256aa7a2d6d95810b6ee6db6038ece5a1000300000000000000000000000000": [
+    1
+   ],
+   "0x01c680138bd505de0bc35e34f14984dd6a000000000000000000000000000000": [
+    1
+   ],
+   "0x02ec8a18234f426eae38c2bfebae3ffe81000300000000000000000000000200": [
+    1
+   ],
+   "0x02cbcbed91cc9522d6c79e87c2b237a322000300000000000000000000000000": [
+    0
+   ],
+   "0x015097b601bf349af158e5457a516d51e1000000000000000000000000000000": [
+    0
+   ],
+   "0x019b4ab8f6df7a9cc2c6cfcc57f46060a2000000000000000000000000000000": [
+    0
+   ]
+  },
+  "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563": {
+   "0x01b8d08b4b59091761b2aee3f5be9f04dd000000000000000000000000000000": [
+    0
+   ],
+   "0x01d152943f9a30144614c507df91d82fab000000000000000000000000000000": [
+    0
+   ]
+  },
+  "0x684baa57c338c2549aec0aa3f034f695d72a8409": {
+   "0xca22ae3262f0e66d1414c14cd31a633528adbde6afb89816e0317c16b8b194dd": [
+    1
    ]
   }
- }
+ },
+ "rules": "v3",
+ "bets": [
+  {
+   "token": "39209206112919698479719317924745182568506212334009151681281461071825573881660",
+   "start": 1797296400,
+   "paid": 0.289,
+   "title": "Bucks vs. Mavericks",
+   "outcome": "Bucks"
+  },
+  {
+   "token": "785901598920228807779196602146303256457518131455328416234291780552541339649",
+   "start": 1797379200,
+   "paid": 0.7005,
+   "title": "Rangers vs. Devils",
+   "outcome": "Devils"
+  },
+  {
+   "token": "86081852777967056086523235258103298016822322358657862694808838809772875668882",
+   "start": 1797294600,
+   "paid": 0.7391,
+   "title": "Wizards vs. Celtics",
+   "outcome": "Celtics"
+  },
+  {
+   "token": "578038734485345778457290073387584560665882687777091928392460974263724146688",
+   "start": 1797274800,
+   "paid": 0.4526,
+   "title": "Sabres vs. Senators",
+   "outcome": "Sabres"
+  }
+ ]
 }

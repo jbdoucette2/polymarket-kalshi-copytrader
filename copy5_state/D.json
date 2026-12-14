@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 222.6225,
  "since": 1795198438,
- "last_ts": 1796778205,
+ "last_ts": 1797180281,
  "positions": {},
  "leader_shares": {
   "109090588122297430394175736899765206609534016797445232777650409227773163736730": 50930.04,
@@ -54,7 +54,7 @@
   "592212326775742683308050239592048553284319835918996571874913098896886464512": 21753.309999999998,
   "1266602431097589120290674046806502647544892374019198404726460593524269121536": 13687.42
  },
- "median_usd": 4569.06639992888,
+ "median_usd": 4526.216000337499,
  "closed": [
   {
    "ts": "2026-11-21T21:20:47+00:00",
@@ -1319,6 +1319,78 @@
    "price": 0.605,
    "leader_price": 0.61,
    "mult": 0.6
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Pau FC vs. AS Saint-\u00c9tienne: O/U 2.5",
+   "outcome": "Over",
+   "event_slug": "fr2-pau-ass-2026-12-12-more-markets",
+   "leader_usd": 1228.13,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Pau FC vs. AS Saint-\u00c9tienne: O/U 2.5",
+   "outcome": "Over",
+   "event_slug": "fr2-pau-ass-2026-12-12-more-markets",
+   "leader_usd": 9095.91,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Will Pisa SC win on 2026-12-12?",
+   "outcome": "No",
+   "event_slug": "itsb-pis-asc-2026-12-12",
+   "leader_usd": 3491.95,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Wolverhampton Wanderers FC vs. Millwall FC: O/U 2.5",
+   "outcome": "Under",
+   "event_slug": "elc-wol-mil-2026-12-12-more-markets",
+   "leader_usd": 27619.04,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Will Hellas Verona FC win on 2026-12-13?",
+   "outcome": "No",
+   "event_slug": "itsb-sud-ver-2026-12-13",
+   "leader_usd": 5692.16,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Will Virtus Entella win on 2026-12-13?",
+   "outcome": "Yes",
+   "event_slug": "itsb-ent-are-2026-12-13",
+   "leader_usd": 14769.78,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Club Brugge (-2.5)",
+   "outcome": "Club Brugge",
+   "event_slug": "bel1-bru-wes-2026-12-13-more-markets",
+   "leader_usd": 4317.66,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Union Saint-Gilloise (-1.5)",
+   "outcome": "Union Saint-Gilloise",
+   "event_slug": "bel1-yrm-usg-2026-12-13-more-markets",
+   "leader_usd": 5295.0,
+   "reason": "no current price (market closed?)"
   }
  ],
  "history": [
@@ -8549,10 +8621,14 @@
   {
    "t": "2026-12-11T19:17:13+00:00",
    "equity": 222.62
+  },
+  {
+   "t": "2026-12-14T18:13:12+00:00",
+   "equity": 222.62
   }
  ],
  "kfees": 14.48,
  "copied": 63,
- "skipped": 2,
- "median_ts": 1796942834
+ "skipped": 10,
+ "median_ts": 1797271992
 }

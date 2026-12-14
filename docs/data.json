@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:17:14+00:00",
+ "updated": "2026-12-14T18:16:24+00:00",
  "start": 100.0,
  "base_pct": 0.03,
  "slip": 0.01,
@@ -23,7 +23,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 77,
-   "skipped": 74,
+   "skipped": 110,
    "max_drawdown_pct": 66.6,
    "focus": "NFL, NBA",
    "risk": "High",
@@ -1235,7 +1235,7 @@
      "equity": 63.1
     },
     {
-     "t": "2026-12-11T19:17:13+00:00",
+     "t": "2026-12-14T18:13:12+00:00",
      "equity": 63.1
     }
    ],
@@ -1904,6 +1904,334 @@
    ],
    "log": [
     {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Buffalo Bills win the 2027 NFL AFC Championship?",
+     "outcome": "Yes",
+     "event_slug": "pro-football-2027-afc-champion",
+     "leader_usd": 442.75,
+     "reason": "below $1 minimum",
+     "price": 0.325,
+     "leader_price": 0.32
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will the Buffalo Bills win the 2027 NFL league championship?",
+     "outcome": "Yes",
+     "event_slug": "pro-football-2027-champion-20260729185915366",
+     "leader_usd": 3857.23,
+     "reason": "below $1 minimum",
+     "price": 0.165,
+     "leader_price": 0.16
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Pistons vs. Pacers",
+     "outcome": "Pacers",
+     "event_slug": "nba-det-ind-2026-12-13",
+     "leader_usd": 35332.44,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Rams vs. 49ers: O/U 48.5",
+     "outcome": "Over",
+     "event_slug": "nfl-la-sf-2026-12-13",
+     "leader_usd": 12249.5,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Rams vs. 49ers: O/U 46.5",
+     "outcome": "Over",
+     "event_slug": "nfl-la-sf-2026-12-13",
+     "leader_usd": 20890.13,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Raiders (-3.5)",
+     "outcome": "Raiders",
+     "event_slug": "nfl-lac-lv-2026-12-13",
+     "leader_usd": 70891.01,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Chargers vs. Raiders",
+     "outcome": "Raiders",
+     "event_slug": "nfl-lac-lv-2026-12-13",
+     "leader_usd": 23750.19,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Texans vs. Commanders: O/U 42.5",
+     "outcome": "Under",
+     "event_slug": "nfl-hou-was-2026-12-13",
+     "leader_usd": 2264.39,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Broncos (-1.5)",
+     "outcome": "Broncos",
+     "event_slug": "nfl-den-nyj-2026-12-13",
+     "leader_usd": 23418.85,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Colts vs. Eagles",
+     "outcome": "Colts",
+     "event_slug": "nfl-ind-phi-2026-12-13",
+     "leader_usd": 156039.08,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Colts vs. Eagles: O/U 44.5",
+     "outcome": "Under",
+     "event_slug": "nfl-ind-phi-2026-12-13",
+     "leader_usd": 50465.29,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Falcons vs. Browns: O/U 34.5",
+     "outcome": "Under",
+     "event_slug": "nfl-atl-cle-2026-12-13",
+     "leader_usd": 5885.86,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Falcons vs. Browns: O/U 38.5",
+     "outcome": "Under",
+     "event_slug": "nfl-atl-cle-2026-12-13",
+     "leader_usd": 16187.59,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Falcons vs. Browns: O/U 36.5",
+     "outcome": "Under",
+     "event_slug": "nfl-atl-cle-2026-12-13",
+     "leader_usd": 47407.66,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Colts vs. Eagles: O/U 42.5",
+     "outcome": "Under",
+     "event_slug": "nfl-ind-phi-2026-12-13",
+     "leader_usd": 72719.66,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Texans vs. Commanders: O/U 44.5",
+     "outcome": "Under",
+     "event_slug": "nfl-hou-was-2026-12-13",
+     "leader_usd": 83206.85,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Broncos (-2.5)",
+     "outcome": "Broncos",
+     "event_slug": "nfl-den-nyj-2026-12-13",
+     "leader_usd": 45889.61,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Broncos (-3.5)",
+     "outcome": "Broncos",
+     "event_slug": "nfl-den-nyj-2026-12-13",
+     "leader_usd": 28103.64,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Broncos vs. Jets",
+     "outcome": "Broncos",
+     "event_slug": "nfl-den-nyj-2026-12-13",
+     "leader_usd": 308190.92,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Browns (-1.5)",
+     "outcome": "Browns",
+     "event_slug": "nfl-atl-cle-2026-12-13",
+     "leader_usd": 2448.65,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Browns (-3.5)",
+     "outcome": "Browns",
+     "event_slug": "nfl-atl-cle-2026-12-13",
+     "leader_usd": 90573.19,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Falcons vs. Browns",
+     "outcome": "Browns",
+     "event_slug": "nfl-atl-cle-2026-12-13",
+     "leader_usd": 12988.79,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Browns (-1.5)",
+     "outcome": "Browns",
+     "event_slug": "nfl-atl-cle-2026-12-13",
+     "leader_usd": 80.35,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Broncos (-1.5)",
+     "outcome": "Broncos",
+     "event_slug": "nfl-den-nyj-2026-12-13",
+     "leader_usd": 12.94,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Broncos (-2.5)",
+     "outcome": "Broncos",
+     "event_slug": "nfl-den-nyj-2026-12-13",
+     "leader_usd": 7656.82,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Broncos vs. Jets",
+     "outcome": "Broncos",
+     "event_slug": "nfl-den-nyj-2026-12-13",
+     "leader_usd": 12967.43,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Pelicans vs. Kings",
+     "outcome": "Pelicans",
+     "event_slug": "nba-nop-sac-2026-12-13",
+     "leader_usd": 13801.15,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Celtics (-9.5)",
+     "outcome": "Celtics",
+     "event_slug": "nba-bos-bkn-2026-12-13",
+     "leader_usd": 4.8,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Trail Blazers (-1.5)",
+     "outcome": "Trail Blazers",
+     "event_slug": "nba-atl-por-2026-12-12",
+     "leader_usd": 20380.44,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: King Green vs. Jared Gordon (Catch Weight, Main Card)",
+     "outcome": "Jared Gordon",
+     "event_slug": "ufc-kin-jar1-2026-12-12",
+     "leader_usd": 44346.84,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+     "outcome": "Chase Hooper",
+     "event_slug": "ufc-chr52-cha9-2026-12-12",
+     "leader_usd": 19364.44,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+     "outcome": "Chase Hooper",
+     "event_slug": "ufc-chr52-cha9-2026-12-12",
+     "leader_usd": 29094.42,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Magic vs. 76ers",
+     "outcome": "Magic",
+     "event_slug": "nba-orl-phi-2026-12-12",
+     "leader_usd": 52751.67,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Leeds United FC win on 2026-12-12?",
+     "outcome": "Yes",
+     "event_slug": "epl-liv-lee-2026-12-12",
+     "leader_usd": 1996.74,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Zuffa Boxing Special Event: Wilder vs. Bakole (Heavyweight, Main)",
+     "outcome": "Wilder",
+     "event_slug": "zuffa-wilde-bakol-2026-12-11",
+     "leader_usd": 676.47,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spurs vs. Celtics",
+     "outcome": "Celtics",
+     "event_slug": "nba-sas-bos-2026-12-11",
+     "leader_usd": 6486.0,
+     "reason": "no current price (market closed?)"
+    },
+    {
      "ts": "2026-12-11T10:17:14+00:00",
      "kind": "skip",
      "title": "Spurs vs. Celtics",
@@ -2160,421 +2488,6 @@
      "reason": "below $1 minimum",
      "price": 0.15,
      "leader_price": 0.06
-    },
-    {
-     "ts": "2026-12-07T19:34:01+00:00",
-     "kind": "skip",
-     "title": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08?",
-     "outcome": "No",
-     "event_slug": "chess-gdomma-jsinda-2026-12-08-r12",
-     "leader_usd": 2248.08,
-     "reason": "below $1 minimum",
-     "price": 0.405,
-     "leader_price": 0.4
-    },
-    {
-     "ts": "2026-12-07T19:34:01+00:00",
-     "kind": "skip",
-     "title": "Will Javokhir Sindarov vs. Gukesh Dommaraju end in a draw on 2026-12-07?",
-     "outcome": "No",
-     "event_slug": "chess-jsinda-gdomma-2026-12-07-r11",
-     "leader_usd": 4499.32,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.906
-    },
-    {
-     "ts": "2026-12-07T15:17:18+00:00",
-     "kind": "buy",
-     "title": "Cowboys vs. Seahawks",
-     "outcome": "Cowboys",
-     "event_slug": "nfl-dal-sea-2026-12-08",
-     "leader_usd": 38634.18,
-     "stake": 3.09,
-     "price": 0.305,
-     "leader_price": 0.29,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-07T01:32:14+00:00",
-     "kind": "buy",
-     "title": "Texans vs. Steelers: O/U 38.5",
-     "outcome": "Under",
-     "event_slug": "nfl-hou-pit-2026-12-07",
-     "leader_usd": 46926.38,
-     "stake": 2.89,
-     "price": 0.675,
-     "leader_price": 0.59,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-07T01:32:14+00:00",
-     "kind": "buy",
-     "title": "Texans vs. Steelers: O/U 36.5",
-     "outcome": "Under",
-     "event_slug": "nfl-hou-pit-2026-12-07",
-     "leader_usd": 89366.97,
-     "stake": 2.89,
-     "price": 0.595,
-     "leader_price": 0.51,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T23:47:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Timberwolves (-7.5)",
-     "outcome": "Clippers",
-     "event_slug": "nba-lac-min-2026-12-06",
-     "leader_usd": 25.76,
-     "reason": "below $1 minimum",
-     "price": 0.575,
-     "leader_price": 0.56
-    },
-    {
-     "ts": "2026-12-06T23:47:11+00:00",
-     "kind": "skip",
-     "title": "Clippers vs. Timberwolves",
-     "outcome": "Clippers",
-     "event_slug": "nba-lac-min-2026-12-06",
-     "leader_usd": 322.45,
-     "reason": "below $1 minimum",
-     "price": 0.345,
-     "leader_price": 0.34
-    },
-    {
-     "ts": "2026-12-06T23:47:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Timberwolves (-5.5)",
-     "outcome": "Clippers",
-     "event_slug": "nba-lac-min-2026-12-06",
-     "leader_usd": 2080.5,
-     "reason": "below $1 minimum",
-     "price": 0.505,
-     "leader_price": 0.5
-    },
-    {
-     "ts": "2026-12-06T22:47:12+00:00",
-     "kind": "skip",
-     "title": "Clippers vs. Timberwolves",
-     "outcome": "Timberwolves",
-     "event_slug": "nba-lac-min-2026-12-06",
-     "leader_usd": 4556.66,
-     "reason": "below $1 minimum",
-     "price": 0.695,
-     "leader_price": 0.69
-    },
-    {
-     "ts": "2026-12-06T22:17:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Jazz (-3.5)",
-     "outcome": "Jazz",
-     "event_slug": "nba-mil-uta-2026-12-06",
-     "leader_usd": 19.85,
-     "reason": "below $1 minimum",
-     "price": 0.465,
-     "leader_price": 0.45
-    },
-    {
-     "ts": "2026-12-06T21:32:12+00:00",
-     "kind": "buy",
-     "title": "Bills vs. Patriots",
-     "outcome": "Bills",
-     "event_slug": "nfl-buf-ne-2026-12-06",
-     "leader_usd": 10220.27,
-     "stake": 1.24,
-     "price": 0.655,
-     "leader_price": 0.79,
-     "mult": 0.79
-    },
-    {
-     "ts": "2026-12-06T21:17:13+00:00",
-     "kind": "buy",
-     "title": "Bills vs. Patriots: O/U 42.5",
-     "outcome": "Under",
-     "event_slug": "nfl-buf-ne-2026-12-06",
-     "leader_usd": 31363.08,
-     "stake": 3.87,
-     "price": 0.425,
-     "leader_price": 0.41,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T21:17:13+00:00",
-     "kind": "skip",
-     "title": "Dolphins vs. Broncos",
-     "outcome": "Broncos",
-     "event_slug": "nfl-mia-den-2026-12-06",
-     "leader_usd": 552.0,
-     "reason": "below $1 minimum",
-     "price": 0.905,
-     "leader_price": 0.92
-    },
-    {
-     "ts": "2026-12-06T19:47:09+00:00",
-     "kind": "buy",
-     "title": "Chargers vs. Buccaneers",
-     "outcome": "Chargers",
-     "event_slug": "nfl-lac-tb-2026-12-06",
-     "leader_usd": 12370.26,
-     "stake": 1.84,
-     "price": 0.145,
-     "leader_price": 0.11,
-     "mult": 0.95
-    },
-    {
-     "ts": "2026-12-06T18:02:21+00:00",
-     "kind": "buy",
-     "title": "Spread: Buccaneers (-5.5)",
-     "outcome": "Chargers",
-     "event_slug": "nfl-lac-tb-2026-12-06",
-     "leader_usd": 72572.7,
-     "stake": 3.87,
-     "price": 0.485,
-     "leader_price": 0.48,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T18:02:21+00:00",
-     "kind": "buy",
-     "title": "Spread: Buccaneers (-6.5)",
-     "outcome": "Chargers",
-     "event_slug": "nfl-lac-tb-2026-12-06",
-     "leader_usd": 15517.79,
-     "stake": 2.31,
-     "price": 0.535,
-     "leader_price": 0.53,
-     "mult": 1.19
-    },
-    {
-     "ts": "2026-12-06T18:02:21+00:00",
-     "kind": "buy",
-     "title": "Chargers vs. Buccaneers",
-     "outcome": "Chargers",
-     "event_slug": "nfl-lac-tb-2026-12-06",
-     "leader_usd": 72458.03,
-     "stake": 3.87,
-     "price": 0.305,
-     "leader_price": 0.29,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T17:32:14+00:00",
-     "kind": "buy",
-     "title": "Jaguars vs. Bears",
-     "outcome": "Bears",
-     "event_slug": "nfl-jax-chi-2026-12-06",
-     "leader_usd": 7750.14,
-     "stake": 1.15,
-     "price": 0.625,
-     "leader_price": 0.61,
-     "mult": 0.6
-    },
-    {
-     "ts": "2026-12-05T21:02:15+00:00",
-     "kind": "skip",
-     "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-     "outcome": "Yaroslav Amosov",
-     "event_slug": "ufc-yar-ian1-2026-12-05",
-     "leader_usd": 12239.62,
-     "reason": "too late: outcome already decided",
-     "price": 0.001,
-     "leader_price": 0.006
-    },
-    {
-     "ts": "2026-12-05T15:47:08+00:00",
-     "kind": "buy",
-     "title": "UFC Fight Night: Mehemmedeli Osmanli vs. Pavel Andrusca (Bantamweight, Prelims)",
-     "outcome": "Pavel Andrusca",
-     "event_slug": "ufc-mehosm-pavand-2026-12-05",
-     "leader_usd": 19842.65,
-     "stake": 3.95,
-     "price": 0.595,
-     "leader_price": 0.57,
-     "mult": 1.44
-    },
-    {
-     "ts": "2026-12-05T15:32:12+00:00",
-     "kind": "buy",
-     "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-     "outcome": "Yes",
-     "event_slug": "epl-mun-cov-2026-12-05",
-     "leader_usd": 29756.37,
-     "stake": 5.49,
-     "price": 0.235,
-     "leader_price": 0.23,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-05T15:17:10+00:00",
-     "kind": "buy",
-     "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-     "outcome": "Yes",
-     "event_slug": "epl-mun-cov-2026-12-05",
-     "leader_usd": 38269.54,
-     "stake": 5.49,
-     "price": 0.235,
-     "leader_price": 0.22,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-05T15:17:10+00:00",
-     "kind": "skip",
-     "title": "Will Manchester United FC win on 2026-12-05?",
-     "outcome": "No",
-     "event_slug": "epl-mun-cov-2026-12-05",
-     "leader_usd": 163.82,
-     "reason": "below $1 minimum",
-     "price": 0.415,
-     "leader_price": 0.44
-    },
-    {
-     "ts": "2026-12-05T15:02:14+00:00",
-     "kind": "skip",
-     "title": "Will Coventry City FC win on 2026-12-05?",
-     "outcome": "No",
-     "event_slug": "epl-mun-cov-2026-12-05",
-     "leader_usd": 3819.71,
-     "reason": "below $1 minimum",
-     "price": 0.835,
-     "leader_price": 0.84
-    },
-    {
-     "ts": "2026-12-05T15:02:14+00:00",
-     "kind": "buy",
-     "title": "Will Manchester United FC win on 2026-12-05?",
-     "outcome": "No",
-     "event_slug": "epl-mun-cov-2026-12-05",
-     "leader_usd": 24717.32,
-     "stake": 4.92,
-     "price": 0.445,
-     "leader_price": 0.45,
-     "mult": 1.79
-    },
-    {
-     "ts": "2026-12-05T15:02:14+00:00",
-     "kind": "buy",
-     "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-     "outcome": "Yes",
-     "event_slug": "epl-mun-cov-2026-12-05",
-     "leader_usd": 18957.79,
-     "stake": 3.77,
-     "price": 0.295,
-     "leader_price": 0.28,
-     "mult": 1.37
-    },
-    {
-     "ts": "2026-12-05T14:47:11+00:00",
-     "kind": "buy",
-     "title": "Will Coventry City FC win on 2026-12-05?",
-     "outcome": "No",
-     "event_slug": "epl-mun-cov-2026-12-05",
-     "leader_usd": 30257.19,
-     "stake": 5.49,
-     "price": 0.855,
-     "leader_price": 0.84,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-05T14:47:11+00:00",
-     "kind": "buy",
-     "title": "Will Manchester United FC win on 2026-12-05?",
-     "outcome": "No",
-     "event_slug": "epl-mun-cov-2026-12-05",
-     "leader_usd": 160990.42,
-     "stake": 5.49,
-     "price": 0.445,
-     "leader_price": 0.4,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-05T14:32:12+00:00",
-     "kind": "buy",
-     "title": "Will Manchester United FC win on 2026-12-05?",
-     "outcome": "No",
-     "event_slug": "epl-mun-cov-2026-12-05",
-     "leader_usd": 190979.52,
-     "stake": 5.49,
-     "price": 0.415,
-     "leader_price": 0.4,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-05T01:32:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Spurs (-8.5)",
-     "outcome": "Spurs",
-     "event_slug": "nba-sas-dal-2026-12-04",
-     "leader_usd": 10204.48,
-     "stake": 2.08,
-     "price": 0.535,
-     "leader_price": 0.52,
-     "mult": 0.74
-    },
-    {
-     "ts": "2026-12-04T18:02:11+00:00",
-     "kind": "skip",
-     "title": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-11?",
-     "outcome": "No",
-     "event_slug": "chess-gdomma-jsinda-2026-12-11-r14",
-     "leader_usd": 5.57,
-     "reason": "below $1 minimum",
-     "price": 0.095,
-     "leader_price": 0.05
-    },
-    {
-     "ts": "2026-12-04T18:02:11+00:00",
-     "kind": "skip",
-     "title": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
-     "outcome": "No",
-     "event_slug": "2026-world-chess-championship-winner",
-     "leader_usd": 63.78,
-     "reason": "below $1 minimum",
-     "price": 0.046,
-     "leader_price": 0.037
-    },
-    {
-     "ts": "2026-12-04T17:47:14+00:00",
-     "kind": "skip",
-     "title": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
-     "outcome": "Yes",
-     "event_slug": "2026-world-chess-championship-winner",
-     "leader_usd": 46.13,
-     "reason": "below $1 minimum",
-     "price": 0.032,
-     "leader_price": 0.036
-    },
-    {
-     "ts": "2026-12-04T17:47:14+00:00",
-     "kind": "skip",
-     "title": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
-     "outcome": "No",
-     "event_slug": "2026-world-chess-championship-winner",
-     "leader_usd": 29.64,
-     "reason": "below $1 minimum",
-     "price": 0.033,
-     "leader_price": 0.039
-    },
-    {
-     "ts": "2026-12-04T17:32:12+00:00",
-     "kind": "skip",
-     "title": "Will Javokhir Sindarov win on 2026-12-04 at FIDE World Chess Championship 2026?",
-     "outcome": "No",
-     "event_slug": "chess-jsinda-gdomma-2026-12-04-r9",
-     "leader_usd": 5.53,
-     "reason": "below $1 minimum",
-     "price": 0.4,
-     "leader_price": 0.415
-    },
-    {
-     "ts": "2026-12-04T00:17:15+00:00",
-     "kind": "skip",
-     "title": "Spread: Heat (-11.5)",
-     "outcome": "Wizards",
-     "event_slug": "nba-was-mia-2026-12-03",
-     "leader_usd": 236.88,
-     "reason": "below $1 minimum",
-     "price": 0.565,
-     "leader_price": 0.56
     }
    ]
   },
@@ -2583,21 +2496,21 @@
    "name": "Flipadelphia",
    "addr": "0x448861155279dbf833d041b963e3ac854599e319",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 60.59,
-   "cash": 32.08,
-   "pnl": -39.41,
-   "pnl_after_kalshi_fees": -46.24,
-   "return_pct": -39.4,
-   "realized": -40.03,
+   "equity": 66.15,
+   "cash": 41.28,
+   "pnl": -33.85,
+   "pnl_after_kalshi_fees": -40.68,
+   "return_pct": -33.8,
+   "realized": -34.65,
    "kalshi_fees": 6.83,
-   "settled": 54,
-   "won": 20,
+   "settled": 55,
+   "won": 21,
    "lost": 34,
    "sold_early": 2,
-   "open": 5,
-   "at_risk": 27.87,
+   "open": 4,
+   "at_risk": 24.05,
    "copied": 79,
-   "skipped": 88,
+   "skipped": 130,
    "max_drawdown_pct": 52.5,
    "focus": "College football, NFL",
    "risk": "Medium",
@@ -2665,8 +2578,8 @@
      "equity": 85.69
     },
     {
-     "t": "2026-11-23T17:20:51+00:00",
-     "equity": 72.52
+     "t": "2026-11-23T18:20:47+00:00",
+     "equity": 72.2
     },
     {
      "t": "2026-11-23T21:21:30+00:00",
@@ -2709,8 +2622,8 @@
      "equity": 73.29
     },
     {
-     "t": "2026-11-24T09:02:12+00:00",
-     "equity": 73.2
+     "t": "2026-11-24T09:17:14+00:00",
+     "equity": 73.19
     },
     {
      "t": "2026-11-24T10:17:13+00:00",
@@ -2725,8 +2638,8 @@
      "equity": 74.23
     },
     {
-     "t": "2026-11-24T13:17:12+00:00",
-     "equity": 74.38
+     "t": "2026-11-24T13:32:12+00:00",
+     "equity": 74.18
     },
     {
      "t": "2026-11-24T14:32:14+00:00",
@@ -2769,7 +2682,7 @@
      "equity": 76.65
     },
     {
-     "t": "2026-11-25T01:02:13+00:00",
+     "t": "2026-11-25T01:17:24+00:00",
      "equity": 76.44
     },
     {
@@ -2813,8 +2726,8 @@
      "equity": 73.52
     },
     {
-     "t": "2026-11-25T13:17:21+00:00",
-     "equity": 73.39
+     "t": "2026-11-25T13:32:12+00:00",
+     "equity": 73.19
     },
     {
      "t": "2026-11-25T14:32:13+00:00",
@@ -2829,8 +2742,8 @@
      "equity": 73.22
     },
     {
-     "t": "2026-11-25T17:47:14+00:00",
-     "equity": 73.92
+     "t": "2026-11-25T18:02:21+00:00",
+     "equity": 74.02
     },
     {
      "t": "2026-11-25T19:02:25+00:00",
@@ -2857,8 +2770,8 @@
      "equity": 74.98
     },
     {
-     "t": "2026-11-26T02:32:16+00:00",
-     "equity": 75.07
+     "t": "2026-11-26T02:47:17+00:00",
+     "equity": 74.94
     },
     {
      "t": "2026-11-26T03:47:15+00:00",
@@ -2873,8 +2786,8 @@
      "equity": 74.85
     },
     {
-     "t": "2026-11-26T07:32:12+00:00",
-     "equity": 75.99
+     "t": "2026-11-26T07:47:13+00:00",
+     "equity": 75.82
     },
     {
      "t": "2026-11-26T08:47:11+00:00",
@@ -2889,8 +2802,8 @@
      "equity": 75.38
     },
     {
-     "t": "2026-11-26T11:47:14+00:00",
-     "equity": 75.56
+     "t": "2026-11-26T12:02:13+00:00",
+     "equity": 75.67
     },
     {
      "t": "2026-11-26T13:02:13+00:00",
@@ -2901,8 +2814,8 @@
      "equity": 77.29
     },
     {
-     "t": "2026-11-26T15:02:15+00:00",
-     "equity": 77.36
+     "t": "2026-11-26T15:17:15+00:00",
+     "equity": 77.01
     },
     {
      "t": "2026-11-26T16:17:13+00:00",
@@ -2917,8 +2830,8 @@
      "equity": 81.88
     },
     {
-     "t": "2026-11-26T19:17:13+00:00",
-     "equity": 81.42
+     "t": "2026-11-26T19:32:12+00:00",
+     "equity": 81.59
     },
     {
      "t": "2026-11-26T20:32:12+00:00",
@@ -2933,7 +2846,7 @@
      "equity": 81.32
     },
     {
-     "t": "2026-11-26T23:32:11+00:00",
+     "t": "2026-11-26T23:47:18+00:00",
      "equity": 80.97
     },
     {
@@ -2949,8 +2862,8 @@
      "equity": 81.52
     },
     {
-     "t": "2026-11-27T05:02:13+00:00",
-     "equity": 81.45
+     "t": "2026-11-27T05:17:13+00:00",
+     "equity": 81.4
     },
     {
      "t": "2026-11-27T06:17:13+00:00",
@@ -2961,8 +2874,8 @@
      "equity": 79.23
     },
     {
-     "t": "2026-11-27T08:17:24+00:00",
-     "equity": 77.85
+     "t": "2026-11-27T08:32:15+00:00",
+     "equity": 77.64
     },
     {
      "t": "2026-11-27T09:32:16+00:00",
@@ -2977,8 +2890,8 @@
      "equity": 79.28
     },
     {
-     "t": "2026-11-27T12:32:21+00:00",
-     "equity": 78.82
+     "t": "2026-11-27T12:47:11+00:00",
+     "equity": 78.93
     },
     {
      "t": "2026-11-27T13:47:12+00:00",
@@ -2993,8 +2906,8 @@
      "equity": 78.63
     },
     {
-     "t": "2026-11-27T16:47:12+00:00",
-     "equity": 78.98
+     "t": "2026-11-27T17:02:12+00:00",
+     "equity": 79.0
     },
     {
      "t": "2026-11-27T18:02:12+00:00",
@@ -3005,12 +2918,12 @@
      "equity": 75.93
     },
     {
-     "t": "2026-11-27T20:02:12+00:00",
-     "equity": 76.45
+     "t": "2026-11-27T20:17:12+00:00",
+     "equity": 75.82
     },
     {
-     "t": "2026-11-27T21:02:12+00:00",
-     "equity": 74.14
+     "t": "2026-11-27T21:17:17+00:00",
+     "equity": 72.29
     },
     {
      "t": "2026-11-27T22:17:12+00:00",
@@ -3021,8 +2934,8 @@
      "equity": 70.85
     },
     {
-     "t": "2026-11-28T00:17:12+00:00",
-     "equity": 71.86
+     "t": "2026-11-28T00:32:22+00:00",
+     "equity": 73.27
     },
     {
      "t": "2026-11-28T01:32:12+00:00",
@@ -3037,8 +2950,8 @@
      "equity": 71.52
     },
     {
-     "t": "2026-11-28T04:47:11+00:00",
-     "equity": 71.61
+     "t": "2026-11-28T05:02:13+00:00",
+     "equity": 71.62
     },
     {
      "t": "2026-11-28T06:17:12+00:00",
@@ -3049,12 +2962,12 @@
      "equity": 71.4
     },
     {
-     "t": "2026-11-28T08:17:14+00:00",
-     "equity": 71.27
+     "t": "2026-11-28T08:32:13+00:00",
+     "equity": 71.41
     },
     {
-     "t": "2026-11-28T09:17:12+00:00",
-     "equity": 71.76
+     "t": "2026-11-28T09:32:12+00:00",
+     "equity": 71.7
     },
     {
      "t": "2026-11-28T10:32:12+00:00",
@@ -3065,8 +2978,8 @@
      "equity": 71.01
     },
     {
-     "t": "2026-11-28T12:32:11+00:00",
-     "equity": 70.68
+     "t": "2026-11-28T12:47:12+00:00",
+     "equity": 70.53
     },
     {
      "t": "2026-11-28T13:47:13+00:00",
@@ -3081,7 +2994,7 @@
      "equity": 70.83
     },
     {
-     "t": "2026-11-28T16:47:12+00:00",
+     "t": "2026-11-28T17:02:14+00:00",
      "equity": 70.76
     },
     {
@@ -3093,12 +3006,12 @@
      "equity": 76.11
     },
     {
-     "t": "2026-11-28T20:02:11+00:00",
-     "equity": 74.77
+     "t": "2026-11-28T20:17:12+00:00",
+     "equity": 74.4
     },
     {
-     "t": "2026-11-28T21:02:11+00:00",
-     "equity": 73.73
+     "t": "2026-11-28T21:17:09+00:00",
+     "equity": 73.58
     },
     {
      "t": "2026-11-28T22:17:11+00:00",
@@ -3109,11 +3022,11 @@
      "equity": 73.8
     },
     {
-     "t": "2026-11-29T00:17:21+00:00",
-     "equity": 73.82
+     "t": "2026-11-29T00:32:19+00:00",
+     "equity": 73.85
     },
     {
-     "t": "2026-11-29T01:17:21+00:00",
+     "t": "2026-11-29T01:32:20+00:00",
      "equity": 73.84
     },
     {
@@ -3125,8 +3038,8 @@
      "equity": 74.03
     },
     {
-     "t": "2026-11-29T05:02:14+00:00",
-     "equity": 73.75
+     "t": "2026-11-29T05:17:11+00:00",
+     "equity": 74.3
     },
     {
      "t": "2026-11-29T06:17:12+00:00",
@@ -3141,8 +3054,8 @@
      "equity": 74.48
     },
     {
-     "t": "2026-11-29T09:17:13+00:00",
-     "equity": 74.14
+     "t": "2026-11-29T09:32:12+00:00",
+     "equity": 74.0
     },
     {
      "t": "2026-11-29T10:32:13+00:00",
@@ -3153,12 +3066,12 @@
      "equity": 72.53
     },
     {
-     "t": "2026-11-29T12:32:13+00:00",
-     "equity": 72.27
+     "t": "2026-11-29T12:47:11+00:00",
+     "equity": 69.64
     },
     {
-     "t": "2026-11-29T13:32:22+00:00",
-     "equity": 70.62
+     "t": "2026-11-29T13:47:11+00:00",
+     "equity": 70.94
     },
     {
      "t": "2026-11-29T14:47:14+00:00",
@@ -3169,12 +3082,12 @@
      "equity": 70.16
     },
     {
-     "t": "2026-11-29T16:47:13+00:00",
-     "equity": 78.13
+     "t": "2026-11-29T17:02:15+00:00",
+     "equity": 78.31
     },
     {
-     "t": "2026-11-29T17:47:12+00:00",
-     "equity": 78.18
+     "t": "2026-11-29T18:02:13+00:00",
+     "equity": 78.03
     },
     {
      "t": "2026-11-29T19:02:19+00:00",
@@ -3185,8 +3098,8 @@
      "equity": 77.46
     },
     {
-     "t": "2026-11-29T21:02:12+00:00",
-     "equity": 77.49
+     "t": "2026-11-29T21:17:18+00:00",
+     "equity": 77.46
     },
     {
      "t": "2026-11-29T22:17:15+00:00",
@@ -3197,12 +3110,12 @@
      "equity": 77.56
     },
     {
-     "t": "2026-11-30T00:17:15+00:00",
-     "equity": 77.79
+     "t": "2026-11-30T00:32:12+00:00",
+     "equity": 77.74
     },
     {
-     "t": "2026-11-30T01:17:14+00:00",
-     "equity": 77.75
+     "t": "2026-11-30T01:32:13+00:00",
+     "equity": 77.78
     },
     {
      "t": "2026-11-30T02:32:12+00:00",
@@ -3213,11 +3126,11 @@
      "equity": 77.9
     },
     {
-     "t": "2026-11-30T04:32:19+00:00",
-     "equity": 77.88
+     "t": "2026-11-30T04:47:12+00:00",
+     "equity": 77.87
     },
     {
-     "t": "2026-11-30T05:32:12+00:00",
+     "t": "2026-11-30T05:47:11+00:00",
      "equity": 77.93
     },
     {
@@ -3229,24 +3142,24 @@
      "equity": 77.91
     },
     {
-     "t": "2026-11-30T08:47:17+00:00",
-     "equity": 77.77
+     "t": "2026-11-30T09:02:13+00:00",
+     "equity": 77.69
     },
     {
-     "t": "2026-11-30T09:47:23+00:00",
-     "equity": 77.74
+     "t": "2026-11-30T10:02:17+00:00",
+     "equity": 77.83
     },
     {
      "t": "2026-11-30T11:02:21+00:00",
      "equity": 77.77
     },
     {
-     "t": "2026-11-30T12:02:12+00:00",
-     "equity": 78.2
+     "t": "2026-11-30T12:17:14+00:00",
+     "equity": 78.21
     },
     {
-     "t": "2026-11-30T13:02:12+00:00",
-     "equity": 78.24
+     "t": "2026-11-30T13:17:13+00:00",
+     "equity": 78.46
     },
     {
      "t": "2026-11-30T14:17:14+00:00",
@@ -3257,12 +3170,12 @@
      "equity": 78.47
     },
     {
-     "t": "2026-11-30T16:17:12+00:00",
-     "equity": 78.46
+     "t": "2026-11-30T16:32:12+00:00",
+     "equity": 78.47
     },
     {
-     "t": "2026-11-30T17:17:13+00:00",
-     "equity": 78.46
+     "t": "2026-11-30T17:32:13+00:00",
+     "equity": 78.45
     },
     {
      "t": "2026-11-30T18:47:13+00:00",
@@ -3273,27 +3186,27 @@
      "equity": 78.39
     },
     {
-     "t": "2026-11-30T20:47:11+00:00",
-     "equity": 78.35
+     "t": "2026-11-30T21:02:11+00:00",
+     "equity": 78.36
     },
     {
-     "t": "2026-11-30T22:02:14+00:00",
-     "equity": 78.34
+     "t": "2026-11-30T22:17:12+00:00",
+     "equity": 78.35
     },
     {
      "t": "2026-11-30T23:47:12+00:00",
      "equity": 78.38
     },
     {
-     "t": "2026-12-01T01:02:17+00:00",
-     "equity": 78.39
+     "t": "2026-12-01T01:17:15+00:00",
+     "equity": 78.35
     },
     {
-     "t": "2026-12-01T03:02:15+00:00",
-     "equity": 78.36
+     "t": "2026-12-01T03:17:13+00:00",
+     "equity": 78.37
     },
     {
-     "t": "2026-12-01T04:02:12+00:00",
+     "t": "2026-12-01T04:32:15+00:00",
      "equity": 78.36
     },
     {
@@ -3301,11 +3214,11 @@
      "equity": 78.4
     },
     {
-     "t": "2026-12-01T06:47:13+00:00",
-     "equity": 78.37
+     "t": "2026-12-01T07:02:13+00:00",
+     "equity": 78.38
     },
     {
-     "t": "2026-12-01T08:02:12+00:00",
+     "t": "2026-12-01T08:47:15+00:00",
      "equity": 78.38
     },
     {
@@ -3317,12 +3230,12 @@
      "equity": 78.26
     },
     {
-     "t": "2026-12-01T11:47:21+00:00",
+     "t": "2026-12-01T12:47:20+00:00",
      "equity": 78.28
     },
     {
-     "t": "2026-12-01T15:02:15+00:00",
-     "equity": 78.27
+     "t": "2026-12-01T15:17:24+00:00",
+     "equity": 78.26
     },
     {
      "t": "2026-12-01T16:17:13+00:00",
@@ -3333,39 +3246,39 @@
      "equity": 78.24
     },
     {
-     "t": "2026-12-01T22:02:15+00:00",
+     "t": "2026-12-01T22:32:14+00:00",
      "equity": 78.25
     },
     {
-     "t": "2026-12-01T23:17:12+00:00",
-     "equity": 78.25
+     "t": "2026-12-01T23:32:13+00:00",
+     "equity": 78.24
     },
     {
      "t": "2026-12-02T01:32:21+00:00",
      "equity": 78.26
     },
     {
-     "t": "2026-12-02T05:32:11+00:00",
+     "t": "2026-12-02T07:17:16+00:00",
      "equity": 78.24
     },
     {
-     "t": "2026-12-02T10:02:13+00:00",
+     "t": "2026-12-02T11:47:14+00:00",
      "equity": 78.23
     },
     {
-     "t": "2026-12-02T13:47:24+00:00",
-     "equity": 78.23
+     "t": "2026-12-02T14:02:13+00:00",
+     "equity": 78.22
     },
     {
      "t": "2026-12-02T17:02:13+00:00",
      "equity": 78.24
     },
     {
-     "t": "2026-12-02T18:02:15+00:00",
-     "equity": 78.24
+     "t": "2026-12-02T18:17:19+00:00",
+     "equity": 78.25
     },
     {
-     "t": "2026-12-02T20:17:16+00:00",
+     "t": "2026-12-02T22:02:15+00:00",
      "equity": 78.23
     },
     {
@@ -3377,40 +3290,40 @@
      "equity": 78.23
     },
     {
-     "t": "2026-12-03T09:02:15+00:00",
+     "t": "2026-12-03T10:47:11+00:00",
      "equity": 78.24
     },
     {
-     "t": "2026-12-03T12:47:12+00:00",
-     "equity": 78.21
+     "t": "2026-12-03T13:02:14+00:00",
+     "equity": 78.22
     },
     {
      "t": "2026-12-03T14:02:13+00:00",
      "equity": 78.1
     },
     {
-     "t": "2026-12-03T15:02:14+00:00",
-     "equity": 77.97
+     "t": "2026-12-03T15:17:14+00:00",
+     "equity": 77.9
     },
     {
-     "t": "2026-12-03T16:02:22+00:00",
-     "equity": 78.04
+     "t": "2026-12-03T16:17:15+00:00",
+     "equity": 78.05
     },
     {
-     "t": "2026-12-03T19:32:14+00:00",
-     "equity": 78.06
+     "t": "2026-12-03T19:47:12+00:00",
+     "equity": 78.11
     },
     {
      "t": "2026-12-03T21:32:14+00:00",
      "equity": 78.14
     },
     {
-     "t": "2026-12-03T22:47:12+00:00",
-     "equity": 78.13
+     "t": "2026-12-03T23:02:13+00:00",
+     "equity": 78.14
     },
     {
-     "t": "2026-12-03T23:47:14+00:00",
-     "equity": 78.0
+     "t": "2026-12-04T00:02:13+00:00",
+     "equity": 78.13
     },
     {
      "t": "2026-12-04T01:17:11+00:00",
@@ -3421,11 +3334,11 @@
      "equity": 78.09
     },
     {
-     "t": "2026-12-04T10:02:22+00:00",
-     "equity": 78.09
+     "t": "2026-12-04T10:17:11+00:00",
+     "equity": 78.1
     },
     {
-     "t": "2026-12-04T11:47:14+00:00",
+     "t": "2026-12-04T12:17:25+00:00",
      "equity": 78.1
     },
     {
@@ -3433,15 +3346,15 @@
      "equity": 78.04
     },
     {
-     "t": "2026-12-04T16:47:13+00:00",
-     "equity": 78.04
+     "t": "2026-12-04T17:02:13+00:00",
+     "equity": 77.99
     },
     {
-     "t": "2026-12-04T19:47:11+00:00",
-     "equity": 77.98
+     "t": "2026-12-04T20:02:14+00:00",
+     "equity": 78.03
     },
     {
-     "t": "2026-12-04T20:47:12+00:00",
+     "t": "2026-12-04T21:32:11+00:00",
      "equity": 77.98
     },
     {
@@ -3449,147 +3362,147 @@
      "equity": 78.1
     },
     {
-     "t": "2026-12-04T23:32:12+00:00",
-     "equity": 78.06
+     "t": "2026-12-04T23:47:11+00:00",
+     "equity": 77.9
     },
     {
-     "t": "2026-12-05T00:32:14+00:00",
-     "equity": 78.4
+     "t": "2026-12-05T00:47:11+00:00",
+     "equity": 78.05
     },
     {
-     "t": "2026-12-05T01:32:11+00:00",
-     "equity": 79.53
+     "t": "2026-12-05T01:47:10+00:00",
+     "equity": 78.63
     },
     {
      "t": "2026-12-05T02:47:10+00:00",
      "equity": 79.72
     },
     {
-     "t": "2026-12-05T03:47:11+00:00",
-     "equity": 82.89
+     "t": "2026-12-05T04:02:20+00:00",
+     "equity": 81.39
     },
     {
-     "t": "2026-12-05T04:47:12+00:00",
-     "equity": 79.13
+     "t": "2026-12-05T05:02:11+00:00",
+     "equity": 75.77
     },
     {
      "t": "2026-12-05T06:02:11+00:00",
      "equity": 75.88
     },
     {
-     "t": "2026-12-05T08:17:10+00:00",
+     "t": "2026-12-05T09:32:12+00:00",
      "equity": 77.69
     },
     {
-     "t": "2026-12-05T11:47:12+00:00",
+     "t": "2026-12-05T12:02:12+00:00",
      "equity": 77.71
     },
     {
-     "t": "2026-12-05T12:47:11+00:00",
-     "equity": 77.71
+     "t": "2026-12-05T13:02:11+00:00",
+     "equity": 77.7
     },
     {
      "t": "2026-12-05T14:02:12+00:00",
      "equity": 77.61
     },
     {
-     "t": "2026-12-05T15:47:08+00:00",
-     "equity": 77.69
+     "t": "2026-12-05T16:02:11+00:00",
+     "equity": 77.68
     },
     {
-     "t": "2026-12-05T16:47:11+00:00",
-     "equity": 77.55
+     "t": "2026-12-05T17:02:12+00:00",
+     "equity": 77.33
     },
     {
-     "t": "2026-12-05T17:47:11+00:00",
-     "equity": 76.79
+     "t": "2026-12-05T18:02:12+00:00",
+     "equity": 76.15
     },
     {
      "t": "2026-12-05T19:02:12+00:00",
      "equity": 70.55
     },
     {
-     "t": "2026-12-05T20:02:11+00:00",
-     "equity": 57.07
+     "t": "2026-12-05T20:17:11+00:00",
+     "equity": 57.14
     },
     {
-     "t": "2026-12-05T21:02:15+00:00",
-     "equity": 60.27
+     "t": "2026-12-05T21:17:11+00:00",
+     "equity": 60.26
     },
     {
-     "t": "2026-12-05T22:02:14+00:00",
-     "equity": 60.2
+     "t": "2026-12-05T22:17:10+00:00",
+     "equity": 59.83
     },
     {
      "t": "2026-12-05T23:17:12+00:00",
      "equity": 59.77
     },
     {
-     "t": "2026-12-06T00:17:11+00:00",
-     "equity": 58.25
+     "t": "2026-12-06T00:32:12+00:00",
+     "equity": 58.26
     },
     {
-     "t": "2026-12-06T01:17:09+00:00",
-     "equity": 58.34
+     "t": "2026-12-06T01:32:12+00:00",
+     "equity": 57.72
     },
     {
      "t": "2026-12-06T02:32:13+00:00",
      "equity": 58.09
     },
     {
-     "t": "2026-12-06T03:32:11+00:00",
-     "equity": 59.11
+     "t": "2026-12-06T03:47:11+00:00",
+     "equity": 59.28
     },
     {
-     "t": "2026-12-06T04:32:21+00:00",
+     "t": "2026-12-06T04:47:13+00:00",
      "equity": 59.92
     },
     {
-     "t": "2026-12-06T07:47:12+00:00",
-     "equity": 59.94
+     "t": "2026-12-06T08:02:11+00:00",
+     "equity": 59.93
     },
     {
      "t": "2026-12-06T10:02:11+00:00",
      "equity": 59.93
     },
     {
-     "t": "2026-12-06T11:17:11+00:00",
+     "t": "2026-12-06T11:32:12+00:00",
+     "equity": 59.91
+    },
+    {
+     "t": "2026-12-06T13:02:13+00:00",
      "equity": 59.92
     },
     {
-     "t": "2026-12-06T12:47:11+00:00",
-     "equity": 59.92
-    },
-    {
-     "t": "2026-12-06T13:47:11+00:00",
-     "equity": 59.92
+     "t": "2026-12-06T14:02:23+00:00",
+     "equity": 59.93
     },
     {
      "t": "2026-12-06T15:32:12+00:00",
      "equity": 59.87
     },
     {
-     "t": "2026-12-06T16:32:13+00:00",
+     "t": "2026-12-06T16:47:11+00:00",
      "equity": 59.64
     },
     {
-     "t": "2026-12-06T17:32:14+00:00",
-     "equity": 59.5
+     "t": "2026-12-06T17:47:10+00:00",
+     "equity": 59.54
     },
     {
-     "t": "2026-12-06T18:32:13+00:00",
-     "equity": 65.58
+     "t": "2026-12-06T18:47:13+00:00",
+     "equity": 64.98
     },
     {
-     "t": "2026-12-06T19:47:09+00:00",
-     "equity": 64.22
+     "t": "2026-12-06T20:02:12+00:00",
+     "equity": 65.52
     },
     {
-     "t": "2026-12-06T20:47:11+00:00",
-     "equity": 67.93
+     "t": "2026-12-06T21:02:12+00:00",
+     "equity": 65.52
     },
     {
-     "t": "2026-12-06T21:47:11+00:00",
+     "t": "2026-12-06T22:02:11+00:00",
      "equity": 63.47
     },
     {
@@ -3597,59 +3510,59 @@
      "equity": 63.46
     },
     {
-     "t": "2026-12-07T01:02:11+00:00",
+     "t": "2026-12-07T01:17:10+00:00",
      "equity": 63.38
     },
     {
-     "t": "2026-12-07T02:02:14+00:00",
-     "equity": 63.45
+     "t": "2026-12-07T02:17:21+00:00",
+     "equity": 63.39
     },
     {
-     "t": "2026-12-07T03:02:11+00:00",
-     "equity": 63.26
+     "t": "2026-12-07T03:17:15+00:00",
+     "equity": 63.25
     },
     {
      "t": "2026-12-07T04:17:16+00:00",
      "equity": 62.18
     },
     {
-     "t": "2026-12-07T11:17:12+00:00",
+     "t": "2026-12-07T13:02:13+00:00",
      "equity": 62.2
     },
     {
-     "t": "2026-12-07T13:47:21+00:00",
+     "t": "2026-12-07T17:32:12+00:00",
      "equity": 62.2
     },
     {
-     "t": "2026-12-07T18:17:10+00:00",
+     "t": "2026-12-07T19:34:01+00:00",
      "equity": 62.2
     },
     {
-     "t": "2026-12-07T21:17:12+00:00",
-     "equity": 62.13
-    },
-    {
-     "t": "2026-12-07T22:17:10+00:00",
+     "t": "2026-12-07T21:32:14+00:00",
      "equity": 62.12
     },
     {
-     "t": "2026-12-08T00:32:11+00:00",
+     "t": "2026-12-07T23:47:11+00:00",
+     "equity": 62.12
+    },
+    {
+     "t": "2026-12-08T01:32:13+00:00",
      "equity": 62.27
     },
     {
-     "t": "2026-12-08T06:02:13+00:00",
+     "t": "2026-12-08T06:17:12+00:00",
      "equity": 62.29
     },
     {
-     "t": "2026-12-08T07:47:22+00:00",
+     "t": "2026-12-08T08:02:12+00:00",
+     "equity": 62.43
+    },
+    {
+     "t": "2026-12-08T11:47:12+00:00",
      "equity": 62.42
     },
     {
-     "t": "2026-12-08T11:32:23+00:00",
-     "equity": 62.45
-    },
-    {
-     "t": "2026-12-08T14:17:13+00:00",
+     "t": "2026-12-08T14:32:16+00:00",
      "equity": 62.31
     },
     {
@@ -3657,160 +3570,160 @@
      "equity": 62.41
     },
     {
-     "t": "2026-12-08T16:47:17+00:00",
+     "t": "2026-12-08T17:02:13+00:00",
      "equity": 62.32
     },
     {
-     "t": "2026-12-08T17:47:16+00:00",
-     "equity": 62.22
+     "t": "2026-12-08T18:02:14+00:00",
+     "equity": 63.14
     },
     {
-     "t": "2026-12-08T18:47:12+00:00",
-     "equity": 63.75
+     "t": "2026-12-08T19:02:12+00:00",
+     "equity": 63.99
     },
     {
-     "t": "2026-12-08T20:02:12+00:00",
+     "t": "2026-12-08T20:17:13+00:00",
      "equity": 66.25
     },
     {
-     "t": "2026-12-08T21:02:16+00:00",
-     "equity": 65.2
+     "t": "2026-12-08T21:17:15+00:00",
+     "equity": 64.97
     },
     {
-     "t": "2026-12-08T22:02:12+00:00",
-     "equity": 64.37
+     "t": "2026-12-08T22:17:14+00:00",
+     "equity": 64.33
     },
     {
-     "t": "2026-12-08T23:02:14+00:00",
-     "equity": 64.21
+     "t": "2026-12-08T23:17:13+00:00",
+     "equity": 64.35
     },
     {
-     "t": "2026-12-09T00:17:11+00:00",
-     "equity": 64.34
+     "t": "2026-12-09T00:32:13+00:00",
+     "equity": 64.35
     },
     {
-     "t": "2026-12-09T04:47:16+00:00",
-     "equity": 64.3
-    },
-    {
-     "t": "2026-12-09T05:47:14+00:00",
+     "t": "2026-12-09T05:02:13+00:00",
      "equity": 64.31
+    },
+    {
+     "t": "2026-12-09T06:02:11+00:00",
+     "equity": 64.32
     },
     {
      "t": "2026-12-09T07:02:12+00:00",
      "equity": 64.45
     },
     {
-     "t": "2026-12-09T08:02:14+00:00",
-     "equity": 64.42
+     "t": "2026-12-09T08:17:12+00:00",
+     "equity": 64.41
     },
     {
-     "t": "2026-12-09T09:02:15+00:00",
+     "t": "2026-12-09T09:17:14+00:00",
+     "equity": 64.3
+    },
+    {
+     "t": "2026-12-09T10:17:14+00:00",
      "equity": 64.34
-    },
-    {
-     "t": "2026-12-09T10:02:11+00:00",
-     "equity": 64.27
     },
     {
      "t": "2026-12-09T12:32:13+00:00",
      "equity": 64.25
     },
     {
-     "t": "2026-12-09T15:02:16+00:00",
+     "t": "2026-12-09T15:32:23+00:00",
      "equity": 64.15
     },
     {
-     "t": "2026-12-09T16:17:12+00:00",
+     "t": "2026-12-09T16:32:13+00:00",
      "equity": 64.15
     },
     {
-     "t": "2026-12-09T18:17:19+00:00",
-     "equity": 64.18
+     "t": "2026-12-09T18:32:13+00:00",
+     "equity": 64.04
     },
     {
-     "t": "2026-12-09T19:32:18+00:00",
-     "equity": 64.05
+     "t": "2026-12-09T19:47:23+00:00",
+     "equity": 64.03
     },
     {
-     "t": "2026-12-09T20:32:12+00:00",
-     "equity": 61.81
+     "t": "2026-12-09T20:47:15+00:00",
+     "equity": 60.73
     },
     {
-     "t": "2026-12-09T21:32:14+00:00",
+     "t": "2026-12-09T21:47:14+00:00",
      "equity": 60.43
     },
     {
-     "t": "2026-12-09T22:32:14+00:00",
-     "equity": 60.6
+     "t": "2026-12-09T22:47:12+00:00",
+     "equity": 60.61
     },
     {
-     "t": "2026-12-09T23:47:16+00:00",
+     "t": "2026-12-10T00:02:12+00:00",
      "equity": 60.66
     },
     {
-     "t": "2026-12-10T01:02:14+00:00",
-     "equity": 60.64
+     "t": "2026-12-10T01:17:12+00:00",
+     "equity": 60.63
     },
     {
-     "t": "2026-12-10T03:47:12+00:00",
-     "equity": 60.64
+     "t": "2026-12-10T04:02:20+00:00",
+     "equity": 60.66
     },
     {
      "t": "2026-12-10T10:02:12+00:00",
      "equity": 60.65
     },
     {
-     "t": "2026-12-10T14:32:14+00:00",
+     "t": "2026-12-10T14:47:16+00:00",
      "equity": 60.56
     },
     {
-     "t": "2026-12-10T16:32:16+00:00",
+     "t": "2026-12-10T17:47:15+00:00",
      "equity": 60.56
     },
     {
-     "t": "2026-12-10T18:32:14+00:00",
+     "t": "2026-12-10T18:47:13+00:00",
      "equity": 60.61
     },
     {
-     "t": "2026-12-10T21:47:15+00:00",
+     "t": "2026-12-10T22:02:14+00:00",
      "equity": 60.63
     },
     {
-     "t": "2026-12-11T00:02:13+00:00",
+     "t": "2026-12-11T01:32:12+00:00",
      "equity": 60.6
     },
     {
-     "t": "2026-12-11T02:17:14+00:00",
-     "equity": 60.67
+     "t": "2026-12-11T02:32:13+00:00",
+     "equity": 60.64
     },
     {
-     "t": "2026-12-11T03:47:13+00:00",
-     "equity": 60.67
+     "t": "2026-12-11T04:02:16+00:00",
+     "equity": 60.64
     },
     {
-     "t": "2026-12-11T05:32:12+00:00",
-     "equity": 60.68
+     "t": "2026-12-11T05:47:13+00:00",
+     "equity": 60.48
     },
     {
-     "t": "2026-12-11T07:17:12+00:00",
-     "equity": 60.52
+     "t": "2026-12-11T07:32:22+00:00",
+     "equity": 60.45
     },
     {
-     "t": "2026-12-11T09:17:11+00:00",
+     "t": "2026-12-11T09:32:13+00:00",
      "equity": 60.56
     },
     {
-     "t": "2026-12-11T11:02:12+00:00",
-     "equity": 60.6
+     "t": "2026-12-11T11:17:13+00:00",
+     "equity": 60.59
     },
     {
-     "t": "2026-12-11T15:32:14+00:00",
+     "t": "2026-12-11T17:17:13+00:00",
      "equity": 60.61
     },
     {
-     "t": "2026-12-11T19:17:13+00:00",
-     "equity": 60.59
+     "t": "2026-12-14T18:13:12+00:00",
+     "equity": 66.15
     }
    ],
    "positions": [
@@ -3831,7 +3744,7 @@
      "cost": 1.48,
      "shares": 1.51,
      "avg": 0.979,
-     "mark": 0.983,
+     "mark": 0.9855,
      "opened": "2026-11-29T16:18:59+00:00"
     },
     {
@@ -3841,7 +3754,7 @@
      "cost": 8.38,
      "shares": 8.52,
      "avg": 0.983,
-     "mark": 0.974,
+     "mark": 0.972,
      "opened": "2026-11-30T17:44:56+00:00"
     },
     {
@@ -3853,19 +3766,20 @@
      "avg": 0.906,
      "mark": 0.945,
      "opened": "2026-12-03T13:40:12+00:00"
-    },
+    }
+   ],
+   "closed": [
     {
+     "ts": "2026-12-14T18:13:12+00:00",
      "title": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
      "outcome": "Joshua",
      "event_slug": "zuffa-fury-joshu-2026-12-11",
      "cost": 3.82,
-     "shares": 9.2,
-     "avg": 0.415,
-     "mark": 0.395,
-     "opened": "2026-12-08T23:00:57+00:00"
-    }
-   ],
-   "closed": [
+     "pnl": 5.38,
+     "kfee": 0.16,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-12-09T22:17:13+00:00",
      "title": "Will FK Bod\u00f8/Glimt win on 2026-12-09?",
@@ -4485,6 +4399,386 @@
    ],
    "log": [
     {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Buccaneers vs. Ravens",
+     "outcome": "Ravens",
+     "event_slug": "nfl-tb-bal-2026-12-13",
+     "leader_usd": 4277.35,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Panthers (-7.5)",
+     "outcome": "Saints",
+     "event_slug": "nfl-no-car-2026-12-13",
+     "leader_usd": 213.75,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will FC Lugano win on 2026-12-13?",
+     "outcome": "Yes",
+     "event_slug": "sui-lug-thu-2026-12-13",
+     "leader_usd": 3.0,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will FC Sion win on 2026-12-13?",
+     "outcome": "Yes",
+     "event_slug": "sui-sio-fcb-2026-12-13",
+     "leader_usd": 844.16,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Ravens (-1.5)",
+     "outcome": "Ravens",
+     "event_slug": "nfl-tb-bal-2026-12-13",
+     "leader_usd": 15.6,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "RC Deportivo A Coru\u00f1a vs. Athletic Club: Both Teams to Score",
+     "outcome": "No",
+     "event_slug": "lal-dep-bil-2026-12-13-more-markets",
+     "leader_usd": 816.75,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Titans vs. Lions: O/U 54.5",
+     "outcome": "Under",
+     "event_slug": "nfl-ten-det-2026-12-13",
+     "leader_usd": 310.92,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: FC Internazionale Milano (-1.5)",
+     "outcome": "Torino FC",
+     "event_slug": "sea-int-tor-2026-12-13-more-markets",
+     "leader_usd": 715.3,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Club Atl\u00e9tico de Madrid (-1.5)",
+     "outcome": "Club Atl\u00e9tico de Madrid",
+     "event_slug": "lal-mad-val-2026-12-13-more-markets",
+     "leader_usd": 1287.58,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will FC Luzern win on 2026-12-13?",
+     "outcome": "No",
+     "event_slug": "sui-luz-ser-2026-12-13",
+     "leader_usd": 158.86,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Club Atl\u00e9tico de Madrid vs. Valencia CF: O/U 2.5",
+     "outcome": "Over",
+     "event_slug": "lal-mad-val-2026-12-13-more-markets",
+     "leader_usd": 814.18,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Servette Geneva win on 2026-12-13?",
+     "outcome": "Yes",
+     "event_slug": "sui-luz-ser-2026-12-13",
+     "leader_usd": 405.6,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Club Atl\u00e9tico de Madrid vs. Valencia CF: O/U 3.5",
+     "outcome": "Over",
+     "event_slug": "lal-mad-val-2026-12-13-more-markets",
+     "leader_usd": 9.6,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Bears (-16.5)",
+     "outcome": "Dolphins",
+     "event_slug": "nfl-chi-mia-2026-12-13",
+     "leader_usd": 2400.0,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: King Green vs. Jared Gordon (Catch Weight, Main Card)",
+     "outcome": "Jared Gordon",
+     "event_slug": "ufc-kin-jar1-2026-12-12",
+     "leader_usd": 1944.25,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: Sergei Pavlovich vs. Alex Pereira (Heavyweight, Main Card)",
+     "outcome": "Sergei Pavlovich",
+     "event_slug": "ufc-ser1-ale30-2026-12-12",
+     "leader_usd": 1630.34,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Timberwolves vs. Suns",
+     "outcome": "Timberwolves",
+     "event_slug": "nba-min-phx-2026-12-12",
+     "leader_usd": 1699.83,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: Kyler Phillips vs. Ethyn Ewing (Bantamweight, Main Card)",
+     "outcome": "Kyler Phillips",
+     "event_slug": "ufc-kyl5-eth1-2026-12-12",
+     "leader_usd": 652.51,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Canucks vs. Kings: O/U 6.5",
+     "outcome": "Over",
+     "event_slug": "nhl-van-lak-2026-12-12",
+     "leader_usd": 648.48,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+     "outcome": "Chase Hooper",
+     "event_slug": "ufc-chr52-cha9-2026-12-12",
+     "leader_usd": 186.43,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "O/U 2.5 Rounds",
+     "outcome": "Under",
+     "event_slug": "ufc-chr1-cod11-2026-12-12",
+     "leader_usd": 888.8,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: Junior Tafa vs. Quentin Pasley (Light Heavyweight, Prelims)",
+     "outcome": "Junior Tafa",
+     "event_slug": "ufc-jun4-quepas-2026-12-12",
+     "leader_usd": 11.52,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: Roque Concei\u00e7\u00e3o vs. Nilson Rojas (Flyweight, Early Prelims)",
+     "outcome": "Nilson Rojas",
+     "event_slug": "ufc-roq1-nilroj-2026-12-12",
+     "leader_usd": 1888.7,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Navy (-1.5)",
+     "outcome": "Navy",
+     "event_slug": "cfb-navy-army-2026-12-12",
+     "leader_usd": 692.36,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will NEOM SC win on 2026-12-12?",
+     "outcome": "No",
+     "event_slug": "spl-neo-taa-2026-12-12",
+     "leader_usd": 251.55,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Levante UD win on 2026-12-12?",
+     "outcome": "Yes",
+     "event_slug": "lal-lev-ala-2026-12-12",
+     "leader_usd": 1999.8,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UFC 335: Brandon Moreno vs. Charles Johnson (Flyweight, Main Card)",
+     "outcome": "Brandon Moreno",
+     "event_slug": "ufc-bra2-cha15-2026-12-12",
+     "leader_usd": 3291.15,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Bears (-16.5)",
+     "outcome": "Dolphins",
+     "event_slug": "nfl-chi-mia-2026-12-13",
+     "leader_usd": 2512.03,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Chiefs (-2.5)",
+     "outcome": "Bengals",
+     "event_slug": "nfl-kc-cin-2026-12-13",
+     "leader_usd": 4222.55,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Chiefs (-3.5)",
+     "outcome": "Bengals",
+     "event_slug": "nfl-kc-cin-2026-12-13",
+     "leader_usd": 2592.54,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: 49ers (-6.5)",
+     "outcome": "Rams",
+     "event_slug": "nfl-la-sf-2026-12-13",
+     "leader_usd": 484.85,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Saints vs. Panthers",
+     "outcome": "Saints",
+     "event_slug": "nfl-no-car-2026-12-13",
+     "leader_usd": 109.53,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Navy (-2.5)",
+     "outcome": "Navy",
+     "event_slug": "cfb-navy-army-2026-12-12",
+     "leader_usd": 3690.81,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Tennessee Volunteers vs. Purdue Boilermakers: O/U 137.5",
+     "outcome": "Over",
+     "event_slug": "cbb-tenn-pur-2026-12-11",
+     "leader_usd": 2.45,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Tennessee Volunteers vs. Purdue Boilermakers: O/U 135.5",
+     "outcome": "Over",
+     "event_slug": "cbb-tenn-pur-2026-12-11",
+     "leader_usd": 65.73,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Tennessee Volunteers vs. Purdue Boilermakers: O/U 136.5",
+     "outcome": "Over",
+     "event_slug": "cbb-tenn-pur-2026-12-11",
+     "leader_usd": 33.8,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Grand Canyon Antelopes vs. Memphis Tigers: O/U 159.5",
+     "outcome": "Over",
+     "event_slug": "cbb-gcan-mphs-2026-12-11",
+     "leader_usd": 9.48,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Grand Canyon Antelopes vs. Memphis Tigers: O/U 161.5",
+     "outcome": "Over",
+     "event_slug": "cbb-gcan-mphs-2026-12-11",
+     "leader_usd": 97.73,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Grand Canyon Antelopes vs. Memphis Tigers: O/U 160.5",
+     "outcome": "Over",
+     "event_slug": "cbb-gcan-mphs-2026-12-11",
+     "leader_usd": 23.07,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spurs vs. Celtics",
+     "outcome": "Spurs",
+     "event_slug": "nba-sas-bos-2026-12-11",
+     "leader_usd": 1866.48,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Zuffa Boxing Special Event: Wilder vs. Bakole (Heavyweight, Main)",
+     "outcome": "Bakole",
+     "event_slug": "zuffa-wilde-bakol-2026-12-11",
+     "leader_usd": 2218.14,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will the Iranian regime fall before 2027?",
+     "outcome": "No",
+     "event_slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+     "leader_usd": 49500.0,
+     "reason": "too late: outcome already decided",
+     "price": 0.992,
+     "leader_price": 0.99
+    },
+    {
      "ts": "2026-12-11T05:32:12+00:00",
      "kind": "skip",
      "title": "Spread: Warriors (-4.5)",
@@ -4671,493 +4965,6 @@
      "reason": "below $1 minimum",
      "price": 0.875,
      "leader_price": 0.87
-    },
-    {
-     "ts": "2026-12-07T01:02:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Texans (-2.5)",
-     "outcome": "Texans",
-     "event_slug": "nfl-hou-pit-2026-12-07",
-     "leader_usd": 701.28,
-     "stake": 1.27,
-     "price": 0.485,
-     "leader_price": 0.48,
-     "mult": 0.67
-    },
-    {
-     "ts": "2026-12-06T18:02:21+00:00",
-     "kind": "skip",
-     "title": "Spread: Packers (-14.5)",
-     "outcome": "Saints",
-     "event_slug": "nfl-gb-no-2026-12-06",
-     "leader_usd": 410.7,
-     "reason": "below $1 minimum",
-     "price": 0.73,
-     "leader_price": 0.74
-    },
-    {
-     "ts": "2026-12-06T18:02:21+00:00",
-     "kind": "skip",
-     "title": "Spread: Packers (-9.5)",
-     "outcome": "Saints",
-     "event_slug": "nfl-gb-no-2026-12-06",
-     "leader_usd": 535.2,
-     "reason": "below $1 minimum",
-     "price": 0.605,
-     "leader_price": 0.6
-    },
-    {
-     "ts": "2026-12-06T18:02:21+00:00",
-     "kind": "skip",
-     "title": "Spread: Jaguars (-1.5)",
-     "outcome": "Jaguars",
-     "event_slug": "nfl-jax-chi-2026-12-06",
-     "leader_usd": 147.6,
-     "reason": "below $1 minimum",
-     "price": 0.365,
-     "leader_price": 0.36
-    },
-    {
-     "ts": "2026-12-06T18:02:21+00:00",
-     "kind": "buy",
-     "title": "Spread: 49ers (-7.5)",
-     "outcome": "Giants",
-     "event_slug": "nfl-sf-nyg-2026-12-06",
-     "leader_usd": 2666.77,
-     "stake": 3.57,
-     "price": 0.555,
-     "leader_price": 0.53,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T17:02:23+00:00",
-     "kind": "buy",
-     "title": "Bengals vs. Browns",
-     "outcome": "Browns",
-     "event_slug": "nfl-cin-cle-2026-12-06",
-     "leader_usd": 4028.14,
-     "stake": 3.57,
-     "price": 0.255,
-     "leader_price": 0.24,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T16:02:12+00:00",
-     "kind": "buy",
-     "title": "Spread: Titans (-1.5)",
-     "outcome": "Titans",
-     "event_slug": "nfl-was-ten-2026-12-06",
-     "leader_usd": 1169.85,
-     "stake": 2.05,
-     "price": 0.35,
-     "leader_price": 0.33,
-     "mult": 1.15
-    },
-    {
-     "ts": "2026-12-06T15:47:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Lions (-7.5)",
-     "outcome": "Falcons",
-     "event_slug": "nfl-det-atl-2026-12-06",
-     "leader_usd": 5600.0,
-     "stake": 3.57,
-     "price": 0.565,
-     "leader_price": 0.56,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T15:47:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Jaguars (-1.5)",
-     "outcome": "Jaguars",
-     "event_slug": "nfl-jax-chi-2026-12-06",
-     "leader_usd": 4302.47,
-     "stake": 3.57,
-     "price": 0.38,
-     "leader_price": 0.37,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T02:32:13+00:00",
-     "kind": "buy",
-     "title": "Indiana vs. UCLA",
-     "outcome": "Indiana",
-     "event_slug": "cfb-ind-ucla-2026-12-05",
-     "leader_usd": 2053.79,
-     "stake": 3.48,
-     "price": 0.795,
-     "leader_price": 0.84,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T00:47:11+00:00",
-     "kind": "buy",
-     "title": "Indiana vs. UCLA",
-     "outcome": "Indiana",
-     "event_slug": "cfb-ind-ucla-2026-12-05",
-     "leader_usd": 4610.65,
-     "stake": 3.48,
-     "price": 0.835,
-     "leader_price": 0.83,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-05T23:47:13+00:00",
-     "kind": "buy",
-     "title": "Pete Hegseth out as Secretary of Defense by December 31?",
-     "outcome": "No",
-     "event_slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
-     "leader_usd": 1048.69,
-     "stake": 1.83,
-     "price": 0.885,
-     "leader_price": 0.87,
-     "mult": 1.03
-    },
-    {
-     "ts": "2026-12-05T21:02:15+00:00",
-     "kind": "skip",
-     "title": "Texas vs. Georgia",
-     "outcome": "Texas",
-     "event_slug": "cfb-tx-ga-2026-12-05",
-     "leader_usd": 0.44,
-     "reason": "below $1 minimum",
-     "price": 0.285,
-     "leader_price": 0.27
-    },
-    {
-     "ts": "2026-12-05T21:02:15+00:00",
-     "kind": "skip",
-     "title": "Spread: Georgia (-7.5)",
-     "outcome": "Texas",
-     "event_slug": "cfb-tx-ga-2026-12-05",
-     "leader_usd": 440.48,
-     "reason": "below $1 minimum",
-     "price": 0.495,
-     "leader_price": 0.5
-    },
-    {
-     "ts": "2026-12-05T18:32:16+00:00",
-     "kind": "buy",
-     "title": "Alabama A&M vs. Prairie View A&M",
-     "outcome": "Alabama A&M",
-     "event_slug": "cfb-alaam-pvam-2026-12-05",
-     "leader_usd": 658.35,
-     "stake": 1.45,
-     "price": 0.475,
-     "leader_price": 0.46,
-     "mult": 0.63
-    },
-    {
-     "ts": "2026-12-05T17:02:12+00:00",
-     "kind": "buy",
-     "title": "North Dakota vs. Mercer",
-     "outcome": "North Dakota",
-     "event_slug": "cfb-ndak-merc-2026-12-05",
-     "leader_usd": 1054.68,
-     "stake": 2.33,
-     "price": 0.715,
-     "leader_price": 0.71,
-     "mult": 1.0
-    },
-    {
-     "ts": "2026-12-05T17:02:12+00:00",
-     "kind": "buy",
-     "title": "Spread: Toledo (-4.5)",
-     "outcome": "Toledo",
-     "event_slug": "cfb-toledo-buf-2026-12-05",
-     "leader_usd": 677.4,
-     "stake": 1.5,
-     "price": 0.615,
-     "leader_price": 0.6,
-     "mult": 0.65
-    },
-    {
-     "ts": "2026-12-05T17:02:12+00:00",
-     "kind": "buy",
-     "title": "Toledo vs. Buffalo",
-     "outcome": "Toledo",
-     "event_slug": "cfb-toledo-buf-2026-12-05",
-     "leader_usd": 7399.99,
-     "stake": 4.64,
-     "price": 0.745,
-     "leader_price": 0.74,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-05T17:02:12+00:00",
-     "kind": "buy",
-     "title": "Spread: Toledo (-7.5)",
-     "outcome": "Toledo",
-     "event_slug": "cfb-toledo-buf-2026-12-05",
-     "leader_usd": 2888.6,
-     "stake": 4.64,
-     "price": 0.525,
-     "leader_price": 0.52,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-05T17:02:12+00:00",
-     "kind": "skip",
-     "title": "Spread: Toledo (-13.5)",
-     "outcome": "Toledo",
-     "event_slug": "cfb-toledo-buf-2026-12-05",
-     "leader_usd": 146.53,
-     "reason": "below $1 minimum",
-     "price": 0.375,
-     "leader_price": 0.38
-    },
-    {
-     "ts": "2026-12-05T17:02:12+00:00",
-     "kind": "buy",
-     "title": "Wake Forest vs. Miami (FL): O/U 61.5",
-     "outcome": "Under",
-     "event_slug": "cfb-wake-mia-2026-12-05",
-     "leader_usd": 928.0,
-     "stake": 2.05,
-     "price": 0.575,
-     "leader_price": 0.58,
-     "mult": 0.88
-    },
-    {
-     "ts": "2026-12-05T16:47:11+00:00",
-     "kind": "buy",
-     "title": "North Dakota vs. Mercer",
-     "outcome": "North Dakota",
-     "event_slug": "cfb-ndak-merc-2026-12-05",
-     "leader_usd": 2452.76,
-     "stake": 4.64,
-     "price": 0.725,
-     "leader_price": 0.71,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-05T16:47:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Toledo (-6.5)",
-     "outcome": "Toledo",
-     "event_slug": "cfb-toledo-buf-2026-12-05",
-     "leader_usd": 1426.15,
-     "stake": 3.15,
-     "price": 0.585,
-     "leader_price": 0.57,
-     "mult": 1.36
-    },
-    {
-     "ts": "2026-12-05T16:47:11+00:00",
-     "kind": "buy",
-     "title": "Wake Forest vs. Miami (FL): O/U 59.5",
-     "outcome": "Under",
-     "event_slug": "cfb-wake-mia-2026-12-05",
-     "leader_usd": 532.65,
-     "stake": 1.18,
-     "price": 0.545,
-     "leader_price": 0.53,
-     "mult": 0.51
-    },
-    {
-     "ts": "2026-12-05T01:02:23+00:00",
-     "kind": "buy",
-     "title": "Texas Tech vs. Utah",
-     "outcome": "Texas Tech",
-     "event_slug": "cfb-txtech-utah-2026-12-04",
-     "leader_usd": 1633.17,
-     "stake": 3.63,
-     "price": 0.495,
-     "leader_price": 0.49,
-     "mult": 1.56
-    },
-    {
-     "ts": "2026-12-05T00:02:12+00:00",
-     "kind": "buy",
-     "title": "Louisiana Tech vs. Georgia Southern",
-     "outcome": "Georgia Southern",
-     "event_slug": "cfb-loutch-gas-2026-12-04",
-     "leader_usd": 812.81,
-     "stake": 1.8,
-     "price": 0.635,
-     "leader_price": 0.62,
-     "mult": 0.77
-    },
-    {
-     "ts": "2026-12-05T00:02:12+00:00",
-     "kind": "skip",
-     "title": "Spread: Georgia Southern (-2.5)",
-     "outcome": "Georgia Southern",
-     "event_slug": "cfb-loutch-gas-2026-12-04",
-     "leader_usd": 291.27,
-     "reason": "below $1 minimum",
-     "price": 0.565,
-     "leader_price": 0.57
-    },
-    {
-     "ts": "2026-12-05T00:02:12+00:00",
-     "kind": "buy",
-     "title": "Spread: Georgia Southern (-1.5)",
-     "outcome": "Georgia Southern",
-     "event_slug": "cfb-loutch-gas-2026-12-04",
-     "leader_usd": 719.5,
-     "stake": 1.6,
-     "price": 0.595,
-     "leader_price": 0.59,
-     "mult": 0.69
-    },
-    {
-     "ts": "2026-12-04T17:02:13+00:00",
-     "kind": "buy",
-     "title": "North Dakota State vs. New Mexico",
-     "outcome": "New Mexico",
-     "event_slug": "cfb-ndkst-nmx-2026-12-04",
-     "leader_usd": 1766.24,
-     "stake": 3.92,
-     "price": 0.775,
-     "leader_price": 0.76,
-     "mult": 1.68
-    },
-    {
-     "ts": "2026-12-03T13:47:11+00:00",
-     "kind": "buy",
-     "title": "Pete Hegseth out as Secretary of Defense by December 31?",
-     "outcome": "No",
-     "event_slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
-     "leader_usd": 5112.81,
-     "stake": 4.66,
-     "price": 0.915,
-     "leader_price": 0.899,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-01T19:17:27+00:00",
-     "kind": "skip",
-     "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 3%-6%?",
-     "outcome": "No",
-     "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
-     "leader_usd": 408.68,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-12-01T16:02:16+00:00",
-     "kind": "skip",
-     "title": "Will Chuck Schumer be the next Senate Majority Leader?",
-     "outcome": "Yes",
-     "event_slug": "next-senate-majority-leader-485",
-     "leader_usd": 9552.63,
-     "reason": "too late: outcome already decided",
-     "price": 0.994,
-     "leader_price": 0.996
-    },
-    {
-     "ts": "2026-12-01T12:17:14+00:00",
-     "kind": "skip",
-     "title": "Will the Democratic Party candidate win the 2026 Kansas Senate election by 0%-3%?",
-     "outcome": "No",
-     "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
-     "leader_usd": 29.97,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-12-01T12:17:14+00:00",
-     "kind": "skip",
-     "title": "Will the Democratic Party candidate win the 2026 Kansas Senate election by 9%-12%?",
-     "outcome": "No",
-     "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
-     "leader_usd": 29.97,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-12-01T12:17:14+00:00",
-     "kind": "skip",
-     "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 0%-3%?",
-     "outcome": "No",
-     "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
-     "leader_usd": 29.97,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-12-01T12:17:14+00:00",
-     "kind": "skip",
-     "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 3%-6%?",
-     "outcome": "No",
-     "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
-     "leader_usd": 29.97,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-12-01T12:17:14+00:00",
-     "kind": "skip",
-     "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 6%-9%?",
-     "outcome": "No",
-     "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
-     "leader_usd": 3.86,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-12-01T12:17:14+00:00",
-     "kind": "skip",
-     "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 9%-12%?",
-     "outcome": "No",
-     "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
-     "leader_usd": 29.97,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-12-01T12:17:14+00:00",
-     "kind": "skip",
-     "title": "Will the Republican Party candidate win the 2026 Kansas Senate election by 12% or more?",
-     "outcome": "No",
-     "event_slug": "kansas-senate-election-margin-of-victory-3-point-brackets-a",
-     "leader_usd": 29.97,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-12-01T12:17:14+00:00",
-     "kind": "skip",
-     "title": "Will the Democratic Party candidate win the 2026 Kansas gubernatorial election by 0%-3%?",
-     "outcome": "Yes",
-     "event_slug": "kansas-governor-margin-of-victory-2026",
-     "leader_usd": 1295.0,
-     "reason": "too late: outcome already decided",
-     "price": 1.0,
-     "leader_price": 0.999
-    },
-    {
-     "ts": "2026-12-01T10:47:12+00:00",
-     "kind": "sell",
-     "title": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-     "outcome": "No",
-     "event_slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-     "leader_usd": 6201.56,
-     "fraction": 1.0,
-     "price": 0.889,
-     "leader_price": 0.857,
-     "pnl": -0.15
-    },
-    {
-     "ts": "2026-11-30T17:47:12+00:00",
-     "kind": "buy",
-     "title": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
-     "outcome": "Yes",
-     "event_slug": "next-prime-minister-of-spain-20260625005215443",
-     "leader_usd": 12441.35,
-     "stake": 4.67,
-     "price": 0.988,
-     "leader_price": 0.977,
-     "mult": 2.0
     }
    ]
   },
@@ -5166,21 +4973,21 @@
    "name": "ic4cream",
    "addr": "0x27f738fe203827445690339104aae35b20bc44b0",
    "since": "2026-11-20T18:13:58+00:00",
-   "equity": 48.84,
-   "cash": 38.37,
-   "pnl": -51.16,
-   "pnl_after_kalshi_fees": -77.22,
-   "return_pct": -51.2,
-   "realized": -50.9,
-   "kalshi_fees": 26.06,
-   "settled": 229,
-   "won": 127,
-   "lost": 102,
+   "equity": 47.3,
+   "cash": 36.98,
+   "pnl": -52.7,
+   "pnl_after_kalshi_fees": -79.11,
+   "return_pct": -52.7,
+   "realized": -52.54,
+   "kalshi_fees": 26.41,
+   "settled": 233,
+   "won": 129,
+   "lost": 104,
    "sold_early": 0,
    "open": 4,
-   "at_risk": 10.79,
-   "copied": 258,
-   "skipped": 218,
+   "at_risk": 10.54,
+   "copied": 262,
+   "skipped": 280,
    "max_drawdown_pct": 73.4,
    "focus": "Multi-sport: college football and basketball, tennis, esports",
    "risk": "Medium",
@@ -5272,8 +5079,8 @@
      "equity": 46.14
     },
     {
-     "t": "2026-11-23T22:47:13+00:00",
-     "equity": 47.39
+     "t": "2026-11-23T23:02:23+00:00",
+     "equity": 48.05
     },
     {
      "t": "2026-11-24T00:02:14+00:00",
@@ -5336,8 +5143,8 @@
      "equity": 60.33
     },
     {
-     "t": "2026-11-24T20:02:14+00:00",
-     "equity": 62.49
+     "t": "2026-11-24T20:17:11+00:00",
+     "equity": 62.54
     },
     {
      "t": "2026-11-24T21:17:11+00:00",
@@ -5380,7 +5187,7 @@
      "equity": 59.09
     },
     {
-     "t": "2026-11-25T08:17:12+00:00",
+     "t": "2026-11-25T08:47:12+00:00",
      "equity": 60.34
     },
     {
@@ -5400,8 +5207,8 @@
      "equity": 59.99
     },
     {
-     "t": "2026-11-25T16:47:12+00:00",
-     "equity": 59.8
+     "t": "2026-11-25T17:02:14+00:00",
+     "equity": 59.74
     },
     {
      "t": "2026-11-25T18:02:21+00:00",
@@ -5424,8 +5231,8 @@
      "equity": 59.06
     },
     {
-     "t": "2026-11-25T23:02:12+00:00",
-     "equity": 60.44
+     "t": "2026-11-25T23:17:12+00:00",
+     "equity": 60.35
     },
     {
      "t": "2026-11-26T00:17:10+00:00",
@@ -5444,8 +5251,8 @@
      "equity": 67.66
     },
     {
-     "t": "2026-11-26T04:17:11+00:00",
-     "equity": 82.79
+     "t": "2026-11-26T04:32:12+00:00",
+     "equity": 84.11
     },
     {
      "t": "2026-11-26T05:32:12+00:00",
@@ -5464,8 +5271,8 @@
      "equity": 81.92
     },
     {
-     "t": "2026-11-26T16:17:13+00:00",
-     "equity": 81.42
+     "t": "2026-11-26T16:32:12+00:00",
+     "equity": 81.54
     },
     {
      "t": "2026-11-26T17:47:11+00:00",
@@ -5488,8 +5295,8 @@
      "equity": 74.81
     },
     {
-     "t": "2026-11-26T22:47:10+00:00",
-     "equity": 67.46
+     "t": "2026-11-26T23:02:21+00:00",
+     "equity": 66.75
     },
     {
      "t": "2026-11-27T00:02:11+00:00",
@@ -5508,8 +5315,8 @@
      "equity": 60.01
     },
     {
-     "t": "2026-11-27T04:02:12+00:00",
-     "equity": 60.1
+     "t": "2026-11-27T04:17:13+00:00",
+     "equity": 56.53
     },
     {
      "t": "2026-11-27T05:17:13+00:00",
@@ -5528,12 +5335,12 @@
      "equity": 56.16
     },
     {
-     "t": "2026-11-27T15:17:13+00:00",
-     "equity": 55.99
+     "t": "2026-11-27T15:32:14+00:00",
+     "equity": 56.07
     },
     {
-     "t": "2026-11-27T16:17:11+00:00",
-     "equity": 56.02
+     "t": "2026-11-27T16:32:13+00:00",
+     "equity": 55.91
     },
     {
      "t": "2026-11-27T17:32:14+00:00",
@@ -5552,8 +5359,8 @@
      "equity": 51.29
     },
     {
-     "t": "2026-11-27T21:32:11+00:00",
-     "equity": 47.59
+     "t": "2026-11-27T21:47:12+00:00",
+     "equity": 47.65
     },
     {
      "t": "2026-11-27T22:47:11+00:00",
@@ -5572,12 +5379,12 @@
      "equity": 45.38
     },
     {
-     "t": "2026-11-28T02:47:11+00:00",
-     "equity": 46.6
+     "t": "2026-11-28T03:02:12+00:00",
+     "equity": 43.74
     },
     {
-     "t": "2026-11-28T03:47:11+00:00",
-     "equity": 43.45
+     "t": "2026-11-28T04:02:12+00:00",
+     "equity": 42.77
     },
     {
      "t": "2026-11-28T05:02:13+00:00",
@@ -5592,12 +5399,12 @@
      "equity": 62.22
     },
     {
-     "t": "2026-11-28T14:17:13+00:00",
-     "equity": 62.23
+     "t": "2026-11-28T14:32:14+00:00",
+     "equity": 62.07
     },
     {
-     "t": "2026-11-28T15:17:19+00:00",
-     "equity": 60.74
+     "t": "2026-11-28T15:32:12+00:00",
+     "equity": 60.5
     },
     {
      "t": "2026-11-28T16:32:11+00:00",
@@ -5616,12 +5423,12 @@
      "equity": 68.73
     },
     {
-     "t": "2026-11-28T20:32:12+00:00",
-     "equity": 65.62
+     "t": "2026-11-28T20:47:19+00:00",
+     "equity": 66.08
     },
     {
-     "t": "2026-11-28T21:32:17+00:00",
-     "equity": 62.58
+     "t": "2026-11-28T21:47:21+00:00",
+     "equity": 62.61
     },
     {
      "t": "2026-11-28T22:47:10+00:00",
@@ -5636,12 +5443,12 @@
      "equity": 66.34
     },
     {
-     "t": "2026-11-29T01:47:12+00:00",
-     "equity": 66.49
+     "t": "2026-11-29T02:02:12+00:00",
+     "equity": 66.0
     },
     {
-     "t": "2026-11-29T02:47:17+00:00",
-     "equity": 61.61
+     "t": "2026-11-29T03:02:20+00:00",
+     "equity": 57.86
     },
     {
      "t": "2026-11-29T04:02:12+00:00",
@@ -5656,11 +5463,11 @@
      "equity": 57.33
     },
     {
-     "t": "2026-11-29T08:32:11+00:00",
-     "equity": 57.33
+     "t": "2026-11-29T08:47:12+00:00",
+     "equity": 57.35
     },
     {
-     "t": "2026-11-29T10:47:13+00:00",
+     "t": "2026-11-29T13:02:13+00:00",
      "equity": 57.35
     },
     {
@@ -5680,12 +5487,12 @@
      "equity": 57.17
     },
     {
-     "t": "2026-11-29T18:47:12+00:00",
-     "equity": 56.6
+     "t": "2026-11-29T19:02:19+00:00",
+     "equity": 56.96
     },
     {
-     "t": "2026-11-29T19:47:12+00:00",
-     "equity": 55.48
+     "t": "2026-11-29T20:02:14+00:00",
+     "equity": 56.29
     },
     {
      "t": "2026-11-29T21:02:12+00:00",
@@ -5700,12 +5507,12 @@
      "equity": 49.41
     },
     {
-     "t": "2026-11-30T00:02:12+00:00",
-     "equity": 48.53
+     "t": "2026-11-30T00:17:15+00:00",
+     "equity": 49.39
     },
     {
-     "t": "2026-11-30T01:02:10+00:00",
-     "equity": 51.06
+     "t": "2026-11-30T01:17:14+00:00",
+     "equity": 48.84
     },
     {
      "t": "2026-11-30T02:17:16+00:00",
@@ -5720,15 +5527,15 @@
      "equity": 48.48
     },
     {
-     "t": "2026-11-30T13:02:12+00:00",
-     "equity": 47.65
+     "t": "2026-11-30T13:17:13+00:00",
+     "equity": 47.6
     },
     {
-     "t": "2026-11-30T16:47:19+00:00",
-     "equity": 47.55
+     "t": "2026-11-30T17:02:14+00:00",
+     "equity": 47.51
     },
     {
-     "t": "2026-11-30T18:17:15+00:00",
+     "t": "2026-11-30T18:32:14+00:00",
      "equity": 47.51
     },
     {
@@ -5744,12 +5551,12 @@
      "equity": 47.91
     },
     {
-     "t": "2026-11-30T22:32:12+00:00",
+     "t": "2026-11-30T22:34:04+00:00",
      "equity": 47.82
     },
     {
-     "t": "2026-11-30T23:17:14+00:00",
-     "equity": 48.52
+     "t": "2026-11-30T23:32:13+00:00",
+     "equity": 48.63
     },
     {
      "t": "2026-12-01T00:32:13+00:00",
@@ -5764,16 +5571,16 @@
      "equity": 55.84
     },
     {
-     "t": "2026-12-01T03:32:14+00:00",
+     "t": "2026-12-01T03:47:13+00:00",
+     "equity": 56.41
+    },
+    {
+     "t": "2026-12-01T04:47:14+00:00",
+     "equity": 56.64
+    },
+    {
+     "t": "2026-12-01T05:47:14+00:00",
      "equity": 56.63
-    },
-    {
-     "t": "2026-12-01T04:32:15+00:00",
-     "equity": 56.22
-    },
-    {
-     "t": "2026-12-01T05:32:13+00:00",
-     "equity": 56.67
     },
     {
      "t": "2026-12-01T08:32:14+00:00",
@@ -5784,16 +5591,16 @@
      "equity": 56.35
     },
     {
-     "t": "2026-12-01T14:17:15+00:00",
-     "equity": 56.24
+     "t": "2026-12-01T14:32:15+00:00",
+     "equity": 56.21
     },
     {
-     "t": "2026-12-01T15:17:24+00:00",
+     "t": "2026-12-01T15:32:14+00:00",
      "equity": 56.02
     },
     {
-     "t": "2026-12-01T16:17:13+00:00",
-     "equity": 55.82
+     "t": "2026-12-01T16:32:26+00:00",
+     "equity": 56.07
     },
     {
      "t": "2026-12-01T17:32:14+00:00",
@@ -5808,12 +5615,12 @@
      "equity": 55.98
     },
     {
-     "t": "2026-12-01T21:17:17+00:00",
+     "t": "2026-12-01T21:32:22+00:00",
      "equity": 55.92
     },
     {
-     "t": "2026-12-01T22:17:14+00:00",
-     "equity": 56.16
+     "t": "2026-12-01T22:32:14+00:00",
+     "equity": 56.14
     },
     {
      "t": "2026-12-01T23:32:13+00:00",
@@ -5828,16 +5635,16 @@
      "equity": 52.94
     },
     {
-     "t": "2026-12-02T02:32:14+00:00",
-     "equity": 54.21
+     "t": "2026-12-02T02:47:12+00:00",
+     "equity": 53.65
     },
     {
-     "t": "2026-12-02T03:32:12+00:00",
-     "equity": 60.5
+     "t": "2026-12-02T03:47:12+00:00",
+     "equity": 61.45
     },
     {
-     "t": "2026-12-02T04:32:19+00:00",
-     "equity": 62.06
+     "t": "2026-12-02T04:47:12+00:00",
+     "equity": 60.72
     },
     {
      "t": "2026-12-02T06:02:21+00:00",
@@ -5848,15 +5655,15 @@
      "equity": 58.7
     },
     {
-     "t": "2026-12-02T13:47:24+00:00",
-     "equity": 58.59
+     "t": "2026-12-02T14:02:13+00:00",
+     "equity": 58.57
     },
     {
-     "t": "2026-12-02T14:47:12+00:00",
-     "equity": 58.6
+     "t": "2026-12-02T15:02:15+00:00",
+     "equity": 58.56
     },
     {
-     "t": "2026-12-02T15:47:14+00:00",
+     "t": "2026-12-02T16:02:18+00:00",
      "equity": 58.76
     },
     {
@@ -5872,16 +5679,16 @@
      "equity": 58.44
     },
     {
-     "t": "2026-12-02T22:47:11+00:00",
-     "equity": 58.45
+     "t": "2026-12-02T23:02:24+00:00",
+     "equity": 58.44
     },
     {
-     "t": "2026-12-02T23:47:17+00:00",
-     "equity": 58.49
+     "t": "2026-12-03T00:02:11+00:00",
+     "equity": 60.16
     },
     {
-     "t": "2026-12-03T00:47:14+00:00",
-     "equity": 59.49
+     "t": "2026-12-03T01:02:14+00:00",
+     "equity": 58.19
     },
     {
      "t": "2026-12-03T02:02:12+00:00",
@@ -5892,15 +5699,15 @@
      "equity": 65.08
     },
     {
-     "t": "2026-12-03T04:02:14+00:00",
-     "equity": 68.96
+     "t": "2026-12-03T04:17:13+00:00",
+     "equity": 67.06
     },
     {
-     "t": "2026-12-03T05:02:23+00:00",
-     "equity": 68.52
+     "t": "2026-12-03T05:17:14+00:00",
+     "equity": 66.78
     },
     {
-     "t": "2026-12-03T06:02:15+00:00",
+     "t": "2026-12-03T06:17:11+00:00",
      "equity": 66.8
     },
     {
@@ -5912,20 +5719,20 @@
      "equity": 66.75
     },
     {
-     "t": "2026-12-03T14:47:15+00:00",
-     "equity": 66.79
-    },
-    {
-     "t": "2026-12-03T15:47:14+00:00",
+     "t": "2026-12-03T15:02:14+00:00",
      "equity": 66.77
     },
     {
-     "t": "2026-12-03T19:02:12+00:00",
-     "equity": 66.91
+     "t": "2026-12-03T16:02:22+00:00",
+     "equity": 66.72
     },
     {
-     "t": "2026-12-03T20:02:13+00:00",
-     "equity": 66.92
+     "t": "2026-12-03T19:17:13+00:00",
+     "equity": 66.97
+    },
+    {
+     "t": "2026-12-03T20:17:15+00:00",
+     "equity": 67.04
     },
     {
      "t": "2026-12-03T22:02:14+00:00",
@@ -5936,16 +5743,16 @@
      "equity": 66.83
     },
     {
-     "t": "2026-12-04T00:47:23+00:00",
-     "equity": 66.4
+     "t": "2026-12-04T01:02:49+00:00",
+     "equity": 66.36
     },
     {
-     "t": "2026-12-04T01:47:11+00:00",
-     "equity": 67.52
+     "t": "2026-12-04T02:02:13+00:00",
+     "equity": 67.6
     },
     {
-     "t": "2026-12-04T02:47:13+00:00",
-     "equity": 67.21
+     "t": "2026-12-04T03:02:14+00:00",
+     "equity": 66.92
     },
     {
      "t": "2026-12-04T04:02:13+00:00",
@@ -5956,16 +5763,16 @@
      "equity": 67.84
     },
     {
-     "t": "2026-12-04T06:02:12+00:00",
-     "equity": 64.85
+     "t": "2026-12-04T06:17:10+00:00",
+     "equity": 64.82
     },
     {
-     "t": "2026-12-04T14:47:14+00:00",
-     "equity": 64.78
+     "t": "2026-12-04T15:02:28+00:00",
+     "equity": 64.75
     },
     {
-     "t": "2026-12-04T15:47:10+00:00",
-     "equity": 64.57
+     "t": "2026-12-04T16:02:12+00:00",
+     "equity": 64.6
     },
     {
      "t": "2026-12-04T17:02:13+00:00",
@@ -5976,20 +5783,20 @@
      "equity": 64.7
     },
     {
-     "t": "2026-12-04T19:47:11+00:00",
-     "equity": 64.67
+     "t": "2026-12-04T20:02:14+00:00",
+     "equity": 64.69
     },
     {
-     "t": "2026-12-04T20:47:12+00:00",
-     "equity": 65.55
+     "t": "2026-12-04T21:02:21+00:00",
+     "equity": 65.07
     },
     {
-     "t": "2026-12-04T21:47:10+00:00",
-     "equity": 65.78
+     "t": "2026-12-04T22:02:11+00:00",
+     "equity": 65.8
     },
     {
-     "t": "2026-12-04T22:47:10+00:00",
-     "equity": 65.71
+     "t": "2026-12-04T23:02:13+00:00",
+     "equity": 65.64
     },
     {
      "t": "2026-12-05T00:02:12+00:00",
@@ -6000,16 +5807,16 @@
      "equity": 61.92
     },
     {
-     "t": "2026-12-05T02:02:15+00:00",
-     "equity": 69.59
+     "t": "2026-12-05T02:17:11+00:00",
+     "equity": 69.24
     },
     {
-     "t": "2026-12-05T03:02:13+00:00",
-     "equity": 66.73
+     "t": "2026-12-05T03:17:13+00:00",
+     "equity": 66.01
     },
     {
-     "t": "2026-12-05T04:02:20+00:00",
-     "equity": 62.67
+     "t": "2026-12-05T04:17:12+00:00",
+     "equity": 61.87
     },
     {
      "t": "2026-12-05T05:17:13+00:00",
@@ -6020,40 +5827,40 @@
      "equity": 61.81
     },
     {
-     "t": "2026-12-05T13:17:14+00:00",
-     "equity": 61.83
+     "t": "2026-12-05T13:32:12+00:00",
+     "equity": 61.81
     },
     {
-     "t": "2026-12-05T14:17:12+00:00",
-     "equity": 62.17
+     "t": "2026-12-05T14:32:12+00:00",
+     "equity": 62.16
     },
     {
-     "t": "2026-12-05T15:17:10+00:00",
-     "equity": 62.79
+     "t": "2026-12-05T15:32:12+00:00",
+     "equity": 62.7
     },
     {
-     "t": "2026-12-05T16:17:14+00:00",
-     "equity": 63.11
+     "t": "2026-12-05T16:32:12+00:00",
+     "equity": 62.95
     },
     {
      "t": "2026-12-05T17:32:17+00:00",
      "equity": 63.1
     },
     {
-     "t": "2026-12-05T18:32:16+00:00",
-     "equity": 63.64
+     "t": "2026-12-05T18:47:10+00:00",
+     "equity": 64.48
     },
     {
-     "t": "2026-12-05T19:32:13+00:00",
-     "equity": 60.65
+     "t": "2026-12-05T19:47:11+00:00",
+     "equity": 61.38
     },
     {
-     "t": "2026-12-05T20:32:11+00:00",
-     "equity": 62.28
+     "t": "2026-12-05T20:47:10+00:00",
+     "equity": 62.25
     },
     {
-     "t": "2026-12-05T21:32:21+00:00",
-     "equity": 64.81
+     "t": "2026-12-05T21:47:10+00:00",
+     "equity": 67.36
     },
     {
      "t": "2026-12-05T22:47:21+00:00",
@@ -6064,381 +5871,425 @@
      "equity": 67.51
     },
     {
-     "t": "2026-12-06T00:47:11+00:00",
-     "equity": 66.37
+     "t": "2026-12-06T01:02:13+00:00",
+     "equity": 66.48
     },
     {
-     "t": "2026-12-06T01:47:12+00:00",
-     "equity": 66.44
+     "t": "2026-12-06T02:02:13+00:00",
+     "equity": 63.69
     },
     {
-     "t": "2026-12-06T02:47:11+00:00",
-     "equity": 65.94
+     "t": "2026-12-06T03:02:13+00:00",
+     "equity": 65.91
     },
     {
-     "t": "2026-12-06T03:47:11+00:00",
-     "equity": 59.84
+     "t": "2026-12-06T04:02:12+00:00",
+     "equity": 61.67
     },
     {
      "t": "2026-12-06T05:02:16+00:00",
      "equity": 59.73
     },
     {
-     "t": "2026-12-06T06:17:11+00:00",
+     "t": "2026-12-06T07:17:10+00:00",
      "equity": 61.24
     },
     {
-     "t": "2026-12-06T08:02:11+00:00",
+     "t": "2026-12-06T08:17:11+00:00",
      "equity": 61.22
     },
     {
-     "t": "2026-12-06T11:02:21+00:00",
-     "equity": 61.46
+     "t": "2026-12-06T11:17:11+00:00",
+     "equity": 61.52
     },
     {
-     "t": "2026-12-06T13:32:11+00:00",
-     "equity": 61.45
+     "t": "2026-12-06T13:47:11+00:00",
+     "equity": 61.22
     },
     {
      "t": "2026-12-06T14:47:11+00:00",
      "equity": 59.58
     },
     {
-     "t": "2026-12-06T15:47:11+00:00",
-     "equity": 57.47
+     "t": "2026-12-06T16:02:12+00:00",
+     "equity": 57.6
     },
     {
-     "t": "2026-12-06T16:47:11+00:00",
+     "t": "2026-12-06T17:02:23+00:00",
      "equity": 57.25
     },
     {
-     "t": "2026-12-06T17:47:10+00:00",
-     "equity": 57.39
+     "t": "2026-12-06T18:02:21+00:00",
+     "equity": 56.59
     },
     {
-     "t": "2026-12-06T18:47:13+00:00",
-     "equity": 60.08
+     "t": "2026-12-06T19:02:14+00:00",
+     "equity": 57.71
     },
     {
-     "t": "2026-12-06T19:47:09+00:00",
-     "equity": 53.38
+     "t": "2026-12-06T20:02:12+00:00",
+     "equity": 49.48
     },
     {
      "t": "2026-12-06T21:02:12+00:00",
      "equity": 41.76
     },
     {
-     "t": "2026-12-06T22:02:11+00:00",
-     "equity": 41.15
+     "t": "2026-12-06T22:17:11+00:00",
+     "equity": 38.48
     },
     {
-     "t": "2026-12-06T23:02:13+00:00",
-     "equity": 35.15
+     "t": "2026-12-06T23:17:14+00:00",
+     "equity": 42.12
     },
     {
-     "t": "2026-12-07T00:02:13+00:00",
-     "equity": 43.8
+     "t": "2026-12-07T00:17:11+00:00",
+     "equity": 41.65
     },
     {
-     "t": "2026-12-07T01:02:11+00:00",
-     "equity": 42.05
+     "t": "2026-12-07T01:17:10+00:00",
+     "equity": 41.85
     },
     {
      "t": "2026-12-07T02:17:21+00:00",
      "equity": 41.84
     },
     {
-     "t": "2026-12-07T03:17:15+00:00",
-     "equity": 44.67
-    },
-    {
-     "t": "2026-12-07T04:17:16+00:00",
-     "equity": 45.02
-    },
-    {
-     "t": "2026-12-07T16:02:25+00:00",
-     "equity": 44.99
-    },
-    {
-     "t": "2026-12-07T17:02:13+00:00",
+     "t": "2026-12-07T03:32:10+00:00",
      "equity": 44.98
+    },
+    {
+     "t": "2026-12-07T04:32:13+00:00",
+     "equity": 45.04
+    },
+    {
+     "t": "2026-12-07T16:17:11+00:00",
+     "equity": 44.96
+    },
+    {
+     "t": "2026-12-07T17:17:12+00:00",
+     "equity": 45.06
     },
     {
      "t": "2026-12-07T23:47:11+00:00",
      "equity": 45.01
     },
     {
-     "t": "2026-12-08T00:47:19+00:00",
-     "equity": 44.8
+     "t": "2026-12-08T01:02:13+00:00",
+     "equity": 45.18
     },
     {
-     "t": "2026-12-08T01:47:10+00:00",
-     "equity": 43.51
+     "t": "2026-12-08T02:02:13+00:00",
+     "equity": 42.51
     },
     {
-     "t": "2026-12-08T02:47:21+00:00",
-     "equity": 42.19
+     "t": "2026-12-08T03:02:11+00:00",
+     "equity": 42.13
     },
     {
-     "t": "2026-12-08T04:02:12+00:00",
-     "equity": 43.02
+     "t": "2026-12-08T04:17:21+00:00",
+     "equity": 43.09
     },
     {
-     "t": "2026-12-08T05:02:23+00:00",
-     "equity": 43.33
+     "t": "2026-12-08T05:17:12+00:00",
+     "equity": 43.29
     },
     {
      "t": "2026-12-08T06:47:20+00:00",
      "equity": 43.37
     },
     {
-     "t": "2026-12-08T10:32:14+00:00",
+     "t": "2026-12-08T10:47:17+00:00",
      "equity": 43.28
     },
     {
-     "t": "2026-12-08T11:47:12+00:00",
-     "equity": 43.28
+     "t": "2026-12-08T12:02:12+00:00",
+     "equity": 43.24
     },
     {
-     "t": "2026-12-08T14:47:13+00:00",
-     "equity": 43.2
+     "t": "2026-12-08T15:02:13+00:00",
+     "equity": 43.24
     },
     {
-     "t": "2026-12-08T16:32:13+00:00",
-     "equity": 43.2
+     "t": "2026-12-08T16:47:17+00:00",
+     "equity": 43.33
     },
     {
      "t": "2026-12-08T18:17:25+00:00",
      "equity": 44.9
     },
     {
-     "t": "2026-12-08T19:17:13+00:00",
-     "equity": 45.03
+     "t": "2026-12-08T19:32:13+00:00",
+     "equity": 45.19
     },
     {
-     "t": "2026-12-08T20:17:13+00:00",
-     "equity": 46.16
+     "t": "2026-12-08T20:32:11+00:00",
+     "equity": 46.28
     },
     {
-     "t": "2026-12-08T21:17:15+00:00",
-     "equity": 47.22
+     "t": "2026-12-08T21:32:14+00:00",
+     "equity": 46.43
     },
     {
-     "t": "2026-12-08T22:17:14+00:00",
+     "t": "2026-12-08T22:32:15+00:00",
      "equity": 47.97
     },
     {
-     "t": "2026-12-08T23:17:13+00:00",
-     "equity": 47.99
+     "t": "2026-12-08T23:32:14+00:00",
+     "equity": 47.97
     },
     {
-     "t": "2026-12-09T01:02:13+00:00",
-     "equity": 48.0
+     "t": "2026-12-09T01:17:23+00:00",
+     "equity": 48.04
     },
     {
-     "t": "2026-12-09T02:02:15+00:00",
+     "t": "2026-12-09T02:17:13+00:00",
      "equity": 48.03
     },
     {
-     "t": "2026-12-09T03:02:12+00:00",
-     "equity": 47.66
+     "t": "2026-12-09T03:17:13+00:00",
+     "equity": 46.83
     },
     {
-     "t": "2026-12-09T04:02:12+00:00",
-     "equity": 48.19
+     "t": "2026-12-09T04:17:23+00:00",
+     "equity": 48.22
     },
     {
-     "t": "2026-12-09T05:02:13+00:00",
-     "equity": 46.19
+     "t": "2026-12-09T05:17:13+00:00",
+     "equity": 45.89
     },
     {
      "t": "2026-12-09T06:17:13+00:00",
      "equity": 45.8
     },
     {
-     "t": "2026-12-09T11:02:11+00:00",
+     "t": "2026-12-09T12:32:13+00:00",
      "equity": 45.66
     },
     {
-     "t": "2026-12-09T14:17:12+00:00",
-     "equity": 45.66
+     "t": "2026-12-09T14:32:13+00:00",
+     "equity": 45.63
     },
     {
-     "t": "2026-12-09T15:17:13+00:00",
+     "t": "2026-12-09T15:32:23+00:00",
      "equity": 45.59
     },
     {
-     "t": "2026-12-09T16:17:12+00:00",
-     "equity": 45.5
+     "t": "2026-12-09T16:32:13+00:00",
+     "equity": 45.46
     },
     {
-     "t": "2026-12-09T17:47:12+00:00",
+     "t": "2026-12-09T18:02:16+00:00",
      "equity": 45.35
     },
     {
-     "t": "2026-12-09T19:17:19+00:00",
-     "equity": 45.36
-    },
-    {
-     "t": "2026-12-09T22:02:16+00:00",
+     "t": "2026-12-09T19:32:18+00:00",
      "equity": 45.44
     },
     {
-     "t": "2026-12-09T23:02:13+00:00",
-     "equity": 45.51
+     "t": "2026-12-09T22:17:13+00:00",
+     "equity": 45.49
     },
     {
-     "t": "2026-12-10T00:02:12+00:00",
-     "equity": 46.46
-    },
-    {
-     "t": "2026-12-10T01:02:14+00:00",
+     "t": "2026-12-09T23:17:16+00:00",
      "equity": 45.6
     },
     {
-     "t": "2026-12-10T02:17:13+00:00",
-     "equity": 46.92
+     "t": "2026-12-10T00:17:15+00:00",
+     "equity": 46.12
     },
     {
-     "t": "2026-12-10T03:17:11+00:00",
-     "equity": 47.09
+     "t": "2026-12-10T01:17:12+00:00",
+     "equity": 46.0
     },
     {
-     "t": "2026-12-10T04:17:14+00:00",
-     "equity": 45.84
+     "t": "2026-12-10T02:32:13+00:00",
+     "equity": 47.17
     },
     {
-     "t": "2026-12-10T06:47:12+00:00",
-     "equity": 45.32
+     "t": "2026-12-10T03:32:14+00:00",
+     "equity": 46.81
     },
     {
-     "t": "2026-12-10T13:47:14+00:00",
-     "equity": 45.27
+     "t": "2026-12-10T04:32:11+00:00",
+     "equity": 45.41
+    },
+    {
+     "t": "2026-12-10T07:02:12+00:00",
+     "equity": 48.06
+    },
+    {
+     "t": "2026-12-10T14:02:19+00:00",
+     "equity": 45.39
     },
     {
      "t": "2026-12-10T15:02:12+00:00",
      "equity": 45.3
     },
     {
-     "t": "2026-12-10T17:17:16+00:00",
-     "equity": 45.29
+     "t": "2026-12-10T17:32:15+00:00",
+     "equity": 45.09
     },
     {
-     "t": "2026-12-10T18:17:15+00:00",
-     "equity": 44.96
+     "t": "2026-12-10T18:32:14+00:00",
+     "equity": 44.98
     },
     {
-     "t": "2026-12-10T19:17:11+00:00",
-     "equity": 44.77
-    },
-    {
-     "t": "2026-12-10T20:17:13+00:00",
-     "equity": 44.74
-    },
-    {
-     "t": "2026-12-10T22:17:13+00:00",
-     "equity": 44.79
-    },
-    {
-     "t": "2026-12-10T23:47:11+00:00",
+     "t": "2026-12-10T19:32:13+00:00",
      "equity": 44.75
     },
     {
-     "t": "2026-12-11T00:47:13+00:00",
-     "equity": 45.56
+     "t": "2026-12-10T21:32:19+00:00",
+     "equity": 44.74
     },
     {
-     "t": "2026-12-11T01:47:11+00:00",
-     "equity": 48.84
+     "t": "2026-12-10T22:32:13+00:00",
+     "equity": 44.77
     },
     {
-     "t": "2026-12-11T02:47:13+00:00",
-     "equity": 49.61
+     "t": "2026-12-11T00:02:13+00:00",
+     "equity": 44.8
     },
     {
-     "t": "2026-12-11T03:47:13+00:00",
-     "equity": 44.3
+     "t": "2026-12-11T01:02:11+00:00",
+     "equity": 46.36
     },
     {
-     "t": "2026-12-11T05:02:13+00:00",
+     "t": "2026-12-11T02:02:12+00:00",
+     "equity": 48.64
+    },
+    {
+     "t": "2026-12-11T03:02:17+00:00",
+     "equity": 49.65
+    },
+    {
+     "t": "2026-12-11T04:02:16+00:00",
+     "equity": 47.46
+    },
+    {
+     "t": "2026-12-11T05:32:12+00:00",
      "equity": 48.91
     },
     {
-     "t": "2026-12-11T06:47:24+00:00",
-     "equity": 48.91
-    },
-    {
-     "t": "2026-12-11T09:17:11+00:00",
-     "equity": 48.84
-    },
-    {
-     "t": "2026-12-11T10:17:14+00:00",
-     "equity": 48.96
-    },
-    {
-     "t": "2026-12-11T13:17:12+00:00",
-     "equity": 48.98
-    },
-    {
-     "t": "2026-12-11T14:32:14+00:00",
-     "equity": 48.94
-    },
-    {
-     "t": "2026-12-11T16:17:14+00:00",
+     "t": "2026-12-11T07:02:12+00:00",
      "equity": 48.88
     },
     {
-     "t": "2026-12-11T18:17:13+00:00",
-     "equity": 48.84
+     "t": "2026-12-11T09:32:13+00:00",
+     "equity": 48.86
     },
     {
-     "t": "2026-12-11T19:17:13+00:00",
-     "equity": 48.84
+     "t": "2026-12-11T11:47:21+00:00",
+     "equity": 48.96
+    },
+    {
+     "t": "2026-12-11T13:32:13+00:00",
+     "equity": 48.99
+    },
+    {
+     "t": "2026-12-11T14:47:12+00:00",
+     "equity": 48.92
+    },
+    {
+     "t": "2026-12-11T17:32:13+00:00",
+     "equity": 48.88
+    },
+    {
+     "t": "2026-12-11T18:32:13+00:00",
+     "equity": 48.76
+    },
+    {
+     "t": "2026-12-14T18:13:12+00:00",
+     "equity": 47.3
     }
    ],
    "positions": [
     {
-     "title": "Spread: Raiders (-3.5)",
-     "outcome": "Chargers",
-     "event_slug": "nfl-lac-lv-2026-12-13",
-     "cost": 2.7,
-     "shares": 5.19,
-     "avg": 0.52,
-     "mark": 0.545,
-     "opened": "2026-12-07T14:27:08+00:00"
+     "title": "Bucks vs. Mavericks",
+     "outcome": "Bucks",
+     "event_slug": "nba-mil-dal-2026-12-14",
+     "cost": 2.67,
+     "shares": 9.71,
+     "avg": 0.275,
+     "mark": 0.265,
+     "opened": "2026-12-13T23:00:26+00:00"
     },
     {
-     "title": "Broncos vs. Jets",
-     "outcome": "Jets",
-     "event_slug": "nfl-den-nyj-2026-12-13",
-     "cost": 3.39,
-     "shares": 8.11,
-     "avg": 0.418,
-     "mark": 0.405,
-     "opened": "2026-12-07T16:02:49+00:00"
+     "title": "Spread: UC Davis Aggies (-2.5)",
+     "outcome": "California Baptist Lancers",
+     "event_slug": "cbb-cabap-ucdv-2026-12-14",
+     "cost": 1.97,
+     "shares": 4.06,
+     "avg": 0.485,
+     "mark": 0.475,
+     "opened": "2026-12-14T15:30:54+00:00"
     },
     {
-     "title": "Spurs vs. Celtics",
+     "title": "Rangers vs. Devils",
+     "outcome": "Devils",
+     "event_slug": "nhl-nyr-nj-2026-12-15",
+     "cost": 2.95,
+     "shares": 4.31,
+     "avg": 0.685,
+     "mark": 0.675,
+     "opened": "2026-12-14T16:19:28+00:00"
+    },
+    {
+     "title": "Wizards vs. Celtics",
      "outcome": "Celtics",
-     "event_slug": "nba-sas-bos-2026-12-11",
-     "cost": 2.0,
-     "shares": 3.96,
-     "avg": 0.505,
-     "mark": 0.455,
-     "opened": "2026-12-10T17:15:05+00:00"
-    },
+     "event_slug": "nba-was-bos-2026-12-14",
+     "cost": 2.95,
+     "shares": 4.07,
+     "avg": 0.725,
+     "mark": 0.715,
+     "opened": "2026-12-14T17:30:34+00:00"
+    }
+   ],
+   "closed": [
     {
+     "ts": "2026-12-14T18:13:12+00:00",
      "title": "Wichita State Shockers vs. Kansas State Wildcats",
      "outcome": "Wichita State Shockers",
      "event_slug": "cbb-wichst-kanst-2026-12-11",
      "cost": 2.7,
-     "shares": 3.62,
-     "avg": 0.745,
-     "mark": 0.705,
-     "opened": "2026-12-10T17:54:06+00:00"
-    }
-   ],
-   "closed": [
+     "pnl": -2.7,
+     "kfee": 0.05,
+     "how": "lost",
+     "exit_price": 0.0
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "title": "Spurs vs. Celtics",
+     "outcome": "Celtics",
+     "event_slug": "nba-sas-bos-2026-12-11",
+     "cost": 2.0,
+     "pnl": 1.96,
+     "kfee": 0.07,
+     "how": "won",
+     "exit_price": 1.0
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "title": "Broncos vs. Jets",
+     "outcome": "Jets",
+     "event_slug": "nfl-den-nyj-2026-12-13",
+     "cost": 3.39,
+     "pnl": -3.39,
+     "kfee": 0.15,
+     "how": "lost",
+     "exit_price": 0.0
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "title": "Spread: Raiders (-3.5)",
+     "outcome": "Chargers",
+     "event_slug": "nfl-lac-lv-2026-12-13",
+     "cost": 2.7,
+     "pnl": 2.49,
+     "kfee": 0.1,
+     "how": "won",
+     "exit_price": 1.0
+    },
     {
      "ts": "2026-12-11T04:47:10+00:00",
      "title": "Thunder vs. Suns",
@@ -7054,723 +6905,570 @@
      "kfee": 0.07,
      "how": "won",
      "exit_price": 1.0
-    },
-    {
-     "ts": "2026-12-04T05:47:11+00:00",
-     "title": "Jazz vs. Trail Blazers: O/U 226.5",
-     "outcome": "Under",
-     "event_slug": "nba-uta-por-2026-12-03",
-     "cost": 2.66,
-     "pnl": -2.66,
-     "kfee": 0.09,
-     "how": "lost",
-     "exit_price": 0.0
-    },
-    {
-     "ts": "2026-12-04T05:02:12+00:00",
-     "title": "Montana Grizzlies vs. Northern Arizona Lumberjacks: O/U 139.5",
-     "outcome": "Under",
-     "event_slug": "cbb-mont-narz-2026-12-03",
-     "cost": 2.26,
-     "pnl": -2.26,
-     "kfee": 0.07,
-     "how": "lost",
-     "exit_price": 0.0
-    },
-    {
-     "ts": "2026-12-04T03:02:14+00:00",
-     "title": "Panthers vs. Maple Leafs",
-     "outcome": "Panthers",
-     "event_slug": "nhl-fla-tor-2026-12-03",
-     "cost": 3.53,
-     "pnl": 2.4,
-     "kfee": 0.11,
-     "how": "won",
-     "exit_price": 1.0
-    },
-    {
-     "ts": "2026-12-03T06:02:15+00:00",
-     "title": "Timberwolves vs. Clippers: O/U 216.5",
-     "outcome": "Over",
-     "event_slug": "nba-min-lac-2026-12-02",
-     "cost": 2.92,
-     "pnl": 2.75,
-     "kfee": 0.1,
-     "how": "won",
-     "exit_price": 1.0
     }
    ],
    "log": [
     {
-     "ts": "2026-12-11T18:47:12+00:00",
-     "kind": "skip",
-     "title": "Tennessee Volunteers vs. Purdue Boilermakers: O/U 136.5",
-     "outcome": "Over",
-     "event_slug": "cbb-tenn-pur-2026-12-11",
-     "leader_usd": 101.92,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T02:02:12+00:00",
-     "kind": "skip",
-     "title": "Spread: Kraken (-1.5)",
-     "outcome": "Capitals",
-     "event_slug": "nhl-wsh-sea-2026-12-10",
-     "leader_usd": 4.1,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T01:47:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Blues (-1.5)",
-     "outcome": "Utah",
-     "event_slug": "nhl-stl-utah-2026-12-10",
-     "leader_usd": 3.95,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T00:32:23+00:00",
-     "kind": "skip",
-     "title": "Pelicans vs. Nets: O/U 228.5",
-     "outcome": "Under",
-     "event_slug": "nba-nop-bkn-2026-12-10",
-     "leader_usd": 1592.12,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T00:02:13+00:00",
-     "kind": "skip",
-     "title": "Nuggets vs. Warriors: O/U 233.5",
-     "outcome": "Over",
-     "event_slug": "nba-den-gsw-2026-12-10",
-     "leader_usd": 10371.34,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-10T22:47:14+00:00",
-     "kind": "skip",
-     "title": "Cavaliers vs. Heat",
-     "outcome": "Cavaliers",
-     "event_slug": "nba-cle-mia-2026-12-10",
-     "leader_usd": 19.12,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-10T20:32:12+00:00",
-     "kind": "skip",
-     "title": "SSC Napoli vs. AC Milan: O/U 2.5",
-     "outcome": "Under",
-     "event_slug": "sea-nap-mil-2026-12-13-more-markets",
-     "leader_usd": 404.48,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-10T20:17:13+00:00",
-     "kind": "skip",
-     "title": "Timberwolves vs. Kings: O/U 217.5",
-     "outcome": "Over",
-     "event_slug": "nba-min-sac-2026-12-10",
-     "leader_usd": 258.75,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-10T18:02:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "buy",
-     "title": "Wichita State Shockers vs. Kansas State Wildcats",
-     "outcome": "Wichita State Shockers",
-     "event_slug": "cbb-wichst-kanst-2026-12-11",
-     "leader_usd": 705.13,
-     "stake": 2.7,
-     "price": 0.745,
-     "leader_price": 0.7,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-10T17:17:16+00:00",
-     "kind": "buy",
-     "title": "Spurs vs. Celtics",
+     "title": "Wizards vs. Celtics",
      "outcome": "Celtics",
-     "event_slug": "nba-sas-bos-2026-12-11",
-     "leader_usd": 414.96,
-     "stake": 2.0,
-     "price": 0.505,
-     "leader_price": 0.42,
-     "mult": 1.48
-    },
-    {
-     "ts": "2026-12-10T17:17:16+00:00",
-     "kind": "skip",
-     "title": "Bulls vs. Magic",
-     "outcome": "Magic",
-     "event_slug": "nba-chi-orl-2026-12-10",
-     "leader_usd": 3.7,
-     "reason": "below $1 minimum",
-     "price": 0.745,
-     "leader_price": 0.74
-    },
-    {
-     "ts": "2026-12-10T17:17:16+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: LAG Gaming vs Voca (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-     "outcome": "LAG Gaming",
-     "event_slug": "cs2-lag-voc-2026-12-10",
-     "leader_usd": 4.75,
-     "reason": "below $1 minimum",
-     "price": 0.205,
-     "leader_price": 0.19
-    },
-    {
-     "ts": "2026-12-10T16:17:12+00:00",
-     "kind": "buy",
-     "title": "Thunder vs. Suns",
-     "outcome": "Thunder",
-     "event_slug": "nba-okc-phx-2026-12-10",
-     "leader_usd": 5285.81,
-     "stake": 2.7,
-     "price": 0.605,
-     "leader_price": 0.59,
+     "event_slug": "nba-was-bos-2026-12-14",
+     "leader_usd": 525.4,
+     "stake": 2.95,
+     "price": 0.725,
+     "leader_price": 0.71,
      "mult": 2.0
     },
     {
-     "ts": "2026-12-10T14:02:19+00:00",
-     "kind": "buy",
-     "title": "Spread: Vikings (-3.5)",
-     "outcome": "Patriots",
-     "event_slug": "nfl-min-ne-2026-12-11",
-     "leader_usd": 5060.49,
-     "stake": 2.7,
-     "price": 0.485,
-     "leader_price": 0.47,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-10T13:47:14+00:00",
-     "kind": "buy",
-     "title": "Spread: 76ers (-4.5)",
-     "outcome": "Pistons",
-     "event_slug": "nba-det-phi-2026-12-10",
-     "leader_usd": 417.83,
-     "stake": 2.01,
-     "price": 0.475,
-     "leader_price": 0.47,
-     "mult": 1.49
-    },
-    {
-     "ts": "2026-12-10T13:32:14+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
-     "outcome": "Envy",
-     "event_slug": "cs2-envy-js1-2026-12-10",
-     "leader_usd": 14.91,
-     "reason": "below $1 minimum",
-     "price": 0.695,
-     "leader_price": 0.71
-    },
-    {
-     "ts": "2026-12-10T02:47:14+00:00",
-     "kind": "buy",
-     "title": "Trail Blazers vs. Mavericks: O/U 224.5",
-     "outcome": "Over",
-     "event_slug": "nba-por-dal-2026-12-10",
-     "leader_usd": 662.2,
-     "stake": 2.74,
-     "price": 0.565,
-     "leader_price": 0.544,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-10T02:47:14+00:00",
-     "kind": "skip",
-     "title": "Will CF Cruz Azul win on 2026-12-10?",
-     "outcome": "Yes",
-     "event_slug": "mex-caz-gua-2026-12-10",
-     "leader_usd": 67.95,
-     "reason": "below $1 minimum",
-     "price": 0.445,
-     "leader_price": 0.45
-    },
-    {
-     "ts": "2026-12-09T22:47:12+00:00",
-     "kind": "buy",
-     "title": "Eastern Michigan Eagles vs. Toledo Rockets: O/U 144.5",
-     "outcome": "Over",
-     "event_slug": "cbb-emich-toledo-2026-12-09",
-     "leader_usd": 599.96,
-     "stake": 2.74,
-     "price": 0.555,
-     "leader_price": 0.53,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-09T22:32:14+00:00",
-     "kind": "skip",
-     "title": "Jazz vs. Lakers",
-     "outcome": "Lakers",
-     "event_slug": "nba-uta-lal-2026-12-10",
-     "leader_usd": 11.4,
-     "reason": "below $1 minimum",
-     "price": 0.755,
-     "leader_price": 0.76
-    },
-    {
-     "ts": "2026-12-09T22:17:13+00:00",
-     "kind": "skip",
-     "title": "Spread: Stars (-1.5)",
-     "outcome": "Maple Leafs",
-     "event_slug": "nhl-tor-dal-2026-12-09",
-     "leader_usd": 83.34,
-     "reason": "below $1 minimum",
-     "price": 0.595,
-     "leader_price": 0.59
-    },
-    {
-     "ts": "2026-12-09T15:47:12+00:00",
-     "kind": "buy",
-     "title": "Utah State Aggies vs. BYU Cougars: O/U 164.5",
-     "outcome": "Under",
-     "event_slug": "cbb-utahst-byu-2026-12-09",
-     "leader_usd": 786.93,
-     "stake": 2.74,
-     "price": 0.525,
-     "leader_price": 0.51,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-09T03:47:14+00:00",
-     "kind": "buy",
-     "title": "West Virginia Mountaineers vs. Pittsburgh Panthers: O/U 136.5",
-     "outcome": "Under",
-     "event_slug": "cbb-wvir-pitt-2026-12-09",
-     "leader_usd": 388.96,
-     "stake": 1.9,
-     "price": 0.56,
-     "leader_price": 0.508,
-     "mult": 1.33
-    },
-    {
-     "ts": "2026-12-09T02:32:13+00:00",
-     "kind": "buy",
-     "title": "Spurs vs. Grizzlies: O/U 218.5",
-     "outcome": "Over",
-     "event_slug": "nba-sas-mem-2026-12-08",
-     "leader_usd": 740.27,
-     "stake": 2.87,
-     "price": 0.515,
-     "leader_price": 0.5,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-08T23:32:14+00:00",
-     "kind": "buy",
-     "title": "Michigan State Spartans vs. Maryland Terrapins",
-     "outcome": "Michigan State Spartans",
-     "event_slug": "cbb-mst-mary-2026-12-09",
-     "leader_usd": 463.14,
-     "stake": 2.26,
-     "price": 0.64,
-     "leader_price": 0.62,
-     "mult": 1.58
-    },
-    {
-     "ts": "2026-12-08T22:17:14+00:00",
-     "kind": "buy",
-     "title": "Spurs vs. Grizzlies",
-     "outcome": "Spurs",
-     "event_slug": "nba-sas-mem-2026-12-08",
-     "leader_usd": 1394.47,
-     "stake": 2.7,
-     "price": 0.785,
-     "leader_price": 0.77,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-08T20:02:12+00:00",
-     "kind": "buy",
-     "title": "Eastern Illinois Panthers vs. Kansas City Roos",
-     "outcome": "Kansas City Roos",
-     "event_slug": "cbb-eill-umkc-2026-12-09",
-     "leader_usd": 845.64,
-     "stake": 2.6,
-     "price": 0.82,
-     "leader_price": 0.81,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-08T19:02:12+00:00",
-     "kind": "skip",
-     "title": "Will FC Bayern M\u00fcnchen win on 2026-12-08?",
-     "outcome": "Yes",
-     "event_slug": "ucl-bay-slp-2026-12-08",
-     "leader_usd": 129.48,
-     "reason": "below $1 minimum",
-     "price": 0.835,
-     "leader_price": 0.83
-    },
-    {
-     "ts": "2026-12-08T18:47:12+00:00",
-     "kind": "buy",
-     "title": "Broncos vs. Jets",
-     "outcome": "Jets",
-     "event_slug": "nfl-den-nyj-2026-12-13",
-     "leader_usd": 524.8,
-     "stake": 2.24,
-     "price": 0.425,
-     "leader_price": 0.41,
-     "mult": 1.72
-    },
-    {
-     "ts": "2026-12-08T18:02:14+00:00",
-     "kind": "skip",
-     "title": "Celtics vs. Hawks: O/U 214.5",
-     "outcome": "Under",
-     "event_slug": "nba-bos-atl-2026-12-08",
-     "leader_usd": 11.76,
-     "reason": "below $1 minimum",
-     "price": 0.415,
-     "leader_price": 0.42
-    },
-    {
-     "ts": "2026-12-08T18:02:14+00:00",
-     "kind": "skip",
-     "title": "Counter-Strike: Butterfly vs Donstu Esports (BO3) - CCT Europe Group Stage",
-     "outcome": "Butterfly",
-     "event_slug": "cs2-btf-don-2026-12-08",
-     "leader_usd": 43.8,
-     "reason": "below $1 minimum",
-     "price": 0.7,
-     "leader_price": 0.73
-    },
-    {
-     "ts": "2026-12-08T14:17:13+00:00",
-     "kind": "skip",
-     "title": "Will Athletic Club win on 2026-10-10?",
-     "outcome": "No",
-     "event_slug": "lal-ray-bil-2026-10-10",
-     "leader_usd": 11.55,
-     "reason": "below $1 minimum",
-     "price": 0.545,
-     "leader_price": 0.55
-    },
-    {
-     "ts": "2026-12-08T03:17:14+00:00",
-     "kind": "skip",
-     "title": "Spread: Wisconsin Badgers (-2.5)",
-     "outcome": "Wisconsin Badgers",
-     "event_slug": "cbb-pur-wisc-2026-12-08",
-     "leader_usd": 123.0,
-     "reason": "below $1 minimum",
-     "price": 0.49,
-     "leader_price": 0.499
-    },
-    {
-     "ts": "2026-12-08T02:02:13+00:00",
-     "kind": "buy",
-     "title": "FC Bayern M\u00fcnchen vs. SK Slavia Praha: O/U 3.5",
-     "outcome": "Over",
-     "event_slug": "ucl-bay-slp-2026-12-08-more-markets",
-     "leader_usd": 596.44,
-     "stake": 2.65,
-     "price": 0.625,
-     "leader_price": 0.62,
-     "mult": 1.96
-    },
-    {
-     "ts": "2026-12-08T02:02:13+00:00",
-     "kind": "buy",
-     "title": "SSC Napoli vs. Club Brugge KV: O/U 2.5",
-     "outcome": "Over",
-     "event_slug": "ucl-nap-bru-2026-12-08-more-markets",
-     "leader_usd": 648.72,
-     "stake": 2.7,
-     "price": 0.695,
-     "leader_price": 0.68,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-08T02:02:13+00:00",
-     "kind": "skip",
-     "title": "FC Bayern M\u00fcnchen vs. SK Slavia Praha: O/U 3.5",
-     "outcome": "Over",
-     "event_slug": "ucl-bay-slp-2026-12-08-more-markets",
-     "leader_usd": 8.68,
-     "reason": "below $1 minimum",
-     "price": 0.615,
-     "leader_price": 0.62
-    },
-    {
-     "ts": "2026-12-08T02:02:13+00:00",
-     "kind": "buy",
-     "title": "Villarreal CF vs. Sabah FK: O/U 3.5",
-     "outcome": "Over",
-     "event_slug": "ucl-vil-sf-2026-12-08-more-markets",
-     "leader_usd": 2396.27,
-     "stake": 2.7,
-     "price": 0.615,
-     "leader_price": 0.6,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-08T01:47:10+00:00",
-     "kind": "buy",
-     "title": "Capitals vs. Canucks",
-     "outcome": "Capitals",
-     "event_slug": "nhl-wsh-van-2026-12-07",
-     "leader_usd": 3078.72,
-     "stake": 2.7,
-     "price": 0.735,
-     "leader_price": 0.72,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-08T00:32:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Warriors (-3.5)",
-     "outcome": "Warriors",
-     "event_slug": "nba-gsw-nop-2026-12-07",
-     "leader_usd": 2.3,
-     "reason": "below $1 minimum",
-     "price": 0.455,
-     "leader_price": 0.46
-    },
-    {
-     "ts": "2026-12-07T23:47:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Pacers (-3.5)",
-     "outcome": "Heat",
-     "event_slug": "nba-mia-ind-2026-12-07",
-     "leader_usd": 657.6,
-     "stake": 2.7,
-     "price": 0.495,
-     "leader_price": 0.48,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-07T22:47:12+00:00",
-     "kind": "skip",
-     "title": "Spread: Pacers (-2.5)",
-     "outcome": "Pacers",
-     "event_slug": "nba-mia-ind-2026-12-07",
-     "leader_usd": 115.56,
-     "reason": "below $1 minimum",
-     "price": 0.535,
-     "leader_price": 0.54
-    },
-    {
-     "ts": "2026-12-07T19:47:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Iowa Hawkeyes (-9.5)",
-     "outcome": "Indiana Hoosiers",
-     "event_slug": "cbb-ind-iowa-2026-12-07",
-     "leader_usd": 135.72,
-     "reason": "below $1 minimum",
-     "price": 0.765,
-     "leader_price": 0.76
-    },
-    {
-     "ts": "2026-12-07T16:17:11+00:00",
-     "kind": "buy",
-     "title": "Broncos vs. Jets",
-     "outcome": "Jets",
-     "event_slug": "nfl-den-nyj-2026-12-13",
-     "leader_usd": 259.74,
-     "stake": 1.15,
-     "price": 0.405,
-     "leader_price": 0.37,
-     "mult": 0.85
-    },
-    {
-     "ts": "2026-12-07T15:32:13+00:00",
-     "kind": "skip",
-     "title": "Broncos vs. Jets",
-     "outcome": "Jets",
-     "event_slug": "nfl-den-nyj-2026-12-13",
-     "leader_usd": 106.56,
-     "reason": "below $1 minimum",
-     "price": 0.365,
-     "leader_price": 0.37
-    },
-    {
-     "ts": "2026-12-07T14:47:13+00:00",
-     "kind": "skip",
-     "title": "Will Rayo Vallecano de Madrid vs. Athletic Club end in a draw?",
-     "outcome": "No",
-     "event_slug": "lal-ray-bil-2026-10-10",
-     "leader_usd": 44.73,
-     "reason": "below $1 minimum",
-     "price": 0.705,
-     "leader_price": 0.71
-    },
-    {
-     "ts": "2026-12-07T14:32:12+00:00",
-     "kind": "buy",
-     "title": "Spread: Raiders (-3.5)",
+     "title": "Spread: 49ers (-7.5)",
      "outcome": "Chargers",
-     "event_slug": "nfl-lac-lv-2026-12-13",
-     "leader_usd": 2171.68,
-     "stake": 2.7,
-     "price": 0.52,
-     "leader_price": 0.489,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-07T01:02:11+00:00",
-     "kind": "skip",
-     "title": "Spread: Vanderbilt Commodores (-9.5)",
-     "outcome": "Vanderbilt Commodores",
-     "event_slug": "cbb-vand-cah-2026-12-06",
-     "leader_usd": 64.68,
-     "reason": "below $1 minimum",
-     "price": 0.49,
-     "leader_price": 0.49
-    },
-    {
-     "ts": "2026-12-07T01:02:11+00:00",
-     "kind": "buy",
-     "title": "Kings vs. Nuggets: O/U 230.5",
-     "outcome": "Under",
-     "event_slug": "nba-sac-den-2026-12-06",
-     "leader_usd": 2382.72,
-     "stake": 2.91,
-     "price": 0.505,
-     "leader_price": 0.48,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-07T00:17:11+00:00",
-     "kind": "skip",
-     "title": "Clippers vs. Timberwolves: O/U 219.5",
-     "outcome": "Over",
-     "event_slug": "nba-lac-min-2026-12-06",
-     "leader_usd": 7.82,
+     "event_slug": "nfl-sf-lac-2026-12-18",
+     "leader_usd": 2.05,
      "reason": "below $1 minimum",
      "price": 0.39,
-     "leader_price": 0.46
+     "leader_price": 0.39
     },
     {
-     "ts": "2026-12-07T00:02:13+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "buy",
-     "title": "Clippers vs. Timberwolves",
-     "outcome": "Timberwolves",
-     "event_slug": "nba-lac-min-2026-12-06",
-     "leader_usd": 5339.4,
-     "stake": 2.55,
-     "price": 0.665,
+     "title": "Rangers vs. Devils",
+     "outcome": "Devils",
+     "event_slug": "nhl-nyr-nj-2026-12-15",
+     "leader_usd": 1170.18,
+     "stake": 2.95,
+     "price": 0.685,
      "leader_price": 0.66,
      "mult": 2.0
     },
     {
-     "ts": "2026-12-07T00:02:13+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: UC Davis Aggies (-2.5)",
+     "outcome": "California Baptist Lancers",
+     "event_slug": "cbb-cabap-ucdv-2026-12-14",
+     "leader_usd": 15.84,
+     "reason": "below $1 minimum",
+     "price": 0.475,
+     "leader_price": 0.477
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Rangers vs. Devils",
+     "outcome": "Devils",
+     "event_slug": "nhl-nyr-nj-2026-12-15",
+     "leader_usd": 3.3,
+     "reason": "below $1 minimum",
+     "price": 0.675,
+     "leader_price": 0.66
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "buy",
-     "title": "Clippers vs. Timberwolves: O/U 217.5",
+     "title": "Spread: UC Davis Aggies (-2.5)",
+     "outcome": "California Baptist Lancers",
+     "event_slug": "cbb-cabap-ucdv-2026-12-14",
+     "leader_usd": 263.04,
+     "stake": 1.97,
+     "price": 0.485,
+     "leader_price": 0.48,
+     "mult": 1.34
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Rangers vs. Devils",
+     "outcome": "Devils",
+     "event_slug": "nhl-nyr-nj-2026-12-15",
+     "leader_usd": 3.3,
+     "reason": "below $1 minimum",
+     "price": 0.675,
+     "leader_price": 0.66
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Hawks vs. Suns",
+     "outcome": "Suns",
+     "event_slug": "nba-atl-phx-2026-12-14",
+     "leader_usd": 3.54,
+     "reason": "below $1 minimum",
+     "price": 0.525,
+     "leader_price": 0.59
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Spurs (-5.5)",
+     "outcome": "Spurs",
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 700.16,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Spurs (-6.5)",
+     "outcome": "Spurs",
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 1153.98,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "buy",
+     "title": "Bucks vs. Mavericks",
+     "outcome": "Bucks",
+     "event_slug": "nba-mil-dal-2026-12-14",
+     "leader_usd": 356.43,
+     "stake": 2.67,
+     "price": 0.275,
+     "leader_price": 0.292,
+     "mult": 1.81
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Pelicans (-5.5)",
+     "outcome": "Pelicans",
+     "event_slug": "nba-nop-sac-2026-12-13",
+     "leader_usd": 356.64,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "North Texas Mean Green vs. Texas State Bobcats: O/U 134.5",
      "outcome": "Over",
-     "event_slug": "nba-lac-min-2026-12-06",
-     "leader_usd": 2218.84,
-     "stake": 2.55,
-     "price": 0.54,
-     "leader_price": 0.52,
-     "mult": 2.0
+     "event_slug": "cbb-ntx-txst-2026-12-13",
+     "leader_usd": 337.92,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-06T23:17:14+00:00",
-     "kind": "buy",
-     "title": "Spread: Knicks (-9.5)",
-     "outcome": "Wizards",
-     "event_slug": "nba-was-nyk-2026-12-06",
-     "leader_usd": 1194.93,
-     "stake": 2.55,
-     "price": 0.475,
-     "leader_price": 0.51,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-06T17:32:14+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Spread: Knicks (-10.5)",
-     "outcome": "Knicks",
-     "event_slug": "nba-was-nyk-2026-12-06",
-     "leader_usd": 840.0,
-     "reason": "out of cash",
-     "price": 0.475,
-     "leader_price": 0.48
+     "title": "Celtics vs. Nets: O/U 212.5",
+     "outcome": "Over",
+     "event_slug": "nba-bos-bkn-2026-12-13",
+     "leader_usd": 310.0,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-06T17:17:20+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Blue Jackets vs. Lightning",
-     "outcome": "Lightning",
-     "event_slug": "nhl-cbj-tb-2026-12-07",
-     "leader_usd": 2.9,
-     "reason": "out of cash",
-     "price": 0.575,
-     "leader_price": 0.58
+     "title": "Raptors vs. Thunder: O/U 222.5",
+     "outcome": "Under",
+     "event_slug": "nba-tor-okc-2026-12-13",
+     "leader_usd": 8702.69,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-06T17:02:23+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Spread: Bucks (-2.5)",
-     "outcome": "Jazz",
-     "event_slug": "nba-mil-uta-2026-12-06",
-     "leader_usd": 34.8,
-     "reason": "out of cash",
-     "price": 0.595,
-     "leader_price": 0.6
+     "title": "Spread: Spurs (-6.5)",
+     "outcome": "Spurs",
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 3641.76,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-06T17:02:23+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Blue Jackets vs. Lightning",
-     "outcome": "Lightning",
-     "event_slug": "nhl-cbj-tb-2026-12-07",
-     "leader_usd": 2.9,
-     "reason": "out of cash",
-     "price": 0.575,
-     "leader_price": 0.58
+     "title": "LSU Tigers vs. Houston Cougars: O/U 145.5",
+     "outcome": "Under",
+     "event_slug": "cbb-lsu-hou-2026-12-13",
+     "leader_usd": 350.9,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-06T16:47:11+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Spread: Bucks (-2.5)",
-     "outcome": "Jazz",
-     "event_slug": "nba-mil-uta-2026-12-06",
-     "leader_usd": 2265.0,
-     "reason": "out of cash",
-     "price": 0.595,
-     "leader_price": 0.6
+     "title": "Spread: Celtics (-8.5)",
+     "outcome": "Celtics",
+     "event_slug": "nba-bos-bkn-2026-12-13",
+     "leader_usd": 270.81,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-06T16:32:13+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Spread: Packers (-5.5)",
-     "outcome": "Packers",
-     "event_slug": "nfl-gb-no-2026-12-06",
-     "leader_usd": 8544.64,
-     "reason": "out of cash",
-     "price": 0.515,
-     "leader_price": 0.52
+     "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+     "outcome": "FURIA",
+     "event_slug": "cs2-navi-furia-2026-12-13",
+     "leader_usd": 3.05,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-06T16:17:13+00:00",
-     "kind": "buy",
-     "title": "Spread: Buccaneers (-5.5)",
-     "outcome": "Buccaneers",
-     "event_slug": "nfl-lac-tb-2026-12-06",
-     "leader_usd": 29004.78,
-     "stake": 1.19,
-     "price": 0.535,
-     "leader_price": 0.53,
-     "mult": 2.0
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Real Madrid CF vs. CA Osasuna: O/U 2.5",
+     "outcome": "Over",
+     "event_slug": "lal-rea-osa-2026-12-13-more-markets",
+     "leader_usd": 586.72,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-06T15:47:11+00:00",
-     "kind": "buy",
-     "title": "Spread: Jazz (-2.5)",
-     "outcome": "Jazz",
-     "event_slug": "nba-mil-uta-2026-12-06",
-     "leader_usd": 2043.57,
-     "stake": 3.74,
-     "price": 0.515,
-     "leader_price": 0.51,
-     "mult": 2.0
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Gonzaga Bulldogs vs. Creighton Bluejays",
+     "outcome": "Creighton Bluejays",
+     "event_slug": "cbb-gnzg-creigh-2026-12-12",
+     "leader_usd": 280.82,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Nuggets vs. Jazz: O/U 236.5",
+     "outcome": "Under",
+     "event_slug": "nba-den-uta-2026-12-12",
+     "leader_usd": 4782.89,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "O/U 0.5 Rounds",
+     "outcome": "Under",
+     "event_slug": "ufc-chr54-dam11-2026-12-12",
+     "leader_usd": 115.92,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Capitals vs. Avalanche",
+     "outcome": "Avalanche",
+     "event_slug": "nhl-wsh-col-2026-12-12",
+     "leader_usd": 1422.3,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Falcons vs. Browns: O/U 40.5",
+     "outcome": "Over",
+     "event_slug": "nfl-atl-cle-2026-12-13",
+     "leader_usd": 91.76,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Celtics vs. Nets: O/U 210.5",
+     "outcome": "Over",
+     "event_slug": "nba-bos-bkn-2026-12-13",
+     "leader_usd": 4.68,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "IU Indy Jaguars vs. Loyola Chicago Ramblers",
+     "outcome": "IU Indy Jaguars",
+     "event_slug": "cbb-iupui-loych-2026-12-12",
+     "leader_usd": 89.52,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Oilers vs. Senators: O/U 6.5",
+     "outcome": "Under",
+     "event_slug": "nhl-edm-ott-2026-12-12",
+     "leader_usd": 165.92,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+     "outcome": "FURIA",
+     "event_slug": "cs2-navi-furia-2026-12-13",
+     "leader_usd": 13.42,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Utah (-2.5)",
+     "outcome": "Blackhawks",
+     "event_slug": "nhl-utah-chi-2026-12-12",
+     "leader_usd": 275.48,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Clippers vs. Spurs",
+     "outcome": "Spurs",
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 855.66,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Saint Mary's Gaels vs. New Mexico Lobos: O/U 155.5",
+     "outcome": "Under",
+     "event_slug": "cbb-stmry-nmx-2026-12-12",
+     "leader_usd": 2041.67,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Raptors vs. Thunder",
+     "outcome": "Thunder",
+     "event_slug": "nba-tor-okc-2026-12-13",
+     "leader_usd": 1090.69,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: TCU Horned Frogs (-8.5)",
+     "outcome": "Clemson Tigers",
+     "event_slug": "cbb-clmsn-tcu-2026-12-12",
+     "leader_usd": 228.2,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: BYU Cougars (-22.5)",
+     "outcome": "Cal State Fullerton Titans",
+     "event_slug": "cbb-csufl-byu-2026-12-12",
+     "leader_usd": 2612.0,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Clippers vs. Spurs",
+     "outcome": "Spurs",
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 8.69,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "San Francisco Dons vs. Fresno State Bulldogs: O/U 146.5",
+     "outcome": "Over",
+     "event_slug": "cbb-sf-frest-2026-12-12",
+     "leader_usd": 423.36,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+     "outcome": "FURIA",
+     "event_slug": "cs2-navi-furia-2026-12-13",
+     "leader_usd": 4.41,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Bears (-14.5)",
+     "outcome": "Bears",
+     "event_slug": "nfl-chi-mia-2026-12-13",
+     "leader_usd": 478.92,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "VCU Rams vs. Florida Atlantic Owls: O/U 156.5",
+     "outcome": "Under",
+     "event_slug": "cbb-vcu-flatl-2026-12-12",
+     "leader_usd": 9.9,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Navy (-3.5)",
+     "outcome": "Army",
+     "event_slug": "cfb-navy-army-2026-12-12",
+     "leader_usd": 694.83,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "St. Bonaventure Bonnies vs. Temple Owls: O/U 143.5",
+     "outcome": "Under",
+     "event_slug": "cbb-stbon-templ-2026-12-12",
+     "leader_usd": 795.2,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Providence Friars (-9.5)",
+     "outcome": "Providence Friars",
+     "event_slug": "cbb-butl-prov-2026-12-12",
+     "leader_usd": 548.96,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Hofstra Pride vs. Quinnipiac Bobcats: O/U 132.5",
+     "outcome": "Over",
+     "event_slug": "cbb-hofst-quin-2026-12-12",
+     "leader_usd": 294.27,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: St. Bonaventure Bonnies (-4.5)",
+     "outcome": "St. Bonaventure Bonnies",
+     "event_slug": "cbb-stbon-templ-2026-12-12",
+     "leader_usd": 369.18,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Tarleton State Texans (-6.5)",
+     "outcome": "Tarleton State Texans",
+     "event_slug": "cbb-msrst-tarl-2026-12-12",
+     "leader_usd": 256.5,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: St. Bonaventure Bonnies (-2.5)",
+     "outcome": "Temple Owls",
+     "event_slug": "cbb-stbon-templ-2026-12-12",
+     "leader_usd": 549.64,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Indiana Hoosiers (-13.5)",
+     "outcome": "Indiana Hoosiers",
+     "event_slug": "cbb-ucf-ind-2026-12-12",
+     "leader_usd": 997.5,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Paris Saint-Germain FC vs. Paris FC: O/U 4.5",
+     "outcome": "Under",
+     "event_slug": "fl1-psg-pfc-2026-12-12-more-markets",
+     "leader_usd": 2606.76,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Indiana Hoosiers (-11.5)",
+     "outcome": "Indiana Hoosiers",
+     "event_slug": "cbb-ucf-ind-2026-12-12",
+     "leader_usd": 99.75,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Giants vs. Seahawks: O/U 38.5",
+     "outcome": "Over",
+     "event_slug": "nfl-nyg-sea-2026-12-13",
+     "leader_usd": 947.21,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Hornets vs. Wizards: O/U 217.5",
+     "outcome": "Under",
+     "event_slug": "nba-cha-was-2026-12-12",
+     "leader_usd": 156.6,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Timberwolves vs. Suns: O/U 215.5",
+     "outcome": "Over",
+     "event_slug": "nba-min-phx-2026-12-12",
+     "leader_usd": 1002.75,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Bucks vs. Grizzlies: O/U 225.5",
+     "outcome": "Over",
+     "event_slug": "nba-mil-mem-2026-12-12",
+     "leader_usd": 1873.74,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Bucks vs. Grizzlies: O/U 223.5",
+     "outcome": "Over",
+     "event_slug": "nba-mil-mem-2026-12-12",
+     "leader_usd": 506.52,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Elon Phoenix vs. Richmond Spiders: O/U 146.5",
+     "outcome": "Under",
+     "event_slug": "cbb-elon-rich-2026-12-12",
+     "leader_usd": 645.77,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: South Carolina Gamecocks (-17.5)",
+     "outcome": "Youngstown State Penguins",
+     "event_slug": "cbb-yngst-sc-2026-12-12",
+     "leader_usd": 10.93,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Florida International Golden Panthers vs. Xavier Musketeers: O/U 167.5",
+     "outcome": "Under",
+     "event_slug": "cbb-flint-xav-2026-12-12",
+     "leader_usd": 393.72,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "UAB Blazers vs. Western Kentucky Hilltoppers: O/U 157.5",
+     "outcome": "Under",
+     "event_slug": "cbb-uab-wkent-2026-12-12",
+     "leader_usd": 430.56,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Bears vs. Dolphins: O/U 40.5",
+     "outcome": "Over",
+     "event_slug": "nfl-chi-mia-2026-12-13",
+     "leader_usd": 2405.65,
+     "reason": "no current price (market closed?)"
     }
    ]
   },
@@ -7793,7 +7491,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 63,
-   "skipped": 2,
+   "skipped": 10,
    "max_drawdown_pct": 24.1,
    "focus": "Soccer (MLS, Brazil, Chile, Liga MX)",
    "risk": "Medium-high: few, large bets",
@@ -8977,7 +8675,7 @@
      "equity": 222.62
     },
     {
-     "t": "2026-12-11T19:17:13+00:00",
+     "t": "2026-12-14T18:13:12+00:00",
      "equity": 222.62
     }
    ],
@@ -9469,6 +9167,78 @@
     }
    ],
    "log": [
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Union Saint-Gilloise (-1.5)",
+     "outcome": "Union Saint-Gilloise",
+     "event_slug": "bel1-yrm-usg-2026-12-13-more-markets",
+     "leader_usd": 5295.0,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Spread: Club Brugge (-2.5)",
+     "outcome": "Club Brugge",
+     "event_slug": "bel1-bru-wes-2026-12-13-more-markets",
+     "leader_usd": 4317.66,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Virtus Entella win on 2026-12-13?",
+     "outcome": "Yes",
+     "event_slug": "itsb-ent-are-2026-12-13",
+     "leader_usd": 14769.78,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Hellas Verona FC win on 2026-12-13?",
+     "outcome": "No",
+     "event_slug": "itsb-sud-ver-2026-12-13",
+     "leader_usd": 5692.16,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Wolverhampton Wanderers FC vs. Millwall FC: O/U 2.5",
+     "outcome": "Under",
+     "event_slug": "elc-wol-mil-2026-12-12-more-markets",
+     "leader_usd": 27619.04,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Pisa SC win on 2026-12-12?",
+     "outcome": "No",
+     "event_slug": "itsb-pis-asc-2026-12-12",
+     "leader_usd": 3491.95,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Pau FC vs. AS Saint-\u00c9tienne: O/U 2.5",
+     "outcome": "Over",
+     "event_slug": "fr2-pau-ass-2026-12-12-more-markets",
+     "leader_usd": 9095.91,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Pau FC vs. AS Saint-\u00c9tienne: O/U 2.5",
+     "outcome": "Over",
+     "event_slug": "fr2-pau-ass-2026-12-12-more-markets",
+     "leader_usd": 1228.13,
+     "reason": "no current price (market closed?)"
+    },
     {
      "ts": "2026-12-09T01:17:23+00:00",
      "kind": "buy",
@@ -10090,102 +9860,6 @@
      "price": 0.465,
      "leader_price": 0.468,
      "mult": 1.77
-    },
-    {
-     "ts": "2026-11-24T19:47:15+00:00",
-     "kind": "buy",
-     "title": "Spread: Middlesbrough FC (-1.5)",
-     "outcome": "Swansea City AFC",
-     "event_slug": "elc-mid-swa-2026-11-24-more-markets",
-     "leader_usd": 6915.48,
-     "stake": 3.37,
-     "price": 0.59,
-     "leader_price": 0.59,
-     "mult": 1.21
-    },
-    {
-     "ts": "2026-11-24T19:32:12+00:00",
-     "kind": "buy",
-     "title": "Spread: Middlesbrough FC (-1.5)",
-     "outcome": "Swansea City AFC",
-     "event_slug": "elc-mid-swa-2026-11-24-more-markets",
-     "leader_usd": 19580.38,
-     "stake": 5.57,
-     "price": 0.605,
-     "leader_price": 0.591,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-24T19:02:11+00:00",
-     "kind": "buy",
-     "title": "Will FC Porto win on 2026-11-24?",
-     "outcome": "Yes",
-     "event_slug": "ucl-fey-por-2026-11-24",
-     "leader_usd": 61998.83,
-     "stake": 5.57,
-     "price": 0.475,
-     "leader_price": 0.465,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-24T18:47:15+00:00",
-     "kind": "buy",
-     "title": "Sheffield United FC vs. Southampton FC: O/U 2.5",
-     "outcome": "Under",
-     "event_slug": "elc-she-sot-2026-11-24-more-markets",
-     "leader_usd": 16135.91,
-     "stake": 5.57,
-     "price": 0.475,
-     "leader_price": 0.455,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-24T11:47:16+00:00",
-     "kind": "buy",
-     "title": "Will San Jose Earthquakes win on 2026-11-24?",
-     "outcome": "Yes",
-     "event_slug": "mls-sje-hou-2026-11-24",
-     "leader_usd": 23159.07,
-     "stake": 5.57,
-     "price": 0.515,
-     "leader_price": 0.495,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-22T20:21:14+00:00",
-     "kind": "buy",
-     "title": "Will CSD Colo-Colo win on 2026-11-22?",
-     "outcome": "No",
-     "event_slug": "chi1-csc-cuc-2026-11-22",
-     "leader_usd": 15548.73,
-     "stake": 5.19,
-     "price": 0.635,
-     "leader_price": 0.605,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-11-22T20:21:14+00:00",
-     "kind": "buy",
-     "title": "Will CD Universidad Cat\u00f3lica win on 2026-11-22?",
-     "outcome": "Yes",
-     "event_slug": "chi1-csc-cuc-2026-11-22",
-     "leader_usd": 8148.38,
-     "stake": 4.26,
-     "price": 0.385,
-     "leader_price": 0.342,
-     "mult": 1.64
-    },
-    {
-     "ts": "2026-11-22T18:21:08+00:00",
-     "kind": "buy",
-     "title": "Will CA Paranaense win on 2026-11-22?",
-     "outcome": "Yes",
-     "event_slug": "bra-cap-cre-2026-11-22",
-     "leader_usd": 36522.05,
-     "stake": 5.48,
-     "price": 0.655,
-     "leader_price": 0.644,
-     "mult": 2.0
     }
    ]
   },
@@ -10208,7 +9882,7 @@
    "open": 0,
    "at_risk": 0,
    "copied": 282,
-   "skipped": 587,
+   "skipped": 1089,
    "max_drawdown_pct": 84.6,
    "focus": "NBA (in-game)",
    "risk": "Control: in-game bettor",
@@ -11420,7 +11094,7 @@
      "equity": 21.57
     },
     {
-     "t": "2026-12-11T19:17:13+00:00",
+     "t": "2026-12-14T18:13:12+00:00",
      "equity": 21.57
     }
    ],
@@ -12089,606 +11763,556 @@
    ],
    "log": [
     {
-     "ts": "2026-12-11T18:02:15+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
-     "outcome": "Team Spirit",
-     "event_slug": "dota2-ts8-lgd-2026-12-11",
-     "leader_usd": 22.0,
+     "title": "Dota 2: PuckChamp vs Legends Gaming (BO3) - EPL Masters Play-In Group A",
+     "outcome": "Legends Gaming",
+     "event_slug": "dota2-pckcp-legend1-2026-12-14",
+     "leader_usd": 280.28,
+     "reason": "too late: outcome already decided",
+     "price": 1.0,
+     "leader_price": 0.94
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: PuckChamp vs Legends Gaming (BO3) - EPL Masters Play-In Group A",
+     "outcome": "PuckChamp",
+     "event_slug": "dota2-pckcp-legend1-2026-12-14",
+     "leader_usd": 3.0,
+     "reason": "too late: outcome already decided",
+     "price": 0.001,
+     "leader_price": 0.3
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: PuckChamp vs Legends Gaming - Game 2 Winner",
+     "outcome": "Legends Gaming",
+     "event_slug": "dota2-pckcp-legend1-2026-12-14",
+     "leader_usd": 222.29,
+     "reason": "too late: outcome already decided",
+     "price": 0.001,
+     "leader_price": 0.737
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: PuckChamp vs Legends Gaming - Game 1 Winner",
+     "outcome": "Legends Gaming",
+     "event_slug": "dota2-pckcp-legend1-2026-12-14",
+     "leader_usd": 1052.09,
+     "reason": "too late: outcome already decided",
+     "price": 1.0,
+     "leader_price": 0.808
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: PuckChamp vs Legends Gaming - Game 1 Winner",
+     "outcome": "PuckChamp",
+     "event_slug": "dota2-pckcp-legend1-2026-12-14",
+     "leader_usd": 84.46,
+     "reason": "too late: outcome already decided",
+     "price": 0.001,
+     "leader_price": 0.538
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: InterActive Philippines vs Red John (BO3) - EPL Masters Play-In Group B",
+     "outcome": "Red John",
+     "event_slug": "dota2-iac-redjoh-2026-12-14",
+     "leader_usd": 0.3,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T16:47:15+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: Team Spirit vs LGD Gaming - Game 2 Winner",
-     "outcome": "Team Spirit",
-     "event_slug": "dota2-ts8-lgd-2026-12-11",
-     "leader_usd": 17.0,
+     "title": "Dota 2: InterActive Philippines vs Red John - Game 2 Winner",
+     "outcome": "InterActive Philippines",
+     "event_slug": "dota2-iac-redjoh-2026-12-14",
+     "leader_usd": 153.65,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T16:32:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: Inner Circle vs Kalmychata (BO3) - EPL Masters Play-In Group B",
-     "outcome": "Inner Circle",
-     "event_slug": "dota2-ic-kalmy-2026-12-11",
-     "leader_usd": 7.25,
+     "title": "Dota 2: InterActive Philippines vs Red John - Game 1 Winner",
+     "outcome": "InterActive Philippines",
+     "event_slug": "dota2-iac-redjoh-2026-12-14",
+     "leader_usd": 705.0,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T15:02:13+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: Inner Circle vs Kalmychata - Game 2 Winner",
-     "outcome": "Inner Circle",
-     "event_slug": "dota2-ic-kalmy-2026-12-11",
-     "leader_usd": 6.84,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T15:02:13+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Team Spirit vs LGD Gaming - Game 1 Winner",
-     "outcome": "Team Spirit",
-     "event_slug": "dota2-ts8-lgd-2026-12-11",
-     "leader_usd": 15.25,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T13:02:12+00:00",
-     "kind": "skip",
-     "title": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-     "outcome": "DO KONCA",
-     "event_slug": "dota2-konca-xtreme-2026-12-11",
-     "leader_usd": 3.4,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T12:47:12+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Team Lynx vs MODUS (BO3) - EPL Masters Play-In Group A",
-     "outcome": "Team Lynx",
-     "event_slug": "dota2-lynx-modus-2026-12-11",
-     "leader_usd": 15.25,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T11:47:21+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Team Lynx vs MODUS - Game 2 Winner",
-     "outcome": "Team Lynx",
-     "event_slug": "dota2-lynx-modus-2026-12-11",
-     "leader_usd": 16.0,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T11:17:13+00:00",
-     "kind": "skip",
-     "title": "Dota 2: DO KONCA vs Xtreme Gaming - Game 1 Winner",
-     "outcome": "DO KONCA",
-     "event_slug": "dota2-konca-xtreme-2026-12-11",
-     "leader_usd": 16.75,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T10:47:11+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Team Lynx vs MODUS - Game 1 Winner",
-     "outcome": "Team Lynx",
-     "event_slug": "dota2-lynx-modus-2026-12-11",
-     "leader_usd": 9.4,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T06:02:12+00:00",
-     "kind": "skip",
-     "title": "Kevin Durant: Assists O/U 7.5",
+     "title": "Zach LaVine: Points O/U 14.5",
      "outcome": "Yes",
-     "event_slug": "nba-hou-lac-2026-12-10",
-     "leader_usd": 14.7,
+     "event_slug": "nba-nop-sac-2026-12-13",
+     "leader_usd": 13.9,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T06:02:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Jabari Smith Jr.: Points O/U 14.5",
+     "title": "Darius Acuff Jr.: Points O/U 24.5",
      "outcome": "Yes",
-     "event_slug": "nba-hou-lac-2026-12-10",
-     "leader_usd": 16.66,
+     "event_slug": "nba-nop-sac-2026-12-13",
+     "leader_usd": 464.52,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T06:02:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Kevin Durant: Points O/U 29.5",
+     "title": "Yves Missi: Rebounds O/U 9.5",
      "outcome": "Yes",
-     "event_slug": "nba-hou-lac-2026-12-10",
-     "leader_usd": 16.66,
+     "event_slug": "nba-nop-sac-2026-12-13",
+     "leader_usd": 6.79,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T06:02:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Derrick Jones Jr.: Rebounds O/U 5.5",
+     "title": "De'Andre Hunter: 3-Pointers Made O/U 0.5",
      "outcome": "Yes",
-     "event_slug": "nba-hou-lac-2026-12-10",
-     "leader_usd": 4.5,
+     "event_slug": "nba-nop-sac-2026-12-13",
+     "leader_usd": 176.4,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T06:02:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Darius Garland: Points O/U 19.5",
+     "title": "Devin Vassell: Points O/U 9.5",
      "outcome": "Yes",
-     "event_slug": "nba-hou-lac-2026-12-10",
-     "leader_usd": 8.82,
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 4.75,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T06:02:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Darius Garland: 3-Pointers Made O/U 3.5",
+     "title": "Rui Hachimura: Rebounds O/U 5.5",
      "outcome": "Yes",
-     "event_slug": "nba-hou-lac-2026-12-10",
-     "leader_usd": 3.95,
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 480.15,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:47:13+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Brandon Ingram: Points O/U 14.5",
+     "title": "Isaiah Jackson: Rebounds O/U 5.5",
      "outcome": "Yes",
-     "event_slug": "nba-hou-lac-2026-12-10",
-     "leader_usd": 16.66,
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 306.9,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:47:13+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Tari Eason: Points O/U 9.5",
+     "title": "Isaiah Jackson: Rebounds O/U 3.5",
      "outcome": "Yes",
-     "event_slug": "nba-hou-lac-2026-12-10",
-     "leader_usd": 14.7,
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 4.85,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:47:13+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Reed Sheppard: Points O/U 9.5",
+     "title": "Brook Lopez: Rebounds O/U 1.5",
      "outcome": "Yes",
-     "event_slug": "nba-hou-lac-2026-12-10",
-     "leader_usd": 18.62,
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 12.61,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:47:13+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Jazz Team Total: O/U 114.5",
-     "outcome": "Over",
-     "event_slug": "nba-uta-lal-2026-12-10",
-     "leader_usd": 24.5,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T05:32:12+00:00",
-     "kind": "skip",
-     "title": "Julian Strawther: Points O/U 14.5",
+     "title": "Alperen Seng\u00fcn: Points O/U 19.5",
      "outcome": "Yes",
-     "event_slug": "nba-den-gsw-2026-12-10",
-     "leader_usd": 14.7,
+     "event_slug": "nba-hou-chi-2026-12-13",
+     "leader_usd": 4.9,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:32:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Rudy Gobert: Points O/U 9.5",
+     "title": "Kevin Durant: 3-Pointers Made O/U 0.5",
      "outcome": "Yes",
-     "event_slug": "nba-min-sac-2026-12-10",
-     "leader_usd": 17.64,
+     "event_slug": "nba-hou-chi-2026-12-13",
+     "leader_usd": 474.32,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:32:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Keegan Murray: Points O/U 14.5",
+     "title": "Rui Hachimura: Rebounds O/U 1.5",
      "outcome": "Yes",
-     "event_slug": "nba-min-sac-2026-12-10",
-     "leader_usd": 18.62,
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 18.43,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:32:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Gui Santos: Assists O/U 5.5",
+     "title": "Alperen Seng\u00fcn: Assists O/U 7.5",
      "outcome": "Yes",
-     "event_slug": "nba-den-gsw-2026-12-10",
-     "leader_usd": 26.46,
+     "event_slug": "nba-hou-chi-2026-12-13",
+     "leader_usd": 484.12,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:17:11+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Darius Acuff Jr.: Points O/U 14.5",
+     "title": "Derrick Jones Jr.: 3-Pointers Made O/U 0.5",
      "outcome": "Yes",
-     "event_slug": "nba-min-sac-2026-12-10",
-     "leader_usd": 60.76,
+     "event_slug": "nba-lac-sas-2026-12-13",
+     "leader_usd": 68.6,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:17:11+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Ace Bailey: Points O/U 9.5",
+     "title": "Andrew Nembhard: Assists O/U 9.5",
      "outcome": "Yes",
-     "event_slug": "nba-uta-lal-2026-12-10",
-     "leader_usd": 14.7,
+     "event_slug": "nba-det-ind-2026-12-13",
+     "leader_usd": 479.22,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T05:17:11+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Collin Sexton: Points O/U 14.5",
+     "title": "Daniss Jenkins: Assists O/U 3.5",
      "outcome": "Yes",
-     "event_slug": "nba-uta-lal-2026-12-10",
-     "leader_usd": 17.64,
+     "event_slug": "nba-det-ind-2026-12-13",
+     "leader_usd": 490.0,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T04:47:10+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Yaxel Lendeborg: Assists O/U 5.5",
+     "title": "Isaiah Joe: Assists O/U 3.5",
      "outcome": "Yes",
-     "event_slug": "nba-den-gsw-2026-12-10",
+     "event_slug": "nba-det-ind-2026-12-13",
      "leader_usd": 56.84,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T04:32:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Thunder vs. Suns: O/U 226.5",
-     "outcome": "Over",
-     "event_slug": "nba-okc-phx-2026-12-10",
-     "leader_usd": 424.34,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-11T04:17:12+00:00",
-     "kind": "skip",
-     "title": "Yaxel Lendeborg: Rebounds O/U 3.5",
+     "title": "Buddy Hield: Rebounds O/U 1.5",
      "outcome": "Yes",
-     "event_slug": "nba-den-gsw-2026-12-10",
-     "leader_usd": 9.7,
+     "event_slug": "nba-hou-chi-2026-12-13",
+     "leader_usd": 151.32,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T03:17:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Thunder vs. Suns: 1H O/U 115.5",
-     "outcome": "Over",
-     "event_slug": "nba-okc-phx-2026-12-10",
-     "leader_usd": 245.0,
+     "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+     "outcome": "Team Liquid",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 1163.87,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T02:32:13+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Trae Young: Points O/U 24.5",
+     "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+     "outcome": "Team Yandex",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 119.58,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+     "outcome": "Team Yandex",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 85.96,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+     "outcome": "Team Liquid",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 694.14,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will AS FAR win on 2026-12-13?",
      "outcome": "Yes",
-     "event_slug": "nba-ind-was-2026-12-10",
-     "leader_usd": 58.8,
+     "event_slug": "mar1-uts-asf-2026-12-13",
+     "leader_usd": 1.3,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-11T02:17:14+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Pistons vs. 76ers: O/U 202.5",
-     "outcome": "Over",
-     "event_slug": "nba-det-phi-2026-12-10",
-     "leader_usd": 443.94,
+     "title": "Iran full airspace closure by December 31?",
+     "outcome": "Yes",
+     "event_slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
+     "leader_usd": 1.7,
+     "reason": "below $1 minimum",
+     "price": 0.26,
+     "leader_price": 0.34
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will CF Estrela da Amadora win on 2026-12-13?",
+     "outcome": "Yes",
+     "event_slug": "por-por-ama-2026-12-13",
+     "leader_usd": 1.73,
      "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-10T20:02:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: Red John vs Kalmychata (BO3) - EPL Masters Play-In Group B",
-     "outcome": "Red John",
-     "event_slug": "dota2-redjoh-kalmy-2026-12-10",
-     "leader_usd": 3.67,
-     "reason": "no current price (market closed?)"
-    },
-    {
-     "ts": "2026-12-10T19:32:13+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Natus Vincere vs Team Liquid - Game 2 Winner",
-     "outcome": "Natus Vincere",
-     "event_slug": "dota2-navi-liquid-2026-12-10",
-     "leader_usd": 12.0,
-     "reason": "price ran away (0.48 -> 0.66)",
-     "price": 0.655,
-     "leader_price": 0.48
-    },
-    {
-     "ts": "2026-12-10T18:32:14+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-     "outcome": "Natus Vincere",
-     "event_slug": "dota2-navi-liquid-2026-12-10",
-     "leader_usd": 6.5,
-     "reason": "price ran away (0.25 -> 0.35)",
-     "price": 0.355,
-     "leader_price": 0.25
-    },
-    {
-     "ts": "2026-12-10T17:32:15+00:00",
-     "kind": "buy",
-     "title": "Dota 2: Spirit Academy vs Team Lynx - Game 2 Winner",
-     "outcome": "Spirit Academy",
-     "event_slug": "dota2-spirit1-lynx-2026-12-10",
-     "leader_usd": 14.5,
-     "stake": 1.06,
-     "price": 0.585,
-     "leader_price": 0.58,
-     "mult": 1.56
-    },
-    {
-     "ts": "2026-12-10T16:47:13+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Spirit Academy vs Team Lynx - Game 1 Winner",
-     "outcome": "Spirit Academy",
-     "event_slug": "dota2-spirit1-lynx-2026-12-10",
-     "leader_usd": 4.75,
-     "reason": "below $1 minimum",
-     "price": 0.08,
-     "leader_price": 0.17
-    },
-    {
-     "ts": "2026-12-10T16:17:12+00:00",
-     "kind": "buy",
-     "title": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
-     "outcome": "Team Yandex",
-     "event_slug": "dota2-ty-1win-2026-12-10",
-     "leader_usd": 23.25,
-     "stake": 1.25,
-     "price": 0.965,
-     "leader_price": 0.93,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-10T15:02:12+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Team Yandex vs 1win - Game 1 Winner",
-     "outcome": "Team Yandex",
-     "event_slug": "dota2-ty-1win-2026-12-10",
-     "leader_usd": 20.5,
-     "reason": "price ran away (0.82 -> 0.96)",
-     "price": 0.965,
-     "leader_price": 0.82
-    },
-    {
-     "ts": "2026-12-10T13:02:13+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Team Liquid vs LGD Gaming - Game 2 Winner",
-     "outcome": "Team Liquid",
-     "event_slug": "dota2-liquid-lgd-2026-12-10",
-     "leader_usd": 21.0,
-     "reason": "too late: outcome already decided",
-     "price": 0.994,
-     "leader_price": 0.84
-    },
-    {
-     "ts": "2026-12-10T12:47:21+00:00",
-     "kind": "skip",
-     "title": "Dota 2: InterActive Philippines vs V (BO3) - EPL Masters Play-In Group B",
-     "outcome": "InterActive Philippines",
-     "event_slug": "dota2-iac-v2-2026-12-10",
-     "leader_usd": 8.25,
-     "reason": "price ran away (0.33 -> 0.47)",
-     "price": 0.465,
-     "leader_price": 0.33
-    },
-    {
-     "ts": "2026-12-10T11:47:14+00:00",
-     "kind": "buy",
-     "title": "Dota 2: InterActive Philippines vs V - Game 2 Winner",
-     "outcome": "InterActive Philippines",
-     "event_slug": "dota2-iac-v2-2026-12-10",
-     "leader_usd": 16.0,
-     "stake": 1.07,
-     "price": 0.375,
-     "leader_price": 0.64,
-     "mult": 1.72
-    },
-    {
-     "ts": "2026-12-10T11:32:13+00:00",
-     "kind": "skip",
-     "title": "Dota 2: Team Liquid vs LGD Gaming - Game 1 Winner",
-     "outcome": "Team Liquid",
-     "event_slug": "dota2-liquid-lgd-2026-12-10",
-     "leader_usd": 8.25,
-     "reason": "below $1 minimum",
-     "price": 0.265,
-     "leader_price": 0.33
-    },
-    {
-     "ts": "2026-12-10T10:32:12+00:00",
-     "kind": "skip",
-     "title": "Dota 2: InterActive Philippines vs V - Game 1 Winner",
-     "outcome": "InterActive Philippines",
-     "event_slug": "dota2-iac-v2-2026-12-10",
-     "leader_usd": 8.75,
-     "reason": "below $1 minimum",
-     "price": 0.375,
-     "leader_price": 0.35
-    },
-    {
-     "ts": "2026-12-09T22:17:13+00:00",
-     "kind": "sell",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 44.85,
-     "fraction": 0.18,
-     "price": 0.01,
-     "leader_price": 0.438,
-     "pnl": -0.28
-    },
-    {
-     "ts": "2026-12-09T22:17:13+00:00",
-     "kind": "skip",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 127.72,
-     "reason": "too late: outcome already decided",
-     "price": 0.005,
-     "leader_price": 0.595
-    },
-    {
-     "ts": "2026-12-09T22:02:16+00:00",
-     "kind": "sell",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
-     "outcome": "Team Synapse",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 9.58,
-     "fraction": 0.06,
-     "price": 0.435,
-     "leader_price": 0.43,
-     "pnl": -0.0
-    },
-    {
-     "ts": "2026-12-09T22:02:16+00:00",
-     "kind": "buy",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
-     "outcome": "Team Synapse",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 149.9,
-     "stake": 1.64,
-     "price": 0.455,
-     "leader_price": 0.461,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-09T22:02:16+00:00",
-     "kind": "buy",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 261.57,
-     "stake": 1.64,
-     "price": 0.56,
-     "leader_price": 0.814,
-     "mult": 2.0
-    },
-    {
-     "ts": "2026-12-09T22:02:16+00:00",
-     "kind": "skip",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
-     "outcome": "Team Synapse",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
+     "title": "Will AC Milan win on 2026-12-13?",
+     "outcome": "Yes",
+     "event_slug": "sea-nap-mil-2026-12-13",
      "leader_usd": 5.7,
-     "reason": "below $1 minimum",
-     "price": 0.445,
-     "leader_price": 0.38
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-09T21:47:14+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 20.25,
-     "reason": "price ran away (0.45 -> 0.62)",
-     "price": 0.62,
-     "leader_price": 0.45
+     "title": "Dota 2: Team Yandex vs Team Liquid - Game 4 Winner",
+     "outcome": "Team Yandex",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 3.1,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-09T21:47:14+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 2 Winner",
-     "outcome": "Team Synapse",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
+     "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+     "outcome": "Team Liquid",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 165.55,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Yandex vs Team Liquid - Game 4 Winner",
+     "outcome": "Team Liquid",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 1046.18,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Kalmychata vs V - Game 2 Winner",
+     "outcome": "Kalmychata",
+     "event_slug": "dota2-kalmy-v2-2026-12-13",
+     "leader_usd": 7.8,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Yandex vs Team Liquid - Game 4 Winner",
+     "outcome": "Team Yandex",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 1086.52,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Olympique de Marseille win on 2026-12-13?",
+     "outcome": "No",
+     "event_slug": "fl1-lyo-olm-2026-12-13",
+     "leader_usd": 13.97,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Olympique Lyonnais win on 2026-12-13?",
+     "outcome": "No",
+     "event_slug": "fl1-lyo-olm-2026-12-13",
+     "leader_usd": 23.1,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Hansa Rostock vs. SC Verl end in a draw?",
+     "outcome": "No",
+     "event_slug": "bl3-han-scv-2026-12-13",
+     "leader_usd": 8.2,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will KAA Gent vs. St. Truidense VV end in a draw?",
+     "outcome": "No",
+     "event_slug": "bel1-kaa-stt-2026-12-13",
      "leader_usd": 7.5,
-     "reason": "below $1 minimum",
-     "price": 0.385,
-     "leader_price": 0.5
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-09T21:17:20+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 1 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 6.18,
-     "reason": "too late: outcome already decided",
-     "price": 0.001,
-     "leader_price": 0.127
+     "title": "Dota 2: Kalmychata vs V - Game 1 Winner",
+     "outcome": "Kalmychata",
+     "event_slug": "dota2-kalmy-v2-2026-12-13",
+     "leader_usd": 214.83,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-09T21:17:20+00:00",
-     "kind": "sell",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 1 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 12.26,
-     "fraction": 0.29,
-     "price": 0.01,
-     "leader_price": 0.05,
-     "pnl": -0.84
-    },
-    {
-     "ts": "2026-12-09T21:02:12+00:00",
-     "kind": "sell",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 1 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 2.9,
-     "fraction": 0.04,
-     "price": 0.345,
-     "leader_price": 0.083,
-     "pnl": 0.08
-    },
-    {
-     "ts": "2026-12-09T21:02:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 1 Winner",
-     "outcome": "Team Synapse",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 79.4,
-     "reason": "out of cash",
-     "price": 0.665,
-     "leader_price": 0.716
+     "title": "Dota 2: Team Yandex vs Team Liquid - Game 3 Winner",
+     "outcome": "Team Liquid",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 2135.04,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-09T21:02:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 1 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 171.4,
-     "reason": "out of cash",
-     "price": 0.355,
-     "leader_price": 0.42
+     "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+     "outcome": "Team Liquid",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 15.0,
+     "reason": "no current price (market closed?)"
     },
     {
-     "ts": "2026-12-09T20:47:15+00:00",
-     "kind": "buy",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 1 Winner",
-     "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 20.3,
-     "stake": 1.57,
-     "price": 0.125,
-     "leader_price": 0.05,
-     "mult": 1.8
-    },
-    {
-     "ts": "2026-12-09T20:32:12+00:00",
+     "ts": "2026-12-14T18:13:12+00:00",
      "kind": "skip",
-     "title": "Dota 2: MODUS vs Team Synapse - Game 1 Winner",
+     "title": "Dota 2: Kalmychata vs V - Game 1 Winner",
+     "outcome": "V",
+     "event_slug": "dota2-kalmy-v2-2026-12-13",
+     "leader_usd": 9.75,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will FC Rapid 1923 vs. FC UTA Arad end in a draw?",
+     "outcome": "No",
+     "event_slug": "rou1-fcr-fua-2026-12-13",
+     "leader_usd": 41.0,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will PAOK Thessaloniki vs. Panathinaikos Athens end in a draw?",
+     "outcome": "No",
+     "event_slug": "gre1-paok-pan-2026-12-13",
+     "leader_usd": 8.9,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will FC Rapid 1923 win on 2026-12-13?",
+     "outcome": "No",
+     "event_slug": "rou1-fcr-fua-2026-12-13",
+     "leader_usd": 28.3,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will NK Osijek vs. NK Vara\u017edin end in a draw?",
+     "outcome": "No",
+     "event_slug": "hr1-osi-var-2026-12-13",
+     "leader_usd": 8.7,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will SC Verl win on 2026-12-13?",
+     "outcome": "Yes",
+     "event_slug": "bl3-han-scv-2026-12-13",
+     "leader_usd": 1.9,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will Hansa Rostock win on 2026-12-13?",
+     "outcome": "No",
+     "event_slug": "bl3-han-scv-2026-12-13",
+     "leader_usd": 4.1,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will CS Cartagin\u00e9s vs. Sporting FC end in a draw?",
+     "outcome": "No",
+     "event_slug": "fpd-car-spo-2026-12-13",
+     "leader_usd": 3.5,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Will CS Cartagin\u00e9s win on 2026-12-13?",
+     "outcome": "Yes",
+     "event_slug": "fpd-car-spo-2026-12-13",
+     "leader_usd": 2.8,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+     "outcome": "Team Yandex",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 1947.26,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+     "outcome": "Team Liquid",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 5.46,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
+     "outcome": "Team Yandex",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 2678.67,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
+     "outcome": "Team Liquid",
+     "event_slug": "dota2-ty-liquid-2026-12-13",
+     "leader_usd": 2685.35,
+     "reason": "no current price (market closed?)"
+    },
+    {
+     "ts": "2026-12-14T18:13:12+00:00",
+     "kind": "skip",
+     "title": "Dota 2: MODUS vs PuckChamp - Game 1 Winner",
      "outcome": "MODUS",
-     "event_slug": "dota2-modus-synaps-2026-12-09",
-     "leader_usd": 2.82,
-     "reason": "below $1 minimum",
-     "price": 0.04,
-     "leader_price": 0.47
+     "event_slug": "dota2-modus-pckcp-2026-12-13",
+     "leader_usd": 15.14,
+     "reason": "no current price (market closed?)"
     }
    ]
   }

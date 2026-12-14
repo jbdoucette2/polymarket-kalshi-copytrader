@@ -5,7 +5,7 @@
  "start": 100.0,
  "cash": 63.1018,
  "since": 1795198438,
- "last_ts": 1796983777,
+ "last_ts": 1797224026,
  "positions": {},
  "leader_shares": {
   "11376846649846397637629515718287737992489767404893188768280033139373736291692": 139143.03,
@@ -120,9 +120,12 @@
   "1816333231572239869117069635614349616674720573449014090475229392592696340379": 102133.72,
   "105424657244554511014150825202397702180419919286931996082717264149902476600628": 22848.79,
   "621235203309740459932991957388947120811228304931791657858166675588062904320": 53913.76,
-  "25715601149536779980353312137982957951644067688802517563755439342665389600004": 17623.96
+  "25715601149536779980353312137982957951644067688802517563755439342665389600004": 17623.96,
+  "95126052608609363478306594089235169822133598679009177544767568245943920599687": 0.0,
+  "15005653350202922348701786607519856020257461135905285631675545513297078700601": 24112.08,
+  "106487768339124011507155158820834250823920569360924683743558112609319841981391": 1385.0
  },
- "median_usd": 12093.8209,
+ "median_usd": 13883.777600000001,
  "closed": [
   {
    "ts": "2026-11-21T03:21:00+00:00",
@@ -2565,6 +2568,334 @@
    "event_slug": "nba-sas-bos-2026-12-11",
    "leader_usd": 6911.32,
    "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spurs vs. Celtics",
+   "outcome": "Celtics",
+   "event_slug": "nba-sas-bos-2026-12-11",
+   "leader_usd": 6486.0,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Zuffa Boxing Special Event: Wilder vs. Bakole (Heavyweight, Main)",
+   "outcome": "Wilder",
+   "event_slug": "zuffa-wilde-bakol-2026-12-11",
+   "leader_usd": 676.47,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Will Leeds United FC win on 2026-12-12?",
+   "outcome": "Yes",
+   "event_slug": "epl-liv-lee-2026-12-12",
+   "leader_usd": 1996.74,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Magic vs. 76ers",
+   "outcome": "Magic",
+   "event_slug": "nba-orl-phi-2026-12-12",
+   "leader_usd": 52751.67,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+   "outcome": "Chase Hooper",
+   "event_slug": "ufc-chr52-cha9-2026-12-12",
+   "leader_usd": 29094.42,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+   "outcome": "Chase Hooper",
+   "event_slug": "ufc-chr52-cha9-2026-12-12",
+   "leader_usd": 19364.44,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "UFC 335: King Green vs. Jared Gordon (Catch Weight, Main Card)",
+   "outcome": "Jared Gordon",
+   "event_slug": "ufc-kin-jar1-2026-12-12",
+   "leader_usd": 44346.84,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Trail Blazers (-1.5)",
+   "outcome": "Trail Blazers",
+   "event_slug": "nba-atl-por-2026-12-12",
+   "leader_usd": 20380.44,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Celtics (-9.5)",
+   "outcome": "Celtics",
+   "event_slug": "nba-bos-bkn-2026-12-13",
+   "leader_usd": 4.8,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Pelicans vs. Kings",
+   "outcome": "Pelicans",
+   "event_slug": "nba-nop-sac-2026-12-13",
+   "leader_usd": 13801.15,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Broncos vs. Jets",
+   "outcome": "Broncos",
+   "event_slug": "nfl-den-nyj-2026-12-13",
+   "leader_usd": 12967.43,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Broncos (-2.5)",
+   "outcome": "Broncos",
+   "event_slug": "nfl-den-nyj-2026-12-13",
+   "leader_usd": 7656.82,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Broncos (-1.5)",
+   "outcome": "Broncos",
+   "event_slug": "nfl-den-nyj-2026-12-13",
+   "leader_usd": 12.94,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Browns (-1.5)",
+   "outcome": "Browns",
+   "event_slug": "nfl-atl-cle-2026-12-13",
+   "leader_usd": 80.35,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Falcons vs. Browns",
+   "outcome": "Browns",
+   "event_slug": "nfl-atl-cle-2026-12-13",
+   "leader_usd": 12988.79,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Browns (-3.5)",
+   "outcome": "Browns",
+   "event_slug": "nfl-atl-cle-2026-12-13",
+   "leader_usd": 90573.19,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Browns (-1.5)",
+   "outcome": "Browns",
+   "event_slug": "nfl-atl-cle-2026-12-13",
+   "leader_usd": 2448.65,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Broncos vs. Jets",
+   "outcome": "Broncos",
+   "event_slug": "nfl-den-nyj-2026-12-13",
+   "leader_usd": 308190.92,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Broncos (-3.5)",
+   "outcome": "Broncos",
+   "event_slug": "nfl-den-nyj-2026-12-13",
+   "leader_usd": 28103.64,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Broncos (-2.5)",
+   "outcome": "Broncos",
+   "event_slug": "nfl-den-nyj-2026-12-13",
+   "leader_usd": 45889.61,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Texans vs. Commanders: O/U 44.5",
+   "outcome": "Under",
+   "event_slug": "nfl-hou-was-2026-12-13",
+   "leader_usd": 83206.85,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Colts vs. Eagles: O/U 42.5",
+   "outcome": "Under",
+   "event_slug": "nfl-ind-phi-2026-12-13",
+   "leader_usd": 72719.66,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Falcons vs. Browns: O/U 36.5",
+   "outcome": "Under",
+   "event_slug": "nfl-atl-cle-2026-12-13",
+   "leader_usd": 47407.66,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Falcons vs. Browns: O/U 38.5",
+   "outcome": "Under",
+   "event_slug": "nfl-atl-cle-2026-12-13",
+   "leader_usd": 16187.59,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Falcons vs. Browns: O/U 34.5",
+   "outcome": "Under",
+   "event_slug": "nfl-atl-cle-2026-12-13",
+   "leader_usd": 5885.86,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Colts vs. Eagles: O/U 44.5",
+   "outcome": "Under",
+   "event_slug": "nfl-ind-phi-2026-12-13",
+   "leader_usd": 50465.29,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Colts vs. Eagles",
+   "outcome": "Colts",
+   "event_slug": "nfl-ind-phi-2026-12-13",
+   "leader_usd": 156039.08,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Broncos (-1.5)",
+   "outcome": "Broncos",
+   "event_slug": "nfl-den-nyj-2026-12-13",
+   "leader_usd": 23418.85,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Texans vs. Commanders: O/U 42.5",
+   "outcome": "Under",
+   "event_slug": "nfl-hou-was-2026-12-13",
+   "leader_usd": 2264.39,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Chargers vs. Raiders",
+   "outcome": "Raiders",
+   "event_slug": "nfl-lac-lv-2026-12-13",
+   "leader_usd": 23750.19,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Spread: Raiders (-3.5)",
+   "outcome": "Raiders",
+   "event_slug": "nfl-lac-lv-2026-12-13",
+   "leader_usd": 70891.01,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Rams vs. 49ers: O/U 46.5",
+   "outcome": "Over",
+   "event_slug": "nfl-la-sf-2026-12-13",
+   "leader_usd": 20890.13,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Rams vs. 49ers: O/U 48.5",
+   "outcome": "Over",
+   "event_slug": "nfl-la-sf-2026-12-13",
+   "leader_usd": 12249.5,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Pistons vs. Pacers",
+   "outcome": "Pacers",
+   "event_slug": "nba-det-ind-2026-12-13",
+   "leader_usd": 35332.44,
+   "reason": "no current price (market closed?)"
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Will the Buffalo Bills win the 2027 NFL league championship?",
+   "outcome": "Yes",
+   "event_slug": "pro-football-2027-champion-20260729185915366",
+   "leader_usd": 3857.23,
+   "reason": "below $1 minimum",
+   "price": 0.165,
+   "leader_price": 0.16
+  },
+  {
+   "ts": "2026-12-14T18:13:12+00:00",
+   "kind": "skip",
+   "title": "Will Buffalo Bills win the 2027 NFL AFC Championship?",
+   "outcome": "Yes",
+   "event_slug": "pro-football-2027-afc-champion",
+   "leader_usd": 442.75,
+   "reason": "below $1 minimum",
+   "price": 0.325,
+   "leader_price": 0.32
   }
  ],
  "history": [
@@ -9795,10 +10126,14 @@
   {
    "t": "2026-12-11T19:17:13+00:00",
    "equity": 63.1
+  },
+  {
+   "t": "2026-12-14T18:13:12+00:00",
+   "equity": 63.1
   }
  ],
  "kfees": 10.55,
  "copied": 77,
- "skipped": 74,
- "median_ts": 1796942834
+ "skipped": 110,
+ "median_ts": 1797271992
 }

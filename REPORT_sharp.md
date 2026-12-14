@@ -1,28 +1,43 @@
 # Sharp Filter paper account
 
-Updated 2026-12-11T19:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper only. Wallet scores from 2026-12-04.
+Updated 2026-12-14T18:17:57+00:00 UTC. Started with $100 on 2026-11-20 with the **v3** rules. Paper only. Wallet scores from 2026-12-14.
 
-**$142.90** (+42.90; after Kalshi fees +35.32) · 37-24 · sold early 0 · 1 open ($7.49) · max drawdown 14.6%
+**$150.47** (+50.47; after Kalshi fees +42.10) · 38-24 · sold early 0 · 4 open ($24.64) · max drawdown 14.6%
 
-## Wallets it copies (and in which sports)
+Closing-line value of our copies, after costs: n/a per contract over 0 bets. Go-live bar: 150+ bets, above +1c, t of 2 or more.
 
-| Wallet | Scored bets | Edge | Sports copied |
+## Wallets it copies (and where)
+
+| Wallet | Scored bets | Edge | Copied in |
 | --- | --- | --- | --- |
-| [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | 33 | +0.096 | bra +0.25, mls +0.07 |
-| [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | 105 | +0.008 | nba +0.11, nhl +0.07 |
-| [robloxgamblemaster-2008-10-18](https://polymarket.com/profile/0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e) | 90 | +0.008 | nfl +0.22 |
-| [CUTJALENHURTS](https://polymarket.com/profile/0xf68a281980f8c13828e84e147e3822381d6e5b1b) | 94 | +0.002 | nba +0.03 |
+| [primm](https://polymarket.com/profile/0xd38b71f3e8ed1af71983e5c309eac3dfa9b35029) | 101 | +0.097 | cfb +0.21, nfl +0.03 |
+| [GetsOnBase](https://polymarket.com/profile/0x018d6c652ca2f1d428a1186faafcf03b537eac8a) | 35 | +0.070 | bra +0.21 |
+| [Robloxlegend2008](https://polymarket.com/profile/0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e) | 80 | +0.058 | nfl +0.09, nhl +0.16, cs2 +0.03 |
+| [0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465](https://polymarket.com/profile/0x2c335066fe58fe9237c3d3dc7b275c2a034a0563) | 112 | +0.030 | nor +0.09, itsb +0.08, ucl +0.08, es2 +0.06, bel1 +0.11, elc +0.10 |
+| [ic4cream](https://polymarket.com/profile/0x27f738fe203827445690339104aae35b20bc44b0) | 107 | +0.025 | nba +0.09, nhl +0.05, nfl +0.04 |
+| [monkeymashingkeyboard](https://polymarket.com/profile/0x684baa57c338c2549aec0aa3f034f695d72a8409) | 116 | +0.018 | cbb +0.16 |
 
 ## Open
 
 | Game | Pick | Leader | Cost | Now |
 | --- | --- | --- | --- | --- |
-| Spurs vs. Celtics | Celtics | ic4cream | $7.49 | 46c |
+| Bucks vs. Mavericks | Bucks | ic4cream | $4.52 | 26c |
+| Rangers vs. Devils | Devils | ic4cream | $5.76 | 68c |
+| Wizards vs. Celtics | Celtics | ic4cream | $7.18 | 72c |
+| Sabres vs. Senators | Sabres | Robloxlegend2008 | $7.18 | 42c |
 
 ## Recent decisions
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-14 18:16 | buy | Sabres vs. Senators | Sabres | Robloxlegend2008 | $7.18 at 44c |
+| 12-14 18:16 | buy | Wizards vs. Celtics | Celtics | ic4cream | $7.18 at 72c |
+| 12-14 18:16 | skip | Spread: 49ers (-7.5) | Chargers | ic4cream | small bet for this wallet |
+| 12-14 18:16 | buy | Rangers vs. Devils | Devils | ic4cream | $5.76 at 68c |
+| 12-14 18:16 | skip | Rangers vs. Devils | Devils | ic4cream | small bet for this wallet |
+| 12-14 18:16 | skip | Rangers vs. Devils | Devils | ic4cream | small bet for this wallet |
+| 12-14 18:16 | skip | Hawks vs. Suns | Suns | ic4cream | small bet for this wallet |
+| 12-14 18:16 | buy | Bucks vs. Mavericks | Bucks | ic4cream | $4.52 at 28c |
 | 12-11 02:02 | skip | Spread: Kraken (-1.5) | Capitals | ic4cream | small bet for this wallet |
 | 12-11 00:47 | skip | Spread: Vikings (-5.5) | Vikings | robloxgamblemaster-2008-10-18 | no price |
 | 12-11 00:47 | skip | Spread: Vikings (-4.5) | Vikings | robloxgamblemaster-2008-10-18 | no price |
@@ -55,16 +70,15 @@ Updated 2026-12-11T19:17:15+00:00 UTC. Started with $100 on 2026-11-20. Paper on
 | 12-07 23:47 | skip | Spread: Pacers (-3.5) | Heat | ic4cream | market didn't react |
 | 12-07 23:32 | skip | Hornets vs. Raptors: O/U 211.5 | Under | CUTJALENHURTS | market didn't react |
 | 12-07 23:32 | skip | Davion Mitchell: 3-Pointers Made O/U 1.5 | No | CUTJALENHURTS | price ran away |
-| 12-07 23:32 | skip | Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | already have a bet on this game |
-| 12-07 23:02 | skip | Davion Mitchell: 3-Pointers Made O/U 3.5 | No | CUTJALENHURTS | already have a bet on this game |
-| 12-07 23:02 | buy | Davion Mitchell: 3-Pointers Made O/U 2.5 | No | CUTJALENHURTS | $3.07 at 64c |
-| 12-07 22:47 | skip | Spread: Pacers (-2.5) | Pacers | ic4cream | small bet for this wallet |
-| 12-07 22:47 | skip | Heat vs. Pacers | Pacers | CUTJALENHURTS | small bet for this wallet |
-| 12-07 20:47 | buy | Pistons vs. 76ers | 76ers | CUTJALENHURTS | $3.47 at 68c |
-| 12-07 01:32 | skip | Kings vs. Nuggets: 1H O/U 116.5 | Over | CUTJALENHURTS | already have a bet on this game |
-| 12-07 01:02 | buy | Kings vs. Nuggets: O/U 230.5 | Under | ic4cream | $6.06 at 50c |
 
-## Walk-forward test (2026-11-24)
+## Walk-forward test (2026-12-14)
 
-Scored wallets on days 60-30 ago, then traded the last 30 days with those scores: $101.64 (+1.64; after fees -19.37), 66-54, copied 125, skipped 253.
+Scored wallets on days 60-30 ago, then traded the last 30 days with those scores, once per set of rules.
 
+| Rules | End | After fees | Record | Copied | CLV/contract | CLV t |
+| --- | --- | --- | --- | --- | --- | --- |
+| v3 (live) | $85.55 | -18.44 | 17-22 | 40 | -13.3c | -1.58 |
+| v4 | $92.64 | -7.83 | 7-5 | 12 | -16.0c | -1.02 |
+| v4-noreact | $86.56 | -14.39 | 10-13 | 24 | -25.1c | -2.48 |
+| v4-5min | $86.74 | -14.92 | 19-20 | 40 | -13.5c | -1.65 |
+| v4-maker | $91.11 | -9.08 | 9-10 | 19 | -15.2c | -1.28 |
