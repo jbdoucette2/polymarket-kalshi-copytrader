@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-14T18:47:26+00:00 UTC. Started with $100 on 2026-11-20 with the **v3** rules. Paper only. Wallet scores from 2026-12-14.
+Updated 2026-12-14T19:02:15+00:00 UTC. Started with $100 on 2026-11-20 with the **v3** rules. Paper only. Wallet scores from 2026-12-14.
 
 **$150.57** (+50.57; after Kalshi fees +42.20) · 38-24 · sold early 0 · 4 open ($24.64) · max drawdown 14.6%
 
@@ -30,6 +30,7 @@ Closing-line value of our copies, after costs: n/a per contract over 0 bets. Go-
 
 | Time | Action | Game | Pick | Leader | Note |
 | --- | --- | --- | --- | --- | --- |
+| 12-14 19:02 | skip | Jets vs. Cardinals: O/U 44.5 | Under | ic4cream | small bet for this wallet |
 | 12-14 18:16 | buy | Sabres vs. Senators | Sabres | Robloxlegend2008 | $7.18 at 44c |
 | 12-14 18:16 | buy | Wizards vs. Celtics | Celtics | ic4cream | $7.18 at 72c |
 | 12-14 18:16 | skip | Spread: 49ers (-7.5) | Chargers | ic4cream | small bet for this wallet |
@@ -69,7 +70,6 @@ Closing-line value of our copies, after costs: n/a per contract over 0 bets. Go-
 | 12-08 00:32 | skip | Spread: Warriors (-3.5) | Warriors | ic4cream | small bet for this wallet |
 | 12-07 23:47 | skip | Spread: Pacers (-3.5) | Heat | ic4cream | market didn't react |
 | 12-07 23:32 | skip | Hornets vs. Raptors: O/U 211.5 | Under | CUTJALENHURTS | market didn't react |
-| 12-07 23:32 | skip | Davion Mitchell: 3-Pointers Made O/U 1.5 | No | CUTJALENHURTS | price ran away |
 
 ## Walk-forward test (2026-12-14)
 
@@ -82,3 +82,4 @@ Scored wallets on days 60-30 ago, then traded the last 30 days with those scores
 | v4-noreact | $100.00 | +0.00 | 0-0 | 0 | n/a | n/a |
 | v4-5min | $100.00 | +0.00 | 0-0 | 0 | n/a | n/a |
 | v4-maker | $100.00 | +0.00 | 0-0 | 0 | n/a | n/a |
+| v4-maker-scored | $100.00 | +0.00 | 0-0 | 0 | n/a | n/a |
