@@ -1,0 +1,7562 @@
+{
+ "run": "2026-12-14T17:45:36+00:00",
+ "variant": "v3",
+ "rules": {
+  "score": "result",
+  "group": "league",
+  "eb": false,
+  "react": 0.005,
+  "delay": 900,
+  "maker": false,
+  "min_edge": 0.02,
+  "min_group_n": 5
+ },
+ "summary": {
+  "id": "S",
+  "name": "Sharp Filter",
+  "addr": "-",
+  "since": "2026-11-14T17:45:36+00:00",
+  "equity": 85.55,
+  "cash": 85.55,
+  "pnl": -14.45,
+  "pnl_after_kalshi_fees": -18.44,
+  "return_pct": -14.5,
+  "realized": -14.43,
+  "kalshi_fees": 3.99,
+  "settled": 39,
+  "won": 17,
+  "lost": 22,
+  "sold_early": 1,
+  "open": 0,
+  "at_risk": 0,
+  "copied": 40,
+  "skipped": 384,
+  "max_drawdown_pct": 25.6,
+  "clv_n": 40,
+  "clv_avg": -0.1326,
+  "clv_t": -1.58,
+  "eligible": 4,
+  "scoring": {
+   "prior": 0.0,
+   "k_wallet": 15,
+   "k_group": 8,
+   "bets": 861,
+   "clv_vs_result_corr": null
+  },
+  "skips": {
+   "daily limit or cash": 7,
+   "market didn't react": 99,
+   "already have a bet on this game": 22,
+   "wallet benched (our copies of it are losing)": 239,
+   "another sharp wallet is on the other side": 1
+  },
+  "kfees": 3.99
+ },
+ "state": {
+  "id": "S",
+  "name": "Sharp Filter",
+  "addr": "-",
+  "start": 100.0,
+  "cash": 85.5525,
+  "since": 1794678336,
+  "last_ts": 1794678336,
+  "positions": {},
+  "leader_shares": {},
+  "median_usd": null,
+  "closed": [
+   {
+    "ts": "2026-11-15T00:12:24+00:00",
+    "title": "Michigan vs. Oregon",
+    "outcome": "Michigan",
+    "event_slug": "cfb-mich-ore-2026-11-14",
+    "cost": 1.17,
+    "pnl": -1.17,
+    "kfee": 0.07,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-15T03:41:55+00:00",
+    "title": "Spread: Louisville (-3.5)",
+    "outcome": "Louisville",
+    "event_slug": "cfb-lou-ncar-2026-11-14",
+    "cost": 1.84,
+    "pnl": -1.84,
+    "kfee": 0.07,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-15T03:46:30+00:00",
+    "title": "Spread: Air Force (-13.5)",
+    "outcome": "Air Force",
+    "event_slug": "cfb-sjst-airf-2026-11-14",
+    "cost": 2.05,
+    "pnl": 1.64,
+    "kfee": 0.07,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-15T03:16:58+00:00",
+    "title": "Mavericks vs. Cavaliers",
+    "outcome": "Mavericks",
+    "event_slug": "nba-dal-cle-2026-11-14",
+    "cost": 4.94,
+    "pnl": -4.94,
+    "kfee": 0.08,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-15T03:42:57+00:00",
+    "title": "Bulls vs. Timberwolves",
+    "outcome": "Timberwolves",
+    "event_slug": "nba-chi-min-2026-11-14",
+    "cost": 4.94,
+    "pnl": -4.94,
+    "kfee": 0.04,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-15T03:47:29+00:00",
+    "title": "Nets vs. Grizzlies",
+    "outcome": "Nets",
+    "event_slug": "nba-bkn-mem-2026-11-14",
+    "cost": 2.31,
+    "pnl": -2.31,
+    "kfee": 0.11,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-15T06:48:58+00:00",
+    "title": "Wyoming vs. UTEP",
+    "outcome": "UTEP",
+    "event_slug": "cfb-wyom-utep-2026-11-14",
+    "cost": 1.26,
+    "pnl": -1.26,
+    "kfee": 0.07,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-15T21:23:48+00:00",
+    "title": "Spread: Bills (-10.5)",
+    "outcome": "Jets",
+    "event_slug": "nfl-buf-nyj-2026-11-15",
+    "cost": 4.73,
+    "pnl": -4.73,
+    "kfee": 0.14,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-16T04:42:06+00:00",
+    "title": "Steelers vs. Bengals",
+    "outcome": "Bengals",
+    "event_slug": "nfl-pit-cin-2026-11-16",
+    "cost": 4.02,
+    "pnl": 2.03,
+    "kfee": 0.1,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-16T03:42:47+00:00",
+    "title": "Spread: Hawks (-8.5)",
+    "outcome": "Hawks",
+    "event_slug": "nba-atl-mil-2026-11-15",
+    "cost": 2.51,
+    "pnl": -2.51,
+    "kfee": 0.09,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-16T20:34:08+00:00",
+    "title": "Counter-Strike: Heroic vs PARIVISION (BO3) - PGL Cluj-Napoca: Closed Qualifier Playoffs",
+    "outcome": "PARIVISION",
+    "event_slug": "cs2-hero-prv-2026-11-16",
+    "cost": 1.46,
+    "pnl": -1.46,
+    "kfee": 0.05,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-17T03:43:21+00:00",
+    "title": "Warriors vs. Pelicans",
+    "outcome": "Warriors",
+    "event_slug": "nba-gsw-nop-2026-11-16",
+    "cost": 3.01,
+    "pnl": -3.01,
+    "kfee": 0.09,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-17T02:48:18+00:00",
+    "title": "Magic vs. Celtics",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-bos-2026-11-16",
+    "cost": 1.56,
+    "pnl": 4.56,
+    "kfee": 0.09,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-17T03:10:22+00:00",
+    "title": "Rockets vs. Heat",
+    "outcome": "Heat",
+    "event_slug": "nba-hou-mia-2026-11-16",
+    "cost": 2.16,
+    "pnl": 2.59,
+    "kfee": 0.09,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-17T04:40:52+00:00",
+    "title": "Spread: Ravens (-2.5)",
+    "outcome": "Ravens",
+    "event_slug": "nfl-lac-bal-2026-11-17",
+    "cost": 1.27,
+    "pnl": -1.27,
+    "kfee": 0.04,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-17T03:29:22+00:00",
+    "title": "76ers vs. Nets",
+    "outcome": "76ers",
+    "event_slug": "nba-phi-bkn-2026-11-16",
+    "cost": 3.73,
+    "pnl": 1.72,
+    "kfee": 0.09,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-17T19:40:06+00:00",
+    "title": "Counter-Strike: BBL vs Phantom (BO3) - Tipsport RUSH Brno Group B",
+    "outcome": "BBL",
+    "event_slug": "cs2-bbl1-pha-2026-11-17",
+    "cost": 1.67,
+    "pnl": 1.18,
+    "kfee": 0.05,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-18T03:49:46+00:00",
+    "title": "Pistons vs. Spurs",
+    "outcome": "Spurs",
+    "event_slug": "nba-det-sas-2026-11-17",
+    "cost": 4.15,
+    "pnl": -4.15,
+    "kfee": 0.06,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-18T02:42:20+00:00",
+    "title": "Spread: Western Michigan (-14.5)",
+    "outcome": "Western Michigan",
+    "event_slug": "cfb-emich-wmich-2026-11-17",
+    "cost": 1.63,
+    "pnl": -1.63,
+    "kfee": 0.06,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-18T19:08:14+00:00",
+    "title": "Counter-Strike: Inner Circle Esports vs Sangal (BO3) - Stake Ranked Episode 6 Playoffs",
+    "outcome": "Inner Circle Esports",
+    "event_slug": "cs2-ice-sng2-2026-11-18",
+    "cost": 1.99,
+    "pnl": -1.99,
+    "kfee": 0.05,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-18T21:08:59+00:00",
+    "title": "Counter-Strike: NIP vs Luminosity (BO3) - Stake Ranked Episode 6 Playoffs",
+    "outcome": "NIP",
+    "event_slug": "cs2-nip-lg6-2026-11-18",
+    "cost": 2.11,
+    "pnl": -2.11,
+    "kfee": 0.05,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-21T20:30:21+00:00",
+    "title": "Colorado vs. Cincinnati",
+    "outcome": "Cincinnati",
+    "event_slug": "cfb-col-cin-2026-11-21",
+    "cost": 1.73,
+    "pnl": 1.13,
+    "kfee": 0.05,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-21T20:56:25+00:00",
+    "title": "Spread: Syracuse (-2.5)",
+    "outcome": "Boston College",
+    "event_slug": "cfb-syra-boscol-2026-11-21",
+    "cost": 1.29,
+    "pnl": 1.43,
+    "kfee": 0.05,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-22T00:40:59+00:00",
+    "title": "Spread: UCLA (-6.5)",
+    "outcome": "Michigan",
+    "event_slug": "cfb-ucla-mich-2026-11-21",
+    "cost": 1.68,
+    "pnl": 1.14,
+    "kfee": 0.05,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-22T00:37:02+00:00",
+    "title": "Spread: Marshall (-3.5)",
+    "outcome": "Marshall",
+    "event_slug": "cfb-gast-marsh-2026-11-21",
+    "cost": 1.36,
+    "pnl": -1.36,
+    "kfee": 0.05,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-22T07:13:03+00:00",
+    "title": "Spread: Nevada (-7.5)",
+    "outcome": "Hawaii",
+    "event_slug": "cfb-hawaii-nevada-2026-11-21",
+    "cost": 1.53,
+    "pnl": -1.53,
+    "kfee": 0.05,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-22T20:29:21+00:00",
+    "title": "Cardinals vs. Chiefs: O/U 40.5",
+    "outcome": "Over",
+    "event_slug": "nfl-ari-kc-2026-11-22",
+    "cost": 3.76,
+    "pnl": 3.84,
+    "kfee": 0.14,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-22T21:21:49+00:00",
+    "title": "Spread: Bills (-16.5)",
+    "outcome": "Bills",
+    "event_slug": "nfl-mia-buf-2026-11-22",
+    "cost": 3.76,
+    "pnl": 3.4,
+    "kfee": 0.13,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-22T21:25:02+00:00",
+    "title": "Buccaneers vs. Lions",
+    "outcome": "Buccaneers",
+    "event_slug": "nfl-tb-det-2026-11-22",
+    "cost": 3.3,
+    "pnl": -3.3,
+    "kfee": 0.16,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-23T04:41:48+00:00",
+    "title": "Spread: 49ers (-3.5)",
+    "outcome": "49ers",
+    "event_slug": "nfl-min-sf-2026-11-23",
+    "cost": 3.76,
+    "pnl": 3.84,
+    "kfee": 0.14,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-24T00:55:49+00:00",
+    "title": "Bengals vs. Commanders: O/U 52.5",
+    "outcome": "Over",
+    "event_slug": "nfl-cin-was-2026-11-24",
+    "cost": 3.92,
+    "pnl": -0.27,
+    "kfee": 0.24,
+    "how": "sold with leader",
+    "exit_price": 0.535
+   },
+   {
+    "ts": "2026-11-27T04:43:12+00:00",
+    "title": "Chiefs vs. Bills: O/U 44.5",
+    "outcome": "Under",
+    "event_slug": "nfl-kc-buf-2026-11-27",
+    "cost": 4.14,
+    "pnl": 4.58,
+    "kfee": 0.16,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-27T01:49:45+00:00",
+    "title": "Spread: Cowboys (-3.5)",
+    "outcome": "Eagles",
+    "event_slug": "nfl-phi-dal-2026-11-26",
+    "cost": 3.63,
+    "pnl": 6.89,
+    "kfee": 0.17,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-29T21:38:52+00:00",
+    "title": "Jets vs. Dolphins",
+    "outcome": "Jets",
+    "event_slug": "nfl-nyj-mia-2026-11-29",
+    "cost": 4.71,
+    "pnl": 1.88,
+    "kfee": 0.1,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-11-30T04:38:21+00:00",
+    "title": "Spread: Browns (-4.5)",
+    "outcome": "Browns",
+    "event_slug": "nfl-lv-cle-2026-11-29",
+    "cost": 4.71,
+    "pnl": -4.71,
+    "kfee": 0.16,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-11-30T00:31:45+00:00",
+    "title": "Commanders vs. Cardinals: O/U 42.5",
+    "outcome": "Under",
+    "event_slug": "nfl-was-ari-2026-11-29",
+    "cost": 4.71,
+    "pnl": -4.71,
+    "kfee": 0.16,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-12-01T04:33:20+00:00",
+    "title": "Spread: Buccaneers (-3.5)",
+    "outcome": "Buccaneers",
+    "event_slug": "nfl-car-tb-2026-12-01",
+    "cost": 4.8,
+    "pnl": -4.8,
+    "kfee": 0.18,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-12-06T21:13:26+00:00",
+    "title": "Spread: Commanders (-3.5)",
+    "outcome": "Titans",
+    "event_slug": "nfl-was-ten-2026-12-06",
+    "cost": 4.09,
+    "pnl": 3.85,
+    "kfee": 0.14,
+    "how": "won",
+    "exit_price": 1.0
+   },
+   {
+    "ts": "2026-12-11T04:36:32+00:00",
+    "title": "Spread: Vikings (-4.5)",
+    "outcome": "Vikings",
+    "event_slug": "nfl-min-ne-2026-12-11",
+    "cost": 4.28,
+    "pnl": -4.28,
+    "kfee": 0.15,
+    "how": "lost",
+    "exit_price": 0.0
+   },
+   {
+    "ts": "2026-12-13T21:29:30+00:00",
+    "title": "Spread: Bears (-16.5)",
+    "outcome": "Dolphins",
+    "event_slug": "nfl-chi-mia-2026-12-13",
+    "cost": 4.07,
+    "pnl": 4.15,
+    "kfee": 0.15,
+    "how": "won",
+    "exit_price": 1.0
+   }
+  ],
+  "log": [
+   {
+    "ts": "2026-11-15T21:01:28+00:00",
+    "kind": "skip",
+    "title": "Rams vs. Cardinals: O/U 38.5",
+    "outcome": "Under",
+    "event_slug": "nfl-la-ari-2026-11-15",
+    "leader_usd": 23686.38,
+    "reason": "daily limit or cash",
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-15T22:19:50+00:00",
+    "kind": "skip",
+    "title": "Rockets vs. Wizards",
+    "outcome": "Wizards",
+    "event_slug": "nba-hou-was-2026-11-15",
+    "leader_usd": 32403.27,
+    "reason": "daily limit or cash",
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-15T22:21:44+00:00",
+    "kind": "skip",
+    "title": "Hawks vs. Bucks",
+    "outcome": "Hawks",
+    "event_slug": "nba-atl-mil-2026-11-15",
+    "leader_usd": 45698.7,
+    "reason": "market didn't react",
+    "price": 0.745,
+    "leader_price": 0.74,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-15T23:51:52+00:00",
+    "kind": "skip",
+    "title": "Spread: Bengals (-3.5)",
+    "outcome": "Bengals",
+    "event_slug": "nfl-pit-cin-2026-11-16",
+    "leader_usd": 2005.04,
+    "reason": "daily limit or cash",
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-16T00:21:08+00:00",
+    "kind": "buy",
+    "title": "Steelers vs. Bengals",
+    "outcome": "Bengals",
+    "event_slug": "nfl-pit-cin-2026-11-16",
+    "leader_usd": 26176.33,
+    "stake": 4.02,
+    "price": 0.665,
+    "leader_price": 0.65,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-16T00:38:04+00:00",
+    "kind": "buy",
+    "title": "Spread: Hawks (-8.5)",
+    "outcome": "Hawks",
+    "event_slug": "nba-atl-mil-2026-11-15",
+    "leader_usd": 50272.57,
+    "stake": 2.51,
+    "price": 0.525,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008",
+    "edge": 0.057,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-16T00:40:46+00:00",
+    "kind": "skip",
+    "title": "Spread: Bengals (-5.5)",
+    "outcome": "Bengals",
+    "event_slug": "nfl-pit-cin-2026-11-16",
+    "leader_usd": 715.5,
+    "reason": "already have a bet on this game",
+    "price": 0.465,
+    "leader_price": 0.45,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-16T01:01:02+00:00",
+    "kind": "skip",
+    "title": "Spread: Bengals (-10.5)",
+    "outcome": "Bengals",
+    "event_slug": "nfl-pit-cin-2026-11-16",
+    "leader_usd": 966.57,
+    "reason": "already have a bet on this game",
+    "price": 0.285,
+    "leader_price": 0.29,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-16T10:44:29+00:00",
+    "kind": "buy",
+    "title": "Warriors vs. Pelicans",
+    "outcome": "Warriors",
+    "event_slug": "nba-gsw-nop-2026-11-16",
+    "leader_usd": 27137.04,
+    "stake": 3.01,
+    "price": 0.605,
+    "leader_price": 0.59,
+    "leader": "Robloxlegend2008",
+    "edge": 0.057,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-16T10:45:20+00:00",
+    "kind": "buy",
+    "title": "Magic vs. Celtics",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-bos-2026-11-16",
+    "leader_usd": 11942.84,
+    "stake": 1.56,
+    "price": 0.255,
+    "leader_price": 0.24,
+    "leader": "Robloxlegend2008",
+    "edge": 0.057,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-16T13:39:08+00:00",
+    "kind": "buy",
+    "title": "Rockets vs. Heat",
+    "outcome": "Heat",
+    "event_slug": "nba-hou-mia-2026-11-16",
+    "leader_usd": 58319.35,
+    "stake": 2.16,
+    "price": 0.455,
+    "leader_price": 0.44,
+    "leader": "Robloxlegend2008",
+    "edge": 0.057,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-16T13:49:55+00:00",
+    "kind": "buy",
+    "title": "Counter-Strike: Heroic vs PARIVISION (BO3) - PGL Cluj-Napoca: Closed Qualifier Playoffs",
+    "outcome": "PARIVISION",
+    "event_slug": "cs2-hero-prv-2026-11-16",
+    "leader_usd": 27576.76,
+    "stake": 1.46,
+    "price": 0.545,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008",
+    "edge": 0.032,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-16T13:50:05+00:00",
+    "kind": "buy",
+    "title": "Spread: Ravens (-2.5)",
+    "outcome": "Ravens",
+    "event_slug": "nfl-lac-bal-2026-11-17",
+    "leader_usd": 4060.77,
+    "stake": 1.27,
+    "price": 0.635,
+    "leader_price": 0.63,
+    "leader": "Flipadelphia",
+    "edge": 0.072,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-16T18:22:13+00:00",
+    "kind": "skip",
+    "title": "76ers vs. Nets",
+    "outcome": "76ers",
+    "event_slug": "nba-phi-bkn-2026-11-16",
+    "leader_usd": 26365.02,
+    "reason": "daily limit or cash",
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-16T23:25:16+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. Wizards",
+    "outcome": "Grizzlies",
+    "event_slug": "nba-mem-was-2026-11-16",
+    "leader_usd": 25439.26,
+    "reason": "daily limit or cash",
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-16T23:26:52+00:00",
+    "kind": "skip",
+    "title": "Spread: Grizzlies (-3.5)",
+    "outcome": "Grizzlies",
+    "event_slug": "nba-mem-was-2026-11-16",
+    "leader_usd": 46747.45,
+    "reason": "daily limit or cash",
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-16T23:32:43+00:00",
+    "kind": "skip",
+    "title": "Bulls vs. Cavaliers",
+    "outcome": "Bulls",
+    "event_slug": "nba-chi-cle-2026-11-16",
+    "leader_usd": 34789.68,
+    "reason": "market didn't react",
+    "price": 0.265,
+    "leader_price": 0.26,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-16T23:41:44+00:00",
+    "kind": "skip",
+    "title": "Warriors vs. Pelicans",
+    "outcome": "Warriors",
+    "event_slug": "nba-gsw-nop-2026-11-16",
+    "leader_usd": 69865.15,
+    "reason": "market didn't react",
+    "price": 0.605,
+    "leader_price": 0.6,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-16T23:52:49+00:00",
+    "kind": "skip",
+    "title": "Bulls vs. Cavaliers",
+    "outcome": "Bulls",
+    "event_slug": "nba-chi-cle-2026-11-16",
+    "leader_usd": 40587.38,
+    "reason": "daily limit or cash",
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-16T23:54:59+00:00",
+    "kind": "skip",
+    "title": "Magic vs. Celtics",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-bos-2026-11-16",
+    "leader_usd": 36235.88,
+    "reason": "already have a bet on this game",
+    "price": 0.235,
+    "leader_price": 0.24,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-17T00:00:41+00:00",
+    "kind": "skip",
+    "title": "Rockets vs. Heat",
+    "outcome": "Heat",
+    "event_slug": "nba-hou-mia-2026-11-16",
+    "leader_usd": 19714.05,
+    "reason": "already have a bet on this game",
+    "price": 0.475,
+    "leader_price": 0.45,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-17T00:10:50+00:00",
+    "kind": "skip",
+    "title": "Rockets vs. Heat",
+    "outcome": "Heat",
+    "event_slug": "nba-hou-mia-2026-11-16",
+    "leader_usd": 43697.96,
+    "reason": "already have a bet on this game",
+    "price": 0.475,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-17T00:15:26+00:00",
+    "kind": "buy",
+    "title": "76ers vs. Nets",
+    "outcome": "76ers",
+    "event_slug": "nba-phi-bkn-2026-11-16",
+    "leader_usd": 30352.01,
+    "stake": 3.73,
+    "price": 0.685,
+    "leader_price": 0.684,
+    "leader": "Robloxlegend2008",
+    "edge": 0.057,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-17T00:33:25+00:00",
+    "kind": "skip",
+    "title": "Warriors vs. Pelicans",
+    "outcome": "Warriors",
+    "event_slug": "nba-gsw-nop-2026-11-16",
+    "leader_usd": 43942.47,
+    "reason": "already have a bet on this game",
+    "price": 0.605,
+    "leader_price": 0.6,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-17T06:26:10+00:00",
+    "kind": "buy",
+    "title": "Counter-Strike: BBL vs Phantom (BO3) - Tipsport RUSH Brno Group B",
+    "outcome": "BBL",
+    "event_slug": "cs2-bbl1-pha-2026-11-17",
+    "leader_usd": 31641.32,
+    "stake": 1.67,
+    "price": 0.585,
+    "leader_price": 0.57,
+    "leader": "Robloxlegend2008",
+    "edge": 0.032,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-17T13:30:52+00:00",
+    "kind": "buy",
+    "title": "Pistons vs. Spurs",
+    "outcome": "Spurs",
+    "event_slug": "nba-det-sas-2026-11-17",
+    "leader_usd": 38890.55,
+    "stake": 4.15,
+    "price": 0.805,
+    "leader_price": 0.79,
+    "leader": "Robloxlegend2008",
+    "edge": 0.057,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-17T13:37:50+00:00",
+    "kind": "skip",
+    "title": "Spread: Spurs (-9.5)",
+    "outcome": "Spurs",
+    "event_slug": "nba-det-sas-2026-11-17",
+    "leader_usd": 23423.53,
+    "reason": "already have a bet on this game",
+    "price": 0.505,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-17T19:09:11+00:00",
+    "kind": "buy",
+    "title": "Spread: Western Michigan (-14.5)",
+    "outcome": "Western Michigan",
+    "event_slug": "cfb-emich-wmich-2026-11-17",
+    "leader_usd": 1563.3,
+    "stake": 1.63,
+    "price": 0.535,
+    "leader_price": 0.52,
+    "leader": "Flipadelphia",
+    "edge": 0.035,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-17T19:50:10+00:00",
+    "kind": "skip",
+    "title": "Spread: Western Michigan (-17.5)",
+    "outcome": "Western Michigan",
+    "event_slug": "cfb-emich-wmich-2026-11-17",
+    "leader_usd": 3470.13,
+    "reason": "already have a bet on this game",
+    "price": 0.435,
+    "leader_price": 0.43,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-18T00:36:02+00:00",
+    "kind": "skip",
+    "title": "Spread: Spurs (-8.5)",
+    "outcome": "Spurs",
+    "event_slug": "nba-det-sas-2026-11-17",
+    "leader_usd": 10469.67,
+    "reason": "already have a bet on this game",
+    "price": 0.555,
+    "leader_price": 0.55,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-18T01:46:14+00:00",
+    "kind": "buy",
+    "title": "Counter-Strike: Inner Circle Esports vs Sangal (BO3) - Stake Ranked Episode 6 Playoffs",
+    "outcome": "Inner Circle Esports",
+    "event_slug": "cs2-ice-sng2-2026-11-18",
+    "leader_usd": 25546.7,
+    "stake": 1.99,
+    "price": 0.645,
+    "leader_price": 0.63,
+    "leader": "Robloxlegend2008",
+    "edge": 0.032,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-18T01:47:13+00:00",
+    "kind": "buy",
+    "title": "Counter-Strike: NIP vs Luminosity (BO3) - Stake Ranked Episode 6 Playoffs",
+    "outcome": "NIP",
+    "event_slug": "cs2-nip-lg6-2026-11-18",
+    "leader_usd": 13272.7,
+    "stake": 2.11,
+    "price": 0.665,
+    "leader_price": 0.64,
+    "leader": "Robloxlegend2008",
+    "edge": 0.032,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-18T02:07:08+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Inner Circle Esports vs Sangal (BO3) - Stake Ranked Episode 6 Playoffs",
+    "outcome": "Inner Circle Esports",
+    "event_slug": "cs2-ice-sng2-2026-11-18",
+    "leader_usd": 19050.02,
+    "reason": "already have a bet on this game",
+    "price": 0.645,
+    "leader_price": 0.64,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-18T12:31:37+00:00",
+    "kind": "buy",
+    "title": "Bengals vs. Commanders: O/U 52.5",
+    "outcome": "Over",
+    "event_slug": "nfl-cin-was-2026-11-24",
+    "leader_usd": 4904.1,
+    "stake": 3.92,
+    "price": 0.575,
+    "leader_price": 0.55,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-18T18:26:19+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: BBL vs Envy (BO3) - RUSH Brno Group B",
+    "outcome": "BBL",
+    "event_slug": "cs2-bbl1-envy-2026-11-18",
+    "leader_usd": 39513.77,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-18T22:20:11+00:00",
+    "kind": "skip",
+    "title": "Warriors vs. Mavericks",
+    "outcome": "Warriors",
+    "event_slug": "nba-gsw-dal-2026-11-18",
+    "leader_usd": 53671.82,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.365,
+    "leader_price": 0.36,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-18T23:35:25+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. Cavaliers",
+    "outcome": "Grizzlies",
+    "event_slug": "nba-mem-cle-2026-11-18",
+    "leader_usd": 77220.99,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.385,
+    "leader_price": 0.38,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-18T23:36:01+00:00",
+    "kind": "skip",
+    "title": "Bucks vs. Heat",
+    "outcome": "Heat",
+    "event_slug": "nba-mil-mia-2026-11-18",
+    "leader_usd": 131605.94,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.865,
+    "leader_price": 0.86,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-18T23:44:47+00:00",
+    "kind": "skip",
+    "title": "76ers vs. Magic",
+    "outcome": "Magic",
+    "event_slug": "nba-phi-orl-2026-11-18",
+    "leader_usd": 54608.79,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.635,
+    "leader_price": 0.587,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T00:20:58+00:00",
+    "kind": "skip",
+    "title": "Hawks vs. Thunder: O/U 228.5",
+    "outcome": "Over",
+    "event_slug": "nba-atl-okc-2026-11-18",
+    "leader_usd": 11885.48,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T00:43:23+00:00",
+    "kind": "skip",
+    "title": "Hawks vs. Thunder: O/U 229.5",
+    "outcome": "Over",
+    "event_slug": "nba-atl-okc-2026-11-18",
+    "leader_usd": 14821.57,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T01:39:22+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Nuggets: O/U 219.5",
+    "outcome": "Under",
+    "event_slug": "nba-bos-den-2026-11-18",
+    "leader_usd": 16145.53,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T01:39:44+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Nuggets: O/U 220.5",
+    "outcome": "Under",
+    "event_slug": "nba-bos-den-2026-11-18",
+    "leader_usd": 18585.17,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T01:40:17+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Nuggets: O/U 218.5",
+    "outcome": "Under",
+    "event_slug": "nba-bos-den-2026-11-18",
+    "leader_usd": 20503.69,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T02:08:07+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Nuggets: O/U 218.5",
+    "outcome": "Under",
+    "event_slug": "nba-bos-den-2026-11-18",
+    "leader_usd": 18853.81,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T02:25:47+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Nuggets: O/U 220.5",
+    "outcome": "Under",
+    "event_slug": "nba-bos-den-2026-11-18",
+    "leader_usd": 19437.62,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T02:33:16+00:00",
+    "kind": "skip",
+    "title": "Jazz vs. Lakers: O/U 230.5",
+    "outcome": "Under",
+    "event_slug": "nba-uta-lal-2026-11-18",
+    "leader_usd": 23119.5,
+    "reason": "market didn't react",
+    "price": 0.535,
+    "leader_price": 0.536,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T16:15:25+00:00",
+    "kind": "skip",
+    "title": "Clippers vs. Spurs",
+    "outcome": "Spurs",
+    "event_slug": "nba-lac-sas-2026-11-19",
+    "leader_usd": 26909.6,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.885,
+    "leader_price": 0.88,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-19T23:40:31+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Timberwolves",
+    "outcome": "Knicks",
+    "event_slug": "nba-nyk-min-2026-11-19",
+    "leader_usd": 204817.42,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T00:19:01+00:00",
+    "kind": "skip",
+    "title": "Warriors vs. Grizzlies: O/U 225.5",
+    "outcome": "Over",
+    "event_slug": "nba-gsw-mem-2026-11-19",
+    "leader_usd": 164918.82,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T00:46:26+00:00",
+    "kind": "skip",
+    "title": "Trail Blazers vs. Bucks: O/U 228.5",
+    "outcome": "Over",
+    "event_slug": "nba-por-mil-2026-11-19",
+    "leader_usd": 19918.55,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.545,
+    "leader_price": 0.527,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T00:46:49+00:00",
+    "kind": "skip",
+    "title": "Trail Blazers vs. Bucks: O/U 230.5",
+    "outcome": "Over",
+    "event_slug": "nba-por-mil-2026-11-19",
+    "leader_usd": 61434.06,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.488,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T00:47:19+00:00",
+    "kind": "skip",
+    "title": "Trail Blazers vs. Bucks: O/U 227.5",
+    "outcome": "Over",
+    "event_slug": "nba-por-mil-2026-11-19",
+    "leader_usd": 10767.22,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.565,
+    "leader_price": 0.548,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T00:55:05+00:00",
+    "kind": "skip",
+    "title": "Warriors vs. Grizzlies",
+    "outcome": "Warriors",
+    "event_slug": "nba-gsw-mem-2026-11-19",
+    "leader_usd": 71116.91,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.335,
+    "leader_price": 0.34,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T12:57:19+00:00",
+    "kind": "skip",
+    "title": "Wizards vs. Bulls",
+    "outcome": "Wizards",
+    "event_slug": "nba-was-chi-2026-11-20",
+    "leader_usd": 42861.67,
+    "reason": "market didn't react",
+    "price": 0.445,
+    "leader_price": 0.445,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T13:29:23+00:00",
+    "kind": "skip",
+    "title": "Magic vs. Nets",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-bkn-2026-11-20",
+    "leader_usd": 30240.73,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.695,
+    "leader_price": 0.689,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T16:02:08+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Jazz: O/U 225.5",
+    "outcome": "Over",
+    "event_slug": "nba-phx-uta-2026-11-20",
+    "leader_usd": 52506.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.494,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T16:13:23+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Jazz",
+    "outcome": "Suns",
+    "event_slug": "nba-phx-uta-2026-11-20",
+    "leader_usd": 37841.32,
+    "reason": "market didn't react",
+    "price": 0.625,
+    "leader_price": 0.62,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T16:18:17+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Cavaliers",
+    "outcome": "Pacers",
+    "event_slug": "nba-ind-cle-2026-11-20",
+    "leader_usd": 11329.26,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.335,
+    "leader_price": 0.33,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T23:54:17+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Cavaliers",
+    "outcome": "Pacers",
+    "event_slug": "nba-ind-cle-2026-11-20",
+    "leader_usd": 15464.73,
+    "reason": "market didn't react",
+    "price": 0.335,
+    "leader_price": 0.34,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T23:59:17+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Jazz: O/U 226.5",
+    "outcome": "Over",
+    "event_slug": "nba-phx-uta-2026-11-20",
+    "leader_usd": 19454.79,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-20T23:59:32+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Jazz: O/U 225.5",
+    "outcome": "Over",
+    "event_slug": "nba-phx-uta-2026-11-20",
+    "leader_usd": 15633.96,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T00:06:04+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Cavaliers",
+    "outcome": "Pacers",
+    "event_slug": "nba-ind-cle-2026-11-20",
+    "leader_usd": 14278.24,
+    "reason": "market didn't react",
+    "price": 0.335,
+    "leader_price": 0.33,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T00:19:07+00:00",
+    "kind": "skip",
+    "title": "Magic vs. Nets: O/U 223.5",
+    "outcome": "Over",
+    "event_slug": "nba-orl-bkn-2026-11-20",
+    "leader_usd": 90502.15,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T00:21:11+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Cavaliers: O/U 237.5",
+    "outcome": "Over",
+    "event_slug": "nba-ind-cle-2026-11-20",
+    "leader_usd": 56038.17,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.46,
+    "leader_price": 0.453,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T00:21:35+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Cavaliers: O/U 235.5",
+    "outcome": "Over",
+    "event_slug": "nba-ind-cle-2026-11-20",
+    "leader_usd": 48328.8,
+    "reason": "market didn't react",
+    "price": 0.495,
+    "leader_price": 0.498,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T00:24:07+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Cavaliers: O/U 234.5",
+    "outcome": "Over",
+    "event_slug": "nba-ind-cle-2026-11-20",
+    "leader_usd": 41635.45,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T00:38:35+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Thunder: O/U 230.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-okc-2026-11-20",
+    "leader_usd": 16778.13,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T00:38:53+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Thunder: O/U 232.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-okc-2026-11-20",
+    "leader_usd": 26277.26,
+    "reason": "market didn't react",
+    "price": 0.425,
+    "leader_price": 0.43,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T00:39:35+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Thunder: O/U 229.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-okc-2026-11-20",
+    "leader_usd": 27318.01,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.496,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T01:36:17+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Jazz",
+    "outcome": "Suns",
+    "event_slug": "nba-phx-uta-2026-11-20",
+    "leader_usd": 35550.42,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.635,
+    "leader_price": 0.63,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T01:59:22+00:00",
+    "kind": "skip",
+    "title": "Kings vs. Lakers: O/U 228.5",
+    "outcome": "Under",
+    "event_slug": "nba-sac-lal-2026-11-20",
+    "leader_usd": 9087.97,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T15:34:10+00:00",
+    "kind": "buy",
+    "title": "Spread: UCLA (-6.5)",
+    "outcome": "Michigan",
+    "event_slug": "cfb-ucla-mich-2026-11-21",
+    "leader_usd": 2766.29,
+    "stake": 1.68,
+    "price": 0.595,
+    "leader_price": 0.58,
+    "leader": "Flipadelphia",
+    "edge": 0.035,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-21T15:59:05+00:00",
+    "kind": "buy",
+    "title": "Spread: Syracuse (-2.5)",
+    "outcome": "Boston College",
+    "event_slug": "cfb-syra-boscol-2026-11-21",
+    "leader_usd": 2953.51,
+    "stake": 1.29,
+    "price": 0.475,
+    "leader_price": 0.46,
+    "leader": "Flipadelphia",
+    "edge": 0.035,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-21T16:42:37+00:00",
+    "kind": "buy",
+    "title": "Colorado vs. Cincinnati",
+    "outcome": "Cincinnati",
+    "event_slug": "cfb-col-cin-2026-11-21",
+    "leader_usd": 1780.14,
+    "stake": 1.73,
+    "price": 0.605,
+    "leader_price": 0.59,
+    "leader": "Flipadelphia",
+    "edge": 0.035,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-21T17:03:22+00:00",
+    "kind": "skip",
+    "title": "Spread: Timberwolves (-6.5)",
+    "outcome": "Grizzlies",
+    "event_slug": "nba-mem-min-2026-11-21",
+    "leader_usd": 60636.9,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T17:50:49+00:00",
+    "kind": "skip",
+    "title": "Bucks vs. 76ers: O/U 233.5",
+    "outcome": "Over",
+    "event_slug": "nba-mil-phi-2026-11-21",
+    "leader_usd": 56014.35,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.455,
+    "leader_price": 0.461,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T18:11:14+00:00",
+    "kind": "skip",
+    "title": "Florida International vs. Kennesaw State",
+    "outcome": "Florida International",
+    "event_slug": "cfb-flint-kenest-2026-11-21",
+    "leader_usd": 1465.33,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.46,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-21T18:51:20+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Spurs",
+    "outcome": "Spurs",
+    "event_slug": "nba-nop-sas-2026-11-21",
+    "leader_usd": 41965.18,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.925,
+    "leader_price": 0.92,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T19:39:38+00:00",
+    "kind": "buy",
+    "title": "Spread: Nevada (-7.5)",
+    "outcome": "Hawaii",
+    "event_slug": "cfb-hawaii-nevada-2026-11-21",
+    "leader_usd": 1418.87,
+    "stake": 1.53,
+    "price": 0.555,
+    "leader_price": 0.54,
+    "leader": "Flipadelphia",
+    "edge": 0.035,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-21T20:36:52+00:00",
+    "kind": "buy",
+    "title": "Spread: Marshall (-3.5)",
+    "outcome": "Marshall",
+    "event_slug": "cfb-gast-marsh-2026-11-21",
+    "leader_usd": 860.16,
+    "stake": 1.36,
+    "price": 0.495,
+    "leader_price": 0.48,
+    "leader": "Flipadelphia",
+    "edge": 0.035,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-21T22:50:02+00:00",
+    "kind": "skip",
+    "title": "Clippers vs. Mavericks",
+    "outcome": "Mavericks",
+    "event_slug": "nba-lac-dal-2026-11-21",
+    "leader_usd": 44419.06,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.645,
+    "leader_price": 0.65,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T22:50:22+00:00",
+    "kind": "skip",
+    "title": "Spread: Mavericks (-4.5)",
+    "outcome": "Mavericks",
+    "event_slug": "nba-lac-dal-2026-11-21",
+    "leader_usd": 12233.12,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T23:00:46+00:00",
+    "kind": "skip",
+    "title": "Trail Blazers vs. Knicks: O/U 215.5",
+    "outcome": "Over",
+    "event_slug": "nba-por-nyk-2026-11-21",
+    "leader_usd": 11331.58,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T23:09:11+00:00",
+    "kind": "skip",
+    "title": "Clippers vs. Mavericks: O/U 231.5",
+    "outcome": "Over",
+    "event_slug": "nba-lac-dal-2026-11-21",
+    "leader_usd": 10994.68,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T23:47:04+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. Timberwolves: O/U 229.5",
+    "outcome": "Under",
+    "event_slug": "nba-mem-min-2026-11-21",
+    "leader_usd": 37008.55,
+    "reason": "market didn't react",
+    "price": 0.515,
+    "leader_price": 0.518,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T23:47:56+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. Timberwolves: O/U 228.5",
+    "outcome": "Under",
+    "event_slug": "nba-mem-min-2026-11-21",
+    "leader_usd": 81494.33,
+    "reason": "market didn't react",
+    "price": 0.495,
+    "leader_price": 0.499,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-21T23:59:46+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Spurs: O/U 229.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sas-2026-11-21",
+    "leader_usd": 13054.85,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T00:00:11+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Spurs: O/U 232.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sas-2026-11-21",
+    "leader_usd": 11573.14,
+    "reason": "market didn't react",
+    "price": 0.435,
+    "leader_price": 0.435,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T00:02:16+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Spurs: O/U 228.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sas-2026-11-21",
+    "leader_usd": 20477.73,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T00:27:46+00:00",
+    "kind": "skip",
+    "title": "Spread: Trail Blazers (-1.5)",
+    "outcome": "Knicks",
+    "event_slug": "nba-por-nyk-2026-11-21",
+    "leader_usd": 9108.31,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T00:34:26+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Spurs: O/U 229.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sas-2026-11-21",
+    "leader_usd": 22697.12,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.445,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T00:47:56+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Spurs",
+    "outcome": "Spurs",
+    "event_slug": "nba-nop-sas-2026-11-21",
+    "leader_usd": 147469.77,
+    "reason": "market didn't react",
+    "price": 0.925,
+    "leader_price": 0.925,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T00:59:34+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Spurs: O/U 229.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sas-2026-11-21",
+    "leader_usd": 19748.36,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.435,
+    "leader_price": 0.45,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T01:17:04+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Kings: O/U 216.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-sac-2026-11-21",
+    "leader_usd": 40614.58,
+    "reason": "market didn't react",
+    "price": 0.515,
+    "leader_price": 0.518,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T01:17:19+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Kings: O/U 217.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-sac-2026-11-21",
+    "leader_usd": 18268.05,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.485,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T01:17:34+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Kings: O/U 218.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-sac-2026-11-21",
+    "leader_usd": 16856.02,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.464,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T01:17:50+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Kings: O/U 219.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-sac-2026-11-21",
+    "leader_usd": 20116.61,
+    "reason": "market didn't react",
+    "price": 0.445,
+    "leader_price": 0.446,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T01:33:35+00:00",
+    "kind": "skip",
+    "title": "Titans vs. Cowboys",
+    "outcome": "Titans",
+    "event_slug": "nfl-ten-dal-2026-11-22",
+    "leader_usd": 1140.87,
+    "reason": "market didn't react",
+    "price": 0.235,
+    "leader_price": 0.23,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-22T01:38:40+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Kings: O/U 216.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-sac-2026-11-21",
+    "leader_usd": 44831.85,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T01:38:46+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Kings: O/U 217.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-sac-2026-11-21",
+    "leader_usd": 44355.31,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T12:23:56+00:00",
+    "kind": "skip",
+    "title": "Spread: Cowboys (-8.5)",
+    "outcome": "Titans",
+    "event_slug": "nfl-ten-dal-2026-11-22",
+    "leader_usd": 971.58,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.545,
+    "leader_price": 0.54,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T13:15:16+00:00",
+    "kind": "buy",
+    "title": "Buccaneers vs. Lions",
+    "outcome": "Buccaneers",
+    "event_slug": "nfl-tb-det-2026-11-22",
+    "leader_usd": 1746.28,
+    "stake": 3.3,
+    "price": 0.345,
+    "leader_price": 0.33,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-22T14:30:37+00:00",
+    "kind": "skip",
+    "title": "Spread: Jaguars (-1.5)",
+    "outcome": "Jaguars",
+    "event_slug": "nfl-jax-nyg-2026-11-22",
+    "leader_usd": 10050.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.665,
+    "leader_price": 0.67,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T14:32:34+00:00",
+    "kind": "skip",
+    "title": "Spread: Jaguars (-6.5)",
+    "outcome": "Jaguars",
+    "event_slug": "nfl-jax-nyg-2026-11-22",
+    "leader_usd": 526.87,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.465,
+    "leader_price": 0.46,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T14:39:14+00:00",
+    "kind": "skip",
+    "title": "Titans vs. Cowboys: O/U 50.5",
+    "outcome": "Over",
+    "event_slug": "nfl-ten-dal-2026-11-22",
+    "leader_usd": 1198.62,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.645,
+    "leader_price": 0.64,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T14:46:26+00:00",
+    "kind": "skip",
+    "title": "Spread: Ravens (-1.5)",
+    "outcome": "Ravens",
+    "event_slug": "nfl-bal-car-2026-11-22",
+    "leader_usd": 4829.87,
+    "reason": "market didn't react",
+    "price": 0.415,
+    "leader_price": 0.41,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T14:51:50+00:00",
+    "kind": "buy",
+    "title": "Spread: 49ers (-3.5)",
+    "outcome": "49ers",
+    "event_slug": "nfl-min-sf-2026-11-23",
+    "leader_usd": 39239.47,
+    "stake": 3.76,
+    "price": 0.495,
+    "leader_price": 0.48,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-22T14:52:02+00:00",
+    "kind": "skip",
+    "title": "Vikings vs. 49ers",
+    "outcome": "49ers",
+    "event_slug": "nfl-min-sf-2026-11-23",
+    "leader_usd": 24976.68,
+    "reason": "already have a bet on this game",
+    "price": 0.625,
+    "leader_price": 0.62,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-22T15:02:07+00:00",
+    "kind": "buy",
+    "title": "Cardinals vs. Chiefs: O/U 40.5",
+    "outcome": "Over",
+    "event_slug": "nfl-ari-kc-2026-11-22",
+    "leader_usd": 1078.0,
+    "stake": 3.76,
+    "price": 0.495,
+    "leader_price": 0.49,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-22T15:54:31+00:00",
+    "kind": "skip",
+    "title": "Spread: Bears (-6.5)",
+    "outcome": "Saints",
+    "event_slug": "nfl-no-chi-2026-11-22",
+    "leader_usd": 1019.07,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.34,
+    "leader_price": 0.33,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T16:32:44+00:00",
+    "kind": "buy",
+    "title": "Spread: Bills (-16.5)",
+    "outcome": "Bills",
+    "event_slug": "nfl-mia-buf-2026-11-22",
+    "leader_usd": 3911.2,
+    "stake": 3.76,
+    "price": 0.525,
+    "leader_price": 0.51,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-22T16:40:23+00:00",
+    "kind": "skip",
+    "title": "Dolphins vs. Bills: O/U 46.5",
+    "outcome": "Over",
+    "event_slug": "nfl-mia-buf-2026-11-22",
+    "leader_usd": 13200.0,
+    "reason": "already have a bet on this game",
+    "price": 0.435,
+    "leader_price": 0.44,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-22T16:41:10+00:00",
+    "kind": "skip",
+    "title": "Dolphins vs. Bills: O/U 44.5",
+    "outcome": "Over",
+    "event_slug": "nfl-mia-buf-2026-11-22",
+    "leader_usd": 17108.0,
+    "reason": "already have a bet on this game",
+    "price": 0.515,
+    "leader_price": 0.52,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-22T16:50:41+00:00",
+    "kind": "skip",
+    "title": "Spread: Steelers (-1.5)",
+    "outcome": "Steelers",
+    "event_slug": "nfl-pit-phi-2026-11-22",
+    "leader_usd": 1267.9,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.615,
+    "leader_price": 0.62,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T17:03:17+00:00",
+    "kind": "skip",
+    "title": "Spread: Steelers (-7.5)",
+    "outcome": "Steelers",
+    "event_slug": "nfl-pit-phi-2026-11-22",
+    "leader_usd": 1050.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.355,
+    "leader_price": 0.35,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T17:30:56+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors",
+    "outcome": "Celtics",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 65360.13,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.755,
+    "leader_price": 0.75,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T17:32:04+00:00",
+    "kind": "skip",
+    "title": "Spread: Panthers (-1.5)",
+    "outcome": "Ravens",
+    "event_slug": "nfl-bal-car-2026-11-22",
+    "leader_usd": 1509.64,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T17:34:52+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Bulls",
+    "outcome": "Bulls",
+    "event_slug": "nba-den-chi-2026-11-22",
+    "leader_usd": 8648.07,
+    "reason": "market didn't react",
+    "price": 0.215,
+    "leader_price": 0.22,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T17:36:13+00:00",
+    "kind": "skip",
+    "title": "Ravens vs. Panthers: O/U 42.5",
+    "outcome": "Over",
+    "event_slug": "nfl-bal-car-2026-11-22",
+    "leader_usd": 589.16,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.575,
+    "leader_price": 0.57,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-22T20:16:07+00:00",
+    "kind": "skip",
+    "title": "Pistons vs. Hawks",
+    "outcome": "Pistons",
+    "event_slug": "nba-det-atl-2026-11-22",
+    "leader_usd": 72609.81,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.555,
+    "leader_price": 0.544,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T21:04:25+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors",
+    "outcome": "Celtics",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 19758.12,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.745,
+    "leader_price": 0.737,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T21:17:35+00:00",
+    "kind": "skip",
+    "title": "Spread: Magic (-5.5)",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-was-2026-11-22",
+    "leader_usd": 24372.83,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T21:21:55+00:00",
+    "kind": "skip",
+    "title": "Magic vs. Wizards",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-was-2026-11-22",
+    "leader_usd": 61203.38,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.645,
+    "leader_price": 0.65,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T21:23:23+00:00",
+    "kind": "skip",
+    "title": "Spread: Knicks (-8.5)",
+    "outcome": "Knicks",
+    "event_slug": "nba-ind-nyk-2026-11-22",
+    "leader_usd": 10768.53,
+    "reason": "market didn't react",
+    "price": 0.455,
+    "leader_price": 0.456,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T21:37:50+00:00",
+    "kind": "skip",
+    "title": "Mavericks vs. Jazz",
+    "outcome": "Jazz",
+    "event_slug": "nba-dal-uta-2026-11-22",
+    "leader_usd": 57089.65,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.445,
+    "leader_price": 0.45,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T21:44:04+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Bulls: O/U 236.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-chi-2026-11-22",
+    "leader_usd": 90594.2,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.527,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T21:44:13+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Bulls: O/U 235.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-chi-2026-11-22",
+    "leader_usd": 17607.26,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.545,
+    "leader_price": 0.529,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T21:45:11+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Bulls: O/U 237.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-chi-2026-11-22",
+    "leader_usd": 20281.43,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.493,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T21:46:14+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Bulls: O/U 238.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-chi-2026-11-22",
+    "leader_usd": 46476.75,
+    "reason": "market didn't react",
+    "price": 0.475,
+    "leader_price": 0.474,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T22:02:40+00:00",
+    "kind": "skip",
+    "title": "Thunder vs. Heat",
+    "outcome": "Heat",
+    "event_slug": "nba-okc-mia-2026-11-22",
+    "leader_usd": 9642.19,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.635,
+    "leader_price": 0.7,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T22:05:25+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Bulls",
+    "outcome": "Bulls",
+    "event_slug": "nba-den-chi-2026-11-22",
+    "leader_usd": 15314.08,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.225,
+    "leader_price": 0.219,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T22:17:04+00:00",
+    "kind": "skip",
+    "title": "Thunder vs. Heat",
+    "outcome": "Heat",
+    "event_slug": "nba-okc-mia-2026-11-22",
+    "leader_usd": 18292.47,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.635,
+    "leader_price": 0.65,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T22:21:40+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Bulls",
+    "outcome": "Bulls",
+    "event_slug": "nba-den-chi-2026-11-22",
+    "leader_usd": 35263.75,
+    "reason": "market didn't react",
+    "price": 0.225,
+    "leader_price": 0.227,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T22:32:26+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Bulls",
+    "outcome": "Bulls",
+    "event_slug": "nba-den-chi-2026-11-22",
+    "leader_usd": 11621.81,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.225,
+    "leader_price": 0.23,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T23:07:32+00:00",
+    "kind": "skip",
+    "title": "Vikings vs. 49ers: O/U 46.5",
+    "outcome": "Under",
+    "event_slug": "nfl-min-sf-2026-11-23",
+    "leader_usd": 21612.44,
+    "reason": "already have a bet on this game",
+    "price": 0.555,
+    "leader_price": 0.54,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-22T23:07:46+00:00",
+    "kind": "skip",
+    "title": "Vikings vs. 49ers: O/U 44.5",
+    "outcome": "Under",
+    "event_slug": "nfl-min-sf-2026-11-23",
+    "leader_usd": 19192.45,
+    "reason": "already have a bet on this game",
+    "price": 0.485,
+    "leader_price": 0.47,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-22T23:25:01+00:00",
+    "kind": "skip",
+    "title": "Vikings vs. 49ers",
+    "outcome": "49ers",
+    "event_slug": "nfl-min-sf-2026-11-23",
+    "leader_usd": 5281.9,
+    "reason": "already have a bet on this game",
+    "price": 0.655,
+    "leader_price": 0.65,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-22T23:26:37+00:00",
+    "kind": "skip",
+    "title": "Mavericks vs. Jazz: O/U 227.5",
+    "outcome": "Over",
+    "event_slug": "nba-dal-uta-2026-11-22",
+    "leader_usd": 9658.26,
+    "reason": "market didn't react",
+    "price": 0.485,
+    "leader_price": 0.483,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T23:26:41+00:00",
+    "kind": "skip",
+    "title": "Mavericks vs. Jazz: O/U 226.5",
+    "outcome": "Over",
+    "event_slug": "nba-dal-uta-2026-11-22",
+    "leader_usd": 70966.64,
+    "reason": "market didn't react",
+    "price": 0.505,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T23:26:52+00:00",
+    "kind": "skip",
+    "title": "Mavericks vs. Jazz: O/U 228.5",
+    "outcome": "Over",
+    "event_slug": "nba-dal-uta-2026-11-22",
+    "leader_usd": 12025.93,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.455,
+    "leader_price": 0.465,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T23:28:28+00:00",
+    "kind": "skip",
+    "title": "Spread: Mavericks (-2.5)",
+    "outcome": "Jazz",
+    "event_slug": "nba-dal-uta-2026-11-22",
+    "leader_usd": 19996.46,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T23:34:08+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors",
+    "outcome": "Celtics",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 17176.08,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.755,
+    "leader_price": 0.75,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-22T23:59:44+00:00",
+    "kind": "skip",
+    "title": "Vikings vs. 49ers: O/U 44.5",
+    "outcome": "Under",
+    "event_slug": "nfl-min-sf-2026-11-23",
+    "leader_usd": 2403.45,
+    "reason": "market didn't react",
+    "price": 0.485,
+    "leader_price": 0.49,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-23T00:51:47+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Knicks",
+    "outcome": "Pacers",
+    "event_slug": "nba-ind-nyk-2026-11-22",
+    "leader_usd": 27017.54,
+    "reason": "market didn't react",
+    "price": 0.315,
+    "leader_price": 0.315,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T00:52:53+00:00",
+    "kind": "skip",
+    "title": "Spread: Knicks (-6.5)",
+    "outcome": "Pacers",
+    "event_slug": "nba-ind-nyk-2026-11-22",
+    "leader_usd": 46179.31,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T01:00:38+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors: O/U 212.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 20320.93,
+    "reason": "market didn't react",
+    "price": 0.485,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T01:00:46+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors: O/U 211.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 33791.53,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.506,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T01:00:53+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors: O/U 210.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 38808.55,
+    "reason": "market didn't react",
+    "price": 0.525,
+    "leader_price": 0.524,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T01:01:01+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors: O/U 209.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 9493.27,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.555,
+    "leader_price": 0.547,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T01:01:20+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors: O/U 213.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 26830.37,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.463,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T01:28:19+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors: O/U 212.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 34126.8,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T01:28:23+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Warriors: O/U 213.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-gsw-2026-11-22",
+    "leader_usd": 16182.51,
+    "reason": "market didn't react",
+    "price": 0.47,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T22:08:53+00:00",
+    "kind": "skip",
+    "title": "Spread: Bengals (-6.5)",
+    "outcome": "Bengals",
+    "event_slug": "nfl-cin-was-2026-11-24",
+    "leader_usd": 34619.73,
+    "reason": "already have a bet on this game",
+    "price": 0.495,
+    "leader_price": 0.49,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-23T23:49:11+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. Hornets",
+    "outcome": "Grizzlies",
+    "event_slug": "nba-mem-cha-2026-11-23",
+    "leader_usd": 91444.1,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.575,
+    "leader_price": 0.58,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-23T23:59:58+00:00",
+    "kind": "skip",
+    "title": "Trail Blazers vs. 76ers: O/U 230.5",
+    "outcome": "Over",
+    "event_slug": "nba-por-phi-2026-11-23",
+    "leader_usd": 23548.32,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T00:24:50+00:00",
+    "kind": "skip",
+    "title": "Thunder vs. Pacers: O/U 225.5",
+    "outcome": "Over",
+    "event_slug": "nba-okc-ind-2026-11-23",
+    "leader_usd": 8910.81,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.522,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T00:24:58+00:00",
+    "kind": "skip",
+    "title": "Thunder vs. Pacers: O/U 227.5",
+    "outcome": "Over",
+    "event_slug": "nba-okc-ind-2026-11-23",
+    "leader_usd": 42302.27,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.488,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T00:27:46+00:00",
+    "kind": "skip",
+    "title": "Thunder vs. Pacers",
+    "outcome": "Pacers",
+    "event_slug": "nba-okc-ind-2026-11-23",
+    "leader_usd": 49106.15,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.385,
+    "leader_price": 0.38,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T00:48:37+00:00",
+    "kind": "skip",
+    "title": "Cavaliers vs. Bulls: O/U 241.5",
+    "outcome": "Over",
+    "event_slug": "nba-cle-chi-2026-11-23",
+    "leader_usd": 19200.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T00:59:29+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Pelicans",
+    "outcome": "Suns",
+    "event_slug": "nba-phx-nop-2026-11-23",
+    "leader_usd": 53074.98,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.585,
+    "leader_price": 0.58,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T02:54:32+00:00",
+    "kind": "skip",
+    "title": "Spurs vs. Kings: O/U 223.5",
+    "outcome": "Over",
+    "event_slug": "nba-sas-sac-2026-11-23",
+    "leader_usd": 52132.25,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T02:55:20+00:00",
+    "kind": "skip",
+    "title": "Spurs vs. Kings: O/U 224.5",
+    "outcome": "Over",
+    "event_slug": "nba-sas-sac-2026-11-23",
+    "leader_usd": 42629.73,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.455,
+    "leader_price": 0.478,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T04:29:22+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Liquid vs GOSH (BO1) - PGL Major Singapore Stage 1",
+    "outcome": "GOSH",
+    "event_slug": "cs2-tl1-gosh-2026-11-24",
+    "leader_usd": 18900.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.445,
+    "leader_price": 0.45,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T04:57:56+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: NIP vs M80 (BO1) - PGL Major Singapore Stage 1",
+    "outcome": "NIP",
+    "event_slug": "cs2-nip-m80-2026-11-24",
+    "leader_usd": 29982.66,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.575,
+    "leader_price": 0.58,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T11:55:17+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: FaZe vs GOSH (BO1) - PGL Major Singapore Stage 1",
+    "outcome": "FaZe",
+    "event_slug": "cs2-faze-gosh-2026-11-24",
+    "leader_usd": 82650.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.575,
+    "leader_price": 0.57,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-24T23:59:02+00:00",
+    "kind": "skip",
+    "title": "Pistons vs. Magic",
+    "outcome": "Pistons",
+    "event_slug": "nba-det-orl-2026-11-24",
+    "leader_usd": 45557.6,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.425,
+    "leader_price": 0.44,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-25T02:53:14+00:00",
+    "kind": "skip",
+    "title": "Mavericks vs. Nuggets: O/U 235.5",
+    "outcome": "Over",
+    "event_slug": "nba-dal-den-2026-11-24",
+    "leader_usd": 25365.7,
+    "reason": "market didn't react",
+    "price": 0.475,
+    "leader_price": 0.477,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-25T07:39:40+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Imperial vs FlyQuest (BO3) - PGL Major Singapore Stage 1",
+    "outcome": "Imperial",
+    "event_slug": "cs2-imp11-fly-2026-11-25",
+    "leader_usd": 56962.39,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.545,
+    "leader_price": 0.54,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-25T07:56:16+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: 9z vs DENDELE CS (BO3) - PGL Major Singapore Stage 1",
+    "outcome": "9z",
+    "event_slug": "cs2-9z-dendel-2026-11-25",
+    "leader_usd": 32500.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-25T08:07:43+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Imperial vs FlyQuest (BO3) - PGL Major Singapore Stage 1",
+    "outcome": "Imperial",
+    "event_slug": "cs2-imp11-fly-2026-11-25",
+    "leader_usd": 16200.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.54,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-25T08:08:56+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: IMP (-1.5) vs FlyQuest (+1.5)",
+    "outcome": "Imperial",
+    "event_slug": "cs2-imp11-fly-2026-11-25",
+    "leader_usd": 22880.74,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.285,
+    "leader_price": 0.3,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-25T10:05:14+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: NIP vs Liquid (BO3) - PGL Major Singapore Stage 1",
+    "outcome": "NIP",
+    "event_slug": "cs2-nip-tl1-2026-11-25",
+    "leader_usd": 27998.11,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-25T15:52:10+00:00",
+    "kind": "skip",
+    "title": "Packers vs. Rams",
+    "outcome": "Rams",
+    "event_slug": "nfl-gb-la-2026-11-26",
+    "leader_usd": 5101.91,
+    "reason": "market didn't react",
+    "price": 0.565,
+    "leader_price": 0.56,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-25T23:52:58+00:00",
+    "kind": "skip",
+    "title": "Seahawks vs. 49ers",
+    "outcome": "49ers",
+    "event_slug": "nfl-sea-sf-2026-11-29",
+    "leader_usd": 2251.41,
+    "reason": "market didn't react",
+    "price": 0.565,
+    "leader_price": 0.56,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-26T00:18:45+00:00",
+    "kind": "skip",
+    "title": "Timberwolves vs. Thunder",
+    "outcome": "Timberwolves",
+    "event_slug": "nba-min-okc-2026-11-25",
+    "leader_usd": 68850.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.445,
+    "leader_price": 0.45,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T00:19:40+00:00",
+    "kind": "skip",
+    "title": "Timberwolves vs. Thunder: O/U 225.5",
+    "outcome": "Over",
+    "event_slug": "nba-min-okc-2026-11-25",
+    "leader_usd": 10973.97,
+    "reason": "market didn't react",
+    "price": 0.455,
+    "leader_price": 0.456,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T00:20:54+00:00",
+    "kind": "skip",
+    "title": "Cavaliers vs. Knicks",
+    "outcome": "Cavaliers",
+    "event_slug": "nba-cle-nyk-2026-11-25",
+    "leader_usd": 18620.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.375,
+    "leader_price": 0.38,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T00:21:46+00:00",
+    "kind": "skip",
+    "title": "Cavaliers vs. Knicks: O/U 222.5",
+    "outcome": "Over",
+    "event_slug": "nba-cle-nyk-2026-11-25",
+    "leader_usd": 13151.4,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.445,
+    "leader_price": 0.455,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T01:10:15+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Rockets: O/U 225.5",
+    "outcome": "Over",
+    "event_slug": "nba-phx-hou-2026-11-25",
+    "leader_usd": 9004.97,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.445,
+    "leader_price": 0.44,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T01:22:01+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Rockets: O/U 223.5",
+    "outcome": "Over",
+    "event_slug": "nba-phx-hou-2026-11-25",
+    "leader_usd": 53906.78,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T01:28:18+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Rockets",
+    "outcome": "Suns",
+    "event_slug": "nba-phx-hou-2026-11-25",
+    "leader_usd": 41479.24,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.245,
+    "leader_price": 0.24,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T02:31:09+00:00",
+    "kind": "skip",
+    "title": "Spurs vs. Trail Blazers",
+    "outcome": "Trail Blazers",
+    "event_slug": "nba-sas-por-2026-11-25",
+    "leader_usd": 12444.33,
+    "reason": "market didn't react",
+    "price": 0.405,
+    "leader_price": 0.4,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T07:55:33+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Lynn Vision vs PVISION (BO3) - PGL Major Singapore Stage 1",
+    "outcome": "PVISION",
+    "event_slug": "cs2-lvg-pv-2026-11-26",
+    "leader_usd": 17940.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.775,
+    "leader_price": 0.78,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T09:33:34+00:00",
+    "kind": "buy",
+    "title": "Chiefs vs. Bills: O/U 44.5",
+    "outcome": "Under",
+    "event_slug": "nfl-kc-buf-2026-11-27",
+    "leader_usd": 7520.35,
+    "stake": 4.14,
+    "price": 0.475,
+    "leader_price": 0.46,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-26T09:33:46+00:00",
+    "kind": "skip",
+    "title": "Chiefs vs. Bills: O/U 46.5",
+    "outcome": "Under",
+    "event_slug": "nfl-kc-buf-2026-11-27",
+    "leader_usd": 8945.28,
+    "reason": "already have a bet on this game",
+    "price": 0.535,
+    "leader_price": 0.53,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-26T10:52:25+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Imperial vs Liquid (BO3) - PGL Major Singapore Stage 1",
+    "outcome": "Imperial",
+    "event_slug": "cs2-imp11-tl1-2026-11-26",
+    "leader_usd": 51412.39,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.355,
+    "leader_price": 0.35,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T10:52:59+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: TL (-1.5) vs Imperial (+1.5)",
+    "outcome": "Imperial",
+    "event_slug": "cs2-imp11-tl1-2026-11-26",
+    "leader_usd": 12800.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.645,
+    "leader_price": 0.64,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T11:02:19+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Wildcard vs Chinggis Warriors (BO3) - PGL Major Singapore Stage 1",
+    "outcome": "Wildcard",
+    "event_slug": "cs2-wc1-cw-2026-11-26",
+    "leader_usd": 79143.49,
+    "reason": "market didn't react",
+    "price": 0.695,
+    "leader_price": 0.69,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T11:18:49+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: WC (-1.5) vs Chinggis Warriors (+1.5)",
+    "outcome": "Wildcard",
+    "event_slug": "cs2-wc1-cw-2026-11-26",
+    "leader_usd": 14698.4,
+    "reason": "market didn't react",
+    "price": 0.415,
+    "leader_price": 0.42,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T11:35:41+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Wildcard vs Chinggis Warriors (BO3) - PGL Major Singapore Stage 1",
+    "outcome": "Wildcard",
+    "event_slug": "cs2-wc1-cw-2026-11-26",
+    "leader_usd": 13800.0,
+    "reason": "market didn't react",
+    "price": 0.685,
+    "leader_price": 0.69,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-26T21:07:46+00:00",
+    "kind": "skip",
+    "title": "Spread: Cowboys (-2.5)",
+    "outcome": "Eagles",
+    "event_slug": "nfl-phi-dal-2026-11-26",
+    "leader_usd": 1576.63,
+    "reason": "market didn't react",
+    "price": 0.265,
+    "leader_price": 0.26,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-26T21:08:22+00:00",
+    "kind": "buy",
+    "title": "Spread: Cowboys (-3.5)",
+    "outcome": "Eagles",
+    "event_slug": "nfl-phi-dal-2026-11-26",
+    "leader_usd": 1696.39,
+    "stake": 3.63,
+    "price": 0.345,
+    "leader_price": 0.33,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-26T21:26:45+00:00",
+    "kind": "skip",
+    "title": "Spread: Cowboys (-3.5)",
+    "outcome": "Eagles",
+    "event_slug": "nfl-phi-dal-2026-11-26",
+    "leader_usd": 7586.79,
+    "reason": "already have a bet on this game",
+    "price": 0.335,
+    "leader_price": 0.34,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-26T23:11:22+00:00",
+    "kind": "skip",
+    "title": "Broncos vs. Steelers",
+    "outcome": "Broncos",
+    "event_slug": "nfl-den-pit-2026-11-27",
+    "leader_usd": 3400.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.675,
+    "leader_price": 0.68,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-27T11:54:01+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: M80 vs 100 Thieves (BO3) - PGL Major Singapore Stage 1",
+    "outcome": "100 Thieves",
+    "event_slug": "cs2-m80-100t-2026-11-27",
+    "leader_usd": 25428.88,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.665,
+    "leader_price": 0.66,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-27T11:54:14+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: 100T (-1.5) vs M80 (+1.5)",
+    "outcome": "100 Thieves",
+    "event_slug": "cs2-m80-100t-2026-11-27",
+    "leader_usd": 11083.25,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.375,
+    "leader_price": 0.38,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-27T14:09:17+00:00",
+    "kind": "skip",
+    "title": "Tulsa vs. UTSA",
+    "outcome": "Tulsa",
+    "event_slug": "cfb-tulsa-utsa-2026-11-27",
+    "leader_usd": 3857.46,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.52,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-27T16:52:19+00:00",
+    "kind": "skip",
+    "title": "Spread: Wisconsin (-7.5)",
+    "outcome": "Minnesota",
+    "event_slug": "cfb-minnst-wisc-2026-11-27",
+    "leader_usd": 905.03,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.47,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-11-27T23:44:46+00:00",
+    "kind": "skip",
+    "title": "Heat vs. Knicks",
+    "outcome": "Heat",
+    "event_slug": "nba-mia-nyk-2026-11-27",
+    "leader_usd": 73418.48,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.415,
+    "leader_price": 0.41,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T00:16:14+00:00",
+    "kind": "skip",
+    "title": "76ers vs. Pacers",
+    "outcome": "Pacers",
+    "event_slug": "nba-phi-ind-2026-11-27",
+    "leader_usd": 38145.72,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.385,
+    "leader_price": 0.38,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T00:18:01+00:00",
+    "kind": "skip",
+    "title": "Nets vs. Raptors",
+    "outcome": "Nets",
+    "event_slug": "nba-bkn-tor-2026-11-27",
+    "leader_usd": 18911.65,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.245,
+    "leader_price": 0.25,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T00:20:56+00:00",
+    "kind": "skip",
+    "title": "Nets vs. Raptors: O/U 218.5",
+    "outcome": "Under",
+    "event_slug": "nba-bkn-tor-2026-11-27",
+    "leader_usd": 15683.61,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T00:21:13+00:00",
+    "kind": "skip",
+    "title": "Nets vs. Raptors: O/U 216.5",
+    "outcome": "Under",
+    "event_slug": "nba-bkn-tor-2026-11-27",
+    "leader_usd": 14119.11,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T00:21:59+00:00",
+    "kind": "skip",
+    "title": "Bucks vs. Pistons: O/U 218.5",
+    "outcome": "Under",
+    "event_slug": "nba-mil-det-2026-11-27",
+    "leader_usd": 107960.03,
+    "reason": "market didn't react",
+    "price": 0.505,
+    "leader_price": 0.507,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T00:28:29+00:00",
+    "kind": "skip",
+    "title": "76ers vs. Pacers: O/U 228.5",
+    "outcome": "Over",
+    "event_slug": "nba-phi-ind-2026-11-27",
+    "leader_usd": 24926.5,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.545,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T00:48:50+00:00",
+    "kind": "skip",
+    "title": "Hawks vs. Celtics: O/U 224.5",
+    "outcome": "Over",
+    "event_slug": "nba-atl-bos-2026-11-27",
+    "leader_usd": 45547.47,
+    "reason": "market didn't react",
+    "price": 0.525,
+    "leader_price": 0.528,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T01:15:52+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. Timberwolves",
+    "outcome": "Grizzlies",
+    "event_slug": "nba-mem-min-2026-11-27",
+    "leader_usd": 48068.55,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.425,
+    "leader_price": 0.42,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T01:18:56+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. Timberwolves: O/U 219.5",
+    "outcome": "Under",
+    "event_slug": "nba-mem-min-2026-11-27",
+    "leader_usd": 9028.32,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.487,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T01:23:05+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. Timberwolves: O/U 217.5",
+    "outcome": "Under",
+    "event_slug": "nba-mem-min-2026-11-27",
+    "leader_usd": 11657.79,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.445,
+    "leader_price": 0.45,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T01:47:02+00:00",
+    "kind": "skip",
+    "title": "Mavericks vs. Suns",
+    "outcome": "Suns",
+    "event_slug": "nba-dal-phx-2026-11-27",
+    "leader_usd": 92249.85,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.615,
+    "leader_price": 0.61,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T02:19:59+00:00",
+    "kind": "skip",
+    "title": "Lakers vs. Spurs",
+    "outcome": "Spurs",
+    "event_slug": "nba-lal-sas-2026-11-27",
+    "leader_usd": 151931.08,
+    "reason": "market didn't react",
+    "price": 0.675,
+    "leader_price": 0.678,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T02:21:08+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Jazz",
+    "outcome": "Jazz",
+    "event_slug": "nba-den-uta-2026-11-27",
+    "leader_usd": 49445.47,
+    "reason": "market didn't react",
+    "price": 0.225,
+    "leader_price": 0.229,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T02:22:20+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Clippers",
+    "outcome": "Pelicans",
+    "event_slug": "nba-nop-lac-2026-11-27",
+    "leader_usd": 111684.14,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.464,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T02:24:10+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Jazz: O/U 234.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-uta-2026-11-27",
+    "leader_usd": 60960.86,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.445,
+    "leader_price": 0.439,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T21:38:17+00:00",
+    "kind": "skip",
+    "title": "Magic vs. Wizards",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-was-2026-11-28",
+    "leader_usd": 52457.14,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.665,
+    "leader_price": 0.67,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-28T23:08:02+00:00",
+    "kind": "buy",
+    "title": "Spread: Browns (-4.5)",
+    "outcome": "Browns",
+    "event_slug": "nfl-lv-cle-2026-11-29",
+    "leader_usd": 47036.26,
+    "stake": 4.71,
+    "price": 0.535,
+    "leader_price": 0.52,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-29T00:34:17+00:00",
+    "kind": "skip",
+    "title": "Thunder vs. Bucks",
+    "outcome": "Thunder",
+    "event_slug": "nba-okc-mil-2026-11-28",
+    "leader_usd": 66340.83,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.845,
+    "leader_price": 0.84,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T00:45:42+00:00",
+    "kind": "skip",
+    "title": "Thunder vs. Bucks",
+    "outcome": "Thunder",
+    "event_slug": "nba-okc-mil-2026-11-28",
+    "leader_usd": 158821.72,
+    "reason": "market didn't react",
+    "price": 0.845,
+    "leader_price": 0.85,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T00:50:47+00:00",
+    "kind": "skip",
+    "title": "Thunder vs. Bucks: O/U 223.5",
+    "outcome": "Over",
+    "event_slug": "nba-okc-mil-2026-11-28",
+    "leader_usd": 101219.61,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.48,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T01:23:53+00:00",
+    "kind": "skip",
+    "title": "Spread: Rockets (-14.5)",
+    "outcome": "76ers",
+    "event_slug": "nba-phi-hou-2026-11-28",
+    "leader_usd": 35481.39,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.54,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T01:24:44+00:00",
+    "kind": "skip",
+    "title": "76ers vs. Rockets: O/U 223.5",
+    "outcome": "Over",
+    "event_slug": "nba-phi-hou-2026-11-28",
+    "leader_usd": 30796.67,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.458,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T01:24:50+00:00",
+    "kind": "skip",
+    "title": "76ers vs. Rockets: O/U 221.5",
+    "outcome": "Over",
+    "event_slug": "nba-phi-hou-2026-11-28",
+    "leader_usd": 22394.69,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T02:34:18+00:00",
+    "kind": "buy",
+    "title": "Jets vs. Dolphins",
+    "outcome": "Jets",
+    "event_slug": "nfl-nyj-mia-2026-11-29",
+    "leader_usd": 14689.23,
+    "stake": 4.71,
+    "price": 0.715,
+    "leader_price": 0.7,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-29T07:08:05+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Natus Vincere vs Liquid (BO1) - PGL Major Singapore Stage 2",
+    "outcome": "Natus Vincere",
+    "event_slug": "cs2-navi-tl1-2026-11-29",
+    "leader_usd": 119687.82,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.675,
+    "leader_price": 0.686,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T07:08:18+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: TheMongolz vs FlyQuest (BO1) - PGL Major Singapore Stage 2",
+    "outcome": "TheMongolz",
+    "event_slug": "cs2-mglz-fly-2026-11-29",
+    "leader_usd": 113144.03,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.665,
+    "leader_price": 0.686,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T17:11:37+00:00",
+    "kind": "buy",
+    "title": "Commanders vs. Cardinals: O/U 42.5",
+    "outcome": "Under",
+    "event_slug": "nfl-was-ari-2026-11-29",
+    "leader_usd": 3588.25,
+    "stake": 4.71,
+    "price": 0.525,
+    "leader_price": 0.51,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-29T17:23:31+00:00",
+    "kind": "skip",
+    "title": "Commanders vs. Cardinals: O/U 42.5",
+    "outcome": "Under",
+    "event_slug": "nfl-was-ari-2026-11-29",
+    "leader_usd": 5051.28,
+    "reason": "already have a bet on this game",
+    "price": 0.515,
+    "leader_price": 0.52,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-11-29T20:28:04+00:00",
+    "kind": "skip",
+    "title": "Heat vs. Cavaliers",
+    "outcome": "Heat",
+    "event_slug": "nba-mia-cle-2026-11-29",
+    "leader_usd": 38241.79,
+    "reason": "market didn't react",
+    "price": 0.495,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T20:29:49+00:00",
+    "kind": "skip",
+    "title": "Heat vs. Cavaliers: O/U 239.5",
+    "outcome": "Under",
+    "event_slug": "nba-mia-cle-2026-11-29",
+    "leader_usd": 11336.75,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T20:44:01+00:00",
+    "kind": "skip",
+    "title": "Lakers vs. Grizzlies",
+    "outcome": "Grizzlies",
+    "event_slug": "nba-lal-mem-2026-11-29",
+    "leader_usd": 54000.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.355,
+    "leader_price": 0.36,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T20:48:22+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Spurs",
+    "outcome": "Spurs",
+    "event_slug": "nba-bos-sas-2026-11-29",
+    "leader_usd": 37200.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.615,
+    "leader_price": 0.62,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T20:51:13+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Spurs: O/U 217.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-sas-2026-11-29",
+    "leader_usd": 13248.54,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T21:59:16+00:00",
+    "kind": "skip",
+    "title": "Suns vs. Jazz: O/U 222.5",
+    "outcome": "Over",
+    "event_slug": "nba-phx-uta-2026-11-29",
+    "leader_usd": 23019.0,
+    "reason": "market didn't react",
+    "price": 0.495,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-29T22:55:42+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Trail Blazers: O/U 229.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-por-2026-11-29",
+    "leader_usd": 8930.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-30T00:28:58+00:00",
+    "kind": "buy",
+    "title": "Spread: Buccaneers (-3.5)",
+    "outcome": "Buccaneers",
+    "event_slug": "nfl-car-tb-2026-12-01",
+    "leader_usd": 1677.9,
+    "stake": 4.8,
+    "price": 0.485,
+    "leader_price": 0.47,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-11-30T05:52:48+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
+    "outcome": "MIBR",
+    "event_slug": "cs2-tl1-mibr-2026-11-30",
+    "leader_usd": 39750.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-30T11:32:58+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2",
+    "outcome": "PVISION",
+    "event_slug": "cs2-100t-pv-2026-11-30",
+    "leader_usd": 23220.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.54,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-30T23:53:02+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Pistons: O/U 219.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-det-2026-11-30",
+    "leader_usd": 52941.63,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.494,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-30T23:53:21+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Pistons: O/U 218.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-det-2026-11-30",
+    "leader_usd": 10496.76,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-30T23:54:26+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Pistons",
+    "outcome": "Pistons",
+    "event_slug": "nba-den-det-2026-11-30",
+    "leader_usd": 191100.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.645,
+    "leader_price": 0.65,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-11-30T23:59:50+00:00",
+    "kind": "skip",
+    "title": "Wizards vs. Hornets: O/U 213.5",
+    "outcome": "Under",
+    "event_slug": "nba-was-cha-2026-11-30",
+    "leader_usd": 12000.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T00:07:29+00:00",
+    "kind": "skip",
+    "title": "Lakers vs. Rockets: O/U 222.5",
+    "outcome": "Under",
+    "event_slug": "nba-lal-hou-2026-11-30",
+    "leader_usd": 14816.36,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.545,
+    "leader_price": 0.54,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T00:55:30+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Mavericks: O/U 219.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-dal-2026-11-30",
+    "leader_usd": 38611.97,
+    "reason": "market didn't react",
+    "price": 0.515,
+    "leader_price": 0.516,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T00:55:44+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Mavericks: O/U 218.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-dal-2026-11-30",
+    "leader_usd": 36622.46,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.53,
+    "leader_price": 0.538,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T00:55:57+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Mavericks: O/U 221.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-dal-2026-11-30",
+    "leader_usd": 36441.77,
+    "reason": "market didn't react",
+    "price": 0.475,
+    "leader_price": 0.474,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T00:56:11+00:00",
+    "kind": "skip",
+    "title": "Spurs vs. Bucks: O/U 229.5",
+    "outcome": "Over",
+    "event_slug": "nba-sas-mil-2026-11-30",
+    "leader_usd": 57920.94,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.519,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T01:43:45+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Kings: O/U 232.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sac-2026-11-30",
+    "leader_usd": 26373.51,
+    "reason": "market didn't react",
+    "price": 0.485,
+    "leader_price": 0.488,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T01:54:45+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Kings: O/U 230.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sac-2026-11-30",
+    "leader_usd": 18550.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T02:09:51+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Kings: O/U 231.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sac-2026-11-30",
+    "leader_usd": 12063.03,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T11:00:32+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
+    "outcome": "TheMongolz",
+    "event_slug": "cs2-mglz-navi-2026-12-01",
+    "leader_usd": 23238.97,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.325,
+    "leader_price": 0.32,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T23:42:10+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. 76ers: O/U 224.5",
+    "outcome": "Over",
+    "event_slug": "nba-mem-phi-2026-12-01",
+    "leader_usd": 12190.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T23:52:17+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. 76ers: O/U 225.5",
+    "outcome": "Over",
+    "event_slug": "nba-mem-phi-2026-12-01",
+    "leader_usd": 20280.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T23:54:19+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. 76ers",
+    "outcome": "Grizzlies",
+    "event_slug": "nba-mem-phi-2026-12-01",
+    "leader_usd": 42900.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.405,
+    "leader_price": 0.39,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T23:55:17+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Cavaliers",
+    "outcome": "Pacers",
+    "event_slug": "nba-ind-cle-2026-12-01",
+    "leader_usd": 33600.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T23:56:10+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. 76ers: O/U 226.5",
+    "outcome": "Over",
+    "event_slug": "nba-mem-phi-2026-12-01",
+    "leader_usd": 10147.68,
+    "reason": "market didn't react",
+    "price": 0.485,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-01T23:59:55+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. 76ers: O/U 227.5",
+    "outcome": "Over",
+    "event_slug": "nba-mem-phi-2026-12-01",
+    "leader_usd": 30052.08,
+    "reason": "market didn't react",
+    "price": 0.475,
+    "leader_price": 0.476,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-02T00:45:35+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Bulls: O/U 221.5",
+    "outcome": "Over",
+    "event_slug": "nba-nyk-chi-2026-12-01",
+    "leader_usd": 30575.79,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.485,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-02T00:48:22+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Bulls",
+    "outcome": "Bulls",
+    "event_slug": "nba-nyk-chi-2026-12-01",
+    "leader_usd": 19980.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.265,
+    "leader_price": 0.27,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-02T00:57:47+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Bulls: O/U 222.5",
+    "outcome": "Over",
+    "event_slug": "nba-nyk-chi-2026-12-01",
+    "leader_usd": 33841.04,
+    "reason": "market didn't react",
+    "price": 0.475,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-02T02:36:44+00:00",
+    "kind": "skip",
+    "title": "Jazz vs. Warriors",
+    "outcome": "Jazz",
+    "event_slug": "nba-uta-gsw-2026-12-01",
+    "leader_usd": 22200.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.365,
+    "leader_price": 0.37,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-02T03:44:44+00:00",
+    "kind": "skip",
+    "title": "Timberwolves vs. Trail Blazers",
+    "outcome": "Timberwolves",
+    "event_slug": "nba-min-por-2026-12-01",
+    "leader_usd": 17160.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.385,
+    "leader_price": 0.39,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-02T04:30:56+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: MOUZ vs FUT Esports (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "MOUZ",
+    "event_slug": "cs2-mouz-fut-2026-12-01",
+    "leader_usd": 45500.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.645,
+    "leader_price": 0.65,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-02T08:20:50+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Legacy vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "Natus Vincere",
+    "event_slug": "cs2-lgc-navi-2026-12-02",
+    "leader_usd": 170400.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.705,
+    "leader_price": 0.71,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:25:02+00:00",
+    "kind": "skip",
+    "title": "Hornets vs. Celtics: O/U 203.5",
+    "outcome": "Under",
+    "event_slug": "nba-cha-bos-2026-12-02",
+    "leader_usd": 32044.56,
+    "reason": "market didn't react",
+    "price": 0.475,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:45:25+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Hawks: O/U 225.5",
+    "outcome": "Under",
+    "event_slug": "nba-ind-atl-2026-12-02",
+    "leader_usd": 13454.03,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.445,
+    "leader_price": 0.456,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:45:49+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Hawks: O/U 226.5",
+    "outcome": "Under",
+    "event_slug": "nba-ind-atl-2026-12-02",
+    "leader_usd": 31968.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.455,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:53:25+00:00",
+    "kind": "skip",
+    "title": "Lakers vs. Pelicans",
+    "outcome": "Lakers",
+    "event_slug": "nba-lal-nop-2026-12-02",
+    "leader_usd": 191520.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.755,
+    "leader_price": 0.76,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:54:01+00:00",
+    "kind": "skip",
+    "title": "Lakers vs. Pelicans: O/U 231.5",
+    "outcome": "Over",
+    "event_slug": "nba-lal-nop-2026-12-02",
+    "leader_usd": 25627.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:54:05+00:00",
+    "kind": "skip",
+    "title": "Lakers vs. Pelicans: O/U 230.5",
+    "outcome": "Over",
+    "event_slug": "nba-lal-nop-2026-12-02",
+    "leader_usd": 19380.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:55:38+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Bucks: O/U 221.5",
+    "outcome": "Over",
+    "event_slug": "nba-nyk-mil-2026-12-02",
+    "leader_usd": 30048.0,
+    "reason": "market didn't react",
+    "price": 0.48,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:55:46+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Bucks: O/U 222.5",
+    "outcome": "Over",
+    "event_slug": "nba-nyk-mil-2026-12-02",
+    "leader_usd": 27460.17,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.46,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:55:53+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Bucks: O/U 223.5",
+    "outcome": "Over",
+    "event_slug": "nba-nyk-mil-2026-12-02",
+    "leader_usd": 33785.38,
+    "reason": "market didn't react",
+    "price": 0.435,
+    "leader_price": 0.439,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:56:22+00:00",
+    "kind": "skip",
+    "title": "Magic vs. Mavericks",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-dal-2026-12-02",
+    "leader_usd": 63000.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T00:58:07+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Hawks",
+    "outcome": "Pacers",
+    "event_slug": "nba-ind-atl-2026-12-02",
+    "leader_usd": 42359.81,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.325,
+    "leader_price": 0.32,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T01:38:37+00:00",
+    "kind": "skip",
+    "title": "Kings vs. Suns",
+    "outcome": "Suns",
+    "event_slug": "nba-sac-phx-2026-12-02",
+    "leader_usd": 67737.49,
+    "reason": "market didn't react",
+    "price": 0.755,
+    "leader_price": 0.75,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T03:12:57+00:00",
+    "kind": "skip",
+    "title": "Timberwolves vs. Clippers: O/U 222.5",
+    "outcome": "Over",
+    "event_slug": "nba-min-lac-2026-12-02",
+    "leader_usd": 10926.05,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.465,
+    "leader_price": 0.455,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T03:18:01+00:00",
+    "kind": "skip",
+    "title": "Timberwolves vs. Clippers: O/U 220.5",
+    "outcome": "Over",
+    "event_slug": "nba-min-lac-2026-12-02",
+    "leader_usd": 25000.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T03:29:30+00:00",
+    "kind": "skip",
+    "title": "Timberwolves vs. Clippers",
+    "outcome": "Timberwolves",
+    "event_slug": "nba-min-lac-2026-12-02",
+    "leader_usd": 86517.73,
+    "reason": "market didn't react",
+    "price": 0.615,
+    "leader_price": 0.613,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T04:00:24+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: BetBoom Team vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "BetBoom Team",
+    "event_slug": "cs2-bb3-lgc-2026-12-03",
+    "leader_usd": 69540.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.605,
+    "leader_price": 0.61,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T04:01:33+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: FUT Esports vs G2 (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "G2",
+    "event_slug": "cs2-fut-g2-2026-12-03",
+    "leader_usd": 21781.88,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.405,
+    "leader_price": 0.4,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-03T11:18:27+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "NIP",
+    "event_slug": "cs2-aur1-nip-2026-12-03",
+    "leader_usd": 10120.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.435,
+    "leader_price": 0.44,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T00:26:45+00:00",
+    "kind": "skip",
+    "title": "Wizards vs. Heat",
+    "outcome": "Wizards",
+    "event_slug": "nba-was-mia-2026-12-03",
+    "leader_usd": 8800.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.225,
+    "leader_price": 0.22,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T00:28:46+00:00",
+    "kind": "skip",
+    "title": "Wizards vs. Heat: O/U 229.5",
+    "outcome": "Under",
+    "event_slug": "nba-was-mia-2026-12-03",
+    "leader_usd": 30868.38,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.468,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T02:07:10+00:00",
+    "kind": "skip",
+    "title": "Jazz vs. Trail Blazers",
+    "outcome": "Trail Blazers",
+    "event_slug": "nba-uta-por-2026-12-03",
+    "leader_usd": 29151.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.795,
+    "leader_price": 0.79,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T02:13:58+00:00",
+    "kind": "skip",
+    "title": "Jazz vs. Trail Blazers: O/U 228.5",
+    "outcome": "Over",
+    "event_slug": "nba-uta-por-2026-12-03",
+    "leader_usd": 40683.94,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T02:13:58+00:00",
+    "kind": "skip",
+    "title": "Jazz vs. Trail Blazers: O/U 226.5",
+    "outcome": "Over",
+    "event_slug": "nba-uta-por-2026-12-03",
+    "leader_usd": 16830.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T02:39:27+00:00",
+    "kind": "skip",
+    "title": "Jazz vs. Trail Blazers",
+    "outcome": "Trail Blazers",
+    "event_slug": "nba-uta-por-2026-12-03",
+    "leader_usd": 137600.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.795,
+    "leader_price": 0.8,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T02:42:00+00:00",
+    "kind": "skip",
+    "title": "Jazz vs. Trail Blazers: O/U 228.5",
+    "outcome": "Over",
+    "event_slug": "nba-uta-por-2026-12-03",
+    "leader_usd": 15021.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T02:51:52+00:00",
+    "kind": "skip",
+    "title": "Jazz vs. Trail Blazers: O/U 226.5",
+    "outcome": "Over",
+    "event_slug": "nba-uta-por-2026-12-03",
+    "leader_usd": 41355.91,
+    "reason": "market didn't react",
+    "price": 0.525,
+    "leader_price": 0.526,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T02:58:21+00:00",
+    "kind": "skip",
+    "title": "Jazz vs. Trail Blazers: O/U 228.5",
+    "outcome": "Over",
+    "event_slug": "nba-uta-por-2026-12-03",
+    "leader_usd": 9751.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T03:01:28+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "G2",
+    "event_slug": "cs2-g2-lgc-2026-12-04",
+    "leader_usd": 83793.69,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.605,
+    "leader_price": 0.6,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T06:21:22+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "Vitality",
+    "event_slug": "cs2-navi-vit-2026-12-04",
+    "leader_usd": 20790.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.625,
+    "leader_price": 0.63,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T06:35:48+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: FAL (-1.5) vs NIP (+1.5)",
+    "outcome": "Team Falcons",
+    "event_slug": "cs2-fal2-nip-2026-12-04",
+    "leader_usd": 12717.53,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.405,
+    "leader_price": 0.4,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T06:36:16+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Team Falcons vs NIP (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "Team Falcons",
+    "event_slug": "cs2-fal2-nip-2026-12-04",
+    "leader_usd": 13002.74,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.695,
+    "leader_price": 0.69,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T07:47:10+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "FUT Esports",
+    "event_slug": "cs2-fut-ts7-2026-12-03",
+    "leader_usd": 11400.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.375,
+    "leader_price": 0.38,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T11:00:09+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
+    "outcome": "FURIA",
+    "event_slug": "cs2-furia-one6-2026-12-03",
+    "leader_usd": 34603.75,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T11:06:06+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: FURIA vs THE ONE (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "FURIA",
+    "event_slug": "cs2-furia-one6-2026-12-03",
+    "leader_usd": 72655.11,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.815,
+    "leader_price": 0.81,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T11:11:00+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
+    "outcome": "FURIA",
+    "event_slug": "cs2-furia-one6-2026-12-03",
+    "leader_usd": 8843.37,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.54,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T12:16:45+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
+    "outcome": "FURIA",
+    "event_slug": "cs2-furia-one6-2026-12-03",
+    "leader_usd": 32354.55,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.54,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-04T17:14:21+00:00",
+    "kind": "skip",
+    "title": "North Dakota State vs. New Mexico",
+    "outcome": "New Mexico",
+    "event_slug": "cfb-ndkst-nmx-2026-12-04",
+    "leader_usd": 1766.24,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.765,
+    "leader_price": 0.76,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-05T05:58:13+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "Nemiga",
+    "event_slug": "cs2-nemi1-lgc-2026-12-05",
+    "leader_usd": 116000.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.575,
+    "leader_price": 0.58,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-05T07:14:32+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: MOUZ (-1.5) vs THE ONE (+1.5)",
+    "outcome": "MOUZ",
+    "event_slug": "cs2-one6-mouz-2026-12-05",
+    "leader_usd": 33227.73,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.545,
+    "leader_price": 0.54,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-05T07:15:02+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "MOUZ",
+    "event_slug": "cs2-one6-mouz-2026-12-05",
+    "leader_usd": 188420.16,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.835,
+    "leader_price": 0.83,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-05T16:51:25+00:00",
+    "kind": "skip",
+    "title": "Wake Forest vs. Miami (FL): O/U 59.5",
+    "outcome": "Under",
+    "event_slug": "cfb-wake-mia-2026-12-05",
+    "leader_usd": 532.65,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.53,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-05T16:53:46+00:00",
+    "kind": "skip",
+    "title": "Spread: Toledo (-6.5)",
+    "outcome": "Toledo",
+    "event_slug": "cfb-toledo-buf-2026-12-05",
+    "leader_usd": 1426.15,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.575,
+    "leader_price": 0.57,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-05T16:58:55+00:00",
+    "kind": "skip",
+    "title": "North Dakota vs. Mercer",
+    "outcome": "North Dakota",
+    "event_slug": "cfb-ndak-merc-2026-12-05",
+    "leader_usd": 2452.76,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.715,
+    "leader_price": 0.71,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-05T18:34:10+00:00",
+    "kind": "skip",
+    "title": "Alabama A&M vs. Prairie View A&M",
+    "outcome": "Alabama A&M",
+    "event_slug": "cfb-alaam-pvam-2026-12-05",
+    "leader_usd": 658.35,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.465,
+    "leader_price": 0.46,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-06T00:23:45+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Pistons",
+    "outcome": "Pistons",
+    "event_slug": "nba-bos-det-2026-12-05",
+    "leader_usd": 41292.16,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.365,
+    "leader_price": 0.36,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-06T00:24:25+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Pistons: O/U 205.5",
+    "outcome": "Under",
+    "event_slug": "nba-bos-det-2026-12-05",
+    "leader_usd": 12175.06,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-06T00:57:43+00:00",
+    "kind": "skip",
+    "title": "Indiana vs. UCLA",
+    "outcome": "Indiana",
+    "event_slug": "cfb-ind-ucla-2026-12-05",
+    "leader_usd": 4610.65,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.825,
+    "leader_price": 0.83,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-06T02:46:52+00:00",
+    "kind": "skip",
+    "title": "Grizzlies vs. Trail Blazers",
+    "outcome": "Grizzlies",
+    "event_slug": "nba-mem-por-2026-12-05",
+    "leader_usd": 60557.64,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.415,
+    "leader_price": 0.41,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-06T05:55:51+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: NIP (-1.5) vs Legacy (+1.5)",
+    "outcome": "NIP",
+    "event_slug": "cs2-nip-lgc-2026-12-06",
+    "leader_usd": 16263.06,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.295,
+    "leader_price": 0.29,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-06T05:56:42+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "outcome": "NIP",
+    "event_slug": "cs2-nip-lgc-2026-12-06",
+    "leader_usd": 71499.99,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.55,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-06T14:17:59+00:00",
+    "kind": "buy",
+    "title": "Spread: Commanders (-3.5)",
+    "outcome": "Titans",
+    "event_slug": "nfl-was-ten-2026-12-06",
+    "leader_usd": 3136.1,
+    "stake": 4.09,
+    "price": 0.515,
+    "leader_price": 0.5,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-12-06T15:56:00+00:00",
+    "kind": "skip",
+    "title": "Spread: Jaguars (-1.5)",
+    "outcome": "Jaguars",
+    "event_slug": "nfl-jax-chi-2026-12-06",
+    "leader_usd": 4302.47,
+    "reason": "market didn't react",
+    "price": 0.37,
+    "leader_price": 0.37,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-06T16:00:01+00:00",
+    "kind": "skip",
+    "title": "Spread: Lions (-7.5)",
+    "outcome": "Falcons",
+    "event_slug": "nfl-det-atl-2026-12-06",
+    "leader_usd": 5600.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.555,
+    "leader_price": 0.56,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-06T16:08:34+00:00",
+    "kind": "skip",
+    "title": "Spread: Titans (-1.5)",
+    "outcome": "Titans",
+    "event_slug": "nfl-was-ten-2026-12-06",
+    "leader_usd": 1169.85,
+    "reason": "already have a bet on this game",
+    "price": 0.34,
+    "leader_price": 0.33,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-06T16:59:22+00:00",
+    "kind": "skip",
+    "title": "Bengals vs. Browns",
+    "outcome": "Browns",
+    "event_slug": "nfl-cin-cle-2026-12-06",
+    "leader_usd": 4028.14,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.245,
+    "leader_price": 0.24,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-06T22:40:29+00:00",
+    "kind": "skip",
+    "title": "Wizards vs. Knicks",
+    "outcome": "Wizards",
+    "event_slug": "nba-was-nyk-2026-12-06",
+    "leader_usd": 22850.28,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.235,
+    "leader_price": 0.24,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-06T22:49:25+00:00",
+    "kind": "skip",
+    "title": "Magic vs. Cavaliers: O/U 220.5",
+    "outcome": "Under",
+    "event_slug": "nba-orl-cle-2026-12-06",
+    "leader_usd": 39200.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-07T00:56:02+00:00",
+    "kind": "skip",
+    "title": "Kings vs. Nuggets: O/U 231.5",
+    "outcome": "Over",
+    "event_slug": "nba-sac-den-2026-12-06",
+    "leader_usd": 16370.0,
+    "reason": "market didn't react",
+    "price": 0.495,
+    "leader_price": 0.496,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-07T00:56:10+00:00",
+    "kind": "skip",
+    "title": "Kings vs. Nuggets: O/U 232.5",
+    "outcome": "Over",
+    "event_slug": "nba-sac-den-2026-12-06",
+    "leader_usd": 13629.3,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.465,
+    "leader_price": 0.475,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-07T00:56:47+00:00",
+    "kind": "skip",
+    "title": "Kings vs. Nuggets: O/U 230.5",
+    "outcome": "Over",
+    "event_slug": "nba-sac-den-2026-12-06",
+    "leader_usd": 11874.56,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.514,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-07T01:13:43+00:00",
+    "kind": "skip",
+    "title": "Spread: Texans (-2.5)",
+    "outcome": "Texans",
+    "event_slug": "nfl-hou-pit-2026-12-07",
+    "leader_usd": 701.28,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.48,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-07T01:13:59+00:00",
+    "kind": "skip",
+    "title": "Spread: Texans (-2.5)",
+    "outcome": "Steelers",
+    "event_slug": "nfl-hou-pit-2026-12-07",
+    "leader_usd": 1840.27,
+    "reason": "another sharp wallet is on the other side",
+    "price": 0.525,
+    "leader_price": 0.52,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-12-07T01:40:43+00:00",
+    "kind": "skip",
+    "title": "Kings vs. Nuggets: O/U 231.5",
+    "outcome": "Over",
+    "event_slug": "nba-sac-den-2026-12-06",
+    "leader_usd": 9850.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-07T01:53:46+00:00",
+    "kind": "skip",
+    "title": "Kings vs. Nuggets: O/U 231.5",
+    "outcome": "Over",
+    "event_slug": "nba-sac-den-2026-12-06",
+    "leader_usd": 40000.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-08T00:17:20+00:00",
+    "kind": "skip",
+    "title": "Hornets vs. Raptors: O/U 210.5",
+    "outcome": "Over",
+    "event_slug": "nba-cha-tor-2026-12-07",
+    "leader_usd": 10806.29,
+    "reason": "market didn't react",
+    "price": 0.435,
+    "leader_price": 0.43,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-08T00:28:05+00:00",
+    "kind": "skip",
+    "title": "Hornets vs. Raptors: O/U 204.5",
+    "outcome": "Under",
+    "event_slug": "nba-cha-tor-2026-12-07",
+    "leader_usd": 86723.9,
+    "reason": "market didn't react",
+    "price": 0.435,
+    "leader_price": 0.44,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-08T00:41:26+00:00",
+    "kind": "skip",
+    "title": "Warriors vs. Pelicans: O/U 234.5",
+    "outcome": "Over",
+    "event_slug": "nba-gsw-nop-2026-12-07",
+    "leader_usd": 13725.0,
+    "reason": "market didn't react",
+    "price": 0.5,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-08T00:46:21+00:00",
+    "kind": "skip",
+    "title": "Nets vs. Bulls: O/U 225.5",
+    "outcome": "Under",
+    "event_slug": "nba-bkn-chi-2026-12-07",
+    "leader_usd": 17163.63,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-08T00:54:33+00:00",
+    "kind": "skip",
+    "title": "Warriors vs. Pelicans: O/U 237.5",
+    "outcome": "Over",
+    "event_slug": "nba-gsw-nop-2026-12-07",
+    "leader_usd": 14598.74,
+    "reason": "market didn't react",
+    "price": 0.435,
+    "leader_price": 0.44,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-08T23:30:48+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Hawks",
+    "outcome": "Celtics",
+    "event_slug": "nba-bos-atl-2026-12-08",
+    "leader_usd": 35100.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.645,
+    "leader_price": 0.65,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-08T23:39:33+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Hawks: O/U 220.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-atl-2026-12-08",
+    "leader_usd": 12743.95,
+    "reason": "market didn't react",
+    "price": 0.435,
+    "leader_price": 0.435,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-08T23:41:46+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Hawks: O/U 218.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-atl-2026-12-08",
+    "leader_usd": 32529.02,
+    "reason": "market didn't react",
+    "price": 0.485,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-08T23:58:22+00:00",
+    "kind": "skip",
+    "title": "Celtics vs. Hawks: O/U 217.5",
+    "outcome": "Over",
+    "event_slug": "nba-bos-atl-2026-12-08",
+    "leader_usd": 14400.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T04:08:50+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+    "outcome": "NIP",
+    "event_slug": "cs2-g2-nip-2026-12-10",
+    "leader_usd": 27520.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.425,
+    "leader_price": 0.43,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T06:54:39+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+    "outcome": "Natus Vincere",
+    "event_slug": "cs2-fut-navi-2026-12-10",
+    "leader_usd": 61610.24,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T22:13:27+00:00",
+    "kind": "buy",
+    "title": "Spread: Vikings (-4.5)",
+    "outcome": "Vikings",
+    "event_slug": "nfl-min-ne-2026-12-11",
+    "leader_usd": 2250.97,
+    "stake": 4.28,
+    "price": 0.515,
+    "leader_price": 0.5,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": false,
+    "maker": false
+   },
+   {
+    "ts": "2026-12-10T23:23:01+00:00",
+    "kind": "skip",
+    "title": "Bulls vs. Magic: O/U 219.5",
+    "outcome": "Under",
+    "event_slug": "nba-chi-orl-2026-12-10",
+    "leader_usd": 8720.42,
+    "reason": "market didn't react",
+    "price": 0.46,
+    "leader_price": 0.46,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T23:38:57+00:00",
+    "kind": "skip",
+    "title": "Pistons vs. 76ers: O/U 216.5",
+    "outcome": "Over",
+    "event_slug": "nba-det-phi-2026-12-10",
+    "leader_usd": 15305.86,
+    "reason": "market didn't react",
+    "price": 0.455,
+    "leader_price": 0.455,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T23:40:24+00:00",
+    "kind": "skip",
+    "title": "Pistons vs. 76ers: O/U 212.5",
+    "outcome": "Over",
+    "event_slug": "nba-det-phi-2026-12-10",
+    "leader_usd": 40056.49,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.522,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T23:41:49+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Wizards: O/U 235.5",
+    "outcome": "Over",
+    "event_slug": "nba-ind-was-2026-12-10",
+    "leader_usd": 11041.22,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T23:42:55+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Hornets: O/U 210.5",
+    "outcome": "Over",
+    "event_slug": "nba-nyk-cha-2026-12-10",
+    "leader_usd": 13781.8,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.465,
+    "leader_price": 0.46,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T23:49:12+00:00",
+    "kind": "skip",
+    "title": "Pistons vs. 76ers",
+    "outcome": "76ers",
+    "event_slug": "nba-det-phi-2026-12-10",
+    "leader_usd": 39401.65,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.645,
+    "leader_price": 0.64,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T23:50:15+00:00",
+    "kind": "skip",
+    "title": "Pacers vs. Wizards",
+    "outcome": "Pacers",
+    "event_slug": "nba-ind-was-2026-12-10",
+    "leader_usd": 14300.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.645,
+    "leader_price": 0.65,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T23:51:55+00:00",
+    "kind": "skip",
+    "title": "Bulls vs. Magic: O/U 219.5",
+    "outcome": "Under",
+    "event_slug": "nba-chi-orl-2026-12-10",
+    "leader_usd": 39820.0,
+    "reason": "market didn't react",
+    "price": 0.475,
+    "leader_price": 0.477,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T23:54:57+00:00",
+    "kind": "skip",
+    "title": "Pistons vs. 76ers: O/U 216.5",
+    "outcome": "Over",
+    "event_slug": "nba-det-phi-2026-12-10",
+    "leader_usd": 19320.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.455,
+    "leader_price": 0.46,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-10T23:56:28+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Hornets: O/U 210.5",
+    "outcome": "Over",
+    "event_slug": "nba-nyk-cha-2026-12-10",
+    "leader_usd": 17039.85,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T00:14:51+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Nets: O/U 230.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-bkn-2026-12-10",
+    "leader_usd": 14604.56,
+    "reason": "market didn't react",
+    "price": 0.445,
+    "leader_price": 0.446,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T00:16:55+00:00",
+    "kind": "skip",
+    "title": "Cavaliers vs. Heat: O/U 233.5",
+    "outcome": "Under",
+    "event_slug": "nba-cle-mia-2026-12-10",
+    "leader_usd": 24629.65,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.483,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T00:21:39+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Nets",
+    "outcome": "Nets",
+    "event_slug": "nba-nop-bkn-2026-12-10",
+    "leader_usd": 73994.65,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T00:50:57+00:00",
+    "kind": "skip",
+    "title": "Raptors vs. Bucks",
+    "outcome": "Bucks",
+    "event_slug": "nba-tor-mil-2026-12-10",
+    "leader_usd": 22960.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.275,
+    "leader_price": 0.28,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T00:51:45+00:00",
+    "kind": "skip",
+    "title": "Trail Blazers vs. Mavericks: O/U 230.5",
+    "outcome": "Over",
+    "event_slug": "nba-por-dal-2026-12-10",
+    "leader_usd": 18444.86,
+    "reason": "market didn't react",
+    "price": 0.455,
+    "leader_price": 0.45,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T00:52:21+00:00",
+    "kind": "skip",
+    "title": "Trail Blazers vs. Mavericks: O/U 228.5",
+    "outcome": "Over",
+    "event_slug": "nba-por-dal-2026-12-10",
+    "leader_usd": 43908.18,
+    "reason": "market didn't react",
+    "price": 0.495,
+    "leader_price": 0.497,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T01:57:03+00:00",
+    "kind": "skip",
+    "title": "Thunder vs. Suns",
+    "outcome": "Suns",
+    "event_slug": "nba-okc-phx-2026-12-10",
+    "leader_usd": 25526.27,
+    "reason": "market didn't react",
+    "price": 0.415,
+    "leader_price": 0.413,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T02:00:40+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Warriors: O/U 235.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-gsw-2026-12-10",
+    "leader_usd": 14801.01,
+    "reason": "market didn't react",
+    "price": 0.475,
+    "leader_price": 0.475,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T02:27:01+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Warriors: O/U 237.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-gsw-2026-12-10",
+    "leader_usd": 12542.56,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.43,
+    "leader_price": 0.44,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T02:44:37+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Warriors",
+    "outcome": "Nuggets",
+    "event_slug": "nba-den-gsw-2026-12-10",
+    "leader_usd": 74250.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.545,
+    "leader_price": 0.55,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T02:54:09+00:00",
+    "kind": "skip",
+    "title": "Timberwolves vs. Kings",
+    "outcome": "Kings",
+    "event_slug": "nba-min-sac-2026-12-10",
+    "leader_usd": 16237.02,
+    "reason": "market didn't react",
+    "price": 0.205,
+    "leader_price": 0.208,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T03:25:31+00:00",
+    "kind": "skip",
+    "title": "Rockets vs. Clippers",
+    "outcome": "Rockets",
+    "event_slug": "nba-hou-lac-2026-12-10",
+    "leader_usd": 90109.4,
+    "reason": "market didn't react",
+    "price": 0.785,
+    "leader_price": 0.79,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T06:19:13+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: VIT (-1.5) vs THE ONE (+1.5)",
+    "outcome": "Vitality",
+    "event_slug": "cs2-one6-vit-2026-12-11",
+    "leader_usd": 26784.73,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.615,
+    "leader_price": 0.61,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-11T11:56:04+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+    "outcome": "FURIA",
+    "event_slug": "cs2-furia-ts7-2026-12-11",
+    "leader_usd": 51000.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.51,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T00:15:31+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+    "outcome": "FURIA",
+    "event_slug": "cs2-one6-furia-2026-12-12",
+    "leader_usd": 147329.85,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.805,
+    "leader_price": 0.8,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T00:15:41+00:00",
+    "kind": "skip",
+    "title": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
+    "outcome": "FURIA",
+    "event_slug": "cs2-one6-furia-2026-12-12",
+    "leader_usd": 39813.32,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T00:20:11+00:00",
+    "kind": "skip",
+    "title": "Spurs vs. Celtics: O/U 212.5",
+    "outcome": "Under",
+    "event_slug": "nba-sas-bos-2026-12-11",
+    "leader_usd": 17077.12,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T00:20:16+00:00",
+    "kind": "skip",
+    "title": "Spurs vs. Celtics: O/U 213.5",
+    "outcome": "Under",
+    "event_slug": "nba-sas-bos-2026-12-11",
+    "leader_usd": 16137.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.505,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T00:20:41+00:00",
+    "kind": "skip",
+    "title": "Spurs vs. Celtics: O/U 211.5",
+    "outcome": "Under",
+    "event_slug": "nba-sas-bos-2026-12-11",
+    "leader_usd": 32755.44,
+    "reason": "market didn't react",
+    "price": 0.455,
+    "leader_price": 0.45,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T00:33:52+00:00",
+    "kind": "skip",
+    "title": "Spurs vs. Celtics: O/U 211.5",
+    "outcome": "Under",
+    "event_slug": "nba-sas-bos-2026-12-11",
+    "leader_usd": 15348.53,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.455,
+    "leader_price": 0.46,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T10:11:12+00:00",
+    "kind": "skip",
+    "title": "Spread: Navy (-2.5)",
+    "outcome": "Navy",
+    "event_slug": "cfb-navy-army-2026-12-12",
+    "leader_usd": 3690.81,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.53,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-12T11:04:54+00:00",
+    "kind": "skip",
+    "title": "Spread: Chiefs (-3.5)",
+    "outcome": "Bengals",
+    "event_slug": "nfl-kc-cin-2026-12-13",
+    "leader_usd": 2592.54,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.585,
+    "leader_price": 0.58,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-12T11:05:07+00:00",
+    "kind": "skip",
+    "title": "Spread: Chiefs (-2.5)",
+    "outcome": "Bengals",
+    "event_slug": "nfl-kc-cin-2026-12-13",
+    "leader_usd": 4222.55,
+    "reason": "market didn't react",
+    "price": 0.485,
+    "leader_price": 0.48,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-12T11:09:00+00:00",
+    "kind": "skip",
+    "title": "Spread: Bears (-16.5)",
+    "outcome": "Dolphins",
+    "event_slug": "nfl-chi-mia-2026-12-13",
+    "leader_usd": 2512.03,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.53,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-12T18:18:23+00:00",
+    "kind": "skip",
+    "title": "Spread: Navy (-1.5)",
+    "outcome": "Navy",
+    "event_slug": "cfb-navy-army-2026-12-12",
+    "leader_usd": 692.36,
+    "reason": "market didn't react",
+    "price": 0.565,
+    "leader_price": 0.56,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-12T21:56:16+00:00",
+    "kind": "skip",
+    "title": "Bucks vs. Grizzlies: O/U 225.5",
+    "outcome": "Under",
+    "event_slug": "nba-mil-mem-2026-12-12",
+    "leader_usd": 24331.31,
+    "reason": "market didn't react",
+    "price": 0.475,
+    "leader_price": 0.474,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T21:56:23+00:00",
+    "kind": "skip",
+    "title": "Bucks vs. Grizzlies: O/U 226.5",
+    "outcome": "Under",
+    "event_slug": "nba-mil-mem-2026-12-12",
+    "leader_usd": 86015.05,
+    "reason": "market didn't react",
+    "price": 0.505,
+    "leader_price": 0.508,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T21:56:32+00:00",
+    "kind": "skip",
+    "title": "Bucks vs. Grizzlies: O/U 227.5",
+    "outcome": "Under",
+    "event_slug": "nba-mil-mem-2026-12-12",
+    "leader_usd": 12911.94,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T22:31:11+00:00",
+    "kind": "skip",
+    "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+    "outcome": "Natus Vincere",
+    "event_slug": "cs2-navi-furia-2026-12-13",
+    "leader_usd": 66975.68,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.395,
+    "leader_price": 0.38,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T23:37:48+00:00",
+    "kind": "skip",
+    "title": "Hornets vs. Wizards: O/U 214.5",
+    "outcome": "Under",
+    "event_slug": "nba-cha-was-2026-12-12",
+    "leader_usd": 63444.13,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T23:37:56+00:00",
+    "kind": "skip",
+    "title": "Hornets vs. Wizards: O/U 215.5",
+    "outcome": "Under",
+    "event_slug": "nba-cha-was-2026-12-12",
+    "leader_usd": 14428.03,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.515,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-12T23:57:44+00:00",
+    "kind": "skip",
+    "title": "Hornets vs. Wizards: O/U 213.5",
+    "outcome": "Under",
+    "event_slug": "nba-cha-was-2026-12-12",
+    "leader_usd": 26148.54,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T00:02:03+00:00",
+    "kind": "skip",
+    "title": "Magic vs. 76ers: O/U 209.5",
+    "outcome": "Under",
+    "event_slug": "nba-orl-phi-2026-12-12",
+    "leader_usd": 17872.67,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.455,
+    "leader_price": 0.447,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T00:03:00+00:00",
+    "kind": "skip",
+    "title": "Magic vs. 76ers: O/U 211.5",
+    "outcome": "Under",
+    "event_slug": "nba-orl-phi-2026-12-12",
+    "leader_usd": 24181.87,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.495,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T00:06:36+00:00",
+    "kind": "skip",
+    "title": "Magic vs. 76ers",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-phi-2026-12-12",
+    "leader_usd": 12249.94,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.465,
+    "leader_price": 0.46,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T00:20:02+00:00",
+    "kind": "skip",
+    "title": "Magic vs. 76ers",
+    "outcome": "Magic",
+    "event_slug": "nba-orl-phi-2026-12-12",
+    "leader_usd": 18161.82,
+    "reason": "market didn't react",
+    "price": 0.465,
+    "leader_price": 0.47,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T01:18:53+00:00",
+    "kind": "skip",
+    "title": "Knicks vs. Heat: O/U 221.5",
+    "outcome": "Under",
+    "event_slug": "nba-nyk-mia-2026-12-12",
+    "leader_usd": 10542.49,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.525,
+    "leader_price": 0.52,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T01:33:49+00:00",
+    "kind": "skip",
+    "title": "Timberwolves vs. Suns",
+    "outcome": "Suns",
+    "event_slug": "nba-min-phx-2026-12-12",
+    "leader_usd": 38537.9,
+    "reason": "market didn't react",
+    "price": 0.495,
+    "leader_price": 0.5,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T02:21:25+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Jazz: O/U 236.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-uta-2026-12-12",
+    "leader_usd": 124324.94,
+    "reason": "market didn't react",
+    "price": 0.515,
+    "leader_price": 0.516,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T02:21:29+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Jazz: O/U 235.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-uta-2026-12-12",
+    "leader_usd": 42888.46,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.535,
+    "leader_price": 0.53,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T02:26:34+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Jazz",
+    "outcome": "Jazz",
+    "event_slug": "nba-den-uta-2026-12-12",
+    "leader_usd": 44075.97,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.345,
+    "leader_price": 0.35,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T02:28:22+00:00",
+    "kind": "skip",
+    "title": "Nuggets vs. Jazz: O/U 237.5",
+    "outcome": "Over",
+    "event_slug": "nba-den-uta-2026-12-12",
+    "leader_usd": 26560.45,
+    "reason": "market didn't react",
+    "price": 0.485,
+    "leader_price": 0.49,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T09:53:40+00:00",
+    "kind": "skip",
+    "title": "Spread: Bears (-16.5)",
+    "outcome": "Dolphins",
+    "event_slug": "nfl-chi-mia-2026-12-13",
+    "leader_usd": 2400.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.475,
+    "leader_price": 0.48,
+    "leader": "Flipadelphia"
+   },
+   {
+    "ts": "2026-12-13T14:44:04+00:00",
+    "kind": "buy",
+    "title": "Spread: Bears (-16.5)",
+    "outcome": "Dolphins",
+    "event_slug": "nfl-chi-mia-2026-12-13",
+    "leader_usd": 1094.34,
+    "stake": 4.07,
+    "price": 0.495,
+    "leader_price": 0.48,
+    "leader": "gmpm2",
+    "edge": 0.112,
+    "agree": true,
+    "maker": false
+   },
+   {
+    "ts": "2026-12-13T16:38:22+00:00",
+    "kind": "skip",
+    "title": "Spread: Bears (-16.5)",
+    "outcome": "Dolphins",
+    "event_slug": "nfl-chi-mia-2026-12-13",
+    "leader_usd": 1117.2,
+    "reason": "already have a bet on this game",
+    "price": 0.485,
+    "leader_price": 0.49,
+    "leader": "gmpm2"
+   },
+   {
+    "ts": "2026-12-13T21:42:19+00:00",
+    "kind": "skip",
+    "title": "Pistons vs. Pacers",
+    "outcome": "Pacers",
+    "event_slug": "nba-det-ind-2026-12-13",
+    "leader_usd": 102894.34,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.485,
+    "leader_price": 0.48,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T21:43:49+00:00",
+    "kind": "skip",
+    "title": "Pistons vs. Pacers: O/U 218.5",
+    "outcome": "Over",
+    "event_slug": "nba-det-ind-2026-12-13",
+    "leader_usd": 12492.36,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.455,
+    "leader_price": 0.45,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-13T22:51:41+00:00",
+    "kind": "skip",
+    "title": "Rockets vs. Bulls",
+    "outcome": "Rockets",
+    "event_slug": "nba-hou-chi-2026-12-13",
+    "leader_usd": 139620.0,
+    "reason": "wallet benched (our copies of it are losing)",
+    "price": 0.775,
+    "leader_price": 0.78,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-14T01:46:55+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Kings: O/U 232.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sac-2026-12-13",
+    "leader_usd": 30713.43,
+    "reason": "market didn't react",
+    "price": 0.485,
+    "leader_price": 0.484,
+    "leader": "Robloxlegend2008"
+   },
+   {
+    "ts": "2026-12-14T01:46:59+00:00",
+    "kind": "skip",
+    "title": "Pelicans vs. Kings: O/U 231.5",
+    "outcome": "Over",
+    "event_slug": "nba-nop-sac-2026-12-13",
+    "leader_usd": 81485.39,
+    "reason": "market didn't react",
+    "price": 0.505,
+    "leader_price": 0.507,
+    "leader": "Robloxlegend2008"
+   }
+  ],
+  "history": [
+   {
+    "t": "2026-11-14T19:12:58+00:00",
+    "equity": 100.0
+   },
+   {
+    "t": "2026-11-14T19:13:38+00:00",
+    "equity": 100.0
+   },
+   {
+    "t": "2026-11-14T23:33:32+00:00",
+    "equity": 100.0
+   },
+   {
+    "t": "2026-11-14T23:48:46+00:00",
+    "equity": 100.0
+   },
+   {
+    "t": "2026-11-15T00:23:56+00:00",
+    "equity": 98.83
+   },
+   {
+    "t": "2026-11-15T00:29:56+00:00",
+    "equity": 98.83
+   },
+   {
+    "t": "2026-11-15T00:48:56+00:00",
+    "equity": 98.83
+   },
+   {
+    "t": "2026-11-15T02:31:38+00:00",
+    "equity": 98.83
+   },
+   {
+    "t": "2026-11-15T02:41:23+00:00",
+    "equity": 98.83
+   },
+   {
+    "t": "2026-11-15T10:19:11+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T13:34:55+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T13:35:22+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T13:39:11+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T13:42:10+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T13:47:53+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T13:50:11+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T14:02:02+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T14:14:41+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T14:17:08+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T16:11:31+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T17:04:25+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T17:31:02+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T18:46:29+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T20:53:34+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T21:01:28+00:00",
+    "equity": 85.18
+   },
+   {
+    "t": "2026-11-15T22:19:50+00:00",
+    "equity": 80.45
+   },
+   {
+    "t": "2026-11-15T22:21:44+00:00",
+    "equity": 80.45
+   },
+   {
+    "t": "2026-11-15T23:51:52+00:00",
+    "equity": 80.45
+   },
+   {
+    "t": "2026-11-16T00:21:08+00:00",
+    "equity": 80.45
+   },
+   {
+    "t": "2026-11-16T00:38:04+00:00",
+    "equity": 80.45
+   },
+   {
+    "t": "2026-11-16T00:40:46+00:00",
+    "equity": 80.45
+   },
+   {
+    "t": "2026-11-16T01:01:02+00:00",
+    "equity": 80.45
+   },
+   {
+    "t": "2026-11-16T10:44:29+00:00",
+    "equity": 79.97
+   },
+   {
+    "t": "2026-11-16T10:45:20+00:00",
+    "equity": 79.97
+   },
+   {
+    "t": "2026-11-16T13:39:08+00:00",
+    "equity": 79.97
+   },
+   {
+    "t": "2026-11-16T13:49:55+00:00",
+    "equity": 79.97
+   },
+   {
+    "t": "2026-11-16T13:50:05+00:00",
+    "equity": 79.97
+   },
+   {
+    "t": "2026-11-16T18:22:13+00:00",
+    "equity": 79.97
+   },
+   {
+    "t": "2026-11-16T23:25:16+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-16T23:26:52+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-16T23:32:43+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-16T23:41:44+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-16T23:52:49+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-16T23:54:59+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-17T00:00:41+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-17T00:10:50+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-17T00:15:26+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-17T00:33:25+00:00",
+    "equity": 78.51
+   },
+   {
+    "t": "2026-11-17T06:26:10+00:00",
+    "equity": 83.09
+   },
+   {
+    "t": "2026-11-17T13:30:52+00:00",
+    "equity": 83.09
+   },
+   {
+    "t": "2026-11-17T13:37:50+00:00",
+    "equity": 83.09
+   },
+   {
+    "t": "2026-11-17T19:09:11+00:00",
+    "equity": 83.09
+   },
+   {
+    "t": "2026-11-17T19:50:10+00:00",
+    "equity": 84.27
+   },
+   {
+    "t": "2026-11-18T00:36:02+00:00",
+    "equity": 84.27
+   },
+   {
+    "t": "2026-11-18T01:46:14+00:00",
+    "equity": 84.27
+   },
+   {
+    "t": "2026-11-18T01:47:13+00:00",
+    "equity": 84.27
+   },
+   {
+    "t": "2026-11-18T02:07:08+00:00",
+    "equity": 84.27
+   },
+   {
+    "t": "2026-11-18T12:31:37+00:00",
+    "equity": 78.49
+   },
+   {
+    "t": "2026-11-18T18:26:19+00:00",
+    "equity": 78.49
+   },
+   {
+    "t": "2026-11-18T22:20:11+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-18T23:35:25+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-18T23:36:01+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-18T23:44:47+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T00:20:58+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T00:43:23+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T01:39:22+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T01:39:44+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T01:40:17+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T02:08:07+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T02:25:47+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T02:33:16+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T16:15:25+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-19T23:40:31+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T00:19:01+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T00:46:26+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T00:46:49+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T00:47:19+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T00:55:05+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T12:57:19+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T13:29:23+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T16:02:08+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T16:13:23+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T16:18:17+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T23:54:17+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T23:59:17+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-20T23:59:32+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T00:06:04+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T00:19:07+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T00:21:11+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T00:21:35+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T00:24:07+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T00:38:35+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T00:38:53+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T00:39:35+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T01:36:17+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T01:59:22+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T15:34:10+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T15:59:05+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T16:42:37+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T17:03:22+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T17:50:49+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T18:11:14+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T18:51:20+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T19:39:38+00:00",
+    "equity": 74.39
+   },
+   {
+    "t": "2026-11-21T20:36:52+00:00",
+    "equity": 75.52
+   },
+   {
+    "t": "2026-11-21T22:50:02+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-21T22:50:22+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-21T23:00:46+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-21T23:09:11+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-21T23:47:04+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-21T23:47:56+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-21T23:59:46+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-22T00:00:11+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-22T00:02:16+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-22T00:27:46+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-22T00:34:26+00:00",
+    "equity": 76.95
+   },
+   {
+    "t": "2026-11-22T00:47:56+00:00",
+    "equity": 76.73
+   },
+   {
+    "t": "2026-11-22T00:59:34+00:00",
+    "equity": 76.73
+   },
+   {
+    "t": "2026-11-22T01:17:04+00:00",
+    "equity": 76.73
+   },
+   {
+    "t": "2026-11-22T01:17:19+00:00",
+    "equity": 76.73
+   },
+   {
+    "t": "2026-11-22T01:17:34+00:00",
+    "equity": 76.73
+   },
+   {
+    "t": "2026-11-22T01:17:50+00:00",
+    "equity": 76.73
+   },
+   {
+    "t": "2026-11-22T01:33:35+00:00",
+    "equity": 76.73
+   },
+   {
+    "t": "2026-11-22T01:38:40+00:00",
+    "equity": 76.73
+   },
+   {
+    "t": "2026-11-22T01:38:46+00:00",
+    "equity": 76.73
+   },
+   {
+    "t": "2026-11-22T12:23:56+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T13:15:16+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T14:30:37+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T14:32:34+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T14:39:14+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T14:46:26+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T14:51:50+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T14:52:02+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T15:02:07+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T15:54:31+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T16:32:44+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T16:40:23+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T16:41:10+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T16:50:41+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T17:03:17+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T17:30:56+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T17:32:04+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T17:34:52+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T17:36:13+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T20:16:07+00:00",
+    "equity": 75.2
+   },
+   {
+    "t": "2026-11-22T21:04:25+00:00",
+    "equity": 79.04
+   },
+   {
+    "t": "2026-11-22T21:17:35+00:00",
+    "equity": 79.04
+   },
+   {
+    "t": "2026-11-22T21:21:55+00:00",
+    "equity": 82.44
+   },
+   {
+    "t": "2026-11-22T21:23:23+00:00",
+    "equity": 82.44
+   },
+   {
+    "t": "2026-11-22T21:37:50+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T21:44:04+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T21:44:13+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T21:45:11+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T21:46:14+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T22:02:40+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T22:05:25+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T22:17:04+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T22:21:40+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T22:32:26+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T23:07:32+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T23:07:46+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T23:25:01+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T23:26:37+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T23:26:41+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T23:26:52+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T23:28:28+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T23:34:08+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-22T23:59:44+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T00:51:47+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T00:52:53+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T01:00:38+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T01:00:46+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T01:00:53+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T01:01:01+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T01:01:20+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T01:28:19+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T01:28:23+00:00",
+    "equity": 79.14
+   },
+   {
+    "t": "2026-11-23T22:08:53+00:00",
+    "equity": 82.98
+   },
+   {
+    "t": "2026-11-23T23:49:11+00:00",
+    "equity": 82.98
+   },
+   {
+    "t": "2026-11-23T23:59:58+00:00",
+    "equity": 82.98
+   },
+   {
+    "t": "2026-11-24T00:24:50+00:00",
+    "equity": 82.98
+   },
+   {
+    "t": "2026-11-24T00:24:58+00:00",
+    "equity": 82.98
+   },
+   {
+    "t": "2026-11-24T00:27:46+00:00",
+    "equity": 82.98
+   },
+   {
+    "t": "2026-11-24T00:48:37+00:00",
+    "equity": 82.98
+   },
+   {
+    "t": "2026-11-24T00:59:29+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-24T02:54:32+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-24T02:55:20+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-24T04:29:22+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-24T04:57:56+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-24T11:55:17+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-24T23:59:02+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-25T02:53:14+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-25T07:39:40+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-25T07:56:16+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-25T08:07:43+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-25T08:08:56+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-25T10:05:14+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-25T15:52:10+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-25T23:52:58+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T00:18:45+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T00:19:40+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T00:20:54+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T00:21:46+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T01:10:15+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T01:22:01+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T01:28:18+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T02:31:09+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T07:55:33+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T09:33:34+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T09:33:46+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T10:52:25+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T10:52:59+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T11:02:19+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T11:18:49+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T11:35:41+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T21:07:46+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T21:08:22+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T21:26:45+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-26T23:11:22+00:00",
+    "equity": 82.7
+   },
+   {
+    "t": "2026-11-27T11:54:01+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-27T11:54:14+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-27T14:09:17+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-27T16:52:19+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-27T23:44:46+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T00:16:14+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T00:18:01+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T00:20:56+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T00:21:13+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T00:21:59+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T00:28:29+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T00:48:50+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T01:15:52+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T01:18:56+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T01:23:05+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T01:47:02+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T02:19:59+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T02:21:08+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T02:22:20+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T02:24:10+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T21:38:17+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-28T23:08:02+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T00:34:17+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T00:45:42+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T00:50:47+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T01:23:53+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T01:24:44+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T01:24:50+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T02:34:18+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T07:08:05+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T07:08:18+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T17:11:37+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T17:23:31+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T20:28:04+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T20:29:49+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T20:44:01+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T20:48:22+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T20:51:13+00:00",
+    "equity": 94.17
+   },
+   {
+    "t": "2026-11-29T21:59:16+00:00",
+    "equity": 96.05
+   },
+   {
+    "t": "2026-11-29T22:55:42+00:00",
+    "equity": 96.05
+   },
+   {
+    "t": "2026-11-30T00:28:58+00:00",
+    "equity": 96.05
+   },
+   {
+    "t": "2026-11-30T05:52:48+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-11-30T11:32:58+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-11-30T23:53:02+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-11-30T23:53:21+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-11-30T23:54:26+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-11-30T23:59:50+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-12-01T00:07:29+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-12-01T00:55:30+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-12-01T00:55:44+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-12-01T00:55:57+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-12-01T00:56:11+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-12-01T01:43:45+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-12-01T01:54:45+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-12-01T02:09:51+00:00",
+    "equity": 86.63
+   },
+   {
+    "t": "2026-12-01T11:00:32+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-01T23:42:10+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-01T23:52:17+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-01T23:54:19+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-01T23:55:17+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-01T23:56:10+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-01T23:59:55+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-02T00:45:35+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-02T00:48:22+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-02T00:57:47+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-02T02:36:44+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-02T03:44:44+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-02T04:30:56+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-02T08:20:50+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:25:02+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:45:25+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:45:49+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:53:25+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:54:01+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:54:05+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:55:38+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:55:46+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:55:53+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:56:22+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T00:58:07+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T01:38:37+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T03:12:57+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T03:18:01+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T03:29:30+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T04:00:24+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T04:01:33+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-03T11:18:27+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T00:26:45+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T00:28:46+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T02:07:10+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T02:13:58+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T02:13:58+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T02:39:27+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T02:42:00+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T02:51:52+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T02:58:21+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T03:01:28+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T06:21:22+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T06:35:48+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T06:36:16+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T07:47:10+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T11:00:09+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T11:06:06+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T11:11:00+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T12:16:45+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-04T17:14:21+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-05T05:58:13+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-05T07:14:32+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-05T07:15:02+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-05T16:51:25+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-05T16:53:46+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-05T16:58:55+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-05T18:34:10+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T00:23:45+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T00:24:25+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T00:57:43+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T02:46:52+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T05:55:51+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T05:56:42+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T14:17:59+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T15:56:00+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T16:00:01+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T16:08:34+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T16:59:22+00:00",
+    "equity": 81.83
+   },
+   {
+    "t": "2026-12-06T22:40:29+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-06T22:49:25+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-07T00:56:02+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-07T00:56:10+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-07T00:56:47+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-07T01:13:43+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-07T01:13:59+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-07T01:40:43+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-07T01:53:46+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-08T00:17:20+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-08T00:28:05+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-08T00:41:26+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-08T00:46:21+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-08T00:54:33+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-08T23:30:48+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-08T23:39:33+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-08T23:41:46+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-08T23:58:22+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T04:08:50+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T06:54:39+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T22:13:27+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:23:01+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:38:57+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:40:24+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:41:49+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:42:55+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:49:12+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:50:15+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:51:55+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:54:57+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-10T23:56:28+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T00:14:51+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T00:16:55+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T00:21:39+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T00:50:57+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T00:51:45+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T00:52:21+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T01:57:03+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T02:00:40+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T02:27:01+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T02:44:37+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T02:54:09+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T03:25:31+00:00",
+    "equity": 85.68
+   },
+   {
+    "t": "2026-12-11T06:19:13+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-11T11:56:04+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T00:15:31+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T00:15:41+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T00:20:11+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T00:20:16+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T00:20:41+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T00:33:52+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T10:11:12+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T11:04:54+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T11:05:07+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T11:09:00+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T18:18:23+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T21:56:16+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T21:56:23+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T21:56:32+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T22:31:11+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T23:37:48+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T23:37:56+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-12T23:57:44+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T00:02:03+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T00:03:00+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T00:06:36+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T00:20:02+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T01:18:53+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T01:33:49+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T02:21:25+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T02:21:29+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T02:26:34+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T02:28:22+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T09:53:40+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T14:44:04+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T16:38:22+00:00",
+    "equity": 81.4
+   },
+   {
+    "t": "2026-12-13T21:42:19+00:00",
+    "equity": 85.55
+   },
+   {
+    "t": "2026-12-13T21:43:49+00:00",
+    "equity": 85.55
+   },
+   {
+    "t": "2026-12-13T22:51:41+00:00",
+    "equity": 85.55
+   },
+   {
+    "t": "2026-12-14T01:46:55+00:00",
+    "equity": 85.55
+   },
+   {
+    "t": "2026-12-14T01:46:59+00:00",
+    "equity": 85.55
+   },
+   {
+    "t": "2026-12-14T17:45:36+00:00",
+    "equity": 85.55
+   }
+  ],
+  "kfees": 3.99,
+  "copied": 40,
+  "skipped": 384,
+  "lead": {},
+  "seen": {},
+  "day": {
+   "2026-11-14": 5.06,
+   "2026-11-15": 18.18,
+   "2026-11-16": 15.99,
+   "2026-11-17": 11.18,
+   "2026-11-18": 8.02,
+   "2026-11-21": 7.59,
+   "2026-11-22": 14.58,
+   "2026-11-26": 7.77,
+   "2026-11-28": 4.71,
+   "2026-11-29": 9.42,
+   "2026-11-30": 4.8,
+   "2026-12-06": 4.09,
+   "2026-12-10": 4.28,
+   "2026-12-13": 4.07
+  },
+  "live": {
+   "0x448861155279dbf833d041b963e3ac854599e319": {
+    "n": 12,
+    "net": -10.22,
+    "cost": 21.54
+   },
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+    "n": 13,
+    "net": -18.31,
+    "cost": 36.54
+   },
+   "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": {
+    "n": 15,
+    "net": 10.11,
+    "cost": 61.66
+   }
+  },
+  "bench": [
+   "0x448861155279dbf833d041b963e3ac854599e319",
+   "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e"
+  ],
+  "bets": [
+   {
+    "token": "55701780494755751261932105507581350192152654795405312682112355644620217096699",
+    "start": 1794688200,
+    "paid": 0.2491,
+    "title": "Michigan vs. Oregon",
+    "outcome": "Michigan",
+    "clv": -0.2491
+   },
+   {
+    "token": "108231063839530797258182365389910225263875277610477512503545983409758032200771",
+    "start": 1794700800,
+    "paid": 0.5242,
+    "title": "Spread: Louisville (-3.5)",
+    "outcome": "Louisville",
+    "clv": -0.5242
+   },
+   {
+    "token": "46392252484386799329756043328349859960174814217665787386747971554678859379976",
+    "start": 1794700800,
+    "paid": 0.574,
+    "title": "Spread: Air Force (-13.5)",
+    "outcome": "Air Force",
+    "clv": 0.426
+   },
+   {
+    "token": "91743999406237654313567856864673784762966313421911629870209406669340525308751",
+    "start": 1794702600,
+    "paid": 0.7876,
+    "title": "Mavericks vs. Cavaliers",
+    "outcome": "Mavericks",
+    "clv": -0.7876
+   },
+   {
+    "token": "40217535979594382892270035974395609778209345077929307812668700224114300427620",
+    "start": 1794704400,
+    "paid": 0.9123,
+    "title": "Bulls vs. Timberwolves",
+    "outcome": "Timberwolves",
+    "clv": -0.9123
+   },
+   {
+    "token": "83268499046194206863201546902879569105712081172999487131385910095941734229381",
+    "start": 1794704400,
+    "paid": 0.3929,
+    "title": "Nets vs. Grizzlies",
+    "outcome": "Nets",
+    "clv": -0.3929
+   },
+   {
+    "token": "82314620514788736407196646094569157067365673231597933307538532588553180944737",
+    "start": 1794765600,
+    "paid": 0.6229,
+    "title": "Spread: Bills (-10.5)",
+    "outcome": "Jets",
+    "clv": -0.6229
+   },
+   {
+    "token": "115533994991196894539276359523142419108513775368605238998829749895887750005957",
+    "start": 1794711600,
+    "paid": 0.3114,
+    "title": "Wyoming vs. UTEP",
+    "outcome": "UTEP",
+    "clv": -0.3114
+   },
+   {
+    "token": "62574479503914604978125294973274374866681287729227487724824469367669543832568",
+    "start": 1794792000,
+    "paid": 0.6815,
+    "title": "Steelers vs. Bengals",
+    "outcome": "Bengals",
+    "clv": 0.3185
+   },
+   {
+    "token": "16115626448114468551030948246368710809247924133783005335888898862851569632177",
+    "start": 1794790800,
+    "paid": 0.5438,
+    "title": "Spread: Hawks (-8.5)",
+    "outcome": "Hawks",
+    "clv": -0.5438
+   },
+   {
+    "token": "23179928395813819076330369081540827302197835516231531097601221319676363462875",
+    "start": 1794877200,
+    "paid": 0.6231,
+    "title": "Warriors vs. Pelicans",
+    "outcome": "Warriors",
+    "clv": -0.6231
+   },
+   {
+    "token": "38720084318449780319864380449865755911232180554357336031982290897229740241566",
+    "start": 1794873600,
+    "paid": 0.2697,
+    "title": "Magic vs. Celtics",
+    "outcome": "Magic",
+    "clv": 0.7303
+   },
+   {
+    "token": "56903540455192684447928355592554017508395106065512792493210304226198712504589",
+    "start": 1794875400,
+    "paid": 0.474,
+    "title": "Rockets vs. Heat",
+    "outcome": "Heat",
+    "clv": 0.526
+   },
+   {
+    "token": "70012735679606655399249783545727371336038190621155747944917770062767698863441",
+    "start": 1794852000,
+    "paid": 0.5637,
+    "title": "Counter-Strike: Heroic vs PARIVISION (BO3) - PGL Cluj-Napoca: Closed Qualifier Playoffs",
+    "outcome": "PARIVISION",
+    "clv": -0.5637
+   },
+   {
+    "token": "7051216641078254115646549647227786294791910859776401820573255133241144714680",
+    "start": 1794878100,
+    "paid": 0.655,
+    "title": "Spread: Ravens (-2.5)",
+    "outcome": "Ravens",
+    "clv": -0.655
+   },
+   {
+    "token": "30397876519360615640941542908566471453554993335717600514792115717083888782749",
+    "start": 1794875400,
+    "paid": 0.7015,
+    "title": "76ers vs. Nets",
+    "outcome": "76ers",
+    "clv": 0.2985
+   },
+   {
+    "token": "43959191727198250058559629836183981196835546949851427041422675095666903217054",
+    "start": 1794929400,
+    "paid": 0.6025,
+    "title": "Counter-Strike: BBL vs Phantom (BO3) - Tipsport RUSH Brno Group B",
+    "outcome": "BBL",
+    "clv": 0.3975
+   },
+   {
+    "token": "43897176846064947221911627014014861364762703034735185352339319537903272267533",
+    "start": 1794963600,
+    "paid": 0.8166,
+    "title": "Pistons vs. Spurs",
+    "outcome": "Spurs",
+    "clv": -0.8166
+   },
+   {
+    "token": "81728917501985213133847244294242458295342340566561272773240257270407672979917",
+    "start": 1794956400,
+    "paid": 0.5547,
+    "title": "Spread: Western Michigan (-14.5)",
+    "outcome": "Western Michigan",
+    "clv": -0.5547
+   },
+   {
+    "token": "57175928206396995193452381553774589178074899605945139747743097830208175532175",
+    "start": 1795020000,
+    "paid": 0.6612,
+    "title": "Counter-Strike: Inner Circle Esports vs Sangal (BO3) - Stake Ranked Episode 6 Playoffs",
+    "outcome": "Inner Circle Esports",
+    "clv": -0.6612
+   },
+   {
+    "token": "90968581821895795753398008390613834567253241145201639370446653779002425496296",
+    "start": 1795028400,
+    "paid": 0.6808,
+    "title": "Counter-Strike: NIP vs Luminosity (BO3) - Stake Ranked Episode 6 Playoffs",
+    "outcome": "NIP",
+    "clv": -0.6808
+   },
+   {
+    "token": "2679316082475339587369542200784850876330885811003637035096591199462826714403",
+    "start": 1795482900,
+    "paid": 0.5926,
+    "title": "Bengals vs. Commanders: O/U 52.5",
+    "outcome": "Over",
+    "clv": -0.5926
+   },
+   {
+    "token": "5625778392289510951832135296758982233654075741232721991285470351707120652306",
+    "start": 1795293000,
+    "paid": 0.6127,
+    "title": "Spread: UCLA (-6.5)",
+    "outcome": "Michigan",
+    "clv": 0.3873
+   },
+   {
+    "token": "55644316498766915863645575070424035807228281395367340254200865176527367920890",
+    "start": 1795280400,
+    "paid": 0.4934,
+    "title": "Spread: Syracuse (-2.5)",
+    "outcome": "Boston College",
+    "clv": 0.5066
+   },
+   {
+    "token": "38284247127486850804325890555243262948872948627577222697602523596062758503180",
+    "start": 1795280400,
+    "paid": 0.6225,
+    "title": "Colorado vs. Cincinnati",
+    "outcome": "Cincinnati",
+    "clv": 0.3775
+   },
+   {
+    "token": "115569381051330714310009840066007779524800852310680939043071023267623641971848",
+    "start": 1795318200,
+    "paid": 0.5731,
+    "title": "Spread: Nevada (-7.5)",
+    "outcome": "Hawaii",
+    "clv": -0.5731
+   },
+   {
+    "token": "66153758716155563700784675558993851739631280689455231583671549029219302169313",
+    "start": 1795294800,
+    "paid": 0.5132,
+    "title": "Spread: Marshall (-3.5)",
+    "outcome": "Marshall",
+    "clv": -0.5132
+   },
+   {
+    "token": "98877519510311770720639388825572628940790878484150659169950797396084922525117",
+    "start": 1795370400,
+    "paid": 0.3617,
+    "title": "Buccaneers vs. Lions",
+    "outcome": "Buccaneers",
+    "clv": -0.3617
+   },
+   {
+    "token": "98055297371724956716574930608378405403990883379763089906467964666353197355957",
+    "start": 1795396800,
+    "paid": 0.5134,
+    "title": "Spread: 49ers (-3.5)",
+    "outcome": "49ers",
+    "clv": 0.4866
+   },
+   {
+    "token": "10616524298490358224497127257273584428721763657432563951474448135726942682837",
+    "start": 1795370400,
+    "paid": 0.5134,
+    "title": "Cardinals vs. Chiefs: O/U 40.5",
+    "outcome": "Over",
+    "clv": 0.4866
+   },
+   {
+    "token": "78930952793952568483208079740033362601534821344668537553544399487441668801183",
+    "start": 1795370400,
+    "paid": 0.5432,
+    "title": "Spread: Bills (-16.5)",
+    "outcome": "Bills",
+    "clv": 0.4568
+   },
+   {
+    "token": "57795031047934704820842917951133196011419720484218917663794401736673517403647",
+    "start": 1795742400,
+    "paid": 0.4934,
+    "title": "Chiefs vs. Bills: O/U 44.5",
+    "outcome": "Under",
+    "clv": 0.5066
+   },
+   {
+    "token": "102350821008130856004738993712653968541596560782421490659603186782691912873414",
+    "start": 1795728600,
+    "paid": 0.3612,
+    "title": "Spread: Cowboys (-3.5)",
+    "outcome": "Eagles",
+    "clv": 0.6388
+   },
+   {
+    "token": "59298914569122667420662955485211746851653461177202210231521482478006321578950",
+    "start": 1796001600,
+    "paid": 0.5532,
+    "title": "Spread: Browns (-4.5)",
+    "outcome": "Browns",
+    "clv": -0.5532
+   },
+   {
+    "token": "21624647334042995824727527894605495964972478747486379314437117486932906857848",
+    "start": 1795975200,
+    "paid": 0.7302,
+    "title": "Jets vs. Dolphins",
+    "outcome": "Jets",
+    "clv": 0.2698
+   },
+   {
+    "token": "37709696342827745147083740101018503920491852377960815781815693369547351910164",
+    "start": 1795987500,
+    "paid": 0.5428,
+    "title": "Commanders vs. Cardinals: O/U 42.5",
+    "outcome": "Under",
+    "clv": -0.5428
+   },
+   {
+    "token": "70036249642089787879980943652866470430238109696595486391254940072206246686835",
+    "start": 1796087700,
+    "paid": 0.5032,
+    "title": "Spread: Buccaneers (-3.5)",
+    "outcome": "Buccaneers",
+    "clv": -0.5032
+   },
+   {
+    "token": "41142380383682213536212815865880778956415735519856870357134009349208679339994",
+    "start": 1796580000,
+    "paid": 0.5326,
+    "title": "Spread: Commanders (-3.5)",
+    "outcome": "Titans",
+    "clv": 0.4674
+   },
+   {
+    "token": "23192410127020003672994275006488715774413475065831489685177751294413117438521",
+    "start": 1796951700,
+    "paid": 0.533,
+    "title": "Spread: Vikings (-4.5)",
+    "outcome": "Vikings",
+    "clv": -0.533
+   },
+   {
+    "token": "57723815626106563918314260417421151298602507558269654562152531968826827723097",
+    "start": 1797184800,
+    "paid": 0.5132,
+    "title": "Spread: Bears (-16.5)",
+    "outcome": "Dolphins",
+    "clv": 0.4868
+   }
+  ],
+  "rules": "v3"
+ },
+ "eligible": {
+  "0x67542c3219b37fd1610aad290676ff91cdbfe3bc": {
+   "n": 83,
+   "raw": 0.0261,
+   "edge": 0.0221,
+   "sports": {
+    "nfl": {
+     "n": 32,
+     "edge": 0.1122
+    },
+    "cfb": {
+     "n": 22,
+     "edge": -0.014
+    },
+    "nba": {
+     "n": 26,
+     "edge": -0.0712
+    },
+    "col": {
+     "n": 1,
+     "edge": 0.0705
+    },
+    "atp": {
+     "n": 2,
+     "edge": 0.0767
+    }
+   },
+   "name": "gmpm2",
+   "median_usd": 4375.8416
+  },
+  "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e": {
+   "n": 99,
+   "raw": 0.0457,
+   "edge": 0.0397,
+   "sports": {
+    "nba": {
+     "n": 66,
+     "edge": 0.057
+    },
+    "cs2": {
+     "n": 25,
+     "edge": 0.032
+    },
+    "lol": {
+     "n": 8,
+     "edge": 0.0125
+    }
+   },
+   "name": "Robloxlegend2008",
+   "median_usd": 16510.916800000003
+  },
+  "0x83720820a8aa6c3f20ad71850e7a1a17d16c5223": {
+   "n": 21,
+   "raw": 0.1204,
+   "edge": 0.0702,
+   "sports": {
+    "epl": {
+     "n": 11,
+     "edge": 0.1508
+    },
+    "ucl": {
+     "n": 4,
+     "edge": -0.0646
+    },
+    "efl": {
+     "n": 5,
+     "edge": 0.1312
+    },
+    "unl": {
+     "n": 1,
+     "edge": 0.1088
+    }
+   },
+   "name": "Jsram",
+   "median_usd": 4952.428
+  },
+  "0x448861155279dbf833d041b963e3ac854599e319": {
+   "n": 38,
+   "raw": 0.0371,
+   "edge": 0.0266,
+   "sports": {
+    "cfb": {
+     "n": 25,
+     "edge": 0.0351
+    },
+    "nfl": {
+     "n": 10,
+     "edge": 0.0724
+    },
+    "ufc": {
+     "n": 2,
+     "edge": -0.0862
+    },
+    "mlb": {
+     "n": 1,
+     "edge": 0.0734
+    }
+   },
+   "name": "Flipadelphia",
+   "median_usd": 1135.0919999999999
+  }
+ }
+}
