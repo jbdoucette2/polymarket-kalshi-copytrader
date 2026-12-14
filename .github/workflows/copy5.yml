@@ -22,7 +22,9 @@ on:
         default: ""
 permissions:
   contents: write
-concurrency: copy5
+# Regular runs queue behind each other; backtests and walk-forwards get their own queue, so the
+# 15-minute runs can't bump a queued test and a long test doesn't hold up the regular runs.
+concurrency: ${{ (inputs.sharp_walkforward_days || inputs.backtest_days) && 'copy5-test' || 'copy5' }}
 jobs:
   run:
     runs-on: ubuntu-latest
