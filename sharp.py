@@ -68,6 +68,7 @@ VARIANTS = {
     "v4-noreact": {**V4, "react": 0.0},                    # ...without "the price must have reacted"
     "v4-5min": {**V4, "react": 0.0, "delay": 5 * 60},      # ...copying 5 min after the leader, not 15
     "v4-maker": {**V4, "react": 0.0, "maker": True},       # ...resting a limit order at the leader's price
+    "v4-maker-scored": {**V4, "react": 0.0, "maker": True, "maker_score": True},  # ...and wallets scored that way too
 }
 LIVE = "v3"              # the variant the paper account trades
 
@@ -265,6 +266,17 @@ def maker_fill(token, at, start, limit):
             return int(x["t"])
     return None
 
+def maker_limit(f, px):
+    """Our resting bid: the leader's own price, or the market's if that's already lower."""
+    return round(min(f["vwap"], px), 3)
+
+def maker_fill_cached(cache, token, at, start, limit):
+    mc = cache.setdefault("fill", {})
+    k = (token, int(at), limit)
+    if k not in mc:
+        mc[k] = maker_fill(token, at, start, limit)
+    return mc[k]
+
 # ---------------- scoring ----------------
 def eb_k(groups, default):
     """Empirical Bayes: how much do these groups' true means really differ, versus noise? One-way
@@ -356,9 +368,16 @@ def build_scores(names, t_from, t_to, cfg, cache=None):
     with ThreadPoolExecutor(WORKERS) as ex:
         closes = list(ex.map(lambda x: close_px(cache, x[0][1]["token"], x[0][2]["start"]), ok)) \
             if cfg["score"] == "clv" else [None] * len(ok)
+    fills = [True] * len(ok)
+    if cfg.get("maker_score"):   # score as resting limit orders: only bets whose bid would have filled count
+        with ThreadPoolExecutor(WORKERS) as ex:
+            fills = list(ex.map(lambda x: maker_fill_cached(cache, x[0][1]["token"], x[0][1]["ts"] + cfg["delay"],
+                                                              x[0][2]["start"], maker_limit(x[0][2], x[1])), ok))
     rows = []
-    for ((a, g, f), p), cl in zip(ok, closes):
-        cost = cost_per_contract(p)
+    for ((a, g, f), p), cl, fl in zip(ok, closes, fills):
+        if not fl:
+            continue
+        cost = maker_cost(maker_limit(f, p)) if cfg.get("maker_score") else cost_per_contract(p)
         res = (1.0 if f["won"] else 0.0) - cost
         clv = cl - cost if cl is not None else None
         edge = clv if cfg["score"] == "clv" else res
@@ -367,7 +386,7 @@ def build_scores(names, t_from, t_to, cfg, cache=None):
         rows.append({"wallet": a, "group": f["group"], "edge": edge, "res": res, "clv": clv})
     scores, params = score_bets(rows, cfg)
     both = [r for r in rows if r["clv"] is not None]
-    params.update({"bets": len(rows), "clv_vs_result_corr": corr([r["clv"] for r in both], [r["res"] for r in both])})
+    params.update({"fill_rate": round(sum(1 for x in fills if x) / len(fills), 3) if fills else None, "bets": len(rows), "clv_vs_result_corr": corr([r["clv"] for r in both], [r["res"] for r in both])})
     log(f"scored {len(rows)} bets: {params}")
     for a in scores:
         scores[a]["name"] = names.get(a, a[:10])
@@ -523,7 +542,7 @@ def run_variant(name, cfg, names, t_test, ts, days, cache):
     makers = []
     for (e, f, edge), px in zip(cand, prices):
         if cfg["maker"] and f and not passes(f, px, cfg):
-            makers.append((e, f, edge, px, round(min(f["vwap"], px), 3)))
+            makers.append((e, f, edge, px, maker_limit(f, px)))
         else:
             items.append((e[0], e, f, edge, px, None))
     with ThreadPoolExecutor(WORKERS) as ex:
