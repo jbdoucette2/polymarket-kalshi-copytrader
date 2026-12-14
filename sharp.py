@@ -30,7 +30,7 @@ import json, math, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 
 import copy5 as c5
-from copy5 import get, log, iso, now_ts, parse_ts, kfee, save_json, PM, GAMMA, CLOB
+from copy5 import get, log, iso, now_ts, parse_ts, kfee, save_json, PM, GAMMA
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE_DIR = os.path.join(HERE, "sharp_state")
@@ -249,8 +249,7 @@ def close_px(cache, token, start):
     cc = cache.setdefault("close", {})
     k = (token, int(start))
     if k not in cc:
-        d = get(f"{CLOB}/prices-history", market=token, startTs=int(start) - 3 * 3600, endTs=int(start), fidelity=1)
-        h = [x for x in (d or {}).get("history") or [] if x["t"] <= start]
+        h = [x for x in c5.price_history(token, int(start) - 3 * 3600, int(start)) if x["t"] <= start]
         cc[k] = float(h[-1]["p"]) if h else None
     return cc[k]
 
@@ -260,9 +259,7 @@ def maker_fill(token, at, start, limit):
     span = int(start) - int(at)
     if span <= 0:
         return None
-    d = get(f"{CLOB}/prices-history", market=token, startTs=int(at), endTs=int(start),
-            fidelity=1 if span <= 2 * 86400 else 10)
-    for x in (d or {}).get("history") or []:
+    for x in c5.price_history(token, int(at), int(start), buckets=(60, 300) if span <= 5 * 86400 else (300, 3600)):
         if at <= x["t"] < start and float(x["p"]) <= limit - MAKER_THROUGH:
             return int(x["t"])
     return None
