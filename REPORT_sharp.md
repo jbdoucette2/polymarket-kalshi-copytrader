@@ -1,6 +1,6 @@
 # Sharp Filter paper account
 
-Updated 2026-12-14T18:17:57+00:00 UTC. Started with $100 on 2026-11-20 with the **v3** rules. Paper only. Wallet scores from 2026-12-14.
+Updated 2026-12-14T18:32:22+00:00 UTC. Started with $100 on 2026-11-20 with the **v3** rules. Paper only. Wallet scores from 2026-12-14.
 
 **$150.47** (+50.47; after Kalshi fees +42.10) · 38-24 · sold early 0 · 4 open ($24.64) · max drawdown 14.6%
 
@@ -77,8 +77,8 @@ Scored wallets on days 60-30 ago, then traded the last 30 days with those scores
 
 | Rules | End | After fees | Record | Copied | CLV/contract | CLV t |
 | --- | --- | --- | --- | --- | --- | --- |
-| v3 (live) | $85.55 | -18.44 | 17-22 | 40 | -13.3c | -1.58 |
-| v4 | $92.64 | -7.83 | 7-5 | 12 | -16.0c | -1.02 |
-| v4-noreact | $86.56 | -14.39 | 10-13 | 24 | -25.1c | -2.48 |
-| v4-5min | $86.74 | -14.92 | 19-20 | 40 | -13.5c | -1.65 |
-| v4-maker | $91.11 | -9.08 | 9-10 | 19 | -15.2c | -1.28 |
+| v3 (live) | $85.55 | -18.44 | 17-22 | 40 | -0.9c | -0.71 |
+| v4 | $100.00 | +0.00 | 0-0 | 0 | n/a | n/a |
+| v4-noreact | $100.00 | +0.00 | 0-0 | 0 | n/a | n/a |
+| v4-5min | $100.00 | +0.00 | 0-0 | 0 | n/a | n/a |
+| v4-maker | $100.00 | +0.00 | 0-0 | 0 | n/a | n/a |
