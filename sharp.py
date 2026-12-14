@@ -24,6 +24,7 @@ paper account trades, and the walk-forward test runs every variant on the same d
 
   python sharp.py run                        # one live cycle (rescoring the pool weekly)
   python sharp.py walkforward [--days 30]    # score on days 2N..N ago, trade days N..0, every variant
+  python sharp.py clvdecay [--days 60]      # closing price vs the leader's own price and ours, 1/5/15 min later
   python sharp.py report
 """
 import json, math, os, re, sys, time
@@ -597,6 +598,91 @@ def cmd_walkforward(days, only=None):
             f"copied {s['copied']}  fees {s.get('kfees', 0):.2f}  CLV {s['clv_avg']} n={s['clv_n']} t={s['clv_t']}")
     return out
 
+# ---------------- CLV decay: where does the leaders' edge go? ----------------
+LAGS = (60, 300, 900)    # market price this long after the leader's fill
+
+def lagged(h, t0, lag, start):
+    """First recorded price at or after t0 + lag, if that's still before the start."""
+    for x in h:
+        if x["t"] >= t0 + lag:
+            return x["p"] if x["t"] < start else None
+    return None
+
+def mean_t(xs):
+    xs = [x for x in xs if x is not None]
+    n = len(xs)
+    if n < 2:
+        return {"n": n, "avg": round(xs[0], 4) if xs else None, "t": None}
+    m = sum(xs) / n
+    sd = math.sqrt(sum((x - m) ** 2 for x in xs) / (n - 1))
+    return {"n": n, "avg": round(m, 4), "t": round(m / (sd / math.sqrt(n)), 2) if sd else None}
+
+def cmd_clvdecay(days):
+    """Does the leaders' edge exist at their own price, and how fast does it fade? For every pool wallet's
+    copyable pre-game buys in the last 'days' days: closing price minus the leader's own fill price, minus the
+    market price 1, 5 and 15 minutes later (before our costs), and minus our taker cost at 15 minutes."""
+    ts = now_ts()
+    t_from = ts - days * 86400
+    names = pool()
+    cache = {}
+    log(f"CLV decay: {len(names)} wallets, last {days} days")
+    bets = all_bets(names, t_from, cache)
+    meta = meta_for([g["cond"] for buys, _, _ in bets.values() for g in buys], cache)
+    todo = []
+    for a, (buys, med, _) in bets.items():
+        hedged, cand = two_sided(buys), []
+        for g in buys:
+            if g["cond"] in hedged:
+                continue
+            f = features(g, meta, med, V4, at=g["ts"])
+            if f["pregame"] and f["conv"] >= MIN_CONV and f["start"] < ts and f["vwap"] and PX_LO <= f["vwap"] <= PX_HI:
+                cand.append((a, g, f))
+        todo += cand[-MAX_SCORE_BETS:]
+    log(f"{len(todo)} bets to check")
+
+    def one(item):
+        a, g, f = item
+        h = c5.price_history(g["token"], g["ts"], min(g["ts"] + max(LAGS) + 600, f["start"]))
+        return close_px(cache, g["token"], f["start"]), [lagged(h, g["ts"], L, f["start"]) for L in LAGS]
+    with ThreadPoolExecutor(WORKERS) as ex:
+        res = list(ex.map(one, todo))
+    rows = []
+    for (a, g, f), (cl, ps) in zip(todo, res):
+        if cl is None:
+            continue
+        r = {"wallet": a, "family": family_of(g), "vwap": f["vwap"], "won": f["won"], "leader": cl - f["vwap"]}
+        for L, p in zip(LAGS, ps):
+            r[f"m{L // 60}"] = None if p is None else cl - p
+        r["ours15"] = None if ps[-1] is None else cl - cost_per_contract(ps[-1])
+        rows.append(r)
+    keys = ["leader"] + [f"m{L // 60}" for L in LAGS] + ["ours15"]
+
+    def summ(rs):
+        return {k: mean_t([r[k] for r in rs]) for k in keys}
+    overall = summ(rows)
+    fams, wal = {}, {}
+    for r in rows:
+        fams.setdefault(r["family"], []).append(r)
+        wal.setdefault(r["wallet"], []).append(r)
+    by_fam = {k: summ(v) for k, v in sorted(fams.items(), key=lambda x: -len(x[1])) if len(v) >= 20}
+    by_wallet = sorted(({"wallet": a, "name": names.get(a, a[:10]), **summ(v)} for a, v in wal.items() if len(v) >= 10),
+                       key=lambda x: -(x["leader"]["t"] or -99))
+    # No closing-line assumption: did the leaders' bets win more often than their own price implied? (noisy)
+    realized = mean_t([(1.0 if r["won"] else 0.0) - r["vwap"] for r in rows if r["won"] is not None])
+    out = {"run": iso(ts), "days": days, "bets": len(rows), "overall": overall,
+           "realized_vs_leader_price": realized, "by_family": by_fam, "by_wallet": by_wallet}
+    save_json(os.path.join(STATE_DIR, f"clv_decay_{days}d.json"), out)
+    fmt = lambda s: "n/a" if s["avg"] is None else f"{s['avg'] * 100:+.2f}c (t {s['t']}, n {s['n']})"
+    log(f"=== CLV DECAY, {len(rows)} bets: closing price minus the price at each point ===")
+    for k, lab in zip(keys, ["leader's own fill", "market +1 min", "market +5 min", "market +15 min", "our cost at +15"]):
+        log(f"  {lab:18s} {fmt(overall[k])}")
+    log(f"  won minus leader's price: {fmt(realized)}")
+    for k, v in by_fam.items():
+        log(f"  {k}: leader {fmt(v['leader'])}; +15 min {fmt(v['m15'])}")
+    for w in by_wallet[:20]:
+        log(f"  {w['name']}: leader {fmt(w['leader'])}; +5 min {fmt(w['m5'])}; ours {fmt(w['ours15'])}")
+    return out
+
 def count_skips(st):
     c = {}
     for l in st["log"]:
@@ -754,6 +840,8 @@ def main():
     elif args[0] == "walkforward":
         only = args[args.index("--only") + 1].split(",") if "--only" in args else None
         cmd_walkforward(int(args[args.index("--days") + 1]) if "--days" in args else 30, only)
+    elif args[0] == "clvdecay":
+        cmd_clvdecay(int(args[args.index("--days") + 1]) if "--days" in args else 60)
     elif args[0] == "report":
         print(open(REPORT, encoding="utf-8").read())
     else:
