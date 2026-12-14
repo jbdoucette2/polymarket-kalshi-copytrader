@@ -1,6 +1,23 @@
 # Polymarket → Kalshi copy trader
 
 Watches the most consistent sports bettors on Polymarket and copies the bets they agree on onto Kalshi.
+
+> **Retired on 2026-12-14.** Every test said copying these wallets onto Kalshi doesn't pay, so the scheduled
+> runs are off. The code and results stay here as a record. To restart: GitHub → Actions → copy5 → Enable
+> workflow (and re-enable the cron-job.org job that triggers it).
+>
+> **Findings** (all paper, Polymarket prices standing in for Kalshi's where needed):
+> - **Copying top wallets loses money.** Sharp Filter's 30-day walk-forward lost about $18–20 after Kalshi fees
+>   in three separate tests (sharp_state/walkforward_30d*.json).
+> - **The leaders' edge is real but tiny.** Over 1,455 bets in 60 days, their own fills beat the closing price
+>   by only +0.6¢ per contract; 15 minutes later it's +0.2¢, and our slippage plus Kalshi's taker fee cost
+>   about 2.7¢ (sharp.py clvdecay, sharp_state/clv_decay_60d.json).
+> - **Faster or cheaper execution doesn't fix it.** Copying after 5 minutes instead of 15 gains under 0.4¢;
+>   resting limit orders fill only 32% of the time and the fills lose 1.5¢ against the close.
+> - **No gap between the venues.** On 461 NBA/NHL/NFL games, Polymarket and Kalshi priced the same games
+>   within 0.3¢ on average, inside Kalshi's 1¢ spread, and Kalshi didn't lag Polymarket
+>   (venues.py, sharp_state/venues_30d.json).
+
 **Paper mode is the default**: no keys, no orders, just a simulated bankroll. Live mode places real orders
 on Kalshi and only turns on when you explicitly enable it.
 
