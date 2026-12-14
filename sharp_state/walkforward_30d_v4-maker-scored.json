@@ -1,0 +1,82 @@
+{
+ "run": "2026-12-14T18:47:19+00:00",
+ "variant": "v4-maker-scored",
+ "rules": {
+  "score": "clv",
+  "group": "family",
+  "eb": true,
+  "react": 0.0,
+  "delay": 900,
+  "maker": true,
+  "min_edge": 0.01,
+  "min_group_n": 3,
+  "maker_score": true
+ },
+ "summary": {
+  "id": "S",
+  "name": "Sharp Filter",
+  "addr": "-",
+  "since": "2026-11-14T18:47:19+00:00",
+  "equity": 100.0,
+  "cash": 100.0,
+  "pnl": 0.0,
+  "pnl_after_kalshi_fees": 0.0,
+  "return_pct": 0.0,
+  "realized": 0,
+  "kalshi_fees": 0.0,
+  "settled": 0,
+  "won": 0,
+  "lost": 0,
+  "sold_early": 0,
+  "open": 0,
+  "at_risk": 0,
+  "copied": 0,
+  "skipped": 0,
+  "max_drawdown_pct": 0.0,
+  "clv_n": 0,
+  "clv_avg": null,
+  "clv_t": null,
+  "eligible": 0,
+  "scoring": {
+   "prior": -0.0154,
+   "k_wallet": 6.8,
+   "k_group": 200,
+   "fill_rate": 0.324,
+   "bets": 309,
+   "clv_vs_result_corr": 0.043
+  },
+  "skips": {},
+  "kfees": 0.0
+ },
+ "state": {
+  "id": "S",
+  "name": "Sharp Filter",
+  "addr": "-",
+  "start": 100.0,
+  "cash": 100.0,
+  "since": 1794682039,
+  "last_ts": 1794682039,
+  "positions": {},
+  "leader_shares": {},
+  "median_usd": null,
+  "closed": [],
+  "log": [],
+  "history": [
+   {
+    "t": "2026-12-14T18:47:19+00:00",
+    "equity": 100.0
+   }
+  ],
+  "kfees": 0.0,
+  "copied": 0,
+  "skipped": 0,
+  "lead": {},
+  "seen": {},
+  "day": {},
+  "live": {},
+  "bench": [],
+  "bets": [],
+  "rules": "v4-maker-scored"
+ },
+ "eligible": {}
+}

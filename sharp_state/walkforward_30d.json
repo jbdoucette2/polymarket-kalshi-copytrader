@@ -1,5 +1,5 @@
 {
- "run": "2026-12-14T18:03:34+00:00",
+ "run": "2026-12-14T18:47:19+00:00",
  "days": 30,
  "live": "v3",
  "variants": {
@@ -21,7 +21,8 @@
     "prior": 0.0,
     "k_wallet": 15,
     "k_group": 8,
-    "bets": 852,
+    "fill_rate": 1.0,
+    "bets": 851,
     "clv_vs_result_corr": null
    },
    "skips": {
@@ -49,9 +50,10 @@
    "eligible": 0,
    "scoring": {
     "prior": -0.0241,
-    "k_wallet": 42.2,
+    "k_wallet": 42.3,
     "k_group": 9.2,
-    "bets": 852,
+    "fill_rate": 1.0,
+    "bets": 851,
     "clv_vs_result_corr": 0.049
    },
    "skips": {},
@@ -73,9 +75,10 @@
    "eligible": 0,
    "scoring": {
     "prior": -0.0244,
-    "k_wallet": 62.1,
+    "k_wallet": 62.2,
     "k_group": 8.5,
-    "bets": 954,
+    "fill_rate": 1.0,
+    "bets": 953,
     "clv_vs_result_corr": 0.044
    },
    "skips": {},
@@ -98,8 +101,9 @@
    "scoring": {
     "prior": -0.0232,
     "k_wallet": 22.8,
-    "k_group": 12.3,
-    "bets": 956,
+    "k_group": 12.4,
+    "fill_rate": 1.0,
+    "bets": 955,
     "clv_vs_result_corr": 0.065
    },
    "skips": {},
@@ -121,10 +125,36 @@
    "eligible": 0,
    "scoring": {
     "prior": -0.0244,
-    "k_wallet": 62.1,
+    "k_wallet": 62.2,
     "k_group": 8.5,
-    "bets": 954,
+    "fill_rate": 1.0,
+    "bets": 953,
     "clv_vs_result_corr": 0.044
+   },
+   "skips": {},
+   "kfees": 0.0
+  },
+  "v4-maker-scored": {
+   "equity": 100.0,
+   "pnl": 0.0,
+   "pnl_after_kalshi_fees": 0.0,
+   "won": 0,
+   "lost": 0,
+   "open": 0,
+   "copied": 0,
+   "skipped": 0,
+   "max_drawdown_pct": 0.0,
+   "clv_n": 0,
+   "clv_avg": null,
+   "clv_t": null,
+   "eligible": 0,
+   "scoring": {
+    "prior": -0.0154,
+    "k_wallet": 6.8,
+    "k_group": 200,
+    "fill_rate": 0.324,
+    "bets": 309,
+    "clv_vs_result_corr": 0.043
    },
    "skips": {},
    "kfees": 0.0
@@ -148,7 +178,8 @@
    "prior": 0.0,
    "k_wallet": 15,
    "k_group": 8,
-   "bets": 852,
+   "fill_rate": 1.0,
+   "bets": 851,
    "clv_vs_result_corr": null
   },
   "skips": {

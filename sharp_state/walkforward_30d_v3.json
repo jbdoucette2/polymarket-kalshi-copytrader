@@ -1,5 +1,5 @@
 {
- "run": "2026-12-14T18:03:34+00:00",
+ "run": "2026-12-14T18:47:19+00:00",
  "variant": "v3",
  "rules": {
   "score": "result",
@@ -15,7 +15,7 @@
   "id": "S",
   "name": "Sharp Filter",
   "addr": "-",
-  "since": "2026-11-14T18:03:34+00:00",
+  "since": "2026-11-14T18:47:19+00:00",
   "equity": 85.55,
   "cash": 85.55,
   "pnl": -14.45,
@@ -40,7 +40,8 @@
    "prior": 0.0,
    "k_wallet": 15,
    "k_group": 8,
-   "bets": 852,
+   "fill_rate": 1.0,
+   "bets": 851,
    "clv_vs_result_corr": null
   },
   "skips": {
@@ -58,8 +59,8 @@
   "addr": "-",
   "start": 100.0,
   "cash": 85.5525,
-  "since": 1794679414,
-  "last_ts": 1794679414,
+  "since": 1794682039,
+  "last_ts": 1794682039,
   "positions": {},
   "leader_shares": {},
   "median_usd": null,
@@ -7087,7 +7088,7 @@
     "equity": 85.55
    },
    {
-    "t": "2026-12-14T18:03:34+00:00",
+    "t": "2026-12-14T18:47:19+00:00",
     "equity": 85.55
    }
   ],
